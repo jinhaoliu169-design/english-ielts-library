@@ -2,11 +2,12 @@ import {
   animateGlassFilterSelection,
   expandDetail,
   initMotionSurfaces,
+  playQuizCorrectSound,
   rememberDetailOrigin,
   retractDetail,
   syncDockActive,
   syncGlassFilterCapsules,
-} from "./motion.js?v=20261202-audiofix3";
+} from "./motion.js?v=20261202-audiofix4";
 import { createWordNetwork } from "./word-network.js?v=20261126-ai7";
 
 const STORAGE = {
@@ -13456,6 +13457,11 @@ let speechPrefetchTimer = 0;
 let speechPrefetchActive = 0;
 const speechPrefetchQueue = [];
 const speechPrefetchQueued = new Set();
+const pronunciationPreloadCache = new Map();
+const pronunciationPreloadOrder = [];
+const PRONUNCIATION_PRELOAD_LIMIT = 80;
+let wordMeaningSpeechTimer = 0;
+let wordMeaningSpeechToken = 0;
 
 function cleanSpeechText(value) {
   return String(value || "")
@@ -13483,6 +13489,92 @@ function stopPronunciationAudio() {
   audio.pause();
   audio.removeAttribute("src");
   audio.load?.();
+}
+
+function pronunciationSources(spokenText, preferredUrl = "") {
+  return [
+    preferredUrl,
+    dictionaryAudioUrl(spokenText, 2),
+    dictionaryAudioUrl(spokenText, 1),
+  ]
+    .filter(Boolean)
+    .filter((value, index, values) => values.indexOf(value) === index);
+}
+
+function prunePronunciationPreloadCache() {
+  while (pronunciationPreloadOrder.length > PRONUNCIATION_PRELOAD_LIMIT) {
+    const url = pronunciationPreloadOrder.shift();
+    const entry = pronunciationPreloadCache.get(url);
+    pronunciationPreloadCache.delete(url);
+    entry?.audio.pause();
+    entry?.audio.removeAttribute("src");
+    entry?.audio.load?.();
+  }
+}
+
+function preloadPronunciationSource(url) {
+  if (!url) return null;
+  const cached = pronunciationPreloadCache.get(url);
+  if (cached) return cached;
+  const audio = new Audio();
+  audio.preload = "auto";
+  audio.volume = 1;
+  let finishReady;
+  const ready = new Promise((resolve) => {
+    let settled = false;
+    finishReady = (value) => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(timeout);
+      resolve(value);
+    };
+    const timeout = window.setTimeout(() => finishReady(false), 6000);
+    audio.addEventListener("canplaythrough", () => finishReady(true), { once: true });
+    audio.addEventListener("canplay", () => finishReady(true), { once: true });
+    audio.addEventListener("loadeddata", () => finishReady(true), { once: true });
+    audio.addEventListener("error", () => finishReady(false), { once: true });
+  });
+  audio.src = url;
+  audio.load?.();
+  const entry = { audio, ready, finishReady };
+  pronunciationPreloadCache.set(url, entry);
+  pronunciationPreloadOrder.push(url);
+  prunePronunciationPreloadCache();
+  return entry;
+}
+
+function preloadQuestionPronunciation(question) {
+  const word = String(question?.baseWord || question?.word || "").trim();
+  if (!word) return;
+  pronunciationSources(word, dictionaryAudioUrl(word, 2)).forEach(preloadPronunciationSource);
+}
+
+function scheduleWordSessionAudioPreload() {
+  const questions = state.wordSession?.questions || [];
+  const index = Number(state.wordSession?.index) || 0;
+  questions
+    .slice(index, index + 8)
+    .forEach((question, offset) => {
+      window.setTimeout(() => preloadQuestionPronunciation(question), offset * 24);
+    });
+}
+
+function waitForPronunciationSource(entries, timeout = 720) {
+  return new Promise((resolve) => {
+    let settled = false;
+    const finish = (entry) => {
+      if (settled) return;
+      settled = true;
+      window.clearTimeout(timer);
+      resolve(entry || null);
+    };
+    const timer = window.setTimeout(() => finish(null), timeout);
+    entries.forEach((entry) => {
+      entry.ready.then((ready) => {
+        if (ready) finish(entry);
+      });
+    });
+  });
 }
 
 function pruneSpeechAudioCache() {
@@ -14054,27 +14146,30 @@ async function playQuickPronunciation(url, spokenText) {
   stopSpeech();
   const epoch = ++pronunciationEpoch;
   const sources = [
-    url || dictionaryAudioUrl(spokenText, 2),
-    dictionaryAudioUrl(spokenText, 1),
-    dictionaryAudioUrl(spokenText, 2),
+    ...pronunciationSources(spokenText, url),
     `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(spokenText)}`,
   ].filter(Boolean);
-  for (const source of [...new Set(sources)]) {
-    const audio = await tryPlayAudioSource(source);
-    if (epoch !== pronunciationEpoch) {
-      if (audio) {
+  const entries = [...new Set(sources)]
+    .map(preloadPronunciationSource)
+    .filter(Boolean);
+  const prepared = await waitForPronunciationSource(entries, 720);
+  if (epoch !== pronunciationEpoch) return "canceled";
+  if (prepared) {
+    const audio = new Audio(prepared.audio.currentSrc || prepared.audio.src);
+    audio.preload = "auto";
+    try {
+      await audio.play();
+      if (epoch !== pronunciationEpoch) {
         audio.pause();
-        audio.removeAttribute("src");
-        audio.load?.();
+        return "canceled";
       }
-      return "canceled";
-    }
-    if (audio) {
       pronunciationAudio = audio;
       audio.onended = () => {
         if (pronunciationAudio === audio) pronunciationAudio = null;
       };
       return true;
+    } catch {
+      prepared.finishReady(false);
     }
   }
   const played = await speakWithBrowser(spokenText);
@@ -14233,6 +14328,7 @@ function renderWordbook() {
     : allWords;
   if (state.wordSession) {
     els.main.innerHTML = wordSessionMarkup();
+    scheduleWordSessionAudioPreload();
     els.searchInput.value = "";
     return;
   }
@@ -14669,29 +14765,121 @@ function shuffled(values) {
   return copy;
 }
 
-function buildWordQuestion(entry, allWords) {
-  const candidates = allWords.filter(
-    (item) => item.id !== entry.id && item.meaning && item.meaning !== entry.meaning,
+const QUIZ_DISTRACTOR_MEANINGS = [
+  "n. 证据；证明",
+  "v. 减少；降低",
+  "adj. 可靠的；可信的",
+  "n. 趋势；倾向",
+  "v. 维持；支撑",
+  "adj. 明显的；显而易见的",
+  "n. 影响；作用",
+  "v. 扩大；扩展",
+  "adj. 有限的；受限制的",
+  "n. 方法；途径",
+  "v. 促进；推动",
+  "adj. 复杂的；难以理解的",
+  "n. 结果；后果",
+  "v. 恢复；重新获得",
+  "adj. 稳定的；稳固的",
+  "n. 环境；周围状况",
+  "v. 承认；认可",
+  "adj. 潜在的；可能的",
+  "n. 压力；负担",
+  "v. 适应；调整",
+  "adj. 罕见的；稀少的",
+  "n. 变化；差异",
+  "v. 改进；改善",
+  "adj. 有效的；有力的",
+];
+
+function quizMeaningText(value, word = "", ...aliases) {
+  const original = String(value || "").replace(/\s+/g, " ").trim();
+  if (!original) return "";
+  let text = original
+    .replace(
+      /[（(][^（）()]*(?:过去式|过去分词|复数|第三人称|现在分词|原形|比较级|最高级|形式)[^（）()]*[）)]/gi,
+      "",
+    )
+    .replace(/[（(][^（）()]*[A-Za-z][^（）()]*[）)]/g, (match) => {
+      const inner = match.slice(1, -1);
+      return /\b(?:过去式|过去分词|复数|第三人称|现在分词|原形|比较级|最高级|形式)\b/i.test(inner)
+        ? ""
+        : match;
+    });
+  const terms = [word, ...aliases]
+    .map((item) => String(item || "").trim())
+    .filter(Boolean)
+    .sort((left, right) => right.length - left.length);
+  for (const term of terms) {
+    text = text.replace(new RegExp(`\\b${escapeRegExp(term)}\\b`, "gi"), " ");
+  }
+  text = text
+    .replace(/\s+([，,；;。.!！?？:：])/g, "$1")
+    .replace(/^[\s，,；;。.!！?？:：-]+|[\s，,；;。.!！?？:：-]+$/g, "")
+    .replace(/\s+/g, " ");
+  const clauses = text
+    .split(/[；;]/)
+    .map((item) => item.trim())
+    .filter(Boolean);
+  const concise = clauses.slice(0, 3).join("；");
+  return (concise || original).slice(0, 160);
+}
+
+function quizMeaningKey(value) {
+  return String(value || "")
+    .toLowerCase()
+    .replace(/[\s，,；;。.!！?？:：、·\-—_（）()]/g, "");
+}
+
+function buildWordQuestion(entry, allWords, distractorWords = allWords) {
+  const correctMeaning = quizMeaningText(
+    entry.meaning,
+    entry.word,
+    entry.baseWord,
+    entry.surfaceForm,
   );
+  const correctKey = quizMeaningKey(correctMeaning);
+  const candidates = [];
+  const seen = new Set([correctKey]);
+  const addCandidate = (value, sourceEntry) => {
+    const text = quizMeaningText(
+      value,
+      sourceEntry?.word,
+      sourceEntry?.baseWord,
+      sourceEntry?.surfaceForm,
+    );
+    const key = quizMeaningKey(text);
+    if (
+      !text ||
+      !key ||
+      seen.has(key) ||
+      key === correctKey ||
+      text.includes(correctMeaning) ||
+      correctMeaning.includes(text)
+    ) {
+      return;
+    }
+    seen.add(key);
+    candidates.push({ text, correct: false });
+  };
+  shuffled([...distractorWords, ...allWords])
+    .filter((item) => item.id !== entry.id && item.meaning)
+    .forEach((item) => addCandidate(item.meaning, item));
+  shuffled(QUIZ_DISTRACTOR_MEANINGS).forEach((meaning) => addCandidate(meaning));
   const binary = candidates.length < 3;
   const options = binary
     ? [
         { text: "我认识这个词", correct: true },
         { text: "还不认识，需要复习", correct: false },
       ]
-    : shuffled([
-        { text: entry.meaning || "暂无释义", correct: true },
-        ...shuffled(candidates)
-          .slice(0, 3)
-          .map((item) => ({ text: item.meaning, correct: false })),
-      ]);
+    : shuffled([{ text: correctMeaning || "暂无释义", correct: true }, ...candidates.slice(0, 3)]);
   return {
     wordId: entry.id,
     word: entry.word,
     baseWord: entry.baseWord || "",
     surfaceForm: entry.surfaceForm || "",
     phonetic: entry.phonetic || "",
-    meaning: entry.meaning || "",
+    meaning: correctMeaning,
     sourceTitle: entry.sourceTitle || "",
     contextSentences: Array.isArray(entry.contextSentences) ? entry.contextSentences : [],
     options,
@@ -14700,6 +14888,60 @@ function buildWordQuestion(entry, allWords) {
     answered: false,
     correct: null,
   };
+}
+
+function chooseChineseVoice(synth) {
+  const voices = synth.getVoices?.() || [];
+  const patterns = [
+    /Microsoft Xiaoxiao Online.*Natural/i,
+    /Microsoft Yunxi Online.*Natural/i,
+    /Microsoft Huihui/i,
+    /Microsoft Yaoyao/i,
+    /Ting-?Ting/i,
+  ];
+  return (
+    patterns
+      .map((pattern) => voices.find((voice) => /^zh([-_]CN)?/i.test(voice.lang) && pattern.test(voice.name)))
+      .find(Boolean) ||
+    voices.find((voice) => /^zh[-_]CN/i.test(voice.lang) && voice.default) ||
+    voices.find((voice) => /^zh/i.test(voice.lang)) ||
+    null
+  );
+}
+
+function speakWordMeaning(question, delay = 180) {
+  const meaning = quizMeaningText(
+    question?.meaning,
+    question?.word,
+    question?.baseWord,
+    question?.surfaceForm,
+  );
+  window.clearTimeout(wordMeaningSpeechTimer);
+  wordMeaningSpeechToken += 1;
+  const token = wordMeaningSpeechToken;
+  if (!meaning || !("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+    return;
+  }
+  wordMeaningSpeechTimer = window.setTimeout(() => {
+    if (token !== wordMeaningSpeechToken || state.view !== "wordbook" || !state.wordSession) {
+      return;
+    }
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const utterance = new SpeechSynthesisUtterance(
+      meaning
+        .replace(/[（(][^（）()]*[）)]/g, "")
+        .replace(/\b(?:n|v|adj|adv|prep|conj|pron|num|art)\.?/gi, "")
+        .replace(/\s+/g, " ")
+        .trim(),
+    );
+    utterance.lang = "zh-CN";
+    utterance.rate = 0.9;
+    utterance.pitch = 1;
+    const voice = chooseChineseVoice(synth);
+    if (voice) utterance.voice = voice;
+    synth.speak(utterance);
+  }, delay);
 }
 
 async function highlightDictionaryWord(entry, savedByWord) {
@@ -14898,9 +15140,10 @@ function startWordSession(
     });
     return;
   }
+  const distractorWords = [...getWordbook(), ...(customWords || [])];
   const questions = shuffled(unique)
     .slice(0, Math.max(1, Math.min(Number(count) || 20, unique.length)))
-    .map((item) => buildWordQuestion(item, allWords));
+    .map((item) => buildWordQuestion(item, allWords, distractorWords));
   const labels = {
     new: "新词",
     review: "复习",
@@ -14922,6 +15165,7 @@ function startWordSession(
     startedAt: Date.now(),
   };
   renderWordbook();
+  speakWordMeaning(questions[0]);
   window.scrollTo({ top: 0, behavior: "instant" });
 }
 
@@ -14958,6 +15202,7 @@ function answerWordQuestion(optionIndex) {
   question.answered = true;
   question.correct = Boolean(chosen.correct);
   updateWordReview(question.wordId, question.correct);
+  if (question.correct) playQuizCorrectSound();
   renderWordbook();
 }
 
@@ -14982,6 +15227,9 @@ function nextWordQuestion() {
     session.index += 1;
   }
   renderWordbook();
+  if (!session.finished) {
+    speakWordMeaning(session.questions[session.index]);
+  }
 }
 
 function endWordSession() {

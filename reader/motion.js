@@ -16,7 +16,9 @@ function prefersReducedMotion() {
 
 function playDockTap() {
   if (window.localStorage?.getItem("margin_ui_sound_enabled_v1") === "false") return;
-  const savedVolume = Number(window.localStorage?.getItem("margin_ui_sound_volume_v1"));
+  const storedVolume = window.localStorage?.getItem("margin_ui_sound_volume_v1");
+  const savedVolume =
+    storedVolume === null || storedVolume === "" ? Number.NaN : Number(storedVolume);
   const volume = Number.isFinite(savedVolume)
     ? Math.max(0, Math.min(1, savedVolume))
     : 0.8;
@@ -90,6 +92,51 @@ function playDockTap() {
     return;
   }
   scheduleTap();
+}
+
+export function playQuizCorrectSound() {
+  if (window.localStorage?.getItem("margin_ui_sound_enabled_v1") === "false") return;
+  const storedVolume = window.localStorage?.getItem("margin_ui_sound_volume_v1");
+  const savedVolume =
+    storedVolume === null || storedVolume === "" ? Number.NaN : Number(storedVolume);
+  const volume = Number.isFinite(savedVolume)
+    ? Math.max(0, Math.min(1, savedVolume))
+    : 0.8;
+  if (volume <= 0) return;
+  const AudioContextCtor = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextCtor) return;
+
+  dockAudioContext ??= new AudioContextCtor({ latencyHint: "interactive" });
+  const context = dockAudioContext;
+  const scheduleDing = () => {
+    const start = context.currentTime + 0.004;
+    const output = context.createGain();
+    output.gain.value = 0.62 * volume;
+    output.connect(context.destination);
+
+    [
+      { frequency: 1046.5, gain: 0.12, duration: 0.68 },
+      { frequency: 2093, gain: 0.035, duration: 0.42 },
+      { frequency: 1568, gain: 0.022, duration: 0.5 },
+    ].forEach(({ frequency, gain, duration }) => {
+      const oscillator = context.createOscillator();
+      const envelope = context.createGain();
+      oscillator.type = "sine";
+      oscillator.frequency.setValueAtTime(frequency, start);
+      envelope.gain.setValueAtTime(0.0001, start);
+      envelope.gain.exponentialRampToValueAtTime(gain, start + 0.012);
+      envelope.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+      oscillator.connect(envelope).connect(output);
+      oscillator.start(start);
+      oscillator.stop(start + duration + 0.02);
+    });
+  };
+
+  if (context.state === "suspended") {
+    context.resume().then(scheduleDing).catch(() => {});
+    return;
+  }
+  scheduleDing();
 }
 
 function plainRect(rect) {

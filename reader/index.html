@@ -25,7 +25,7 @@
     <link rel="stylesheet" href="home-intro.css?v=20261130-reader6" />
     <link rel="stylesheet" href="light-theme.css?v=20261130-settings3" />
     <link rel="stylesheet" href="neutral-theme.css?v=20261202-drag1" />
-    <link rel="modulepreload" href="app.js?v=20261202-drag1" />
+    <link rel="modulepreload" href="app.js?v=20261202-audiofix4" />
   </head>
   <body>
     <div class="site-wallpaper" id="site-wallpaper" aria-hidden="true" hidden></div>
@@ -67,7 +67,7 @@
       const loadApp = () => {
         if (appLoaded) return;
         appLoaded = true;
-        import("./app.js?v=20261202-drag1").catch((error) => {
+        import("./app.js?v=20261202-audiofix4").catch((error) => {
           intro?.classList.remove("is-active", "is-animating", "is-leaving");
           document.body.classList.remove("home-intro-lock");
           if (bootScreen) {

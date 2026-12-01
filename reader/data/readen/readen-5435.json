@@ -1,0 +1,90 @@
+{
+  "id": "readen-5435",
+  "readenId": "5435",
+  "title": "Companies may be held liable when AI harms their clients and customers",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/companies-may-be-held-liable-when-ai-harms-their-clients-and-customers-282234",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "When an AI a business is using makes a mistake, the business tends to be on the hook, not the AI toolmaker.",
+  "originalSummary": "When an AI a business is using makes a mistake, the business tends to be on the hook, not the AI toolmaker.",
+  "wordCount": 1010,
+  "declaredWordCount": 1034,
+  "complete": true,
+  "createdAt": "2026-10-14T12:18:05.000Z",
+  "paragraphs": [
+    "Artificial intelligence has moved quickly from a novelty on the job to a common workplace tool. Gallup found that 52% of U.S. employees and 68% of professional services workers were using AI by February 2026. Thomson Reuters similarly found in spring 2026 that 74% of professionals use AI several times a week for work.",
+    "This widespread use shouldn’t surprise anyone. For accountants, attorneys, consultants and other professionals, AI can accelerate research, summarize complex information and assist with writing and other forms of communication.",
+    "But its rapid adoption has a big downside – AI can produce information that sounds authoritative and looks polished while being completely wrong. And when AI generates mistakes, responsibility for those errors belongs to the professional or business relying on the AI output – not companies that develop AI systems.",
+    "AI errors have led to lawsuits, court fines, financial consequences and public embarrassment from fabricated citations, nonexistent sources and inaccurate AI-generated information. These cases raise an increasingly important question: How can professionals benefit from AI without outsourcing the judgment their work requires?",
+    "We are two certified public accountants who research tax accounting. In the September 2026 issue of Journal of Accountancy, we examined what happened in Clinco v. Commissioner, a case before the U.S. Tax Court where an attorney submitted a brief to the court with allegedly fake citations.",
+    "The Tax Court is a specialized federal court that resolves disputes between taxpayers and the IRS. This case involved a restaurant owner accused of underreporting more than US$2 million in business receipts and claiming unsupported depreciation deductions on rental properties. The main issue concerned Clinco’s accounting records used to determined how much of their income to tax.",
+    "The taxpayers’ attorney, Abraham Wagner, cited four cases to support his argument that an IRS notice assessing additional taxes was invalid.",
+    "The court determined that three of the citations appeared to be AI-generated hallucinations that cited nonexistent Tax Court cases. The court rejected the taxpayer’s argument and warned Wagner that submitting fake citations could lead to sanctions from the court, including financial penalties or disciplinary action against Wagner.",
+    "Ultimately, the court did not sanction Wagner in the case, but the decision stands to put attorneys and other professionals in Tax Court on notice that AI hallucinations will not be tolerated.",
+    "AI errors made on behalf of clients are not limited to briefs drafted by attorneys. Nor are these mishaps limited to the United States.",
+    "When Deloitte produced a 237-page report in 2025 for the Australian government examining its automated system for penalizing welfare recipients who failed to meet job-seeking requirements, it contained nonexistent academic citations and a fabricated quotation it attributed to a federal court judgment.",
+    "The global consulting firm later issued a revised version of the error-ridden report. Deloitte blamed generative AI for the errors in the original and agreed to partially refund its fees.",
+    "Like most airlines, Air Canada has a chatbot on its website to respond to its customers’ questions. The chatbot told a customer in November 2022 that he could buy a plane ticket under a bereavement policy and be reimbursed later. This was not company policy, and Air Canada refused to honor what the chatbot had told the customer.",
+    "The customer sued the airline and won 812 Canadian dollars in damages. The British Columbia Civil Resolution Tribunal ruled that Air Canada had failed to take reasonable care to ensure that its AI bot provided accurate information and agreed with the customer that the airline had negligently misrepresented the bereavement policy.",
+    "There have been other lawsuits filed against AI platforms and providers.",
+    "In 2025, for example, a Georgia court dismissed a defamation lawsuit against OpenAI after its ChatGPT tool falsely accused Mark Walters, a radio host, of embezzlement. The court ruled in favor of summary judgment for OpenAI and found Walters had not established fault and damages.",
+    "There is also an ongoing case, Keene v. Google LLC, that is similar to the Walters case. Keene, a TV producer, sued after Google’s AI summaries allegedly published false information about Keene’s criminal history. In September 2026 the court ruled that some of his defamation claims may proceed, without deciding yet whether Google was liable.",
+    "Unfortunately, for anyone using AI to save time and use less labor, AI errors are often hard to spot. Unlike most obvious mistakes humans make, an AI-generated error may include supporting explanations, citations or references that make a passage appear complete and credible.",
+    "The National Institute of Standards and Technology issued a report on AI risk management in July 2024 that calls AI mistakes and hallucinations “confabulations” – the confident presentation of erroneous or false information.",
+    "Some researchers draw a more specific distinction between hallucinations, in which AI invents information outright, and confabulations, in which it fills gaps or distorts real information in a plausible way.",
+    "Either kind of problem can be hard to detect without independent verification, but confabulations mimic actual research so closely they can trick AI users into believing the AI output is valid.",
+    "A 2024 Stanford University study of specialized AI tools for legal research found erroneous results in 17% to 33% of the responses tested. Yet those findings and other grounds for concern about accuracy have not stopped many law firms from embracing AI tools due to their potential to save time and improve efficiency.",
+    "Recent surveys indicate law firms and other employers have not adopted enough workplace safeguards to spot and root out AI-generated mistakes. A 2026 survey by the Nationwide insurance company found that only 36% of surveyed businesses have written AI policies, and only 37% provide any training on responsible AI use.",
+    "As AI becomes more and more common in the workplace, we believe it’s clear that telling employees simply to “check the AI” is not enough. Businesses and the people working for them need clear expectations about when it’s appropriate to use AI, which outputs require independent verification, and who is ultimately responsible for the final work.",
+    "AI may change how professional work gets done, but it does not change where the buck stops.",
+    "The University of Dayton is an academic partner of The Conversation.",
+    "Kaitlin Newkirk is affiliated with the Ohio Society of CPAs."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "novelty",
+      "meaning": "新奇事物"
+    },
+    {
+      "word": "accelerate",
+      "meaning": "加速"
+    },
+    {
+      "word": "authoritative",
+      "meaning": "权威的"
+    },
+    {
+      "word": "fabricate",
+      "meaning": "捏造"
+    },
+    {
+      "word": "depreciation",
+      "meaning": "折旧"
+    },
+    {
+      "word": "sanction",
+      "meaning": "处罚"
+    },
+    {
+      "word": "negligently",
+      "meaning": "过失地"
+    },
+    {
+      "word": "confabulation",
+      "meaning": "虚构"
+    }
+  ],
+  "author": "Sarah Webber, Associate Professor of Accounting, University of Dayton",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/companies-may-be-held-liable-when-ai-harms-their-clients-and-customers-282234",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5435",
+  "levelScore": 81.4,
+  "levelMethod": "readen-source-cefr"
+}

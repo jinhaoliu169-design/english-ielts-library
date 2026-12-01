@@ -1,0 +1,84 @@
+{
+  "id": "readen-6077",
+  "readenId": "6077",
+  "title": "Japan Shut Down the Fugaku Supercomputer After an Intrusion",
+  "titleZh": "日本在遭入侵后关停了「富岳」超算",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "日本理化学研究所 14 日暂停「富岳」超算运行：攻击者 11 月 10–13 日以公开的运行状态网页为突破口侵入运维内网，在部分服务器植入恶意程序。最多 4222 名「富岳」用户受影响，姓名、邮箱、用户 ID 及个人目录中的 SSH 私钥可能泄露，已要求用户停用相关凭据。",
+  "originalSummary": "The way in was the machine's public status dashboard. Up to 4,222 users are affected, and their stored SSH keys had to be treated as compromised.",
+  "wordCount": 261,
+  "declaredWordCount": 261,
+  "complete": true,
+  "createdAt": "2026-11-17T04:33:59.844Z",
+  "paragraphs": [
+    "Japan's Riken institute suspended the Fugaku supercomputer on 14 November after an unauthorised intrusion into the systems that operate it. The entry point was the machine's public status dashboard.",
+    "Attackers used that dashboard — which sits on the open internet — between 10 and 13 November to reach the operations network, planted malicious programs on some servers and altered the systems. Exactly how they moved from a public web page into the internal network is still under investigation.",
+    "What may have been taken is the serious part: user names and other personal information, and the authentication credentials stored in personal home directories. Those credentials can be used to reach other supercomputers and services, which is why Riken told users to stop using any SSH private keys or access credentials kept on Fugaku immediately.",
+    "Up to 4,222 Fugaku users are affected, along with up to 375 users of the Riken supercomputer. For Fugaku, the exposed data includes names, email addresses and user IDs; for the other machine, names and email addresses. SSH private keys, access keys and research data held in home directories may also be affected. Riken says it is working with other institutions to establish whether the damage went further.",
+    "The institute plans to patch the software flaws, rebuild the compromised servers, review its network architecture and add AI-based defences.",
+    "Fugaku cost about 130 billion yen, entered service in 2021 and briefly held first place on the global speed ranking — it is the country's most advanced machine. The detail worth keeping is that the way in was a web page whose entire purpose was to be read by anyone."
+  ],
+  "translations": [
+    "日本理化学研究所 14 日暂停了「富岳」超级计算机的运行，起因是运行管理它的系统遭到未经授权的外部访问。入侵的突破口，是这台机器对外公开的运行状态仪表板。",
+    "攻击者在 11 月 10 日至 13 日期间，利用这个挂在公网上的仪表板进入运维内网，在部分服务器上植入恶意程序，并篡改了系统。他们究竟是怎么从一个公开网页走进内网的，仍在调查中。",
+    "真正严重的是可能被拿走的东西：用户姓名等个人信息，以及存放在个人主目录里的认证凭据。这些凭据可以用来连接其他超算与服务——所以理研要求用户立刻停用保存在「富岳」上的 SSH 私钥和各类访问凭据。",
+    "受影响的「富岳」用户最多 4222 人，「理究」超算用户最多 375 人。富岳这边可能泄露的是姓名、电子邮箱与用户 ID；另一台则是姓名与邮箱。主目录里的 SSH 私钥、访问密钥与研究数据也可能受影响。理研称正与其他机构合作，确认损失是否进一步扩大。",
+    "研究所计划修复软件漏洞、重建被入侵的服务器、重新审视网络架构，并引入基于 AI 的防护措施。",
+    "「富岳」造价约 1300 亿日元，2021 年投入运行，曾短暂位居全球超算速度榜首——它是这个国家最先进的机器。而值得记住的细节是：入侵入口是一个「整个存在意义就是让任何人读到」的网页。"
+  ],
+  "vocab": [
+    {
+      "word": "unauthorised access",
+      "meaning": "未经授权的访问"
+    },
+    {
+      "word": "dashboard",
+      "meaning": "仪表板"
+    },
+    {
+      "word": "credentials",
+      "meaning": "凭据"
+    },
+    {
+      "word": "SSH key",
+      "meaning": "SSH 密钥"
+    },
+    {
+      "word": "malicious program",
+      "meaning": "恶意程序"
+    },
+    {
+      "word": "home directory",
+      "meaning": "主目录"
+    },
+    {
+      "word": "patch",
+      "meaning": "修复（补丁）"
+    },
+    {
+      "word": "rebuild",
+      "meaning": "重建"
+    },
+    {
+      "word": "compromised",
+      "meaning": "已被攻陷的"
+    },
+    {
+      "word": "intrusion",
+      "meaning": "入侵"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6077",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.3,
+  "levelMethod": "readen-source-cefr"
+}

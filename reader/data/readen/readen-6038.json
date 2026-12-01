@@ -1,0 +1,102 @@
+{
+  "id": "readen-6038",
+  "readenId": "6038",
+  "title": "Catching AI’s mistakes is a mental burden – and a drag on productivity",
+  "titleZh": "发现 AI 的错误是一种精神负担，也拖累生产力",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/catching-ais-mistakes-is-a-mental-burden-and-a-drag-on-productivity-291748",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "核实 AI 对你提问的回答所需要的时间、精力和技能，可能把这门技术带来的生产力提升全部抵消。",
+  "originalSummary": "The time, energy and skills needed to verify AI’s answers to your queries can erase any productivity gains that the technology provides.",
+  "wordCount": 942,
+  "declaredWordCount": 956,
+  "complete": true,
+  "createdAt": "2026-11-16T13:36:56.000Z",
+  "paragraphs": [
+    "By now, almost everyone has asked an AI agent a question, only to realize that the answer seems not quite right. Something might be missing or wrong or out of date. An executive assistant told me she uses AI tools for drafting itineraries and briefings, but she’s caught enough issues that she now builds time into her workflow to thoroughly check for inaccuracies and biases.",
+    "Therein lies the catch: AI responses can improve productivity, but the gains are often countered by time and mental energy spent determining whether the output is accurate and appropriate. This is the verification burden.",
+    "At a deeper level, the burden is the cognitive cost of trying to regain authority over work that is partly delegated to a system, while retaining responsibility for the final product. Cognitive engineer David Woods described this problem back in 1985 as the responsibility-authority double bind: Automation exercises practical authority, yet responsibility remains with the human.",
+    "I am a cognitive engineer, and I study how people work with automated decision-support systems. Generative AI verification is the latest instance of a long-standing human-factors problem: a new kind of necessary work brought about by use of a new technology.",
+    "AI workers are exchanging some skills related to creating and transforming information for separate skills that resemble supervising an extraordinarily fast and polished intern. The difficulty is that this intern delivers both good and bad work in the same confident voice, provides few clues about where scrutiny is needed, and bears no responsibility for the consequences.",
+    "Research shows that verifying new information is a different task than creating it, and it’s not a simpler one. A meta-analyis of 86 studies revealed that people remember what they produced far better than anything they only read. The same is true for understanding information. Research also shows that material that is easy to read and understand seems more credible, and people therefore consider it more likely to be true.",
+    "But humans do not always vet AI responses. Instead, they tend to weigh their own internal costs and benefits to decide when to check. Overreliance on AI output is hard to stop, too. One research team found that adding simple explanations of the AI’s reasoning did not eliminate the quandary people felt in committing the time and energy needed to check. People tend to generalize agents as either capable or incapable and nothing in between.",
+    "Economics scholars have found real productivity improvements from using generative AI in office work. But a randomized trial of experienced software developers found no gains, and completion times increased when a verification step was included. Surprisingly, the developers believed they had been faster when using AI, yet their completion time increased by 19%.",
+    "And a large study of consulting teams found that using AI outside of a person’s area of expertise resulted in more people reaching the wrong conclusion.",
+    "These studies do not establish that there is a universal verification “tax,” but they show why the speed alone of generating output is an incomplete measure of productivity.",
+    "Verification can feel burdensome in terms of cognitive load, time spent and motivation.",
+    "People feel a cognitive burden because verification is fundamentally different from creation. You generally know when something you are creating is “done,” or is at least sufficient for the task. When to stop verification is less obvious. A worker must decide what to check and how; they do not know whether an error exists, where it might be or what form it might take.",
+    "This is similar to airport security screening, where an unusual threat gets missed more often than a common one because it is easy for inspectors to conclude that rare threats are not present. This burden is greater when AI helps someone generate work that exceeds their ability to evaluate it. A recent study found that AI reasoning helped people catch mistakes on easy questions but not hard ones, when help was needed most.",
+    "A time burden arises because instead of ending work, finding an error starts another cycle of correction and then rechecking. Research into how people evaluate AI-generated suggestions has found that the more work needed to fix an identified mistake, the less likely people are to actually fix it.",
+    "Finally, verification carries a motivational burden. Creation produces visible progress, but verification may find only that nothing was wrong. When automation usually performs well, checking can feel unproductive, and people may gradually become less vigilant. This pattern was found two decades ago in a study of people working with automated decision-making systems.",
+    "Together, these burdens result in a skill swap. In a recent survey, knowledge workers said their critical thinking was moving from production toward verification. Workers also need to learn how to recognize the capabilities and limits of a specific AI agent, including omissions and biases.",
+    "These skills are different, but they are not necessarily easier, and they might not even be in the skill set of workers who excel at creation. Companies and organizations therefore cannot treat verification as a natural step that carries no effort. If workers remain accountable for AI-assisted output, I believe that they must also be given the time, training and authority needed to verify it.",
+    "The measurement of productivity gains cannot include just how quickly AI produces a first draft. Instead, the measure is whether the entire human-AI workflow produces trustworthy work at a lower total cost.",
+    "Karen Feigh receives funding from the Office of Naval Research and the U.S. Army presently and has formerly received funding from Amazon, NASA, the National Science Foundation. She is affiliated with Georgia Tech, the Vertical Flight Society, the ACM, the Human Factors and Ergonomics Society and the AIAA."
+  ],
+  "translations": [
+    "时至今日，几乎每个人都问过 AI 智能体问题，然后发现答案似乎不太对劲：可能漏了什么、错了什么，或者已经过时。一位行政助理告诉我，她用 AI 工具起草行程和简报，但被抓出的问题实在太多，现在她会在工作流程里专门预留时间，彻底核查其中的不准确之处和偏见。",
+    "问题就出在这里：AI 的回答能提升生产力，但由此省下的时间与心力，往往又消耗在判断输出是否准确、是否得宜上。这就是核实负担。",
+    "往深一层看，这种负担是一种认知成本：工作有一部分交给了系统，最终成果的责任却仍在自己身上，人得设法重新拿回对工作的主导权。认知工程师 David Woods 早在 1985 年就把这个问题称为责任与权限的双重束缚：自动化行使着实际权限，责任却依然落在人这一边。",
+    "我是一名认知工程师，研究人如何与自动化决策支持系统协作。核实生成式 AI 的输出，是一类由来已久的人因问题的最新案例：新技术的使用催生了一种新的必要工作。",
+    "使用 AI 的人正在拿一部分与创造、转换信息相关的技能，去换另一套技能——那更像是在监督一个速度极快、出手极漂亮的实习生。难就难在：这个实习生交出的好活和烂活，用的是同一种自信腔调；哪里需要重点审查，它几乎不给线索；后果，它一概不负责。",
+    "研究表明，核实新信息与创造新信息是两种不同的任务，而且前者并不更简单。一项涵盖 86 项研究的元分析发现，人们对自己产出的内容，记忆远好于只是读过的内容，对信息的理解也是如此。研究还显示，读起来轻松易懂的材料显得更可信，因此人们会认为它更可能是真的。",
+    "但人并不总会去审查 AI 的回答，而是倾向于权衡自己付出与得到的成本收益，再决定什么时候核查。过度依赖 AI 输出也很难刹住。一个研究团队发现，即便附上对 AI 推理的简单解释，也没能消除人们在决心投入时间精力去核查时的纠结。人们倾向于把智能体简单归为能干或不能干，没有中间地带。",
+    "经济学学者发现，在办公室工作中使用生成式 AI 确实带来了实打实的生产力提升。但一项针对资深软件开发者的随机试验没有发现任何收益：一旦把核实环节算进去，完成时间反而变长。出人意料的是，这些开发者自认为用了 AI 之后更快，可实际完成时间增加了 19%。",
+    "还有一项针对咨询团队的大型研究发现，当人们在自己专业领域之外使用 AI 时，得出错误结论的人反而更多。",
+    "这些研究并不能证明存在一种普遍适用的核实税，但它们说明了为什么单看生成输出的速度，是不完整的生产力衡量方式。",
+    "核实之所以让人不堪重负，体现在认知负荷、时间投入和动机三个方面。",
+    "人之所以感到认知负担，是因为核实与创造在本质上不同。你自己创造的东西，通常大致知道什么时候算做完了，或者至少够用；而核实该到什么时候收手，却不那么清楚。工作者得自己决定查什么、怎么查，可他们并不知道是否真的存在错误、错在哪里，也不知道错误会以什么形式出现。",
+    "这有点像机场安检：不常见的威胁比常见的威胁更容易被漏掉，因为检查人员很容易认定稀有威胁并不存在。当 AI 帮助人生成的成果超出其自身评估能力时，这种负担就更重。最近一项研究发现，AI 的推理能帮人发现简单问题上的错误，但在难题上——也就是最需要帮忙的时候——却帮不上。",
+    "时间负担则来自：发现错误并不意味着一件事结束，而是开启了先修改、再核查的又一轮。研究人们如何评估 AI 生成建议的学者发现，修正一个已发现的错误所需的工作越多，人们真正去修的意愿就越低。",
+    "最后，核实还带来动机上的负担。创造能带来看得见的进展，核实却可能只得出一切正常的结论。当自动化通常表现良好时，核查会显得没什么产出，人也可能渐渐放松警惕。二十年前一项针对与自动化决策系统共事者的研究，就发现了这种模式。",
+    "这些负担叠加起来，就造成了技能的置换。在最近一项调查中，知识工作者表示，他们的批判性思维正从生产环节转向核实环节。他们还需要学会认清某一具体 AI 智能体的能力与边界，包括它遗漏了什么、带有何偏见。",
+    "这些技能与过去不同，却未必更容易，甚至可能根本不在擅长创造的工作者的能力范围内。因此，公司和机构不能把核实当成一个理所应当、不费气力的步骤。我认为，如果工作要求工作者对 AI 辅助产出的成果负责，就必须同时给予他们核实所需要的时间、培训和权限。",
+    "衡量生产力提升，不能只看 AI 多快能生成初稿；真正的衡量标准是：整个人与 AI 协作的流程，能否以更低的总成本产出可信的成果。",
+    "Karen Feigh 目前接受美国海军研究办公室（Office of Naval Research）和美国陆军（U.S. Army）的资助，过去曾接受 Amazon、NASA 和美国国家科学基金会（National Science Foundation）的资助。她隶属于 Georgia Tech、Vertical Flight Society、ACM、Human Factors and Ergonomics Society 以及 AIAA。"
+  ],
+  "vocab": [
+    {
+      "word": "verification",
+      "meaning": "核查"
+    },
+    {
+      "word": "productivity",
+      "meaning": "生产率"
+    },
+    {
+      "word": "vet",
+      "meaning": "审查"
+    },
+    {
+      "word": "generalize",
+      "meaning": "概括"
+    },
+    {
+      "word": "burdensome",
+      "meaning": "繁重的"
+    },
+    {
+      "word": "exceed",
+      "meaning": "超过"
+    },
+    {
+      "word": "vigilant",
+      "meaning": "警觉的"
+    },
+    {
+      "word": "trustworthy",
+      "meaning": "可靠的"
+    }
+  ],
+  "author": "Karen Feigh, Professor of Cognitive Engineering, Georgia Institute of Technology",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/catching-ais-mistakes-is-a-mental-burden-and-a-drag-on-productivity-291748",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6038",
+  "levelScore": 63,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-4495",
+  "readenId": "4495",
+  "title": "How Apple Squeezed Memory Suppliers — Until the Balance of Power Flipped",
+  "titleZh": "苹果如何压价内存供应商，直到天平翻转",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "《华尔街日报》调查披露，苹果曾以审计账目、刻意安排撞会与通宵谈判等手段压低内存价格。随着 DRAM 与 NAND 价格大涨，议价权已明显倒向供应商，被压过的厂商并不打算客气回敬。",
+  "originalSummary": "A Wall Street Journal investigation shows how Apple used audits, staged meetings and marathon sessions to hold memory prices down. With DRAM and NAND costs soaring, the leverage has flipped, and the suppliers it once squeezed are in no hurry to be accommodating.",
+  "wordCount": 562,
+  "declaredWordCount": 562,
+  "complete": true,
+  "createdAt": "2026-10-29T10:31:39.509Z",
+  "paragraphs": [
+    "For years Apple treated memory chips as a commodity it could buy on its own terms. That era is over. Demand has outrun manufacturing capacity, prices for DRAM and NAND flash have climbed sharply, and the suppliers Apple once squeezed now hold the upper hand. A Wall Street Journal investigation into how the company negotiates reads less like a lesson in procurement than a portrait of what happens when the balance of power flips.",
+    "The newspaper describes a playbook built on pressure rather than partnership. Apple demanded to be treated as its suppliers' most-favored customer — the designation that guarantees the lowest price on offer — and then audited their books to check that the promise was kept. The examinations were so frequent that Deloitte, the accounting firm, negotiated a bulk discount for carrying them out. Suppliers also complained that Apple's buyers affected indifference about volumes, leaving vendors unsure whether their plants would be kept busy or left idle.",
+    "The audits were not merely bookkeeping. By reading a supplier's accounts and inferring how full its factories were, Apple's negotiators could judge how badly a vendor needed the next order — and price accordingly. The company also turned the arrangement into a legal weapon, using it to bring an arbitration case against Micron after the chipmaker sold NAND to other customers at lower prices; Apple won what the Journal describes as a substantial payout. Later, when flash prices turned down, Apple sometimes refused to take delivery of chips it had ordered, leaving suppliers to warehouse stock they could not sell and eventually dump at a discount.",
+    "Pressure followed vendors into the meeting room. Tony Blevins, Apple's former head of procurement, was known for booking sessions with rival suppliers at the same hour so that competitors would cross paths on the way in. Talks ran past midnight without dinner or breaks, leaving supplier representatives to subsist on nutrition bars. When a vendor seemed reluctant to cooperate, Apple's negotiators had a standing threat: they would call in Mr. Blevins, whose reputation for ruthlessness was considered an argument in itself.",
+    "The approach had a history. In 2015, SanDisk found that other customers were willing to pay more for its chips and declined to supply Apple with additional volume. According to the newspaper's account, Mr. Blevins responded by warning that SanDisk's then chief executive, Sanjay Mehrotra, would soon be on his knees begging Apple for orders. Mr. Mehrotra now runs Micron, one of the suppliers Apple is trying to buy from today — a coincidence that gives the standoff between the two companies a distinctly personal edge.",
+    "The reversal has been swift. Apple has spent months publicly calling memory prices unreasonable and has raised prices on its own products, citing the soaring cost of key components. That argument has not gone unanswered. Sumit Sadana, a senior adviser to Micron's chief executive, has said the industry's chronic shortage of capacity is partly the responsibility of customers who pushed hardest for discounts, and he notes that Micron's gross margin once turned negative when buyers exploited a downturn to lock in rock-bottom prices.",
+    "None of this guarantees that suppliers keep the upper hand. Memory markets have turned before, and Apple is still a very large customer. But the resentments built up during the years when it dictated terms are now being voiced in public, by executives who no longer have much reason to stay quiet."
+  ],
+  "translations": [
+    "多年来，苹果把内存芯片当作可以按自家条件采购的大宗商品。那个时代已经结束。需求超出产能，DRAM 与 NAND 闪存价格大幅攀升，曾被苹果压得喘不过气的供应商如今占到了上风。《华尔街日报》对苹果谈判手法的调查，读起来不像一堂采购课，更像一份关于权力天平翻转之后会发生什么的记录。",
+    "该报描绘的是一套建立在施压而非合作之上的打法。苹果要求供应商把自己当成“最高优惠客户”——这个身份意味着保证拿到对方开出的最低价——随后又通过查账确认对方履约。这类审计频率高到会计师行德勤为承接这些业务谈下了批量折扣。供应商还抱怨，苹果的采购人员对采购量表现出一副满不在乎的样子，让厂商摸不准自家工厂是会被排满还是闲置。",
+    "审计并不只是核对账目。通过阅读供应商账簿、推断其工厂开工率，苹果的谈判人员能够判断对方对下一笔订单有多渴求，并据此定价。苹果还把这一安排变成了法律武器：在美光以更低价格向其他客户出售 NAND 之后，苹果据此提起仲裁，并赢得了该报所称的一笔巨额赔偿。再往后，当闪存价格转跌，苹果有时会拒收已下单的芯片，供应商只能把卖不动的货压在仓库里，最终折价甩卖。",
+    "压力也跟着供应商进了谈判室。苹果前采购负责人托尼·布莱文斯以把与相互竞争的厂商的会议排在同一时段而闻名，好让对手在进出时撞个正着。谈判常常持续到午夜以后，没有晚餐也没有休息，供应商代表只能靠营养棒撑着。而当某家厂商显得不太配合时，苹果的谈判人员有一套惯用威胁：把布莱文斯叫来——他手段狠辣的名声本身就被当成一种施压手段。",
+    "这套做法由来已久。2015 年，闪迪发现其他客户愿意为其芯片出更高的价钱，便拒绝向苹果增加供货。据该报记述，布莱文斯随即警告说，闪迪时任首席执行官桑杰·梅赫罗特拉很快就会跪着求苹果下单。梅赫罗特拉如今执掌美光，而美光正是苹果眼下要争取的供应商之一——这一巧合让两家公司的对峙多了几分私人恩怨的味道。",
+    "逆转来得很快。几个月来，苹果一直公开抱怨内存价格高得离谱，并以关键零部件成本飙升为由上调自家产品售价。这套说法并非无人回应。美光首席执行官的高级顾问苏米特·萨达纳表示，行业长期产能不足，部分责任在于那些压价最狠的客户；他还指出，当年买家趁行业下行以极低价格锁单，曾让美光的毛利率一度转为负值。",
+    "这一切并不保证供应商能一直占上风。内存市场此前已多次转向，而苹果依然是个体量极大的买家。但那些在苹果说了算的年代积攒下的怨气，如今正由一些不再有太多理由保持沉默的高管公开说出来。"
+  ],
+  "vocab": [
+    {
+      "word": "commodity",
+      "meaning": "大宗商品；日用品"
+    },
+    {
+      "word": "procurement",
+      "meaning": "采购"
+    },
+    {
+      "word": "arbitration",
+      "meaning": "仲裁"
+    },
+    {
+      "word": "take delivery",
+      "meaning": "收货；提货"
+    },
+    {
+      "word": "dump",
+      "meaning": "抛售；倾销"
+    },
+    {
+      "word": "subsist on",
+      "meaning": "靠……勉强维持"
+    },
+    {
+      "word": "standoff",
+      "meaning": "僵局；对峙"
+    },
+    {
+      "word": "reversal",
+      "meaning": "逆转；反转"
+    },
+    {
+      "word": "gross margin",
+      "meaning": "毛利率"
+    },
+    {
+      "word": "downturn",
+      "meaning": "下行期；衰退"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4495",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 49.5,
+  "levelMethod": "readen-source-cefr"
+}

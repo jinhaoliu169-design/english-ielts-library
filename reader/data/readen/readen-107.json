@@ -1,0 +1,86 @@
+{
+  "id": "readen-107",
+  "readenId": "107",
+  "title": "Combustion cars drop below half of global new-car sales, a first since the 1920s",
+  "titleZh": "百年来首次：内燃机汽车全球新车销量占比不足五成",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "2026 年上半年，纯燃油车在全球新车销量中的占比降至 49%，为上世纪二十年代以来首次不足一半。油价上涨把消费者推向电动汽车，其份额升至 17%。",
+  "originalSummary": "Pure petrol and diesel cars made up 49% of new vehicles sold worldwide in the first half of 2026, the first time the category has slipped below half since the 1920s. Higher oil prices pushed buyers toward electric cars, whose share rose to 17%.",
+  "wordCount": 549,
+  "declaredWordCount": 549,
+  "complete": true,
+  "createdAt": "2026-10-06T01:30:40.847Z",
+  "paragraphs": [
+    "Pure petrol and diesel cars slipped below half of the global new-car market in the first six months of 2026 — the first time the category has done so since the automobile became a mass product in the 1920s. The vehicles, a group that excludes hybrids and every other electrified model, took 49% of worldwide deliveries, down three percentage points, according to Mobility Global, the research firm formerly known as S&P Global Mobility. Sales fell 10% year on year to 20.25 million units; some heavy vehicles are not covered by the count. As recently as 2021 the share stood at 73%.",
+    "Fuel costs did most of the damage. Crude prices jumped after the United States and Israel struck Iran, and the resulting climb in petrol prices, together with anxiety about the security of supply, curbed appetite for gasoline cars worldwide. Demand fell 26% in China and 13% in Europe.",
+    "Battery-electric cars absorbed most of the ground the combustion segment lost. Their sales rose 12% to 6.87 million, lifting their share of the market to 17% — several points higher than before and past the 16% level often treated as the threshold for mass adoption. Europe led the advance, with sales up 32% to 1.81 million; data from the European Automobile Manufacturers' Association show that, across 31 major European countries, electric cars outsold petrol ones over a full half-year for the first time. Southeast Asia recorded an 81% surge to 350,000 units, and Oceania more than doubled to 110,000.",
+    "The two biggest electric markets pulled in opposite directions. China still accounted for half of the world's electric-car sales, yet domestic volumes slipped 3% to 3.44 million after purchase incentives were trimmed in January. In North America, sales dropped 15% as the Trump administration withdrew its own incentives.",
+    "Chinese manufacturers increasingly supply the growth their home market no longer delivers. Export operations run by companies such as Geely and BYD have expanded quickly, and Chinese brands now account for 60% of global sales of electric and plug-in hybrid vehicles, according to the International Energy Agency. Outside the United States, Europe and China, 55% of the electric and plug-in hybrid cars sold were imported from China.",
+    "Yoshiaki Kawano, an associate director at Mobility Global, argues that policy now matters as much as pump prices. Adoption slowed around 2024 as subsidies were scaled back, he says, and hybrids picked up the slack; cheaper running costs have since drawn buyers back. Policy can work in the other direction too. Since last autumn, cuts to American incentives and a relaxation of fuel-economy rules have sent local electric demand sharply lower, pushing Honda and General Motors to rework their electric strategies and book substantial losses. Even so, Kawano points out that few people who have bought an electric car go back to petrol or hybrid models, and that falling sticker prices should keep widening a market built on genuine demand rather than subsidies.",
+    "Hybrids remain the refuge for manufacturers that moved slowly on electrification. Better fuel economy keeps them attractive even when petrol is expensive, and global hybrid sales rose 10% to 7.27 million in the first half, 18% of the market. For Japanese carmakers that have bet on the technology, electric models are still a modest slice of their own line-ups. Mobility Global expects battery-electric vehicles to claim more than 30% of total vehicle production by 2030, overtaking both hybrids and conventional combustion engines, diesel included — and their global share has kept climbing since July."
+  ],
+  "translations": [
+    "2026 年上半年，纯汽油车与柴油车在全球新车市场中的份额滑到一半以下——这是自 20 世纪 20 年代汽车开始普及以来，这类车型首次跌破这一关口。这一类别不含混合动力及其他电气化车型，其交付量占全球的 49%，下降 3 个百分点，数据来自 Mobility Global（原标普全球汽车出行）。该类车型销量同比下降 10%，至 2025 万辆，统计范围不包括部分重型车辆。而仅仅在 2021 年，这一份额还有 73%。",
+    "推高压力的是燃料成本。美国与以色列袭击伊朗后，原油价格急涨，汽油价格随之上行，再加上对供应安全的担忧，全球范围内汽油车的需求受到明显抑制。中国市场销量下滑 26%，欧洲下滑 13%。",
+    "纯电动汽车接住了燃油车丢掉的阵地。上半年其销量增长 12%，达 687 万辆，在全部新车中的占比升至 17%——比此前高出数个百分点，也越过了常被视作大规模普及门槛的 16%。欧洲是主要推力，当地销量增长 32% 至 181 万辆；欧洲汽车制造商协会的数据显示，在 31 个欧洲主要国家合计统计下，电动汽车的半年销量首次超过汽油车。东南亚销量激增 81% 至 35 万辆，大洋洲则翻了一倍以上，达到 11 万辆。",
+    "两个最大的电动汽车市场却走势相反。中国仍占全球电动汽车销量的一半，但在 1 月购车优惠缩减之后，本土销量下滑 3%，为 344 万辆。北美则因特朗普政府撤回激励政策，销量下降 15%。",
+    "中国车企正在为本国市场不再提供的增长寻找出路。吉利、比亚迪等公司的出口业务快速扩张，国际能源署的数据显示，中国品牌已占全球电动汽车与插电式混合动力汽车销量的 60%。在美国、欧洲与中国以外的市场，售出的电动及插混车型中有 55% 从中国进口。",
+    "Mobility Global 副总监川野佳明认为，如今政策与油价同样关键。他说，2024 年前后补贴缩减令普及速度放缓，混动车型补上了空缺；此后更低的使用成本又把消费者拉了回来。政策同样可以反向发挥作用：自去年秋季起，美国削减补贴并放松燃油经济性法规，当地电动汽车需求大幅回落，本田与通用汽车不得不调整电动化战略并录得大额亏损。不过川野佳明指出，买了电动车的人很少再换回汽油车或混动车，随着售价持续走低，一个由真实需求而非补贴支撑的市场还会继续扩大。",
+    "对于在电动化上动作迟缓的车企而言，混动车型仍是避风港。更好的燃油经济性让它们在油价高企时依旧受欢迎，上半年全球混动销量增长 10% 至 727 万辆，占市场的 18%。对押注混动的日本车企来说，电动车在自家产品中的比重仍然有限。Mobility Global 预计，到 2030 年纯电动汽车将占全部汽车产量的三成以上，超过混动车型和包含柴油车在内的传统内燃机汽车——而从 7 月起，其全球份额仍在继续走高。"
+  ],
+  "vocab": [
+    {
+      "word": "electrified",
+      "meaning": "电气化的"
+    },
+    {
+      "word": "appetite",
+      "meaning": "欲望；兴趣"
+    },
+    {
+      "word": "curbed",
+      "meaning": "抑制；遏制"
+    },
+    {
+      "word": "trimmed",
+      "meaning": "削减；缩减"
+    },
+    {
+      "word": "withdrew",
+      "meaning": "撤回；取消"
+    },
+    {
+      "word": "threshold",
+      "meaning": "门槛；临界点"
+    },
+    {
+      "word": "surge",
+      "meaning": "激增；猛涨"
+    },
+    {
+      "word": "refuge",
+      "meaning": "避难所；庇护处"
+    },
+    {
+      "word": "overtaking",
+      "meaning": "超过；超越"
+    },
+    {
+      "word": "picked up the slack",
+      "meaning": "补上空缺；接手担子"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/107",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 67,
+  "levelMethod": "readen-source-cefr"
+}

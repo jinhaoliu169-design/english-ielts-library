@@ -1,0 +1,71 @@
+{
+  "id": "readen-5629",
+  "readenId": "5629",
+  "title": "Is this the most rubbish Christmas present ever? | Polly Hudson",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/commentisfree/2026/nov/08/is-this-the-most-rubbish-christmas-present-ever",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "I thought I knew all about disappointment, having received one of the very worst presents as a child, writes Polly Hudson. Then I heard about ‘data gifting’",
+  "originalSummary": "I thought I knew all about disappointment, having received one of the very worst presents as a child, writes Polly Hudson. Then I heard about ‘data gifting’",
+  "wordCount": 384,
+  "declaredWordCount": 392,
+  "complete": true,
+  "createdAt": "2026-11-08T16:00:44.000Z",
+  "paragraphs": [
+    "One Christmas when I was a child, my parents wrapped the presents in shiny paper. Unlike the matt kind I was used to, with this stuff you could slowly peel off the sticky tape without ripping the paper or leaving any trace, unfold the end of the package, peek inside, and reseal it – so that’s what I did, to all of mine, as soon as they appeared under the tree. Don’t worry, my comeuppance is coming right up.",
+    "The jubilation I felt at pulling off such a stealth move – being basically a master criminal in the manner of those movie jewel thieves who dodge laser tripwires – was almost immediately negated by the sinking realisation I’d ruined my own Christmas. I’d been too impatient to bear the wait, but now, with weeks still to go, all anticipation and excitement had been extinguished. Not least because my main present was – how to put this delicately? – crap.",
+    "Related: Forget maxxing your life. 2027 must be the year we relax – and start minning | Polly Hudson",
+    "I always struggled to get up for school, so Santa had stitched me up with an alarm clock. A fun, razzy alarm clock, but an alarm clock all the same. To clarify: no kid wants an alarm clock. It was the very definition of bleak times.",
+    "Until this week, I believed this was the most depressing Christmas present in the history of the nativity. But then I heard an advert for a mobile phone provider, which offered the suggestion of “data gifting”. This is where, brimming with festive spirit, you transfer your unused or spare data to somebody else’s device or plan, ho ho ho. A virtual, imaginary present so entirely practical the recipient probably won’t even realise when they use it.",
+    "As tangible items increasingly cease to exist in the world, perhaps this is where we’re heading, and it’s too late to turn back. So in future, Christmas will be less about the three wise men, and more the 300 wise MB. Even an alarm clock is preferable to that.",
+    "• Polly Hudson is a freelance writer",
+    "• Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "peel",
+      "meaning": "剥开；撕下"
+    },
+    {
+      "word": "trace",
+      "meaning": "痕迹"
+    },
+    {
+      "word": "negate",
+      "meaning": "抵消；使无效"
+    },
+    {
+      "word": "anticipation",
+      "meaning": "期待；期盼"
+    },
+    {
+      "word": "extinguish",
+      "meaning": "熄灭；消除"
+    },
+    {
+      "word": "clarify",
+      "meaning": "澄清；说明"
+    },
+    {
+      "word": "recipient",
+      "meaning": "接受者；收件人"
+    },
+    {
+      "word": "tangible",
+      "meaning": "有形的；实在的"
+    }
+  ],
+  "author": "Polly Hudson",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/commentisfree/2026/nov/08/is-this-the-most-rubbish-christmas-present-ever",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5629",
+  "levelScore": 46.6,
+  "levelMethod": "readen-source-cefr"
+}

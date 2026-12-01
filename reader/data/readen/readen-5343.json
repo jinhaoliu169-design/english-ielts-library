@@ -1,0 +1,84 @@
+{
+  "id": "readen-5343",
+  "readenId": "5343",
+  "title": "Robots Take On 3,100 Steps of Mount Tai in a Race Built for Real Mountains",
+  "titleZh": "机器人挑战泰山三千级台阶：一场为真实山地而设的竞速",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "首届世界机器人登泰山大赛 11 月 2 日在山东泰安开赛，机器人要沿古道完成约 3100 级台阶、600 米高差的攀爬。高低宽窄不一的台阶与鹅卵石路面，让泰山成为比实验室更严苛的考场。",
+  "originalSummary": "Legged robots will climb the ancient stairway of Mount Tai on 2 November, covering about 3,100 steps and a 600-metre rise. Organizers call the uneven, cobbled route a tougher proving ground than any laboratory.",
+  "wordCount": 531,
+  "declaredWordCount": 531,
+  "complete": true,
+  "createdAt": "2026-11-01T10:31:04.152Z",
+  "paragraphs": [
+    "The first World Robot Mount Tai Climbing Competition opens on 2 November in Tai'an, Shandong, where machines of every leg count will gather at the foot of the mountain to attempt one of China's most storied routes. The course follows the ancient stone stairway from the Red Gate up to the Midway Gate to Heaven: roughly 3,100 steps, a 600-metre gain in elevation, and a surface that shifts from wide treads to narrow ones with cobblestone stretches in between.",
+    "What sets the race apart is the venue. Instead of a laboratory rig or a purpose-built test track, the event is staged on Mount Tai's own terrain, turning a path that has been walked for centuries into a live proving ground. China Media Group, which organizes the competition, presents it as a high-standard field trial for mountain robots, a place where designs can be stressed, iterated quickly and pushed closer to the conditions they would meet in real deployment. The appeal is easy enough to see: no workshop floor reproduces the irregularity of a stairway cut into a mountainside.",
+    "Coping with that ground is the central problem. Chief judge Su Qingwei says the difficulty lies less in the climbing than in the adapting. The steps are not uniform in height, some are wide and some are narrow, and cobblestone sections punish any machine that assumes a regular rhythm. Both quadruped and biped entrants therefore begin by mapping the route, running the whole ancient path once in advance so that the robot carries a model of the ground it is about to meet.",
+    "The two body plans then part ways. Four-legged robot dogs carry their weight low, with a gait flexible enough that, once a general heading is settled, they can simply run. Humanoids are taller, and their higher center of gravity is far harder to manage; sensing every individual step is a skill they have to acquire rather than inherit. Some teams have taken a different route entirely, moving the robot's eyes down to its chest and lowering the sightline so that the machine concentrates on what lies directly beneath it.",
+    "Humanoids must also develop something like foot feel. At each contact, the robot reads the forces passing through its joints and the angle of its posture, then adjusts the length of the next stride and corrects its balance. The correction runs continuously in real time, closer to reflex than to calculation: the machine has to steady itself almost before it registers that it is tipping. That loop, repeated a few thousand times on a single climb, is what the stairway is really testing.",
+    "Judging the race has needed a rethink of its own. In an earlier qualifying round, officials found they could not keep pace with the machines. The organizing committee dropped the practice of having judges trail each robot over the full course and switched to a checkpoint system, stationing officials at fixed points along the stairway. Su's reasoning was practical: robots run on electricity and judges run on food. A machine can swap a battery and accelerate again, while a person's stamina only declines. The change is a small admission that, on this terrain at least, the machines set the pace."
+  ],
+  "translations": [
+    "首届世界机器人登泰山大赛于 11 月 2 日在山东泰安开赛，各种构型的机器人将在泰山脚下集结，挑战中国最负盛名的山道之一。赛道沿古老石阶由红门直上中天门：约 3100 级台阶、600 米高差，脚下的路面由宽变窄，中间还夹着鹅卵石路段。",
+    "这场比赛的不同之处在于场地。赛事没有设在实验室台架或专门搭建的测试道上，而是直接以泰山山体为赛场，把一条被人走了千百年的古道变成实景试验场。主办方中央广播电视总台将其定位为面向山地机器人的高标准实战检验：设计在这里被反复施压、快速迭代，并被推向更接近真实应用的状态。道理其实不难理解——没有任何车间地面能复制出凿在山体上的石阶那种不规则。",
+    "应对这样的路面正是核心难题。总裁判长苏庆伟表示，难点与其说在攀登，不如说在适应。台阶高度并不统一，有的宽、有的窄，鹅卵石路段则会让任何依赖固定节奏的机器吃亏。因此四足与双足参赛机器人都会先建图，提前把整条古道跑上一遍，让机器带着一份对前方路面的模型上路。",
+    "两种身体构型随后分道而行。四条腿的机器狗重心低，步态足够灵活，一旦定好大致方向便能直接向上跑。人形机器人更高，重心也更高、更难控制；精确感知每一级台阶，对它们来说是必须后天练出来的本事，而非天生的本领。部分团队干脆另辟蹊径，把机器人的“眼睛”下移到胸前，压低视线，让它专注于正下方的情况。",
+    "人形机器人还得练出类似“脚感”的能力。每次触地时，机器人通过关节受力和身体姿态，判断并调整下一步的步距，修正身体平衡。这种修正是连续、实时进行的，更像反射而非计算：机器几乎要在意识到自己正在倾斜之前就稳住身体。这套循环在一次攀登中要重复几千次，也正是这条石阶真正在考验的东西。",
+    "执裁方式也随之调整。在此前的排位赛中，裁判发现自己跟不上机器人的速度。组委会因此取消了裁判全程跟随的做法，改为点位裁判制，把裁判固定在石阶沿线的各个点位上。苏庆伟的解释很实在：机器人靠电，裁判靠吃饭。机器换块电池就能再次加速，人的体能却只会往下走。赛制的这一改动，等于小小地承认了一件事：至少在这片山地上，节奏是由机器来定的。"
+  ],
+  "vocab": [
+    {
+      "word": "terrain",
+      "meaning": "地形；地势"
+    },
+    {
+      "word": "elevation",
+      "meaning": "海拔；高差"
+    },
+    {
+      "word": "cobblestone",
+      "meaning": "鹅卵石；卵石路面"
+    },
+    {
+      "word": "gait",
+      "meaning": "步态；步法"
+    },
+    {
+      "word": "quadruped",
+      "meaning": "四足动物；四足机器人"
+    },
+    {
+      "word": "biped",
+      "meaning": "两足动物；双足机器人"
+    },
+    {
+      "word": "center of gravity",
+      "meaning": "重心"
+    },
+    {
+      "word": "reflex",
+      "meaning": "反射；本能反应"
+    },
+    {
+      "word": "stamina",
+      "meaning": "体力；耐力"
+    },
+    {
+      "word": "checkpoint",
+      "meaning": "检查点；点位"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5343",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.7,
+  "levelMethod": "readen-source-cefr"
+}

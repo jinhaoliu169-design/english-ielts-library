@@ -1,0 +1,92 @@
+{
+  "id": "readen-5886",
+  "readenId": "5886",
+  "title": "You likely have genes that affect how well your medications work – testing for them could improve treatment",
+  "titleZh": "你的基因可能影响药效——检测这些基因或有助改善治疗",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "健康",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/you-likely-have-genes-that-affect-how-well-your-medications-work-testing-for-them-could-improve-treatment-296352",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "研究人员发现，在 10 万人的样本中，每个人都至少携带一种会与常用处方药发生相互作用的基因变异。",
+  "originalSummary": "Researchers found that everyone in a 100,000 sample of people has at least one genetic variant that interacts with common prescriptions.",
+  "wordCount": 577,
+  "declaredWordCount": 590,
+  "complete": true,
+  "createdAt": "2026-11-11T19:00:24.000Z",
+  "paragraphs": [
+    "All people carry differences in their DNA that could affect how they respond to medication, according to my team’s newly published research. Moreover, 1 in 4 already take a medication their body processes differently because of their genetics.",
+    "Clinicians often take a trial and error approach to prescriptions. Two people take the same medicine at the same dose. One starts feeling better, but the other experiences side effects or sees little benefit. For some medications, part of the reason behind that difference in response is written in a person’s DNA.",
+    "The field of pharmacogenomics studies how variations in your DNA contribute to how your body processes and responds to medicines. For instance, genes can influence how quickly your liver breaks down a drug and how long it stays in your bloodstream.",
+    "But using genetic testing to guide prescriptions is not yet routine. Part of the problem is a lack of large population data to study this approach more broadly. Clinicians don’t know when it’s best to order genetic testing. And because most genetic research has been done on people of European ancestry, researchers know less about how common key gene variants are in everyone else.",
+    "To improve the diversity of pharmacogenomic data, my team of researchers and I analyzed the whole genome sequences and health records of nearly 100,000 participants in the All of Us Research Program. All of Us is an effort from the National Institutes of Health to study the health of 1 million or more people across the U.S. and its territories, with a focus on groups historically left out of biomedical research.",
+    "We examined 16 genes with well-established links to how someone responds to different medications, pairing this data with electronic health records to identify which drugs participants had already taken.",
+    "We found that every participant carried at least one relevant genetic variant, and many carried several. Around 99.5% of participants had a genetic variant for which the Food and Drug Administration or medical guidelines recommend a different drug or change in dose for certain medications.",
+    "Even more telling, about 24% had taken a drug that is affected by a genetic variant they carried. Common examples included drugs used to reduce excess stomach acid, such as omeprazole and pantoprazole, and statins used to lower cholesterol levels. Because health records can be incomplete, our results likely underestimate the actual prevalence of these gene-drug interactions.",
+    "These findings can help improve the databases clinicians and researchers use routinely in research. We identified 17,704 previously unreported variants in the regions of these genes that encode proteins. Computer models predicted that about a quarter may have significant effects on how the body processes drugs.",
+    "Our team also reported the frequencies of hundreds of genetic variants linked to drug response for people from genetic ancestries that previously had incomplete data.",
+    "Overall, our research shows that DNA variation is very common, and broader genetic testing may help optimize the medications clinicians prescribe to patients. It’s also an example of how big initiatives such as the All of Us Research Program can advance precision medicine.",
+    "However, this study doesn’t prove testing would improve outcomes for each of these people. Additionally, genes are only one factor; age, kidney and liver function, and other medications also affect how the body processes drugs.",
+    "Still, I believe the direction of the research is clear. Pharmacogenomics can provide potentially relevant benefits for many people who take medications.",
+    "Philip Empey receives funding from the NIH, Veterans Administration, Shear Family Foundation and Myers Family Foundation."
+  ],
+  "translations": [
+    "根据我团队最新发表的研究，每个人的 DNA 都存在差异，而这些差异可能影响他们对药物的反应。此外，每 4 人中就有 1 人正在服用的药物，会因其基因而被身体以不同方式代谢。",
+    "临床医生开处方时往往采用试错的方式。两个人服用同一种药、同样的剂量，一个人开始好转，另一个人却出现副作用或收效甚微。对某些药物而言，这种反应差异的部分原因就写在人的 DNA 里。",
+    "药物基因组学这一领域研究的是 DNA 变异如何影响人体对药物的代谢与反应。例如，基因可以影响肝脏分解药物的速度，以及药物在血液中停留的时间。",
+    "但用基因检测指导处方尚未成为常规做法。部分问题在于缺乏大规模人群数据，无法更广泛地研究这一方法。临床医生不知道何时最适合安排基因检测。而且，由于大多数基因研究是在欧洲血统人群中完成的，研究人员对其他人群里关键基因变异的常见程度了解较少。",
+    "为提高药物基因组学数据的多样性，我和我的研究团队分析了 All of Us 研究计划近 10 万名参与者的全基因组序列与健康记录。All of Us 是美国国立卫生研究院（NIH）发起的一项计划，旨在研究美国及其属地 100 万甚至更多人的健康状况，重点关注历史上被生物医学研究排除在外的群体。",
+    "我们考察了 16 个与个体对不同药物反应有明确关联的基因，并将这些数据与电子健康记录配对，以确定参与者此前服用过哪些药物。",
+    "我们发现，每位参与者都至少携带一种相关基因变异，许多人携带数种。约 99.5% 的参与者携带某种基因变异，而针对某些药物，美国食品药品监督管理局（FDA）或医学指南会因此建议换用其他药物或调整剂量。",
+    "更能说明问题的是，约 24% 的人服用过受其携带的基因变异影响的药物。常见例子包括用于减少胃酸过多的药物，如奥美拉唑（omeprazole）和泮托拉唑（pantoprazole），以及用于降低胆固醇的他汀类药物。由于健康记录可能不完整，我们的结果很可能低估了这类基因与药物相互作用的实际发生率。",
+    "这些发现有助于改进临床医生和研究人员在研究中常用的数据库。我们在这些基因的蛋白质编码区域中识别出 17,704 个此前未被报道的变异。计算机模型预测，其中约四分之一可能对人体代谢药物的方式产生显著影响。",
+    "我们团队还报告了数百个与药物反应相关的基因变异在若干遗传祖先群体中的频率，这些群体此前的数据并不完整。",
+    "总体而言，我们的研究表明，DNA 变异非常普遍，更广泛的基因检测或有助于优化临床医生为患者开具的药物。这也是 All of Us 研究计划这类大型项目如何推动精准医疗的一个例证。",
+    "不过，这项研究并不能证明检测会改善上述每一个人的治疗结果。此外，基因只是一个因素；年龄、肾功能和肝功能，以及正在服用的其他药物，也会影响人体代谢药物的方式。",
+    "尽管如此，我认为研究的方向是明确的。药物基因组学可能为许多服药者带来潜在的相关益处。",
+    "Philip Empey 获得美国国立卫生研究院（NIH）、退伍军人事务部、Shear Family Foundation 和 Myers Family Foundation 的资助。"
+  ],
+  "vocab": [
+    {
+      "word": "pharmacogenomics",
+      "meaning": "药物基因组学"
+    },
+    {
+      "word": "trial and error",
+      "meaning": "反复试错"
+    },
+    {
+      "word": "side effect",
+      "meaning": "副作用"
+    },
+    {
+      "word": "variant",
+      "meaning": "变异型"
+    },
+    {
+      "word": "ancestry",
+      "meaning": "血统；祖源"
+    },
+    {
+      "word": "prescription",
+      "meaning": "处方"
+    },
+    {
+      "word": "prevalence",
+      "meaning": "普遍程度"
+    },
+    {
+      "word": "precision medicine",
+      "meaning": "精准医疗"
+    }
+  ],
+  "author": "Philip Empey, Associate Professor, University of Pittsburgh School of Pharmacy, University of Pittsburgh",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/you-likely-have-genes-that-affect-how-well-your-medications-work-testing-for-them-could-improve-treatment-296352",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5886",
+  "levelScore": 57.7,
+  "levelMethod": "readen-source-cefr"
+}

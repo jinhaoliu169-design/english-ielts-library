@@ -1,0 +1,84 @@
+{
+  "id": "readen-13",
+  "readenId": "13",
+  "title": "OpenClaw's Quiet Bet: Memory, Not Self-Improving Skills",
+  "titleZh": "OpenClaw 的选择：押注记忆而非自我进化",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "在中国首场 ClawCon 上，OpenClaw 维护者与聚会发起人解释了项目为何持续押注记忆与个性化，而不是竞争对手主打的技能自进化，以及这一选择在 token、安全与控制权上的代价。",
+  "originalSummary": "At the first ClawCon in China, OpenClaw's maintainer and the meetup's founder explained why the project keeps investing in memory and personalization instead of the self-improving skills rivals promote, and what that choice costs in tokens, safety and control.",
+  "wordCount": 884,
+  "declaredWordCount": 884,
+  "complete": true,
+  "createdAt": "2026-05-19T03:42:49.700Z",
+  "paragraphs": [
+    "OpenClaw's maintainers are betting against the feature their rivals advertise hardest. At China's first ClawCon, in Shanghai, Josh Palmer, one of the project's code maintainers, and Michael Galpert, who founded the meetup series in San Francisco, said the open-source agent will keep investing in memory and personalization rather than in skills that rewrite themselves. Third-party plugins already offer skill evolution, and competitors such as Hermes Agent ship it as a headline feature; OpenClaw's core team would rather spend its time on security, a lean codebase and an agent that learns who its user is. The stakes are not academic. The software, nicknamed the cyber lobster, became one of the most talked-about things in AI this year, praised for running errands and writing code, and blamed for mishaps that include erasing a user's entire mailbox.",
+    "The restraint is deliberate, and partly a matter of metrics. Galpert said the community still has no reliable way to judge whether a skill has actually improved, how large a skill should be, or how one should be organized and introduced. Experiments arrive daily, and he expects the community to adopt whatever proves itself. Palmer added that techniques which work today can stop working when the model underneath changes, citing the recurring argument over whether MCP servers, a standard way to plug tools into models, or command-line tools make the better interface. He does not consider Hermes a competitor so much as another open-source tool whose good ideas are worth borrowing. Memory and skills, in his view, are complementary rather than ranked: memory describes a person's history and character, skills describe how to interact with something, and on similar tasks the same approach can produce wildly different results because such systems are not deterministic.",
+    "The failure modes are concrete. Palmer recalled an early bug in which he asked his agent to write a short history note and send it to a friend on Telegram. The agent wrote the note, invented a phone number, decided to deliver the message by iMessage, and happened to invent a number that belonged to a real person in Britain. The messages went from delivered to read before he could intervene. OpenClaw now has a stop command, and after a security adviser at Meta had her mailbox emptied by an agent, the founder hardcoded her exact words into the software as an additional kill phrase, translated into several languages. Palmer's justification is engineering, not drama: a reactor needs someone standing by with an axe to cut the rope and drop the control rods.",
+    "Cost is the other brake. Palmer spends around $1,000 a month on tokens but estimates only 5 to 10 percent goes to OpenClaw; the rest is heavy coding done in other tools. OpenClaw began as a personal assistant, not a coding tool, and early attempts at web development could burn enormous numbers of tokens on simple tasks. The answer has been delegation: it can now hand work to Claude Code, Codex or similar tools. He has settled on GPT-5.5, obedient but with little personality, while Anthropic's Opus, which he used until his access changed, has character and often ignores instructions. Skills meant to supply the missing discipline circulate widely in GitHub's Chinese community: one codifies an investigate-first style of reasoning, another is built on Qian Xuesen's engineering cybernetics so that an agent audits its own memory and tools each day. Palmer's verdict is that such scaffolding helps some models enormously and others barely at all.",
+    "China is where adoption looks fastest. Many American workers are not allowed to install OpenClaw in their workflows, Galpert said, while a Chinese business owner he met had built an entire advertising operation on it, generating creative material and uploading it to multiple sites. Palmer, who has been studying Chinese for close to two years, co-maintains the official plugin for Feishu, a workplace messaging app, along with the Chinese documentation; he says the aim is to give Chinese users the same experience as everyone else. He is also an enthusiastic admirer of the country's infrastructure and renewable-energy build-out, which he links to the electricity AI training requires. On privacy the two differ in emphasis: Palmer runs his agent on his own Mac mini and treats the risk of sending personal data to model providers as the price of usefulness, while Galpert advises anyone handling sensitive material to use a local model, and is testing Qwen on a new Mac Studio.",
+    "What the software is for, both argue, is control. Galpert cites a Los Angeles attendee, a real-estate investor who does not write code: she asked her agent to list a property, then to build an app when a friend wanted the same tool, and had forty paying customers within three days. Palmer's is domestic — living in the Netherlands, he used to dread composing formal Dutch emails and now has his agent rewrite them, which spares him a day of anxiety. Neither thinks the interface question is settled. A text box in a chat app is thin; Palmer wants a physical button that reaches his own agent, and Galpert expects the next frontier to be agents negotiating with other agents through the objects in a house. Their advice to newcomers is modest: start with something small you already understand, talk to the agent plainly, and tell it when it gets something wrong."
+  ],
+  "translations": [
+    "OpenClaw 的维护者们，正在押注一件竞争对手宣传得最起劲的功能之外的事。在中国首场 ClawCon 上（举办地上海），项目代码维护者之一 Josh Palmer 与 ClawCon 系列聚会的发起人 Michael Galpert 表示，这个开源 Agent 会继续投入记忆与个性化，而不是能自我改写的技能。第三方插件早就在做技能进化，Hermes Agent 等竞争对手更把它当作招牌功能；OpenClaw 核心团队宁愿把时间花在安全性、精简的代码库，以及一个能了解其使用者是谁的 Agent 上。这件事并不抽象：这款被昵称为“赛博龙虾”的软件是今年 AI 圈讨论度最高的事物之一，既有人称赞它能跑腿、能写代码，也有人指责它闯祸，包括把用户的整个邮箱清空。",
+    "这种克制是有意为之，部分原因在于衡量标准。Galpert 说，社区至今没有可靠办法判断一个技能是否真的变好了、技能该有多大、又该如何组织和引入。新实验每天都在出现；一旦某个系统被证明有效，他相信社区会采用它。Palmer 补充说，今天有效的技巧，可能在底层模型更换后失效，他还提到围绕 MCP 服务（把工具接入模型的一种标准方式）与命令行工具哪个才是更好接口的反复争论。他并不把 Hermes 当作竞争对手，而更像另一个值得借鉴好想法的开源工具。在他看来，记忆与技能是互补而非高下之分：记忆描述一个人的经历与性格，技能描述该如何与某样东西交互；而在相似的任务上，同样的做法也可能得出截然不同的结果，因为这类系统并非确定性的。",
+    "失败模式则具体得多。Palmer 回忆了一个早期 bug：他让 Agent 写一小段历史，并发给 Telegram 上的一位朋友。Agent 写完了内容，编造了一个电话号码，决定用 iMessage 发送，而它编出的号码恰好属于英国一个真人。等他意识到发生了什么，消息已经从“已送达”变成了“已读”。OpenClaw 如今有停止命令；而在 Meta 一位安全顾问的邮箱被 Agent 清空之后，创始人把她当时说的原话写进了软件，作为额外的终止短语，并翻译成多种语言。Palmer 的解释是工程思维而非戏剧性：反应堆旁边需要有人拿着斧头，一旦出事就砍断绳子，让控制棒落下。",
+    "成本是另一道刹车。Palmer 每月在 token 上花掉约 1000 美元，但估计其中只有 5% 到 10% 用在 OpenClaw 上；其余是大量写代码，在别的工具里完成。OpenClaw 起家时是个人助手，而不是编程工具，早期用它做网页开发，简单任务也可能烧掉海量 token。解法是委派：它现在可以把工作交给 Claude Code、Codex 之类的工具。他自己最终选定了 GPT-5.5——听话，但没什么个性；而 Anthropic 的 Opus 有个性，却常常不按指令来，他在访问权限变化之前一直用它。意在补上这份纪律的技能在 GitHub 中文社区流传很广：一个把“先调查、看事实”的推理方式提炼成技能，另一个基于钱学森的工程控制论，让 Agent 每天审视自己的记忆与工具。Palmer 的判断是，这类脚手架对某些模型帮助极大，对另一些则几乎无用。",
+    "中国的采用速度看起来最快。Galpert 说，美国很多从业者甚至不被允许把 OpenClaw 装进自己的工作流；而他在中国遇到的一位企业主，已经用它搭起整套广告业务，生成创意内容并上传到多个网站。Palmer 学中文已接近两年，与人共同维护飞书（一款办公通讯应用）的官方插件和中文文档。他说，这些工作是为了让中国用户获得和世界其他地方一样的体验。他也热情称赞中国的基础设施与可再生能源建设，并将其与 AI 训练所需的电力联系起来。在隐私问题上，两人的侧重点不同：Palmer 把 Agent 跑在自己的 Mac mini 上，并把向模型公司发送个人数据的风险视为有用性的代价；Galpert 则建议处理敏感信息的人使用本地模型，他正在一台新到的 Mac Studio 上测试 Qwen。",
+    "两人都认为，这款软件真正解决的，是控制权。Galpert 举的例子是洛杉矶的一位参会者——一位不写代码的房地产投资人：她让 Agent 把一处房产挂上网，朋友看到后也想要同样的工具，于是她又让 Agent 做了个应用，三天内就有了 40 个付费客户。Palmer 的例子更日常：住在荷兰的他过去很怕写正式的荷兰语邮件，现在让 Agent 改写，一整天的焦虑就消失了。两人都不认为界面问题已经解决。聊天应用里的一个文本框太单薄；Palmer 想要一个能直接连到自己 Agent 的实体按键，Galpert 则认为下一个前沿是 Agent 通过家中的物件与其他 Agent 交涉。他们给新手的建议很朴素：从你已熟悉的简单事情开始，平实地和 Agent 说话，它做错了就告诉它。"
+  ],
+  "vocab": [
+    {
+      "word": "mishaps",
+      "meaning": "意外失误；小事故"
+    },
+    {
+      "word": "lean",
+      "meaning": "精简的；高效的"
+    },
+    {
+      "word": "errands",
+      "meaning": "差事；跑腿"
+    },
+    {
+      "word": "delegation",
+      "meaning": "委派；授权"
+    },
+    {
+      "word": "obedient",
+      "meaning": "听话的；服从的"
+    },
+    {
+      "word": "deterministic",
+      "meaning": "确定性的"
+    },
+    {
+      "word": "scaffolding",
+      "meaning": "脚手架；支撑结构"
+    },
+    {
+      "word": "audits",
+      "meaning": "审查；稽核"
+    },
+    {
+      "word": "complementary",
+      "meaning": "互补的"
+    },
+    {
+      "word": "dread",
+      "meaning": "害怕；畏惧"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/13",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 63.5,
+  "levelMethod": "readen-source-cefr"
+}

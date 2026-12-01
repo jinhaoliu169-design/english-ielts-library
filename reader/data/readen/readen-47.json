@@ -1,0 +1,82 @@
+{
+  "id": "readen-47",
+  "readenId": "47",
+  "title": "One in Five Measles Patients Hospitalized, Outbreak Review Finds",
+  "titleZh": "疫情复盘：约五分之一麻疹患者住院",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "对去年那场始于西得克萨斯的跨州麻疹疫情的详细复盘显示，约两成患者住院，其中多为年幼儿童。这组数字与「麻疹不过是皮疹」的说法形成鲜明对照。",
+  "originalSummary": "A detailed review of last year's multistate measles outbreak, which began in West Texas, found that roughly 20 percent of patients were hospitalized, most of them younger children. Those figures sit badly with the claim that the disease is a harmless rash.",
+  "wordCount": 310,
+  "declaredWordCount": 310,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.616Z",
+  "paragraphs": [
+    "A close look at last year's multistate measles outbreak has put a number on what the disease does to the people who catch it: roughly one in five patients were hospitalized, and most of them were younger children. State and federal researchers published the accounting in the Morbidity and Mortality Weekly Report, tracing an epidemic that began in West Texas before crossing into other states.",
+    "Read against the disease's reputation as a mild childhood illness, that hospitalization rate is hard to reconcile. Measles was declared eliminated in the United States in 2000, the payoff of a vaccination campaign that had run for decades, and annual case counts stayed low for years afterward — 49 cases in 2021, the year a leading vaccine critic described outbreaks as invented.",
+    "Two things changed. Vaccination rates slipped, leaving enough susceptible people to sustain epidemics of diseases that had been held in check for a generation. At the same time, skepticism about vaccines moved from the fringe into positions of authority. Health Secretary Robert F. Kennedy Jr. has spent years telling audiences that measles amounts to a rash and that outbreaks are staged to frighten the public.",
+    "A rash is a symptom, not a summary. Measles can cause pneumonia and inflammation of the brain, and it is those complications, not the spots themselves, that put patients in hospital. Most of those hospitalized in this outbreak were younger children, whose immune systems were meeting the virus for the first time.",
+    "Measles is not hard to stop in principle: enough immune people in a community and the virus runs out of places to go. The hard part is sustaining that coverage once confidence in vaccines becomes a political marker, with prominent figures on one side and hospital records on the other. The outbreak review does not settle that argument. It simply shows what the argument costs, and who ends up paying."
+  ],
+  "translations": [
+    "对去年那场跨州麻疹疫情的细致梳理，终于给这种疾病对感染者的伤害标上了数字：约五分之一的患者需要住院，其中大多数是年幼儿童。州与联邦的研究人员把这份账目发表在了《发病率与死亡率周报》上，并追溯出一场始于西得克萨斯、随后蔓延到其他州的疫情。",
+    "把这样的住院率放到麻疹「不过是儿童常见小病」的名声旁边，两者很难对上。2000 年，美国宣布已消除麻疹，那是数十年疫苗接种运动换来的成果；此后多年，年度病例数一直维持在低位——2021 年全国仅报告 49 例，而正是在这一年，一位知名疫苗批评者把疫情说成是编造出来的。",
+    "变化来自两处。接种率下滑，易感人群的规模大到足以支撑那些被压制了一代人的疾病卷土重来；与此同时，对疫苗的怀疑也从边缘圈子走进了掌权的位置。卫生部长小罗伯特·F·肯尼迪多年来一直对听众说，麻疹不过就是起疹子，疫情则是为了吓唬公众而编排出来的。",
+    "皮疹只是症状，不是全部。麻疹可以引发肺炎和脑部炎症，把患者送进医院的是这些并发症，而不是身上的疹子。这次疫情中住院的患者大多是年幼儿童，他们的免疫系统是头一次遭遇这种病毒。",
+    "原则上，阻断麻疹并不难：社区里有足够多的人具备免疫力，病毒就无处可去。难的是，当对疫苗的信任变成一种政治标记——一边是显要人物，一边是住院记录——接种覆盖率要怎么维持下去。这份疫情复盘终结不了这场争论，它只是让人看清争论的代价，以及最后由谁来付。"
+  ],
+  "vocab": [
+    {
+      "word": "hospitalized",
+      "meaning": "住院的"
+    },
+    {
+      "word": "reconcile",
+      "meaning": "使相符，调和"
+    },
+    {
+      "word": "susceptible",
+      "meaning": "易感的"
+    },
+    {
+      "word": "sustain",
+      "meaning": "维持，使持续"
+    },
+    {
+      "word": "skepticism",
+      "meaning": "怀疑，怀疑态度"
+    },
+    {
+      "word": "staged",
+      "meaning": "人为安排的，蓄意编排的"
+    },
+    {
+      "word": "pneumonia",
+      "meaning": "肺炎"
+    },
+    {
+      "word": "inflammation",
+      "meaning": "炎症"
+    },
+    {
+      "word": "fringe",
+      "meaning": "边缘（群体）"
+    },
+    {
+      "word": "prominent",
+      "meaning": "显要的，知名的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/47",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 56,
+  "levelMethod": "readen-source-cefr"
+}

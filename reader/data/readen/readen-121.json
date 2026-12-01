@@ -1,0 +1,84 @@
+{
+  "id": "readen-121",
+  "readenId": "121",
+  "title": "New York Turns Street Lamps Into EV Chargers, Starting in Brooklyn",
+  "titleZh": "纽约路灯变身充电桩，布鲁克林率先试点",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "纽约市首个路灯杆式电动车充电桩已在布鲁克林投入使用，由初创公司 Voltpost 打造，线缆可自动升降。该方案号称比传统充电桩更省钱、落地更快，但大规模铺开后的耐用性仍待检验。",
+  "originalSummary": "New York City has put its first lamp-post electric-vehicle charger into service in Brooklyn, a retractable unit built by startup Voltpost. The approach promises faster, cheaper deployment than conventional curbside stations, though its durability at scale is still unproven.",
+  "wordCount": 465,
+  "declaredWordCount": 465,
+  "complete": true,
+  "createdAt": "2026-10-11T00:30:39.683Z",
+  "paragraphs": [
+    "New York City is testing a cheaper route to more curbside charging: converting ordinary street lamp posts into electric-vehicle charging points. The first unit, developed by startup Voltpost in partnership with the city, has gone into service at Bush Terminal Park in southern Brooklyn. Rather than a dedicated charging station, the hardware is mounted on a pole that was already carrying a street light. For drivers who have no driveway or garage of their own, the strip between the curb and the parked car is the most natural place to plug in.",
+    "The charger hangs about three metres above the pavement, roughly level with a basketball rim. That height is deliberate. Voltpost says keeping the equipment out of easy reach reduces the risk of vandalism and of damage from floodwater, both persistent hazards for anything installed at street level. A 7.6-metre cable is long enough to reach a parked car's charging port while leaving room for traffic to pass.",
+    "Using it is meant to be simple. The driver scans a QR code on the unit and works through two on-screen steps; the cable then lowers itself from the pole. Once the connector is within reach, it plugs into the car as usual. When charging ends and the plug is removed, the cable retracts automatically. The price is $0.39 per kilowatt-hour, roughly what public Level 2 chargers elsewhere in the city charge.",
+    "The appeal for cities is less about gadgetry than about logistics. Luke Mairo, Voltpost's co-founder and chief operating officer, argues that the biggest advantage is cost and speed. A conventional charging post usually means excavation of the sidewalk, new cable conduits and a dedicated electrical connection, each stage bringing its own permits and disruption. Reusing the existing pole and the power infrastructure already feeding it removes much of that work, so a site can be prepared faster and at lower expense.",
+    "There is a trade-off. The retracting mechanism adds a moving part, and therefore another potential failure point, to what would otherwise be a passive piece of street furniture. Mairo says the unit has been certified to UL safety standards and tested thousands of times across different climates and temperatures, with a rated operating range of minus 30 to 50 degrees Celsius. That covers New York's winters and summers, though not necessarily the wear of years of daily use.",
+    "The harder test will come at scale. Equipment on city streets is handled roughly, and broken connectors and cracked screens are common. Voltpost says it monitors each charger in real time and can resolve some faults remotely through software; when a physical repair is needed, it dispatches local maintenance contractors. Whether that support model holds up when hundreds of poles are in service, rather than a single pilot in Brooklyn, is the question the project now has to answer."
+  ],
+  "translations": [
+    "纽约市正在试验一条更便宜的路边充电路径：把普通路灯杆改造成电动汽车充电点。首台设备由初创公司 Voltpost 与市政府合作开发，已在布鲁克林南部的布什码头公园投入使用。它并非一座独立充电站，硬件直接装在一根本来就挂着路灯的灯杆上。对于没有自家车道或车库的车主来说，路缘与停放车辆之间那条窄带，就是最自然的充电位置。",
+    "充电桩悬在人行道上方约三米处，大致与篮筐齐平。这个高度是刻意为之。Voltpost 表示，让设备不易被触及，可以降低人为破坏和被洪水损坏的风险——对任何装在地面高度的设施来说，这两种威胁都长期存在。7.6 米长的线缆足以够到停放车辆的充电口，同时不会挡住过往车辆。",
+    "使用过程力求简单。车主扫描设备上的二维码，按屏幕提示完成两步操作，线缆便会自动从杆上降下。接头降到伸手可及的位置后，照常插入车辆即可。充电结束、拔下插头后，线缆会自动收回。价格为每千瓦时 0.39 美元，与纽约市内其他公共二级充电桩的收费大致相当。",
+    "对城市而言，吸引力与其说在技术，不如说在流程。Voltpost 联合创始人兼首席运营官 Luke Mairo 认为，最大优势是成本与速度。传统充电桩通常要开挖人行道、铺设新的电缆导管并接入专用电力线路，每个环节都伴随各自的审批与扰民问题。复用现有灯杆及其已有供电设施，可以省掉其中大部分工程，因此站点能更快、更便宜地准备好。",
+    "代价同样存在。可回收线缆的机械结构为一件本来静止的街道设施添了活动部件，也就多了一个潜在故障点。Mairo 表示，该设备已通过 UL 安全标准认证，并在不同气候与温度条件下做了数千次测试，标称工作温度范围为零下 30 摄氏度至 50 摄氏度。这覆盖了纽约的冬夏，却未必覆盖多年日常使用带来的磨损。",
+    "更严峻的考验将出现在规模化之后。城市街道上的设备常被粗暴对待，接头损坏、屏幕破裂并不少见。Voltpost 称会实时监控每一台充电桩，部分故障可通过软件远程解决；需要现场维修时，则派出当地维护承包商。当上街的不是布鲁克林的一个试点，而是数百根灯杆时，这套运维模式能否撑住，正是该项目眼下要回答的问题。"
+  ],
+  "vocab": [
+    {
+      "word": "curbside",
+      "meaning": "路边的；人行道旁的"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
+    {
+      "word": "vandalism",
+      "meaning": "故意破坏公物"
+    },
+    {
+      "word": "conduit",
+      "meaning": "电缆导管；线管"
+    },
+    {
+      "word": "excavation",
+      "meaning": "开挖；挖掘"
+    },
+    {
+      "word": "disruption",
+      "meaning": "中断；扰乱"
+    },
+    {
+      "word": "retract",
+      "meaning": "收回；缩回"
+    },
+    {
+      "word": "mechanism",
+      "meaning": "机械装置；机构"
+    },
+    {
+      "word": "certified",
+      "meaning": "获得认证的"
+    },
+    {
+      "word": "dispatch",
+      "meaning": "派遣；派出"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/121",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.9,
+  "levelMethod": "readen-source-cefr"
+}

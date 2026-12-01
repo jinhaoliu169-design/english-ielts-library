@@ -1,0 +1,86 @@
+{
+  "id": "readen-5915",
+  "readenId": "5915",
+  "title": "Apple Explains What Happens Between “Hey Siri” and the Microphone Opening",
+  "titleZh": "苹果讲清了：从说一句「Hey Siri」到麦克风打开，中间经过什么",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果详解 iPhone 18 Pro 系列的 Secure Exclaves 架构与 Hey Siri 流程：AOP 初筛 → 音频隔离区回声消除 → Siri 隔离区复核 → 只发唤醒标志 → 安全显示隔离区校验麦克风指示点 → 校验通过才放行音频。原始音视频「阅后即焚」。",
+  "originalSummary": "Apple's Secure Exclaves check that the microphone dot actually rendered before audio leaves the chip — colour, shape, brightness, and whether anything covers it.",
+  "wordCount": 346,
+  "declaredWordCount": 346,
+  "complete": true,
+  "createdAt": "2026-11-12T04:31:57.715Z",
+  "paragraphs": [
+    "Apple has published a detailed account of what happens between someone saying “Hey Siri” and the microphone opening on the iPhone 18 Pro and Pro Max — an architecture it calls Secure Exclaves.",
+    "The first stage is listening. An always-on processor watches ambient sound for something that might be the wake word. It makes a rough first pass only, and never hands full recordings to the main system.",
+    "If that pass suggests a possible match, the main chip wakes and the audio buffer goes to an audio exclave, which performs echo cancellation and passes the cleaned audio to the Siri exclave. That exclave runs a larger, finer wake-word model and is the stage that rejects most false alarms.",
+    "If the wake word is confirmed, the Siri exclave sends the Siri daemon a single wake flag — and no audio. The daemon then asks the audio driver for microphone access, and the driver draws the microphone indicator on screen and asks the exclave indicator controller for audio access.",
+    "That last step is the unusual one. Access is granted only if the secure display exclave can verify the indicator actually rendered: its colour, shape, duration, minimum brightness, and whether nearby pixels are covering it. Only when the check passes does the system move from ambient to active mode and let audio out. The dot stays on screen until the session ends, for a minimum of three seconds.",
+    "Which leaves the obvious question: is the phone listening all the time? Apple's answer is that raw camera and microphone data go directly into the secure exclaves, where a model reduces them to minimal signals — someone arrived, this is a family member, the wake word was heard — and the original data is destroyed immediately.",
+    "The company's claim goes further than “apps cannot see it”: it says neither iOS, nor macOS, nor Apple itself can access or extract the raw streams inside those enclaves. That is a strong architectural claim, and the architecture is the only thing a reader can actually check. The privacy holds if the design holds, not because the promise was made."
+  ],
+  "translations": [
+    "苹果公开了一份详细说明：在 iPhone 18 Pro 与 Pro Max 上，从有人说出「Hey Siri」到麦克风打开，中间发生了什么。他们把这套架构称为 Secure Exclaves。",
+    "第一阶段是听。一颗常驻的低功耗处理器监听着环境声音，寻找可能是唤醒词的片段。它只做粗略的第一轮判断，从不把完整录音交给主系统。",
+    "如果这一轮认为可能有匹配，主芯片被唤醒，音频缓冲交给音频隔离区；音频隔离区先做回声消除，再把处理后的音频交给 Siri 隔离区。后者运行的是更大、更精细的唤醒词模型，也是拦掉大部分误唤醒的那一环。",
+    "唤醒词确认之后，Siri 隔离区只向 Siri 守护进程发送一个唤醒标志——不发送音频。守护进程随后向音频驱动申请麦克风权限，驱动在屏幕上绘制麦克风指示点，并向隔离区指示控制器申请音频访问。",
+    "最后这一步才是特别的地方。访问权限只有在安全显示隔离区能核实「指示点确实渲染出来了」时才被授予：颜色、形状、显示时长、最低亮度，以及附近像素有没有把它遮住。只有校验通过，系统才从「环境模式」切换到「主动模式」，允许音频流出。指示点会一直显示到会话结束，最短三秒。",
+    "剩下那个显而易见的问题：手机是不是一直在听？苹果的回答是，摄像头与麦克风的原始数据直接进入安全隔离区，由模型把它简化为极简信号——有人来了、这是家庭成员、听到了唤醒词——原始数据随即被销毁。",
+    "公司的说法比「应用看不到」更进一步：它称 iOS、macOS 乃至苹果自己，都无法访问或提取隔离区里的原始数据流。这是个很强的架构主张，而架构是读者唯一能真正核查的东西。隐私成立与否，取决于设计是否成立，而不是取决于这句承诺。"
+  ],
+  "vocab": [
+    {
+      "word": "exclave",
+      "meaning": "隔离区"
+    },
+    {
+      "word": "always-on",
+      "meaning": "常驻的"
+    },
+    {
+      "word": "echo cancellation",
+      "meaning": "回声消除"
+    },
+    {
+      "word": "false alarm",
+      "meaning": "误报；误唤醒"
+    },
+    {
+      "word": "indicator",
+      "meaning": "指示（点）"
+    },
+    {
+      "word": "verify",
+      "meaning": "核实"
+    },
+    {
+      "word": "occlude",
+      "meaning": "遮挡"
+    },
+    {
+      "word": "ambient",
+      "meaning": "环境的"
+    },
+    {
+      "word": "extract",
+      "meaning": "提取"
+    },
+    {
+      "word": "flag",
+      "meaning": "标志位"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5915",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 52.3,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-4519",
+  "readenId": "4519",
+  "title": "China's 'Air Disinfection Cards' Promise Virus-Free Air. Courts Call It Fraud",
+  "titleZh": "中国“空气消毒卡”宣称杀灭病毒，法院认定属虚假宣传",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "售价几毛到几十元、号称挂在脖子上即可杀灭三米内病毒细菌的“空气消毒卡”，被法院认定为虚假宣传。山东高院今年 8 月终审判决相关企业支付三倍惩罚性赔偿，中消协也已提起公益诉讼。",
+  "originalSummary": "Cheap, worn on a lanyard and advertised as clearing viruses from the air within three meters, China's 'air disinfection cards' have run into courts and consumer groups. A provincial judgment found the marketing fraudulent and ordered millions of yuan in damages.",
+  "wordCount": 500,
+  "declaredWordCount": 500,
+  "complete": true,
+  "createdAt": "2026-11-01T04:31:01.938Z",
+  "paragraphs": [
+    "A small card worn on a lanyard is being sold across Chinese e-commerce platforms as a personal shield against infection: hang it around your neck, the sales pitch goes, and it will wipe out bacteria and viruses within three meters for about 60 days. On paper it is a bargain, priced from under a yuan to several dozen yuan, and it is marketed as safe for children, pregnant women and the elderly. That pitch has run into trouble. A provincial court in Shandong treated it as fraud, and the China Consumers Association is now suing the sellers behind it.",
+    "Sellers describe a simple chemistry. Each card, they say, holds solid granules or powder that react with the air to release chlorine dioxide gas, cutting the number of harmful microorganisms nearby and building a protective buffer around the wearer. The gas is presented as an internationally recognized, safe and non-toxic disinfectant, and one card's third-party laboratory report is offered as proof: in a one-cubic-meter test chamber, with the sample and a virus strip left together for 24 hours, the product was said to kill more than 99.99 percent of influenza A virus.",
+    "The distance between that chamber and a crowded bus is where the claims come apart. A sealed cubic meter is a controlled environment; a room, a carriage or a street is not, and dilution and ventilation work against any gas seeping from a card. Testing of such products has found that each one holds roughly 3 to 15 grams of the chlorine dioxide generator, an amount that in most everyday settings falls well short of the concentration needed to disinfect.",
+    "The legal reckoning arrived in August. The Shandong High People's Court issued a final judgment that overturned the first-instance decision, ordering a gene-technology company based in Weifang to pay punitive damages equal to three times the purchase price, more than 2 million yuan in total, plus testing and notarization costs. Two other firms, a biomedical company in Shenyang and a biotech company in Qingdao, were held jointly liable for up to about 1.06 million yuan each.",
+    "The China Consumers Association has since brought a public-interest lawsuit of its own against the same three companies, arguing that slogans boasting a disinfection rate of 99.99 percent crossed from sales puffery into deception. The claim is cheap to print and hard to check, which is precisely why it travels: a buyer has no way to test the air around a lanyard, and no reason to doubt a number attached to a laboratory report.",
+    "Disease-control experts put the flaw more bluntly. A concentration of chlorine dioxide high enough to kill microbes is one people cannot comfortably breathe, they say; at levels a person can tolerate, the advertised effect is gone. That is a logical paradox built into the product, not a manufacturing defect that better engineering could fix. Portable, anytime-anywhere disinfection, on this view, does not survive contact with everyday conditions. For shoppers, the lesson is that a 99.99 percent figure means only as much as the chamber it was measured in."
+  ],
+  "translations": [
+    "一种挂在脖子上的小卡片，正被中国多个电商平台当作“个人防感染盾牌”出售：按推销话术的说法，把它戴在身上，就能把三米内的细菌和病毒一扫而光，一片大约能用 60 天。纸面上它很划算，价格从不到一元到几十元不等，还宣称儿童、孕妇和老人都能使用。如今这套话术惹上了麻烦：山东一家法院将其认定为欺诈，中国消费者协会也正在起诉背后的销售企业。",
+    "商家描述的化学原理很简单。他们称，每片卡片含有固态颗粒或粉末，与空气反应后释放二氧化氯气体，降低周围有害微生物的数量，并在佩戴者身边形成一层保护屏障。这种气体被说成是国际公认的安全无毒消毒剂，某款卡片还拿出第三方检测报告作为佐证：在一立方米的实验舱内，将样品与病毒片放置 24 小时，产品据称可杀灭 99.99% 以上的甲型流感病毒。",
+    "问题就出在这间实验舱与拥挤公交车之间的差距。密封的一立方米是受控环境，而房间、车厢或街道不是，稀释和通风会不断削弱卡片渗出的气体。对这类产品的检测发现，每片卡片所含的二氧化氯发生剂约为 3 至 15 克，在多数日常生活环境中远达不到消毒所需的浓度。",
+    "法律层面的清算出现在 8 月。山东省高级人民法院作出终审判决，撤销一审判决，判令潍坊一家基因科技公司支付相当于商品价款三倍的惩罚性赔偿，合计 200 万余元，并承担检测费、公证费等费用。沈阳一家生物医学公司和青岛一家生物技术公司分别在 106 万余元范围内承担连带赔偿责任。",
+    "此后，中国消费者协会又对同样这三家企业提起公益诉讼，认为“消杀率高达 99.99%”之类的宣传已经越过商业吹嘘的边界，构成欺诈。这样的说法印在包装上成本极低，却很难被核实，也正因如此才传播得开：消费者既无法检测挂绳周围的空气，也没有理由怀疑一份检测报告上的数字。",
+    "疾控专家的说法更直接。二氧化氯浓度高到足以杀灭微生物时，人也受不了；而在人能够承受的浓度下，宣称的效果就不复存在。这是产品自身包含的逻辑悖论，而不是靠更好的工艺就能修好的缺陷。在他们看来，所谓“随时随地便携消毒”，在现实条件下并不成立。对消费者而言，99.99% 这个数字有多少分量，取决于它是在多大的实验舱里测出来的。"
+  ],
+  "vocab": [
+    {
+      "word": "lanyard",
+      "meaning": "挂绳；颈带"
+    },
+    {
+      "word": "wipe out",
+      "meaning": "彻底清除；消灭"
+    },
+    {
+      "word": "bargain",
+      "meaning": "便宜货；划算的买卖"
+    },
+    {
+      "word": "granules",
+      "meaning": "颗粒"
+    },
+    {
+      "word": "buffer",
+      "meaning": "缓冲；屏障"
+    },
+    {
+      "word": "ventilation",
+      "meaning": "通风"
+    },
+    {
+      "word": "punitive damages",
+      "meaning": "惩罚性赔偿"
+    },
+    {
+      "word": "jointly liable",
+      "meaning": "承担连带责任"
+    },
+    {
+      "word": "deception",
+      "meaning": "欺骗；欺诈"
+    },
+    {
+      "word": "paradox",
+      "meaning": "悖论"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4519",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59.1,
+  "levelMethod": "readen-source-cefr"
+}

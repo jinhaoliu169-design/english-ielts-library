@@ -1,0 +1,88 @@
+{
+  "id": "readen-5948",
+  "readenId": "5948",
+  "title": "Europe's Euclid Telescope Maps 900 Million Galaxies in Its First Data Release",
+  "titleZh": "这台望远镜第一次大规模交卷：9 亿个星系，地图才画了六分之一",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "欧空局公布欧几里得望远镜首批大规模观测数据，涵盖逾 9 亿个星系、约 1.7 PB，覆盖天区为月球视面积的 9500 倍。数据含约 1.5 万个强引力透镜候选，超过此前半个世纪的总和；最终目标 2031 年前绘制三分之一以上天空的三维地图。",
+  "originalSummary": "Euclid's first large release covers 1.7 PB of imaging and 15,000 strong lensing candidates — more than the previous half-century produced in total.",
+  "wordCount": 508,
+  "declaredWordCount": 508,
+  "complete": true,
+  "createdAt": "2026-11-13T00:33:48.647Z",
+  "paragraphs": [
+    "The European Space Agency has released the first large batch of data from Euclid, the space telescope built to map the universe's large-scale structure. The release covers more than 900 million galaxies, and scientists hope it will sharpen the case against the two components of the cosmos that remain unexplained: dark matter and dark energy.",
+    "The area surveyed is about 9,500 times the apparent size of the Moon as seen from Earth. Euclid's eventual goal is the largest three-dimensional map ever made, covering more than a third of the sky by 2031. This first instalment represents roughly 13 months of observation and 1.7 petabytes of data.",
+    "\"This is a major milestone for the mission and for everyone involved,\" said Valeria Pettorino, ESA's Euclid project scientist. Launched in 2023 from Florida, the telescope is collecting data on how the universe expands and how its structure evolves, and on the nature of dark energy and dark matter.",
+    "What makes the map three-dimensional is distance. Euclid does not only photograph galaxies; it measures how far away they are, which gives the third axis. That makes it possible to trace structure over ten billion years of cosmic history and to look in every direction outside the plane of our own galaxy.",
+    "Galaxies are not distributed evenly. They gather along filaments, with large empty regions between them, forming what is called the cosmic web. Euclid is reconstructing that web and its evolution — and the web's shape, how many clusters and voids it contains and how fast those structures change, depends on the properties of dark matter and dark energy.",
+    "By mass, the universe is usually described as about 5% ordinary matter, 27% dark matter and 68% dark energy. Neither dark component emits or absorbs light, which is why the map has to be inferred rather than photographed. One of the main tools is gravitational lensing: light from a distant galaxy is bent on its way to us by the matter in front of it, dark matter included. The data include about 15,000 strong lensing candidates — more than were found in the previous half century combined.",
+    "\"Gravitational lensing is like nature's own weighing scale,\" said Natalie Lines, a doctoral researcher at Portsmouth and a member of the Euclid consortium. How much the light bends reveals how much mass the foreground galaxy holds, including what cannot be seen; studying thousands of lenses shows how dark matter is distributed inside galaxies and how those galaxies formed.",
+    "Lines also made the point that is easy to miss in a project this size: it is about imaging both wide and sharp. Ground telescopes cover large areas but the atmosphere blurs them; Hubble and the James Webb telescope are sharp but see only small fields. Euclid does both at once, which matters for finding rare, small objects. The most distant things it has pinpointed are quasars — around 60 million of them — some of which formed when the universe was only 5% of its present age, meaning the light arriving now left about 13 billion years ago. More data, and the first results on dark energy and dark matter, are due next year."
+  ],
+  "translations": [
+    "欧洲航天局公布了欧几里得空间望远镜的首批大规模观测数据。这台望远镜的任务是绘制宇宙的大尺度结构；本批数据涵盖逾 9 亿个星系，科学家希望借此更深入地研究宇宙中两种至今说不清成分——暗物质与暗能量。",
+    "此次覆盖的天区，约相当于从地球看月亮视面积的 9500 倍。欧几里得的最终目标，是在 2031 年前绘出史上规模最大的三维地图，覆盖三分之一以上的天空。这一批数据来自约 13 个月的观测，总量 1.7 PB。",
+    "「对这项任务、对所有参与其中的人来说，这都是一个重要的里程碑。」欧空局欧几里得项目科学家瓦莱里娅·佩托里诺说。望远镜于 2023 年从佛罗里达发射，目前正在收集宇宙如何膨胀、结构如何随时间演化，以及暗能量与暗物质本质的数据。",
+    "让这张地图成为三维的，是距离。欧几里得不仅拍摄星系，还测量它们有多远，于是有了第三根坐标轴。这样一来，就能追溯长达一百亿年的宇宙历史，也能朝银河系平面之外的各个方向观测。",
+    "星系并不是均匀分布的。它们沿着丝状结构聚集，之间是大片空旷区域，形成所谓的「宇宙网」。欧几里得正在重建这张网及其演化——而这张网的形态，包括其中有多少星系团与空洞、这些结构演化得多快，取决于暗物质与暗能量的性质。",
+    "按质量计，宇宙通常被描述为约 5% 的普通物质、27% 的暗物质与 68% 的暗能量。两种暗成分都不发光也不吸光，所以这张图只能靠推断而不是拍摄。主要工具之一是引力透镜：遥远星系的光在抵达我们的途中，被前方物质（包括暗物质）弯折。这批数据包含约 1.5 万个强引力透镜候选——超过此前半个世纪发现数量的总和。",
+    "「引力透镜就像大自然自带的称重工具。」朴次茅斯大学博士生、欧几里得科学家联盟成员娜塔莉·莱恩斯说。光线弯曲的程度揭示了前方星系包含多少质量，包括看不见的部分；研究数千个透镜，就能看清暗物质在星系内部如何分布、这些星系又是如何形成的。",
+    "莱恩斯还点出了这个项目里容易被忽略的一件事：它要同时做到「广」和「清」。地面望远镜能覆盖大片天区，但大气会把它拍糊；哈勃与韦布空间望远镜很清晰，却只能看很小的一块。欧几里得两者兼顾，这对寻找稀有小目标至关重要。它定位到的最遥远天体是类星体——约 6000 万个——其中一些形成于宇宙年龄仅为现在 5% 的时候，也就是说，此刻抵达的光在大约 130 亿年前就已出发。更多数据，以及关于暗能量与暗物质的首批成果，将在明年公布。"
+  ],
+  "vocab": [
+    {
+      "word": "petabyte",
+      "meaning": "拍字节"
+    },
+    {
+      "word": "large-scale structure",
+      "meaning": "大尺度结构"
+    },
+    {
+      "word": "cosmic web",
+      "meaning": "宇宙网"
+    },
+    {
+      "word": "void",
+      "meaning": "空洞"
+    },
+    {
+      "word": "dark energy",
+      "meaning": "暗能量"
+    },
+    {
+      "word": "gravitational lensing",
+      "meaning": "引力透镜"
+    },
+    {
+      "word": "filament",
+      "meaning": "丝状结构"
+    },
+    {
+      "word": "quasar",
+      "meaning": "类星体"
+    },
+    {
+      "word": "instalment",
+      "meaning": "批次；一期"
+    },
+    {
+      "word": "infer",
+      "meaning": "推断"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5948",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.4,
+  "levelMethod": "readen-source-cefr"
+}

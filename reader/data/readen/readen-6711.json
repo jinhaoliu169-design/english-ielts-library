@@ -1,0 +1,74 @@
+{
+  "id": "readen-6711",
+  "readenId": "6711",
+  "title": "Should people like Nathan Cofnas be given a platform to express their views? Letter",
+  "titleZh": "像 Nathan Cofnas 这样的人是否应当获得表达观点的平台？| 读者来信",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "教育",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/education/2026/nov/19/should-people-like-nathan-cofnas-be-given-a-platform-to-express-their-views",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信：牛津大学允许 Cofnas 就 DEI 发表演讲，Raxa Mehta 就此回应 Ebony Riddell Bamber 的文章",
+  "originalSummary": "Letter: Raxa Mehta on Oxford University allowing Cofnas to give a talk on DEI, in response to an article by Ebony Riddell Bamber",
+  "wordCount": 262,
+  "declaredWordCount": 268,
+  "complete": true,
+  "createdAt": "2026-11-19T18:07:19.000Z",
+  "paragraphs": [
+    "As a person of Indian origin and a staunch supporter of Amnesty International and a person’s right to freedom of speech and thought, I am conflicted about my view on whether people like Nathan Cofnas should be allowed a platform or not (Oxford is platforming race baiter Nathan Cofnas. I know how corrosive that will be for Black students, 15 November).",
+    "A huge part of me wants the likes of Cofnas to be allowed to speak provided there is a fair challenge and a decent debate where their ideas are debunked smartly, articulately and intelligently based on science and facts.",
+    "At the same time, I don’t want to hear their vile views, and more importantly I don’t want their ideas influencing young minds. I understand and share Ebony Riddell Bamber’s feelings of being insulted and in some way diminished by these people.",
+    "Net net, I come out on the side of freedom of speech and thought, which must at all times have a balancing debater to challenge their views. I think a solo platform is dangerous and wrong, and threatens the very values that freedom of speech and thought tries to protect. Let there be challenge and debate, and let’s show people with these views how flawed their arguments are. So Cofnas can have his platform, but let there also be a contrary speaker who can debate and balance the discussion. Raxa Mehta High Barnet, London",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "作为印度裔，作为国际特赦组织（Amnesty International）的坚定支持者，也作为言论与思想自由权利的坚定支持者，对于像 Nathan Cofnas 这样的人是否该获得平台，我内心是矛盾的（《牛津正在为种族煽动者 Nathan Cofnas 提供平台。我知道这对黑人学生将有多大的腐蚀性》，11 月 15 日）。",
+    "我内心很大一部分希望像 Cofnas 这样的人被允许发言——前提是有一场公平的质疑和一场像样的辩论，能够依据科学与事实，巧妙、清晰而明智地戳穿他们的观点。",
+    "但与此同时，我又不想听到他们那些卑劣的观点；更重要的是，我不想让他们的想法影响年轻人的头脑。我理解并认同 Ebony Riddell Bamber 的感受：被这些人侮辱，某种程度上也被他们贬低。",
+    "总而言之，我最终站在言论与思想自由这一边，但必须始终有一位立场相反的辩手来质疑他们的观点。我认为只给单方提供平台既危险又错误，会威胁到言论与思想自由本身想要保护的那些价值。让质疑和辩论存在吧，让持这些观点的人看到他们的论证有多么站不住脚。所以，Cofnas 可以有他的平台，但也要有一位反方讲者，能与他辩论、让讨论保持平衡。Raxa Mehta，伦敦 High Barnet",
+    "• 对今天在《卫报》上读到的任何内容有看法？请把你的来信发给我们，我们会考虑将其发表在读者来信栏目。"
+  ],
+  "vocab": [
+    {
+      "word": "staunch",
+      "meaning": "坚定的"
+    },
+    {
+      "word": "conflicted",
+      "meaning": "矛盾的"
+    },
+    {
+      "word": "debunk",
+      "meaning": "驳斥"
+    },
+    {
+      "word": "vile",
+      "meaning": "恶劣的"
+    },
+    {
+      "word": "diminish",
+      "meaning": "贬低"
+    },
+    {
+      "word": "threaten",
+      "meaning": "威胁"
+    },
+    {
+      "word": "flawed",
+      "meaning": "有缺陷的"
+    },
+    {
+      "word": "contrary",
+      "meaning": "相反的"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/education/2026/nov/19/should-people-like-nathan-cofnas-be-given-a-platform-to-express-their-views",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6711",
+  "levelScore": 39,
+  "levelMethod": "readen-source-cefr"
+}

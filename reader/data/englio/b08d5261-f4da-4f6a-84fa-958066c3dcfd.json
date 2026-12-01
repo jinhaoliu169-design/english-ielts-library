@@ -1,0 +1,27 @@
+{
+  "id": "b08d5261-f4da-4f6a-84fa-958066c3dcfd",
+  "title": "Daily News Brief: Tariffs, Polls, Olympics, and Health Tips",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "其他",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "https://englio.ai/article/b08d5261-f4da-4f6a-84fa-958066c3dcfd",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "本文是一则综合新闻简报，涵盖特朗普总统宣布提高关税、美国民众对国家状况的负面看法、2026年冬奥会美国队的创纪录表现、指甲护理的基本建议，以及一本关于全球独特车辆的摄影书。",
+  "wordCount": 428,
+  "declaredWordCount": 374,
+  "complete": true,
+  "createdAt": "2026-02-24T03:26:43.900301+00:00",
+  "paragraphs": [
+    "President Trump announced Saturday that he plans to raise global tariffs from 10% to 15%. The move comes one day after the Supreme Court struck down the president's use of emergency powers to impose tariffs under the International Emergency Economic Powers Act. After the ruling, the president claimed he had the authority to impose a global tariff using some sections of the Trade Act of 1974. As Trump prepares to deliver the State of the Union address tomorrow, most Americans say the country is worse off than it was a year ago. The latest NPR/PBS News/Marist poll indicates that the majority of Americans believe the state of the union is not strong.",
+    "The Federal Communications Commission is calling on broadcasters to increase \"patriotic, pro-America\" content to mark the U.S.'s 250th anniversary. On Friday, FCC Chairman Brendan Carr launched the \"Pledge America Campaign\" to encourage broadcasters to align with Trump's Salute to America 250 Task Force. Carr has challenged them to leverage their reach to celebrate the American journey. One of Carr's programming suggestions is for broadcasters to start each day with the \"Star Spangled Banner.\" Broadcasters are not obligated to participate in the FCC's initiative, according to Carr's statement.",
+    "The 2026 Winter Olympic Games ended as one for the Team USA record books. Athletes entered the games facing questions about protests back home and their nation's politics. Some of the team's biggest stars saw dramatic stumbles. But in the end, they closed out the Games with 33 medals. Of those medals, the U.S. scooped up a record-breaking 12 gold, which is its best tally ever in a Winter Games. The U.S. men's hockey team captured the U.S.' last Olympic gold medal in Milan, ending a 46-year drought by defeating rival Canada in a thrilling overtime final.",
+    "Caring for our fingernails and toenails is often an afterthought compared to how we think about our teeth and hair. But nails require attention beyond aesthetics. To keep them healthy and strong, you should examine them regularly. Don't pick at the cuticles and avoid excessive water exposure. Dermatologists and a nail technician share with Life Kit several basic tips for healthy nail habits.",
+    "Photographer Martin Roemer spent nearly five years on his ninth photography book, Homo Mobilis. He visited eight countries on four continents, including Senegal, India and the U.S., capturing images of around 200 cars and other vehicles. The unique vehicles include animal-drawn transportation, bicycles and even a car with a rooftop garden. Roemer believes that a car's spirit reflects its owner, speaking volumes about their culture, worldview, identity and society."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 19.74,
+  "levelMethod": "full-text-cefr-v1"
+}

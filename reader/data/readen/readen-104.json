@@ -1,0 +1,84 @@
+{
+  "id": "readen-104",
+  "readenId": "104",
+  "title": "Germany Hoists a 365-Metre Wind Turbine, Taller Than the Eiffel Tower",
+  "titleZh": "德国竖起 365 米高风机，比埃菲尔铁塔还高",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "德国东部一台原型风力发电机已建至 365 米全高，超过埃菲尔铁塔。开发方称更高处的风更稳更强，发电量可翻倍以上，正待实测验证。",
+  "originalSummary": "A prototype wind turbine in eastern Germany has reached its full 365-metre height, putting it above the Eiffel Tower. Its developer says the extra altitude should more than double output, and the machine is being finished to find out.",
+  "wordCount": 440,
+  "declaredWordCount": 440,
+  "complete": true,
+  "createdAt": "2026-10-05T01:30:32.528Z",
+  "paragraphs": [
+    "Some 365 metres of steel, concrete and blade now rise above open country in eastern Germany — a prototype wind turbine that its developer bills as the tallest in the world, and one that tops the Eiffel Tower by 35 metres. The machine has been built out to its full height, but it is not yet feeding power anywhere. Internal cabling still has to be installed before an official commissioning planned for mid-November.",
+    "The tower stands at the edge of an existing wind farm in Lusatia, the thinly populated region southeast of Berlin that spent decades at the heart of German lignite mining. The location is pointed. The district is trying to turn a coal economy into renewable capacity, and a record-setting turbine makes a tidy emblem of the shift. Crews finished raising the structure to its final height last week.",
+    "The project belongs to Gicon, a Dresden-based engineering firm. Its chief executive, Jochen Grossmann, argues that the design exploits a layer of air that ordinary machines cannot reach. Hub heights — the distance from the ground to the centre of the rotor — on conventional turbines sit well below 200 metres. Gicon's tower puts the hub at 300 metres, with the blades making up the rest. Berlin's television tower, at 368 metres, remains just ahead of the finished machine.",
+    "At that altitude, Grossmann says, the wind blows hard and steadily, without the sudden lulls that interrupt flow nearer the ground. The same hardware mounted 300 metres up should generate more than twice the electricity of a turbine at a conventional height, he estimates, and should run for more hours of the year. Testing that claim is the whole point: the prototype exists to measure how much extra output extreme height actually delivers.",
+    "Whatever the instruments show will shape the company's next move. Gicon intends to use the data to plan a wind farm built around three to five of the machines, a step meant to prepare the way for building them in series. Grossmann also sees a remedy for the shortage of land suitable for wind farms. Existing sites could be retrofitted as “two-storey” installations, with tall machines sharing a site with shorter ones, and new projects could be laid out that way from the outset.",
+    "Germany has spent years widening its use of wind, solar and other renewables. It shut its last nuclear plants in 2023, a decision that drew sharp criticism when energy prices soared after Russia's invasion of Ukraine, and it aims to stop burning coal by 2038. The federal statistics office reports that renewables supplied 59.1% of the country's domestic energy production in the first half of 2026, with wind the single largest source at 29.4% of total generation."
+  ],
+  "translations": [
+    "在德国东部的旷野之上，如今耸立着约 365 米高的钢铁、混凝土与叶片——一台被开发方称作全球最高的原型风力发电机，比埃菲尔铁塔还高出 35 米。机组已按设计建至全高，但尚未向外送电。正式启用定在 11 月中旬，此前还要完成内部布线。",
+    "塔架位于卢萨蒂亚一座已有风电场的一隅。卢萨蒂亚地处柏林东南，人口稀少，数十年间一直是德国褐煤开采的核心地带。选址颇有讲究：当地正试图把煤炭经济转化为可再生能源产能，一台创纪录的风机恰好是这种转型的醒目象征。上周，施工人员将塔体吊装至最终高度。",
+    "项目由总部位于德累斯顿的工程公司 Gicon 负责。首席执行官约亨·格罗斯曼认为，这一设计利用了普通机组无法抵达的高空气层。传统风机的轮毂高度——即地面到风轮中心的距离——远低于 200 米。Gicon 的塔架把轮毂置于 300 米高处，其余高度由叶片构成。柏林电视塔高 368 米，仍略高于这台完工的机组。",
+    "格罗斯曼说，在这样的高度上，风强劲而稳定，不像近地面的气流那样时有时无。他估计，同样的设备装在 300 米高处，发电量可达常规高度机组的两倍以上，一年中的运行小时数也更多。验证这一说法正是全部意义所在：这台原型机的存在，就是为了测算极限高度究竟能多带来多少出力。",
+    "仪器测出的结果将决定公司下一步。Gicon 打算依据这些数据规划一座风电场，部署 3 到 5 台这种机组，为日后的批量化生产铺路。格罗斯曼还认为，这可以缓解适宜建设风电场的土地短缺：既有机组可改造为“双层”布置，让高矮机型共用一个场址，新建项目也可以从一开始就照此规划。",
+    "多年来，德国不断扩大风能、太阳能等可再生能源的利用。2023 年，德国关停了最后一批核电站；俄乌冲突后能源价格飙升，这一决定招致尖锐批评。德国还计划到 2038 年彻底告别燃煤发电。联邦统计局的数据显示，2026 年上半年，可再生能源占德国国内能源产量的 59.1%，其中风能以 29.4% 的占比成为最大的单一电源。"
+  ],
+  "vocab": [
+    {
+      "word": "prototype",
+      "meaning": "原型；样机"
+    },
+    {
+      "word": "commissioning",
+      "meaning": "投产；正式启用"
+    },
+    {
+      "word": "hub",
+      "meaning": "轮毂；中心部件"
+    },
+    {
+      "word": "rotor",
+      "meaning": "风轮；转子"
+    },
+    {
+      "word": "lignite",
+      "meaning": "褐煤"
+    },
+    {
+      "word": "lulls",
+      "meaning": "间歇；平静期"
+    },
+    {
+      "word": "retrofitted",
+      "meaning": "改造；加装"
+    },
+    {
+      "word": "remedy",
+      "meaning": "解决办法；补救措施"
+    },
+    {
+      "word": "shortage",
+      "meaning": "短缺；不足"
+    },
+    {
+      "word": "exploits",
+      "meaning": "利用；开发"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/104",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.1,
+  "levelMethod": "readen-source-cefr"
+}

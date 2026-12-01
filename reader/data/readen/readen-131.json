@@ -1,0 +1,86 @@
+{
+  "id": "readen-131",
+  "readenId": "131",
+  "title": "Hearing Aids Bet on On-Device AI, With Battery Life as the Bottleneck",
+  "titleZh": "助听器押注端侧 AI，续航成为最大瓶颈",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Counterpoint Research 预计，到 2030 年全球处方助听器销量将突破 3100 万台，其中近半具备端侧 AI 能力。但要在耳内运行降噪模型，代价是续航从数天缩短到数小时。",
+  "originalSummary": "Counterpoint Research expects prescription hearing aid sales to pass 31 million units by 2030, with about half carrying on-device AI. The models that clarify speech in noise, however, come at a cost: battery life can fall from days to hours.",
+  "wordCount": 679,
+  "declaredWordCount": 679,
+  "complete": true,
+  "createdAt": "2026-10-14T04:30:45.670Z",
+  "paragraphs": [
+    "The next fight in hearing aids is not about making them smaller but about making speech understandable where people actually struggle: a packed restaurant, a meeting room, a busy street. And it has to happen inside a device built around severe constraints on space and power. Counterpoint Research's forecast for AI-enabled wearables puts global sales of prescription hearing aids above 31 million units by 2030, growing at a compound annual rate of about 4% from 2025 to 2030. By then, close to half of the devices sold are expected to carry on-device AI.",
+    "For years the industry has improved miniaturization, wireless connectivity and battery life, yet the central complaint has hardly moved: wearers cannot follow a conversation when there is background noise. Conventional hearing aids lean on digital signal processing. Microphones capture the scene, a processor analyzes frequency and loudness, and preset algorithms decide what to amplify and what to suppress. That works for steady noise such as an air conditioner or a car engine, because the pattern is predictable. Real life is rarely so tidy. In a crowded restaurant, several conversations, music and clattering plates arrive at once, and a rule-based system has no reliable way to know which voice its wearer cares about.",
+    "Machine learning attacks the problem from another direction. Instead of following hand-written rules, a deep neural network trained on millions of samples of speech mixed with noise learns the patterns that separate a human voice from everything else, then picks out a talker and suppresses the rest as the scene unfolds. The gains go beyond volume. AI can sharpen spatial cues, hold on to a target speaker, keep adapting as the acoustic environment shifts, and preserve the fine distinctions, such as the difference between \"s\" and \"sh\" or between fifteen and fifty, that carry meaning and are easy to lose in noise.",
+    "Clinical testing gives the improvement a number. In speech-in-noise tests, listeners with normal hearing need a signal-to-noise ratio of about 2 dB to identify half the keywords correctly; listeners with mild-to-moderate sensorineural hearing loss need roughly 8 dB. Phonak's measurements suggest that directional microphones with conventional processing beat an omnidirectional setup by 6.4 dB, and that adding AI noise reduction lifts the gain to 9 dB in the default setting and up to 10.2 dB at the maximum. Machine learning also lets a device adapt to its wearer: processing drifts toward personal preference and the current scene, manual adjustments become rarer, and the cognitive effort of following a conversation falls, which means less listening fatigue and fewer requests to repeat.",
+    "None of this can be outsourced to the cloud. A hearing aid has an unusually tight latency budget: from the moment sound reaches the microphone to the moment the processed signal arrives at the ear, the whole chain must finish in about 10 milliseconds. Anything slower and the wearer notices, because lips and voices fall out of step or their own voice starts to sound unnatural. A phone can afford to send audio to a server and wait for an answer. A hearing aid cannot, since the round trip alone would blow the budget. The model has to run locally, next to the microphone and the receiver. This is the argument for on-device AI in its purest form.",
+    "The engineering is unforgiving. Batteries are tiny, compute is limited and there is almost no room to spare, so a model has to be heavily optimized before speech separation and noise suppression can run without draining the cell. The cost shows up in real products. Phonak's 2025 Audéo Infinio Ultra Sphere is rated for 56 hours of typical use, but with AI running continuously that figure collapses to about 10 hours. It is also why the most capable AI hearing aids come in only a handful of styles: the hardware they need does not fit every design yet.",
+    "Efficiency, rather than raw capability, has become the competitive edge. The next generation will be judged on how quietly the AI works in the background, delivering clearer speech, lower listening effort and a more personalized experience without eating the battery or adding bulk. That race is already under way."
+  ],
+  "translations": [
+    "助听器的下一场竞争不在于把设备做得更小，而在于让人在真正听不清的地方听懂话：嘈杂的餐厅、会议室、喧闹的街道——而且这一切得在空间与功耗都极为受限的设备里完成。Counterpoint Research 针对 AI 可穿戴设备的预测显示，到 2030 年全球处方助听器销量将超过 3100 万台，2025 至 2030 年的年复合增长率约为 4%。届时，售出的设备中有近一半预计将具备端侧 AI 能力。",
+    "多年来，行业在小型化、无线连接和续航上不断进步，但核心抱怨几乎没有改变：有背景噪音时，佩戴者跟不上对话。传统助听器依赖数字信号处理：麦克风采集环境声，处理器分析频率与响度，再由预设算法决定放大哪些声音、压制哪些声音。对空调、汽车发动机这类稳定噪音，这套办法有效，因为声音模式可预测。现实场景却很少这么整齐。在拥挤的餐厅里，几段对话、音乐和餐具碰撞声同时涌来，基于规则的系统无法可靠判断佩戴者想听的是哪个声音。",
+    "机器学习从另一个方向切入这个问题。深度神经网络不再遵循人工写定的规则，而是在数百万组人声与噪音混合样本上训练，学会把人声与其他声音区分开的模式，随后在场景变化中锁定说话者、压低其余声音。收益不止是音量。AI 可以强化空间线索、持续跟踪目标说话者、随声学环境变化不断调整，并保留那些承载语义的细微差别，比如“s”和“sh”的区别，或者 fifteen 与 fifty 的区别，而这些差别在噪音中很容易丢失。",
+    "临床测试为这种改进给出了具体数字。在“噪音中语音识别”测试中，听力正常的听者需要约 2 dB 的信噪比才能正确识别一半关键词；轻中度感音神经性听力损失的听者则需要约 8 dB。峰力的测量显示，采用传统处理的指向性麦克风比全向麦克风高出 6.4 dB，而加入 AI 降噪后，默认设置下提升到 9 dB，最高设置可达 10.2 dB。机器学习还能让设备适应佩戴者：声音处理会向个人偏好和当前场景偏移，手动调节变得更少，跟随对话所需的认知负荷下降，于是聆听疲劳减轻，重复询问的次数也减少。",
+    "这些处理无法交给云端。助听器的延迟预算异常紧张：从声音进入麦克风，到处理后的信号抵达耳朵，整条链路必须在约 10 毫秒内完成。再慢一点，佩戴者就会察觉——口型与声音对不上，或者自己的声音听起来不自然。手机可以把音频传到服务器再等结果，助听器不行，仅一个来回就会撑爆预算。模型只能跑在本地，紧挨着麦克风和受话器，这正是端侧 AI 最纯粹的价值所在。",
+    "工程上的要求毫不留情。电池极小、算力有限、空间几乎没有余量，模型必须经过高度优化，语音分离和降噪才能在不榨干电池的前提下运行。代价在真实产品上看得见。峰力 2025 款 Audéo Infinio Ultra Sphere 常规使用续航为 56 小时，若持续开启 AI，这一数字会骤降到约 10 小时。这也是能力最强的 AI 助听器往往只有少数几种款式的原因：支撑它们的硬件还无法塞进每一种设计。",
+    "决定竞争力的已不是能力本身，而是效率。下一代产品将看 AI 能在后台多安静地工作——在提供更清晰人声、更低聆听负荷和更个性化体验的同时，不吃掉续航，也不增加体积。这场竞赛已经开始。"
+  ],
+  "vocab": [
+    {
+      "word": "prescription",
+      "meaning": "处方的；需验配的"
+    },
+    {
+      "word": "compound annual rate",
+      "meaning": "年复合增长率"
+    },
+    {
+      "word": "miniaturization",
+      "meaning": "小型化"
+    },
+    {
+      "word": "suppress",
+      "meaning": "压制；抑制"
+    },
+    {
+      "word": "clattering",
+      "meaning": "叮当作响的"
+    },
+    {
+      "word": "signal-to-noise ratio",
+      "meaning": "信噪比"
+    },
+    {
+      "word": "sensorineural",
+      "meaning": "感音神经性的"
+    },
+    {
+      "word": "latency",
+      "meaning": "延迟"
+    },
+    {
+      "word": "unforgiving",
+      "meaning": "严苛的；不容妥协的"
+    },
+    {
+      "word": "personalized",
+      "meaning": "个性化的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/131",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60.3,
+  "levelMethod": "readen-source-cefr"
+}

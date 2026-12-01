@@ -1,0 +1,88 @@
+{
+  "id": "readen-6075",
+  "readenId": "6075",
+  "title": "Apple Puts a Daily Cap on Siri's AI and Sells Extra Usage Through iCloud+",
+  "titleZh": "苹果给 Siri 的 AI 用量设了每日上限，iCloud+ 订阅可以加量",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果在 iOS/iPadOS/macOS 27.3 测试版中为 Siri AI 与 Apple Intelligence 引入每日免费额度：复杂云端请求、图乐园、AFM Cloud 快捷指令与第三方 Private Cloud Compute 调用受限，普通指令不受影响；iCloud+ 订阅可提升至 2–20 倍。",
+  "originalSummary": "Complex cloud requests, Image Playground and Shortcuts automations will be metered per device. A 12TB iCloud+ plan multiplies the allowance 20 times.",
+  "wordCount": 410,
+  "declaredWordCount": 410,
+  "complete": true,
+  "createdAt": "2026-11-17T00:33:13.775Z",
+  "paragraphs": [
+    "Apple is testing a daily free allowance for Siri AI and Apple Intelligence, with higher limits available to people who subscribe to iCloud+. The mechanism has appeared in the iOS 27.3, iPadOS 27.3 and macOS 27.3 betas.",
+    "The shape of it is simple. Each device gets a set number of free AI uses per day. When that runs out, you can either subscribe to iCloud+ for more or wait for the reset the next day.",
+    "What counts against the allowance is specific. Complex Siri requests that depend on cloud processing are metered — for example, combining personal information to work out when you need to leave in order to arrive on time. So are Image Playground generation and editing, and the Clean Up, Extend and Spatial Reframing tools in Photos. So are Shortcuts automations that rely on AFM Cloud and AFM Cloud Pro, and third-party apps running Apple's foundation models in Private Cloud Compute.",
+    "Ordinary Siri commands do not count. Setting a 30-minute timer or sending a message still works for free. What Apple is capping is the work that has to happen on its servers.",
+    "The subscription ladder is the part worth reading closely, because it turns an assistant into a metered utility. The free 50GB iCloud+ tier adds no allowance at all. The 200GB plan at $2.99 a month raises it up to two times. 2TB at $9.99 raises it five times. 6TB at $29.99, ten times. 12TB at $59.99, twenty times. Apple is not changing the iCloud+ prices themselves.",
+    "The accounting has details that will matter to families. The free allowance is consumed first, and only then the extra from the subscription. It is counted per device rather than per Apple account, and it does not roll over. For iCloud+ family sharing, members draw on the same extra allowance on a first-come basis. Daily limits are expected to reset around midnight in the user's time zone — for family plans, the subscriber's.",
+    "Apple will also set separate caps per feature category, adjusted by the type of function, how complex the request is and how loaded the system is. Users will be warned as they approach the limit.",
+    "MacRumors notes there is currently no way to buy more AI usage beyond the 12TB tier, and that all of this is beta. Both the final rules and the actual numbers may change. But the direction is not ambiguous: the part of the assistant that costs Apple money will be rationed, and the ration will be sold alongside storage."
+  ],
+  "translations": [
+    "苹果正在测试为 Siri AI 与 Apple Intelligence 设立每日免费额度，订阅 iCloud+ 的人可以获得更高的上限。这套机制已出现在 iOS 27.3、iPadOS 27.3 与 macOS 27.3 的测试版中。",
+    "它的形状很简单：每台设备每天获得一定次数的免费 AI 用量；用完之后，要么订阅 iCloud+ 换取更多，要么等第二天重置。",
+    "计入额度的范围很具体。依赖云端处理的复杂 Siri 请求会被计量——比如结合个人信息判断你几点出门才能准时到达。图乐园的生成与编辑，以及照片应用里的「清理」「扩展」「空间重新构图」也算。依赖 AFM Cloud 与 AFM Cloud Pro 的快捷指令自动化，以及在 Private Cloud Compute 中运行苹果基础模型的第三方应用，同样计入。",
+    "普通 Siri 指令不计入。设一个 30 分钟计时器、发一条短信，仍然免费。苹果限制的是那些必须发生在它服务器上的工作。",
+    "订阅阶梯是值得细看的部分，因为它把一个助手变成了一项按量计费的公用服务。免费的 50GB 档位完全不增加额度。每月 2.99 美元的 200GB 档最多提升到 2 倍；9.99 美元的 2TB 档 5 倍；29.99 美元的 6TB 档 10 倍；59.99 美元的 12TB 档 20 倍。iCloud+ 本身的价格暂时不动。",
+    "这套账里有几处细节对家庭用户很重要。免费额度先被消耗，用完之后才动订阅带来的额外额度；额度按设备计算而不是按 Apple 账户计算，且不结转到次日。加入 iCloud+ 家庭共享的成员共用订阅提供的那份额外额度，先到先得。每日额度预计在用户所在时区午夜前后重置——家庭方案则以订阅购买者的时区为准。",
+    "苹果还会按功能类别分别设上限，具体数值随功能类型、请求复杂度和系统负载调整。接近上限时用户会收到提醒。",
+    "MacRumors 指出，目前没有在 12TB 以上再加购 AI 用量的途径，而且这一切都还在测试阶段——最终规则与具体数字都可能变化。但方向并不含糊：助手里那部分要花苹果钱的功能会被配给，而配给额度会和存储一起卖。"
+  ],
+  "vocab": [
+    {
+      "word": "allowance",
+      "meaning": "额度"
+    },
+    {
+      "word": "meter",
+      "meaning": "计量"
+    },
+    {
+      "word": "tier",
+      "meaning": "档位"
+    },
+    {
+      "word": "roll over",
+      "meaning": "结转"
+    },
+    {
+      "word": "reset",
+      "meaning": "重置"
+    },
+    {
+      "word": "family sharing",
+      "meaning": "家庭共享"
+    },
+    {
+      "word": "ration",
+      "meaning": "配给"
+    },
+    {
+      "word": "consume",
+      "meaning": "消耗"
+    },
+    {
+      "word": "load",
+      "meaning": "负载"
+    },
+    {
+      "word": "ambiguous",
+      "meaning": "含糊的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6075",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 31.6,
+  "levelMethod": "readen-source-cefr"
+}

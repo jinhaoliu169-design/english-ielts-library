@@ -1,0 +1,86 @@
+{
+  "id": "readen-15",
+  "readenId": "15",
+  "title": "Shenzhou-23 Launches With a Reinforced Window and a Bigger Haul Home",
+  "titleZh": "神舟二十三号升空：舷窗加固，能带回更多成果",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "神舟二十三号载人飞船已进入预定轨道，舷窗结构针对空间碎片撞击做了加固，返回舱的下行载荷空间约为以往的三倍。",
+  "originalSummary": "China's Shenzhou-23 reached orbit carrying a crew and a redesigned window assembly built to survive debris strikes, along with a return capsule that can bring home roughly three times the payload volume of earlier ships.",
+  "wordCount": 467,
+  "declaredWordCount": 467,
+  "complete": true,
+  "createdAt": "2026-05-25T02:13:31.774Z",
+  "paragraphs": [
+    "China's Shenzhou-23 lifted off from the Jiuquan Satellite Launch Center at 23:08 Beijing time on 24 May, riding a Long March 2F rocket into orbit with a crew aboard. The spacecraft separated from its launcher about ten minutes later and entered its planned orbit, and the crew was reported to be in good condition. The launch was declared a complete success. The more interesting story, though, is in the hardware the crew is riding in.",
+    "For most of the space station era, the program has run on a plain rule of redundancy: for every Shenzhou in orbit, a second ship sits on the ground on standby, ready to fly a rescue mission if the one in space runs into trouble. That cadence broke in November 2025. A strike by a small piece of space debris had left Shenzhou-20's window cracked, and under emergency measures approved for the program its crew came home aboard Shenzhou-21 while Shenzhou-22 flew an emergency mission with nobody on board.",
+    "Shenzhou-23's window is the direct answer to that crack. The team decided the glass needed structural work rather than a closer inspection: the ablation-resistant pane was doubled, and a further protective layer went onto the cabin side, so that three layers now stand between the crew and whatever the debris environment sends their way.",
+    "Installing it was awkward. Shenzhou-23 was already waiting at the launch site, fully equipped, so the work could not be done on a bare capsule; engineers had to operate inside a finished return module where space was tight and a slip could damage coatings or neighboring parts. The team ran simulations of extreme space environments, wrote the procedure down to individual steps, and staged repeated rehearsals before carrying it out.",
+    "The window is one item in a wider refresh. The current batch of Shenzhou ships keeps proven technology but modernizes the cockpit: a smaller instrument panel, a return capsule with a reworked interior layout, and a refinement of the way crew and machine interact. The stated aim is to make on-orbit work more convenient and the spacecraft more reliable.",
+    "Shrinking that panel freed room, and room is cargo. The new batch can bring home roughly three times the payload volume of earlier ships. A returning Shenzhou used to carry about 50 kilograms, which forced scientists to choose only the best samples; the new limit goes beyond 100 kilograms. The same logic applies on the way up: engineers describe the policy as loading everything that can be loaded, which now means more experiments, more supplies and, notably, fresh fruit.",
+    "None of this makes orbital debris disappear. What it does show is a program reworking its spacecraft around a hazard that has become part of routine operations, and leaving the next crews more room, in the most literal sense, to bring their work home."
+  ],
+  "translations": [
+    "北京时间 5 月 24 日 23 时 08 分，神舟二十三号从酒泉卫星发射中心升空，搭乘长征二号 F 运载火箭进入轨道，舱内载有航天员乘组。约 10 分钟后飞船与火箭分离，进入预定轨道，乘组状态良好，发射取得圆满成功。不过，更值得关注的其实是他们所乘坐的这艘飞船本身。",
+    "在空间站阶段的大部分时间里，这套工程一直遵循一条朴素的冗余规则：天上有一艘神舟，地面就有一艘待命，一旦在轨飞船出了问题，备份船随时可以执行救援发射。这一节奏在 2025 年 11 月被打断。空间微小碎片的一次撞击让神舟二十号的舷窗出现裂纹，按照工程批准的应急措施，其乘组改乘神舟二十一号返回，神舟二十二号则以无人方式执行应急发射任务。",
+    "神舟二十三号的舷窗正是对那道裂纹的直接回应。研制团队认为，这块玻璃需要的是结构性改动，而不是再仔细检查一遍：防烧蚀玻璃由一层增至两层，舱内又加了一层保护，于是航天员与碎片环境之间隔了三层结构。",
+    "装上去并不轻松。神舟二十三号此时已在发射场待命、装备齐全，没法在一个空的返回舱上作业；工程师只能钻进已经完工的返回舱内部施工，空间狭小，稍有闪失就可能碰伤涂层或邻近部件。团队做了极端空间环境的模拟验证，把流程细化到每一个步骤，并在真正动手前进行了多轮演练。",
+    "舷窗只是这一轮改进中的一项。当前批次的飞船沿用成熟技术，但对座舱做了现代化改造：仪表板更小，返回舱内部布局重新调整，人机交互方式也有所优化。按照公开的说法，目标是让在轨操作更便捷、系统运行更可靠。",
+    "仪表板变小，省出来的是空间，而空间就是运力。新批次飞船的载荷体积约为以往的 3 倍。过去返回时只能带约 50 公斤，科学家不得不只挑最好的样品；如今的限额超过 100 公斤。上行也是同样的思路：技术人员把这项原则形容为“能带就带”，于是有了更多科学载荷、更多生活物资，甚至还有新鲜水果。",
+    "这些改动并不会让轨道碎片消失。它表明的是，一套原本按常规节奏运转的工程，正在围绕一种已成为日常运营一部分的风险改造飞船；同时，也让下一批航天员有了更充裕的空间——字面意义上的空间——把工作成果带回家。"
+  ],
+  "vocab": [
+    {
+      "word": "redundancy",
+      "meaning": "冗余（备用）机制"
+    },
+    {
+      "word": "standby",
+      "meaning": "待命（状态）"
+    },
+    {
+      "word": "debris",
+      "meaning": "碎片，残骸"
+    },
+    {
+      "word": "cadence",
+      "meaning": "节奏，周期"
+    },
+    {
+      "word": "pane",
+      "meaning": "（窗）玻璃板，窗格"
+    },
+    {
+      "word": "rehearsal",
+      "meaning": "演练，排练"
+    },
+    {
+      "word": "refinement",
+      "meaning": "改进，优化"
+    },
+    {
+      "word": "proven",
+      "meaning": "经过验证的，成熟的"
+    },
+    {
+      "word": "payload",
+      "meaning": "有效载荷，载荷"
+    },
+    {
+      "word": "hazard",
+      "meaning": "风险，危险因素"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/15",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 48,
+  "levelMethod": "readen-source-cefr"
+}

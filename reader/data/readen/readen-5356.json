@@ -1,0 +1,88 @@
+{
+  "id": "readen-5356",
+  "readenId": "5356",
+  "title": "Goldman Sachs Took Away the AI Coding Tools Its Traders Had Learned to Use",
+  "titleZh": "高盛收回了交易员已经用惯的 AI 编程工具",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "高盛结束试运行后决定，Claude Code 与 GitHub 仅限工程师使用。此前交易员用这些工具监控客户流水、搭建波动率模型、生成文字与图表材料；银行称这是权衡效率与风控后的安排。",
+  "originalSummary": "After a trial, the bank decided Claude Code and GitHub belong to engineers only. Traders who used them to model volatility and draft material are unhappy; the bank says it weighed efficiency against risk.",
+  "wordCount": 392,
+  "declaredWordCount": 392,
+  "complete": true,
+  "createdAt": "2026-11-03T10:31:45.353Z",
+  "paragraphs": [
+    "Goldman Sachs has told most of its staff to stop using advanced AI coding tools, after weighing what the tools saved against what they risked. The restriction, reported by Bloomberg on 3 November, has annoyed some of the people who had come to rely on them.",
+    "For several months the bank had let bankers and traders use Anthropic’s Claude Code and Microsoft’s GitHub — products built for writing and reviewing software — for their own work. An internal guidance note updated in October now limits those tools to engineers.",
+    "The frustration is easy to understand. Traders had been using them to monitor client order flow, build models of market volatility and their own positions, and draft written and chart material. All of that is work a language model is genuinely good at, and none of it requires being a software engineer.",
+    "As recently as July, Goldman’s chief information officer, Marco Argenti, was praising what he called “casual coding” by non-technical staff: bankers would sketch a first version with AI and hand it to the firm’s 12,000 engineers to harden.",
+    "A spokesperson, Nick Carcaterra, framed the change as triage rather than retreat. The bank opened some tools to see which parts of the business they suited, ran a trial, then weighed efficiency and risk control and gave access to the people who would get the most out of them over time.",
+    "That weighing is the hard part, and every bank is doing it in public. Firms are spending heavily on AI while trying to contain cyber risk, cost and the awkward question of what the output is actually worth. JPMorgan said in July that it was steering staff to pick the right model for the job rather than reaching for the most expensive one to summarise an analyst report. Goldman has built its own assistant, drawing on models from OpenAI, Anthropic and Alphabet.",
+    "There is an awkward symmetry here. Goldman was lead underwriter on Anthropic’s initial public offering and has worked with Nvidia on large bond deals — so it is at once a customer, a gatekeeper and a beneficiary of the companies whose tools it is now restricting.",
+    "The new rule does not apply to quantitative strategists, who straddle trading, research and software development. For everyone else the message is blunter than the industry’s usual optimism: the tools are useful, but not everyone gets to keep them."
+  ],
+  "translations": [
+    "高盛已要求大部分员工停止使用先进的 AI 编程工具——在此之前，它权衡了这些工具省下的时间与带来的风险。彭博社 11 月 3 日报道了这一限制，一些已经用惯工具的员工对此不满。",
+    "过去几个月，这家银行允许银行家和交易员在工作中使用 Anthropic 的 Claude Code 与微软的 GitHub——这些产品本来是为编写和审查软件而造的。10 月更新的一份内部指引，如今把这两款工具限定给工程师使用。",
+    "不满很容易理解。交易员此前用它们监控客户订单流、搭建市场波动率与自身持仓模型、起草文字与图表材料。这些都是语言模型确实擅长的工作，而且没有一样要求你是软件工程师。",
+    "就在今年 7 月，高盛首席信息官 Marco Argenti 还在称赞非技术员工的「随性编程」：银行家用 AI 搭出初版，再交给公司一万两千名工程师去加固。",
+    "发言人 Nick Carcaterra 把这次调整说成筛选而非撤退：银行先开放部分工具，观察它们适合哪些业务，跑了一段试验期，然后综合效率与风控，把权限留给长期最能从中获益的人。",
+    "难就难在这个权衡上，而且每家银行都在公开摸索。各机构一边在 AI 上重金投入，一边要控制网络安全风险、成本，以及一个不太好回答的问题：产出到底值多少钱。摩根大通 7 月表示，正引导员工按任务挑选合适的模型，而不是为了给一份分析师报告做摘要就去用最贵的那个。高盛也自建了助手，调用 OpenAI、Anthropic 与 Alphabet 的多款模型。",
+    "这里有种微妙的对称：高盛是 Anthropic 首次公开募股的主承销商，还与英伟达合作安排了多笔大型债券交易——它同时是这些公司的客户、把关人，以及受益者，而它现在正在限制这些公司的工具。",
+    "新规不适用于量化策略岗，这类人同时横跨交易、研究与软件开发。对其他人来说，传达的信息比行业惯常的乐观要直白：工具有用，但不是每个人都能继续用。"
+  ],
+  "vocab": [
+    {
+      "word": "triage",
+      "meaning": "分诊；分级筛选"
+    },
+    {
+      "word": "straddle",
+      "meaning": "横跨"
+    },
+    {
+      "word": "underwriter",
+      "meaning": "承销商"
+    },
+    {
+      "word": "contain",
+      "meaning": "控制；遏制"
+    },
+    {
+      "word": "blunt",
+      "meaning": "直白的"
+    },
+    {
+      "word": "harden",
+      "meaning": "加固；硬化"
+    },
+    {
+      "word": "volatility",
+      "meaning": "波动率"
+    },
+    {
+      "word": "order flow",
+      "meaning": "订单流"
+    },
+    {
+      "word": "beneficiary",
+      "meaning": "受益者"
+    },
+    {
+      "word": "sketch",
+      "meaning": "草拟；勾勒"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5356",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.2,
+  "levelMethod": "readen-source-cefr"
+}

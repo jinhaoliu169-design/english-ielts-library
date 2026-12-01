@@ -1,0 +1,84 @@
+{
+  "id": "readen-6120",
+  "readenId": "6120",
+  "title": "South Korea Will Sound Disaster Alerts During Exams to Expose Hidden Phones",
+  "titleZh": "韩国要在考试期间发灾难警报，逼藏起来的手机现形",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "政治",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "韩国总统李在明公布防作弊措施：考试前与考试期间不定时发送最高级别灾难警报（静音也会响）；已与 AI 公司达成协议获取考试期间拍题与提问记录，并推动立法要求企业按政府要求提交；举报用尖端设备作弊查实一起奖至少 1 亿韩元。",
+  "originalSummary": "A top-level alert rings even when a phone is muted. The government also wants AI companies to hand over records of users asking for answers mid-exam.",
+  "wordCount": 316,
+  "declaredWordCount": 316,
+  "complete": true,
+  "createdAt": "2026-11-18T04:32:48.183Z",
+  "paragraphs": [
+    "South Korea's president has set out a set of anti-cheating measures that leans on the country's public alert system, and on the records that AI companies keep.",
+    "Lee Jae-myung announced them on X. The first is to study sending a top-level disaster alert at unpredictable moments before and during an examination. Such an alert sounds even if the phone has been turned down or silenced — the reasoning being that a candidate who has smuggled in a device will not let it ring in the middle of a test.",
+    "The second is more unusual. The government says it has reached an agreement with AI companies to obtain records of users photographing exam questions and asking a model for answers during the test. It is also drafting legislation that would compel those companies to hand over such records whenever the government asks. Asking an AI for answers mid-exam, Lee noted, can be prosecuted as obstruction of official duties, with a maximum of five years in prison.",
+    "The third measure is financial. Anyone who reports cheating carried out with advanced equipment would receive at least 100 million won per verified case, with the reward stacking according to how many people were involved. A person who reports collusion among several candidates could have their own punishment reduced or waived — an incentive designed to make reporting one's own accomplices worth more than staying silent.",
+    "Lee also addressed would-be cheaters directly, asking them not to throw away their lives for the sake of a lucky break.",
+    "The design deserves a moment's thought. Each measure attacks a different weak point: the alert exploits the fact that a hidden device must stay silent to stay hidden, the record request turns the AI company into a witness, and the reward makes silence expensive. Whether the alerts cause any trouble for candidates who are doing nothing wrong is the obvious question, and it is not answered here."
+  ],
+  "translations": [
+    "韩国总统推出了一组防作弊措施，倚靠的是该国的公共警报系统，以及 AI 公司留存的记录。",
+    "李在明在 X 上公布了这些措施。第一条是研究在考试开始前与考试期间，选择不可预测的时点发送最高级别灾难警报。这类警报即使手机被调低或静音也会响——逻辑是：藏了设备的考生，总不敢让它在考试中途响起来。",
+    "第二条更不寻常。政府称已与 AI 公司达成协议，可获取考试期间用户拍摄试题、向模型索要答案的记录；同时正在制定法律，要求这些公司在政府提出要求时提交此类记录。李在明指出，在考试期间向 AI 索要答案，可能以妨碍公务执行罪起诉，最高可判五年有期徒刑。",
+    "第三条是钱。任何人举报使用尖端设备实施的作弊，每查实一起至少可获得 1 亿韩元；奖金按涉及人数叠加。举报多人串通作弊的人，自身处罚可获减轻甚至免除——这个激励设计的用意，是让举报同伙比保持沉默更划算。",
+    "李在明还直接劝了想作弊的人：不要为了一次侥幸，把人生搭进去。",
+    "这套设计值得想一想。三条措施各打一个不同的薄弱点：警报利用的是「藏起来的设备必须保持安静」；调取记录把 AI 公司变成了证人；奖金则让沉默变得昂贵。至于这些警报会不会打扰到那些什么也没做的考生——这是显而易见的问题，而文里没有答案。"
+  ],
+  "vocab": [
+    {
+      "word": "disaster alert",
+      "meaning": "灾难警报"
+    },
+    {
+      "word": "silenced",
+      "meaning": "静音的"
+    },
+    {
+      "word": "smuggle in",
+      "meaning": "偷偷带入"
+    },
+    {
+      "word": "obstruction",
+      "meaning": "妨碍"
+    },
+    {
+      "word": "compel",
+      "meaning": "强制要求"
+    },
+    {
+      "word": "stack",
+      "meaning": "叠加"
+    },
+    {
+      "word": "collusion",
+      "meaning": "串通"
+    },
+    {
+      "word": "waive",
+      "meaning": "免除"
+    },
+    {
+      "word": "incentive",
+      "meaning": "激励"
+    },
+    {
+      "word": "verify",
+      "meaning": "查实"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6120",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 48.6,
+  "levelMethod": "readen-source-cefr"
+}

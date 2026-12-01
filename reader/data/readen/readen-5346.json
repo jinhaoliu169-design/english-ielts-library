@@ -1,0 +1,84 @@
+{
+  "id": "readen-5346",
+  "readenId": "5346",
+  "title": "Hollow-core fiber link moves 128 Tb/s over 1,007 km in real time",
+  "titleZh": "空芯光纤实现千公里双向实时传输 128Tb/s",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一条 1007.48 公里的空芯光纤链路在双向实时试验中实现 128Tb/s 总容量，扩展 C+L 波段单波 800Gb/s。合作方称该试验创下空芯光纤点到点实时传输距离纪录，反射带来的信噪比劣化仅 0.5dB 至 4dB。",
+  "originalSummary": "A 1,007.48 km hollow-core fiber link has carried 128 Tb/s in a two-way real-time trial, with 800 Gb/s per wavelength across the extended C+L band. The partners say the run set a distance record and that reflections cost only 0.5 to 4 dB of signal quality.",
+  "wordCount": 485,
+  "declaredWordCount": 485,
+  "complete": true,
+  "createdAt": "2026-11-02T04:31:15.821Z",
+  "paragraphs": [
+    "A hollow-core fiber link stretching 1,007.48 kilometers has carried 128 terabits per second in a two-way, real-time trial that its backers describe as the first demonstration of its kind at the thousand-kilometer scale. The work was done by the China Telecom Research Institute together with fiber maker YOFC and equipment supplier ZTE. Each wavelength in the extended C+L band ran at 800 gigabits per second under PCS-16QAM modulation, a format that packs more bits into every symbol than simpler schemes do.",
+    "Hollow-core fiber guides light through an air-filled channel ringed by microstructure rather than through solid glass. Because most of the signal travels in air instead of silica, pulses arrive sooner and the material's own absorption and nonlinear effects count for less — properties that make the fiber appealing for long backbone routes, where latency and raw capacity both matter.",
+    "The partners point to three milestones. The trial set a record for the longest point-to-point, non-loopback real-time transmission over hollow-core fiber, holding at least 3 dB of loss margin on every span and at least 3 dB of optical signal-to-noise ratio in reserve for system maintenance. It was also the first bidirectional real-time transmission over a thousand-kilometer hollow-core link, and it quantified the penalty that reflections impose on signal quality: between 0.5 dB and 4 dB. Finally, it produced the longest extended C+L band hollow-core link free of gas-line absorption reported so far.",
+    "Reaching that point took changes at three layers. At the fiber level, the team adjusted its manufacturing process to remove gas-line absorption, or GLA, caused by carbon dioxide and carbon monoxide across the extended C+L band, a long-standing drag on performance. At the equipment level, they weighed hollow-core loss against amplifier behavior and decided that high-power amplifiers were unnecessary; ordinary commercial amplifiers, they found, gave the best overall performance for full-band 800-gigabit transmission. At the system level, a lightweight pre-equalization scheme at the transmitter kept channel performance even across the whole band, an end-to-end model assessed reflection and inter-mode interference, and a stress test that dropped an entire band during operation showed no loss of performance.",
+    "Margins are what separate a laboratory figure from a link that crews can actually run. Leaving at least 3 dB of loss budget and a similar cushion of signal-to-noise ratio on each span gives operators room to repair splices, replace equipment or absorb a weak section without pushing the system to its limit — and the fact that the reserve survived a thousand kilometers is as much the point as the headline capacity.",
+    "For the partners, the trial is a practical basis for designing backbone networks that combine high bandwidth, long reach and low latency on higher-order modulation formats. Hollow-core fiber has long been pitched as a way to cut the delay that piles up over thousands of kilometers of glass; a thousand-kilometer, two-way, real-time run is the sort of evidence network planners want before they write a technology into a build."
+  ],
+  "translations": [
+    "一条长 1007.48 公里的空芯光纤链路在双向实时试验中实现了 128Tb/s 的传输速率，相关方称这是首次在千公里量级上完成此类验证。试验由中国电信研究院联合光纤制造商长飞、设备供应商中兴通讯完成。扩展 C+L 波段内每个波长的速率为 800Gb/s，采用 PCS-16QAM 调制——相比更简单的方案，这种格式能在每个符号中承载更多比特。",
+    "空芯光纤让光在由微结构环绕的空气通道中传输，而不是穿过实心玻璃。由于信号大部分时间在空气中行进，脉冲到达得更早，材料本身的吸收和非线性效应影响也更小——这些特性让它在长距离骨干路由上颇具吸引力，因为这类场景对时延和原始容量都有要求。",
+    "合作方给出了三项标志性进展。试验创下了空芯光纤点到点、非环回实时传输的最长距离纪录，每个跨段保留至少 3dB 的损耗余量，并留有至少 3dB 的光信噪比作为系统维护余量。这也是千公里级空芯光纤链路上首次实现双向实时传输，并量化了反射对信号质量造成的劣化：在 0.5dB 至 4dB 之间。此外，它还建成了目前已知最长的、无气体线吸收的扩展 C+L 波段空芯光纤链路。",
+    "要做到这一点，需要在三个层面同时改动。在光纤层面，团队调整制备工艺，消除了扩展 C+L 波段内由二氧化碳和一氧化碳引起的气体线吸收（GLA）——这曾长期拖累传输性能。在设备层面，他们权衡空芯光纤的损耗特性与放大器的工作特性，判断高功率放大器并无必要；常规输出功率的商用放大器反而能在全波段 800G 传输中取得最佳整体性能。在系统层面，发端采用轻量化的预均衡方案，使整个波段的信道性能保持均衡；一套端到端模型评估了反射与模间干涉的影响；而一次在运行中整段掉波的极端测试显示，系统性能没有下降。",
+    "余量正是实验室数字与运维人员真正能跑起来的链路之间的差别。每个跨段都留出至少 3dB 的损耗预算和相近的信噪比缓冲，运维方才有空间修复熔接点、更换设备，或在某段状态不佳时仍不至于把系统推到极限——而这些余量在千公里之后依然存在，其意义不亚于那个抢眼的容量数字。",
+    "对合作方而言，这次试验为采用高阶调制格式、兼具大带宽、长距离与低时延的骨干网设计提供了切实可行的依据。长期以来，空芯光纤被寄望于削减光在数千公里玻璃中累积的时延；而一次千公里级的双向实时运行，正是网络规划者在把一项技术写进建设方案之前想要看到的证据。"
+  ],
+  "vocab": [
+    {
+      "word": "hollow-core",
+      "meaning": "空芯的"
+    },
+    {
+      "word": "wavelength",
+      "meaning": "波长"
+    },
+    {
+      "word": "modulation",
+      "meaning": "调制"
+    },
+    {
+      "word": "bidirectional",
+      "meaning": "双向的"
+    },
+    {
+      "word": "span",
+      "meaning": "（链路的）跨段"
+    },
+    {
+      "word": "margin",
+      "meaning": "余量；裕度"
+    },
+    {
+      "word": "latency",
+      "meaning": "时延；延迟"
+    },
+    {
+      "word": "absorption",
+      "meaning": "吸收"
+    },
+    {
+      "word": "interference",
+      "meaning": "干涉；干扰"
+    },
+    {
+      "word": "backbone",
+      "meaning": "骨干网"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5346",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 68.8,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "readen-5857",
+  "readenId": "5857",
+  "title": "US national debt keeps rising after years of tax cuts – and this will make policymaking all the more difficult",
+  "titleZh": "美国国债在多年减税后持续攀升——这将使政策制定更加困难",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/us-national-debt-keeps-rising-after-years-of-tax-cuts-and-this-will-make-policymaking-all-the-more-difficult-292099",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "美国国债规模现已与美国经济总量相当。",
+  "originalSummary": "National debt now equals the size of the US economy.",
+  "wordCount": 905,
+  "declaredWordCount": 928,
+  "complete": true,
+  "createdAt": "2026-11-10T13:37:08.000Z",
+  "paragraphs": [
+    "Democrats, set to take over Congress with robust majorities, will face at least one expensive obstacle to their policy agenda: a national debt that now equals the size of the U.S. economy.",
+    "Clocking in at US$32 trillion, this debt-to-GDP ratio of 100% would likely raise alarms for other countries. But it attracted relatively little attention in an election season dominated by concerns over the economy and the cost of living.",
+    "Debt has grown to these levels because over the past 25 years, the federal government has been spending more than it collects in taxes. Even as the U.S. economy grew, lawmakers have cut taxes repeatedly, sometimes with bipartisan support, instead of paying down debt.",
+    "The series of tax cuts since 2001 has added over $10 trillion to the debt, according to an analysis of Congressional Budget Office data by the Center for American Progress. In fact, without these series of cuts, the debt-to-GDP ratio would be decreasing, the study found.",
+    "The debate over taxation often falls along partisan lines, with arguments focusing on which income groups are affected or the potential impact on economic growth. But as a public policy scholar, I believe that important context is often overlooked. Under conditions of strong gross domestic product growth and low debt, tax cuts may have a relatively benign fiscal impact. But today, because debt as a share of GDP is so much higher, and interest rates are steeper, the cost of adding new debt is much greater than 15 or 20 years ago, whether through additional spending or through tax cuts.",
+    "I believe Democrats will have to wrestle with this math as they try to advance a policy agenda focused on affordability that minimizes the risk of further borrowing.",
+    "Proponents of fiscal austerity argue that lower spending should accompany tax cuts so that debt doesn’t rise.",
+    "U.S. federal spending, however, has remained relatively flat – outside of emergencies like the 2009 recovery package and COVID-19 stimulus funds – even as GDP has risen.",
+    "At the same time, each round of tax cuts over the past quarter century has actually gotten smaller over time if they’re assessed as a share of GDP, as a study by the Tax Foundation, a nonpartisan think tank, noted.",
+    "President Ronald Reagan’s 1981 tax cuts were the most expensive in history, reducing annual federal revenue on average by 2.9% of GDP, according to the Tax Foundation’s analysis. The next two biggest cuts occurred in 1945 and 1948, when the government rolled back the wartime hikes that helped pay for World War II. President Barack Obama’s 2012 legislation, extending most of the temporary tax cuts passed under President George W. Bush, comes in fourth at 1.8% of GDP, while cuts passed under President Lyndon Johnson in 1964 rank fifth.",
+    "Coming in sixth place at 1.2% of GDP: President Donald Trump’s sweeping policy and tax legislation in 2025, which made permanent most of his 2017 tax cuts.",
+    "While the Trump cuts amounted to a relatively small share of GDP, they had a much larger effect on the national debt due in part to the higher cost of borrowing. The original 2017 legislation was projected to increase public debt from 91.2% to 97.1% of GDP by 2027, with an overall 10-year cost of $1.5 trillion. That was based on the assumption the cuts would expire after 2025.",
+    "But just like the earlier round of Bush tax cuts, Congress was loathe to let those provisions lapse. In 2025, the narrow Republican majority pushed through Trump’s legislation that extended or made permanent the 2017 cuts.",
+    "The Congressional Budget Office, the independent government scorekeeper of legislation, estimated that the 2025 bill would add another $3.4 trillion over 10 years. And it projected that increasing deficits would push debt to 116% of GDP by the end of 2034.",
+    "A basic calculation explains when debt stays stable, and when it does not.",
+    "If a government runs a “primary” budget surplus – that is, excluding interest payments – and economic growth is higher than the interest rate on government bonds, debt remains stable. The problem for the U.S. is that budget deficits have been growing faster than the economy, while interest payments on government debt are rising as well.",
+    "This math explains why the trajectory of economic growth is so important in understanding the impact of tax cuts. When taxes were cut after World War II, the economy was booming, the U.S. carried little debt, and reducing taxes didn’t further add to it. By contrast, government spending ballooned under Reagan, thanks in large part to defense outlays. Combined with lower tax revenue due to tax cuts, the national debt tripled during Reagan’s time in office.",
+    "In 2000, the economy was surging again. That was the last time the U.S. took in more tax revenue than it spent and began paying down the debt. President George W. Bush cited this surplus to justify his first round of major tax cuts in 2001, which also drew support from some Democrats.",
+    "It remains to be seen how much leverage the results of the midterms will grant Democratic lawmakers in the next two years as they try to enact legislation under Trump. But I believe lawmakers of all stripes will have to confront the hard choices that the U.S. national debt imposes on policy directions going ahead, thanks to a long series of decisions made over the past quarter century.",
+    "Hinckley Jones-Sanpei does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "Democrats（民主党人）即将以强劲多数接管 Congress（国会），他们将面临其政策议程至少一个代价高昂的障碍：如今规模相当于 U.S.（美国）经济总量的国家债务。",
+    "这一债务规模达到 US$32 trillion（32万亿美元），债务与GDP之比为100%，很可能为其他国家敲响警钟。但在一个被经济和生活成本担忧主导的选举季中，它却相对很少受到关注。",
+    "债务之所以增长到这些水平，是因为过去25年里，联邦政府支出一直超过税收收入。即使 U.S.（美国）经济增长，议员们也一再减税，有时还得到两党支持，而不是偿还债务。",
+    "根据 Center for American Progress（美国进步中心）对 Congressional Budget Office（国会预算办公室）数据的分析，自2001年以来的一系列减税已使债务增加超过10万亿美元。事实上，该研究发现，如果没有这一系列减税，债务与GDP之比本会下降。",
+    "关于税收的辩论往往沿党派界线展开，争论焦点在于哪些收入群体受到影响，或对经济增长的潜在影响。但作为一名公共政策学者，我认为重要的背景常常被忽视。在国内生产总值（GDP）强劲增长和债务较低的条件下，减税可能产生相对温和的财政影响。但今天，由于债务占GDP的比重高得多，且利率更高，无论是通过额外支出还是通过减税来新增债务，其成本都比15或20年前大得多。",
+    "我认为，Democrats（民主党人）在试图推进一项以可负担性为重点、并尽量减少进一步借贷风险的政策议程时，将不得不应对这笔账。",
+    "财政紧缩的支持者认为，减税应伴随更低的支出，这样债务才不会上升。",
+    "然而，除了像2009年复苏计划和 COVID-19 刺激资金这样的紧急情况外，U.S.（美国）联邦支出一直相对持平，即使GDP已经上升。",
+    "与此同时，正如无党派智库 Tax Foundation 的一项研究指出的那样，如果按占 GDP 的比重来评估，过去四分之一世纪里的每一轮减税实际上都随着时间的推移而变得更小。",
+    "根据 Tax Foundation 的分析，President Ronald Reagan 在 1981 年的减税是历史上代价最大的减税，使联邦年收入平均减少 GDP 的 2.9%。此后两次规模最大的减税分别发生在 1945 年和 1948 年，当时政府回退了为资助 World War II（第二次世界大战）而实施的战时加税。President Barack Obama 在 2012 年签署的立法延长了 President George W. Bush 时期通过的多数临时减税，以占 GDP 1.8% 位列第四；而 President Lyndon Johnson 在 1964 年通过的减税位列第五。",
+    "以占 GDP 1.2% 位列第六的是 President Donald Trump 在 2025 年推出的全面政策和税收立法，该立法使其 2017 年的大部分减税永久化。",
+    "尽管 Trump 的减税占 GDP 的比重相对较小，但它们对国家债务的影响要大得多，部分原因是借贷成本上升。最初的 2017 年立法预计到 2027 年将使公共债务从 GDP 的 91.2% 提高到 97.1%，10 年总成本为 1.5 万亿美元。这一预测基于减税将在 2025 年后到期的假设。",
+    "但就像早先那轮 Bush 减税一样，Congress（国会）不愿让这些条款失效。2025 年，占微弱多数的 Republican（共和党）推动通过了 Trump 的立法，延长或永久化了 2017 年的减税。",
+    "The Congressional Budget Office 作为独立的政府立法成本评估机构，估计 2025 年法案将在 10 年内再增加 3.4 万亿美元。它还预测，不断扩大的赤字将把债务推高到 2034 年底占 GDP 的 116%。",
+    "一个基本计算可以解释债务何时保持稳定、何时无法保持稳定。",
+    "如果一个政府实现“primary”预算盈余——即不包括利息支付——并且经济增长率高于政府债券的利率，债务就会保持稳定。美国的问题在于，预算赤字的增长速度一直快于经济，而政府债务的利息支付也在上升。",
+    "这种数学解释了为什么经济增长轨迹对于理解减税的影响如此重要。第二次世界大战后减税时，经济正繁荣发展，U.S.（美国）背负的债务很少，而且减税并未进一步增加债务。相比之下，在 Reagan（里根）执政期间，政府支出大幅膨胀，这在很大程度上要归因于国防开支。再加上减税导致税收收入减少，Reagan（里根）执政期间国家债务增至三倍。",
+    "2000 年，经济再次迅猛增长。那是 U.S.（美国）最后一次税收收入超过支出，并开始偿还债务。President George W. Bush（乔治·W·布什总统）援引这一盈余来为其 2001 年第一轮大规模减税辩护，这轮减税也获得了一些 Democrats（民主党人）的支持。",
+    "未来两年，中期选举结果将在 Democratic lawmakers（民主党议员）试图在 Trump（特朗普）任内推动立法时赋予他们多少影响力，仍有待观察。但我认为，由于过去四分之一世纪作出的一长串决定，各派议员都将不得不面对 U.S.（美国）国家债务对未来政策方向所强加的艰难选择。",
+    "Hinckley Jones-Sanpei 不为任何可能从本文获益的公司或组织工作、不向其提供咨询、不持有其股份，也不从其获得资助，并且除学术任职外未披露任何相关隶属关系。"
+  ],
+  "vocab": [
+    {
+      "word": "robust",
+      "meaning": "强劲的"
+    },
+    {
+      "word": "obstacle",
+      "meaning": "障碍"
+    },
+    {
+      "word": "bipartisan",
+      "meaning": "两党的"
+    },
+    {
+      "word": "benign",
+      "meaning": "良性的"
+    },
+    {
+      "word": "fiscal",
+      "meaning": "财政的"
+    },
+    {
+      "word": "austerity",
+      "meaning": "紧缩"
+    },
+    {
+      "word": "stimulus",
+      "meaning": "刺激"
+    },
+    {
+      "word": "leverage",
+      "meaning": "影响力"
+    }
+  ],
+  "author": "Hinckley Jones-Sanpei, Public Policy Researcher, University of Denver",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/us-national-debt-keeps-rising-after-years-of-tax-cuts-and-this-will-make-policymaking-all-the-more-difficult-292099",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5857",
+  "levelScore": 56.3,
+  "levelMethod": "readen-source-cefr"
+}

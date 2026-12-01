@@ -1,0 +1,26 @@
+{
+  "id": "eae2aead-7adf-41bf-b53a-4b97ed66eae9",
+  "title": "The Physics Behind Winter Olympic Sports",
+  "titleZh": "本期节目由两位物理学家解析2026年冬奥会运动项目背后的科学原理，包括滑雪跳台、滑雪登山等项目的物理学知识，并提及相关装备争议。",
+  "level": "A2",
+  "levelZh": "A2",
+  "topic": "体育",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "https://englio.ai/article/eae2aead-7adf-41bf-b53a-4b97ed66eae9",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "本期节目由两位物理学家解析2026年冬奥会运动项目背后的科学原理，包括滑雪跳台、滑雪登山等项目的物理学知识，并提及相关装备争议。",
+  "wordCount": 156,
+  "declaredWordCount": 175,
+  "complete": true,
+  "createdAt": "2026-02-24T03:39:02.991151+00:00",
+  "paragraphs": [
+    "Watching a ski jumper fly through the air might get you wondering, \"How do they do that?\" The answer is: physics! That's why this episode, we have two physicists – Amy Pope, a physicist from Clemson University and host Regina G. Barber – break down the science at play across some of the sports at the 2026 Winter Olympics. Because what's a sport without a little friction, lift and conservation of energy?",
+    "They also get into the new sport this year, ski mountaineering –or \"skimo\" as many call it – and the recent scandal involving the men's ski jump suits.",
+    "Interested in more science behind Olympic sports? Check out our episodes on how extreme G-forces affect Olympic bobsledders, the physics of figure skating and the science behind Simone Biles' Olympic gold.",
+    "Also, we'd love to know what science questions have you stumped. Email us your questions at shortwave@npr.org – we may solve it for you on a future episode!"
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 16.1,
+  "levelMethod": "full-text-cefr-v1"
+}

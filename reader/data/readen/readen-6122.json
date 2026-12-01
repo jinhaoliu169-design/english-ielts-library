@@ -1,0 +1,86 @@
+{
+  "id": "readen-6122",
+  "readenId": "6122",
+  "title": "A BMW i3 Crossed Europe in 5,886 km With Under Three Hours of Charging",
+  "titleZh": "一台宝马 i3 横穿欧洲 5886 公里，充电总共不到三小时",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "宝马用全新纯电 i3 50 xDrive 完成跨越欧洲的长途挑战：从挪威北角到西班牙塔里法，全程 5886.7 公里，充电总时长仅 2 小时 46 分钟，平均充电功率 275 kW，平均能耗 12.5 kWh/100km，低于官方公布的 13.4–18.0。",
+  "originalSummary": "Average charging power came to 275 kW — more than the peak of many electric cars, and above BMW's own i5. Consumption also beat the official figure.",
+  "wordCount": 361,
+  "declaredWordCount": 361,
+  "complete": true,
+  "createdAt": "2026-11-18T10:34:00.631Z",
+  "paragraphs": [
+    "BMW has taken a new electric i3 on a long drive across Europe, and the number that stands out is not the distance but the time spent plugged in. The car covered 5,886.7 km — roughly four months of driving for an ordinary electric car owner — with a total of 2 hours 46 minutes connected to a charger.",
+    "The route ran from North Cape on the Norwegian island of Magerøya, the northernmost point in Europe reachable by road, south through Denmark, Germany, France and eight countries in all, ending at Tarifa on Spain's Costa de la Luz.",
+    "Cumulative driving time was 3 days 2 hours 41 minutes, giving an average speed of 79.7 km/h. Average consumption came to 12.5 kWh per 100 km, which is lower than BMW's own official range of 13.4 to 18.0.",
+    "The version used, the i3 50 xDrive, is the longest-legged of the line: 911 km on the WLTP cycle and 753 km on the US EPA test, with a peak charging rate of 400 kW. Drawing that rate requires a matching ultra-fast charger, and no car holds 400 kW throughout a charge, because power tapers as the battery fills. Even so, the average across the trip was 275 kW — higher than the peak of many electric cars, and above BMW's own i5, which tops out at 205 kW.",
+    "For the mechanically inclined: a 108.7 kWh battery, two motors and all-wheel drive, 469 PS (345 kW), and 0–97 km/h in 4.7 seconds. A cheaper 40 xDrive version makes 374 PS, takes 5.4 seconds, charges at up to 300 kW and carries 82.8 kWh.",
+    "BMW credits cylindrical cells plus a set of design choices: a drag coefficient of 0.21, low rolling-resistance tyres, and motor losses 40% lower than in its previous electric cars.",
+    "Two caveats belong with the result. This was a manufacturer-run attempt — the route and the car were chosen by the company, and the discipline of a record run (steady speed, planned charging stops, mild weather in some sections) is not how most people drive. It is called Paneuropeana, an idea from Rafael de Mestre, who has driven electric cars around the world several times. What it does show is narrower and still interesting: when a car charges this fast and this consistently, the charging stop stops being the constraint on a long journey."
+  ],
+  "translations": [
+    "宝马带着一台全新纯电 i3 跑了一趟横穿欧洲的长途，而最突出的数字不是距离，是插着充电枪的时间。这台车跑了 5886.7 公里——大致相当于普通纯电车主四个月的里程——而接入充电桩的总时长只有 2 小时 46 分钟。",
+    "路线从挪威马格尔岛上的北角出发，那是欧洲大陆公路能抵达的最北端，一路向南穿过丹麦、德国、法国等八个国家，最后抵达西班牙光之海岸的塔里法。",
+    "累计驾驶时间为 3 天 2 小时 41 分钟，平均时速 79.7 公里。平均能耗为每百公里 12.5 kWh，低于宝马自己公布的 13.4 至 18.0。",
+    "所用版本 i3 50 xDrive 是这一系列里续航最长的一款：WLTP 工况 911 公里，美国 EPA 工况 753 公里，峰值充电功率 400 kW。要跑出这个功率得找到匹配的超快充桩，而且没有哪台车能把 400 kW 从头维持到尾——功率会随电量上升而衰减。即便如此，全程平均仍达到 275 kW，比许多纯电车型的峰值还高，也高于宝马自家的 i5（最高 205 kW）。",
+    "给在意机械细节的人：108.7 kWh 电池、双电机四驱、469 匹（345 kW），0–97 公里/小时 4.7 秒。便宜一些的 40 xDrive 版本为 374 匹、5.4 秒、最高充电 300 kW、电池 82.8 kWh。",
+    "宝马把功劳归给圆柱电芯加上一组设计取舍：0.21 的风阻系数、低滚阻轮胎，以及比上一代纯电车型低 40% 的电机能量损耗。",
+    "这个结果该带上两个限定。首先，这是厂商自己跑的成绩——路线和车都是公司选的，而刷纪录的跑法（匀速、规划好的充电停靠、部分路段温和的天气）并不是多数人的开法。这项挑战叫 Paneuropeana，创意来自多次开电动车环游世界的拉斐尔·德·梅斯特。它真正说明的事情更窄，但仍然有意思：当一台车充得这么快、这么稳定，充电停靠就不再是长途旅程的瓶颈。"
+  ],
+  "vocab": [
+    {
+      "word": "cumulative",
+      "meaning": "累计的"
+    },
+    {
+      "word": "consumption",
+      "meaning": "能耗"
+    },
+    {
+      "word": "taper",
+      "meaning": "衰减"
+    },
+    {
+      "word": "drag coefficient",
+      "meaning": "风阻系数"
+    },
+    {
+      "word": "rolling resistance",
+      "meaning": "滚动阻力"
+    },
+    {
+      "word": "peak",
+      "meaning": "峰值的"
+    },
+    {
+      "word": "constraint",
+      "meaning": "瓶颈；限制"
+    },
+    {
+      "word": "attempt",
+      "meaning": "挑战；尝试"
+    },
+    {
+      "word": "all-wheel drive",
+      "meaning": "四驱"
+    },
+    {
+      "word": "battery cell",
+      "meaning": "电芯"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6122",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 43.5,
+  "levelMethod": "readen-source-cefr"
+}

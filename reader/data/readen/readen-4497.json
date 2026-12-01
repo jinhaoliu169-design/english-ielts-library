@@ -1,0 +1,86 @@
+{
+  "id": "readen-4497",
+  "readenId": "4497",
+  "title": "Microsoft Now Draws About a Tenth of Its Revenue From OpenAI",
+  "titleZh": "OpenAI 撑起微软约一成营收",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软在截至 9 月 30 日的季度里从 OpenAI 相关合作获得 100 亿美元收入，接近当季总营收的 11%。监管文件同时显示，OpenAI 欠微软的款项在增加，微软持股比例则小幅降至 24%。",
+  "originalSummary": "Microsoft booked $10 billion from its OpenAI partnership in the quarter ended September 30, almost 11% of its revenue for the period. A filing also shows the startup's unpaid balance to Microsoft rising and the software giant's stake easing to 24%.",
+  "wordCount": 406,
+  "declaredWordCount": 406,
+  "complete": true,
+  "createdAt": "2026-10-29T10:31:39.853Z",
+  "paragraphs": [
+    "Microsoft took in $10 billion from its commercial partnership with OpenAI in the quarter ended September 30, a sum equal to almost 11% of the $92.3 billion in revenue it reported for the period, according to a regulatory filing submitted on Wednesday. The figure is the clearest public measure yet of how tightly the software company's income is now bound to the artificial-intelligence startup it helped finance, and of how awkward that bond has grown as the two increasingly chase the same corporate customers.",
+    "Because Microsoft's fiscal year opens in July, the three months through September count as the first quarter of fiscal 2027. Across the whole of fiscal 2026, OpenAI-related business contributed $24.1 billion. Extrapolated at the latest quarter's pace, the partnership is now running at roughly $40 billion a year.",
+    "The filing also sketches the other side of the ledger. OpenAI owed Microsoft $7.2 billion at the end of September, up from $6.0 billion at the end of June. That balance reflects unpaid bills from earlier transactions rather than new revenue, and its growth points to a startup whose spending with its biggest backer is still outpacing its payments.",
+    "Microsoft does not disclose how the $10 billion divides between its share of OpenAI's revenue and the Azure cloud capacity that OpenAI buys. Press reports based on leaked documents in late 2025 put Microsoft's net revenue share from OpenAI at about $866 million for the first nine months of that year, a reminder that the headline figure blends several very different streams.",
+    "Under the earlier arrangement, OpenAI was to hand over 20% of its revenue as part of an investment that exceeded $13 billion; neither company has publicly confirmed that percentage. An agreement revised in April 2026 preserves a capped revenue share for Microsoft until 2030, even though OpenAI can now sign deals with rival cloud providers.",
+    "That freedom was formalised in October 2025, when Microsoft loosened the exclusivity that had long defined the alliance. In exchange, OpenAI pledged to buy another $250 billion of Azure services, a structure that channels part of the revenue share straight back into Microsoft's own cloud business.",
+    "Microsoft's equity stake has meanwhile drifted lower, from about 25% in June to 24% in September, continuing a slide that began after an October 2025 recapitalisation left it holding roughly 27%. The company did not explain the dilution. What the filing does make plain is that OpenAI is no longer simply a strategic bet for Microsoft: it is a large and expanding source of revenue that investors will want to see explained quarter after quarter."
+  ],
+  "translations": [
+    "根据微软周三提交的监管文件，在截至 9 月 30 日的这个季度里，微软从与 OpenAI 的商业合作中获得 100 亿美元收入，接近其当季 923 亿美元总营收的 11%。这一数字是迄今为止最清晰的公开标尺，说明这家软件公司的收入已与它出资扶持的人工智能初创企业绑得多么紧密；而在双方越来越多地争夺同一批企业客户的当下，这层关系也变得愈发微妙。",
+    "由于微软的财年从 7 月开始，截至 9 月的这三个月算作 2027 财年第一季度。在整个 2026 财年，OpenAI 相关业务贡献了 241 亿美元收入。若按最新一个季度的节奏推算，这一合作如今每年约能带来 400 亿美元。",
+    "文件也勾勒出这本账的另一面。截至 9 月底，OpenAI 欠微软 72 亿美元，高于 6 月底的 60 亿美元。这笔余额是此前交易产生的未付账单，而非新增收入；它的增长说明，这家初创企业与其最大支持者之间的交易额仍快于它的付款速度。",
+    "微软并未披露这 100 亿美元中有多少来自它从 OpenAI 营收中分得的份额，多少来自 OpenAI 购买的 Azure 云服务。2025 年底基于泄露文件的相关报道称，当年前九个月微软从 OpenAI 获得的净营收分成约为 8.66 亿美元。这也提醒人们，那个醒目的总数里混着几种性质很不一样的收入。",
+    "在早先的安排中，OpenAI 需把自身营收的 20% 交给微软，作为后者逾 130 亿美元投资的一部分；两家公司都未公开确认过这一比例。2026 年 4 月修订后的协议让微软在 2030 年前继续获得有上限的营收分成，尽管 OpenAI 如今可以与其他云服务商签约。",
+    "这一自由在 2025 年 10 月正式落地，微软放松了长期以来定义这段合作关系的排他条款。作为交换，OpenAI 承诺再采购价值 2500 亿美元的 Azure 服务；这种结构让一部分营收分成又直接流回微软自己的云业务。",
+    "与此同时，微软的持股比例小幅走低，从 6 月的约 25% 降至 9 月的 24%，延续了 2025 年 10 月资本重组以来的稀释趋势，当时微软持股约 27%。微软没有解释稀释的原因。这份文件至少说明了一点：对微软而言，OpenAI 不再只是一笔战略押注，而是一个规模庞大且仍在扩张的收入来源，投资者会希望每个季度都看到公司对此的解释。"
+  ],
+  "vocab": [
+    {
+      "word": "regulatory filing",
+      "meaning": "监管申报文件"
+    },
+    {
+      "word": "commercial partnership",
+      "meaning": "商业合作关系"
+    },
+    {
+      "word": "extrapolated",
+      "meaning": "推算；外推"
+    },
+    {
+      "word": "ledger",
+      "meaning": "账簿；账目"
+    },
+    {
+      "word": "outpacing",
+      "meaning": "增速超过；快于"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露；公开"
+    },
+    {
+      "word": "revenue share",
+      "meaning": "营收分成"
+    },
+    {
+      "word": "exclusivity",
+      "meaning": "排他性；独家条款"
+    },
+    {
+      "word": "pledged",
+      "meaning": "承诺；保证"
+    },
+    {
+      "word": "dilution",
+      "meaning": "（股权）稀释"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4497",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.8,
+  "levelMethod": "readen-source-cefr"
+}

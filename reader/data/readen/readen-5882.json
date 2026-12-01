@@ -1,0 +1,84 @@
+{
+  "id": "readen-5882",
+  "readenId": "5882",
+  "title": "$41.5 Million From a Tweet Now Belongs to 3,350 Investors",
+  "titleZh": "一条推文的罚款，最后分给了 3350 名投资者",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "政治",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国 SEC 完成 2018 年马斯克与特斯拉和解案公平基金分配：向 3350 名合格投资者发放 4153 万美元（含利息），约为获批索赔额的 51.7%；另有 3046 份申请被驳回，余款约 44.9 万美元上缴财政部。",
+  "originalSummary": "The 2018 “funding secured” settlement produced $40 million in penalties. Eight years later the fund has paid out, at 51.7 cents on the dollar of approved claims.",
+  "wordCount": 260,
+  "declaredWordCount": 260,
+  "complete": true,
+  "createdAt": "2026-11-11T04:32:09.481Z",
+  "paragraphs": [
+    "America's securities regulator has finished paying out the money it collected from Elon Musk and Tesla over a 2018 tweet, distributing $41.53 million to 3,350 investors and asking a court to close the fund.",
+    "The money came from the $40 million in civil penalties the two parties paid — $20 million each — under a settlement reached that year. The fund has now been allocated, with interest, after administration costs. A fair fund is the mechanism the SEC uses to send penalty money back to the investors who lost by it, rather than to the Treasury.",
+    "The tweet, posted on 7 August 2018, said Musk had “funding secured” to take Tesla private. The share price closed more than 6% higher than when he began posting, then fell back once the financing did not materialise. The SEC sued for securities fraud, on the basis that the statement was materially misleading to the market.",
+    "Under the settlement, neither Musk nor Tesla admitted wrongdoing. Musk paid his penalty, stepped down as chairman, and agreed to have some of his tweets reviewed by company lawyers before posting — an arrangement that treats a chief executive's public statements as something requiring legal clearance.",
+    "Because approved claims exceeded the size of the fund, each claimant received 51.7% of what was approved. A shortfall that size says something about how many people traded on the sentence. A further 3,046 claims were rejected, and about $449,000 left over goes to the US Treasury.",
+    "The SEC noted that this payout is unrelated to a separate case over Musk's disclosure of his Twitter stake in 2022, which he settled for $1.5 million, also without admitting wrongdoing."
+  ],
+  "translations": [
+    "美国证券监管机构已把从马斯克和特斯拉手上收来的一笔钱分完：因 2018 年的一条推文，3350 名投资者分得 4153 万美元，SEC 并向法院申请关闭该基金。",
+    "这笔钱来自当年和解协议中两人各缴的 2000 万美元民事罚款，合计 4000 万美元。基金现已分配完毕，含利息、扣除管理费用。所谓公平基金，是 SEC 把罚款退还给因该事件受损的投资者的机制，而不是直接收进国库。",
+    "那条推文发布于 2018 年 8 月 7 日，称马斯克已「获得资金」将特斯拉私有化。股价当日收盘比他开始发帖时高出 6% 以上，随后在融资并未落实后回落。SEC 以证券欺诈提起民事诉讼，理由是这句话对市场构成了实质性的误导。",
+    "按和解协议，马斯克与特斯拉均未承认存在不当行为。马斯克缴纳罚款、辞去董事长职务，并同意部分推文在发布前交由公司律师审阅——这项安排等于把一位首席执行官的公开表态，当成需要法律放行才能发出的东西。",
+    "由于获批索赔总额超过基金规模，每位索赔人最终拿到获批金额的 51.7%。缺口有这么大，本身就说明有多少人照着那一句话做了交易。另有 3046 份申请被驳回，剩余约 44.9 万美元上缴美国财政部。",
+    "SEC 特别说明，这次分配与另一桩案子无关——那是关于马斯克 2022 年延迟披露 Twitter 持股，他以 150 万美元达成和解，同样未承认不当行为。"
+  ],
+  "vocab": [
+    {
+      "word": "settlement",
+      "meaning": "和解"
+    },
+    {
+      "word": "penalty",
+      "meaning": "罚款"
+    },
+    {
+      "word": "distribute",
+      "meaning": "分配；发放"
+    },
+    {
+      "word": "claim",
+      "meaning": "索赔"
+    },
+    {
+      "word": "wrongdoing",
+      "meaning": "不当行为"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露"
+    },
+    {
+      "word": "remainder",
+      "meaning": "余款"
+    },
+    {
+      "word": "fraud",
+      "meaning": "欺诈"
+    },
+    {
+      "word": "file",
+      "meaning": "提交（申请）"
+    },
+    {
+      "word": "materialise",
+      "meaning": "落实；成真"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5882",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 40.1,
+  "levelMethod": "readen-source-cefr"
+}

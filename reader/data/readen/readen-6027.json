@@ -1,0 +1,88 @@
+{
+  "id": "readen-6027",
+  "readenId": "6027",
+  "title": "New York City Bans Algorithms That Charge Different Buyers Different Prices",
+  "titleZh": "纽约市立法禁止算法「看人下菜」：同一件商品不许给不同人不同价",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "纽约市议会 11 月 12 日通过 Introduction 891-A 法案，禁止企业用个人数据与算法对相同商品差异化定价，每项违规最高罚 1000 美元。调查案例包括生鲜配送平台价差达 23%、电视在顾客进停车场后涨价 100 美元；会员、学生优惠等正常促销获豁免。",
+  "originalSummary": "New York's council passed a bill barring firms from using personal data and algorithms to quote different prices. One delivery platform's test differed by up to 23%.",
+  "wordCount": 454,
+  "declaredWordCount": 454,
+  "complete": true,
+  "createdAt": "2026-11-16T01:46:51.782Z",
+  "paragraphs": [
+    "New York City's council passed a bill on 12 November that bars companies from using personal data and algorithms to charge different customers different prices for the same product or service. It targets what the bill calls surveillance pricing.",
+    "The mechanism is familiar even if the details are not. An algorithm reads shopping behaviour, location, personal characteristics and purchase history, estimates what this particular person will pay, and sets the quote accordingly. The calculation happens on a server, so the customer never sees that the price they were shown was influenced by their own data.",
+    "The council published case studies alongside the bill. An investigation into a large grocery delivery platform found pricing experiments in which quotes for some products differed by up to 23% between customers. Another found a television listed at $499.99, which rose to $599.99 once the shopper entered the store's car park. A behavioural economist who had worked at a large ride-hailing firm described apps treating a low phone battery as a signal — a user whose battery is nearly flat is in a hurry, and may be charged accordingly.",
+    "The bill, Introduction 891-A, was introduced by Council Speaker Julie Menin. She argued that charging different prices for identical goods offends fair dealing and adds to the cost of living. It applies across all five boroughs, with civil penalties of up to $1,000 per violation, enforced by the Department of Consumer and Worker Protection. Because penalties can be counted per consumer or per transaction, a company that individualises prices at scale faces a figure that grows quickly.",
+    "The exemptions are as important as the prohibition. Loyalty rewards, student and veteran discounts, seasonal sales, coupons and buy-one-get-one offers remain lawful. A business may discount for people who voluntarily joined a programme, who meet publicly disclosed eligibility rules, or whose purchase history qualifies them — but it may not combine that information with other personal data to set an individual's baseline price.",
+    "There is also a disclosure duty. Consumers can ask what personal data was considered in setting a particular price, and how it affected the number they saw. That is a modest right compared with banning the practice, but it is the part that gives the rest of the law something to be checked against.",
+    "Qualifying small businesses get a cure period for a first offence: 30 days after notice to show the problem is fixed and refund affected customers, which keeps them out of the penalty process.",
+    "The bill has passed the council but is not yet in force. It awaits the mayor's signature and takes effect a year after it becomes law — which, given how the practice works, is a year in which nobody will be able to tell whether their price was set for them personally."
+  ],
+  "translations": [
+    "纽约市议会 11 月 12 日通过一项法案，禁止企业利用个人数据与算法，对同一件商品或同一项服务向不同消费者报出不同价格。它针对的正是法案所称的「监控式定价」。",
+    "机制并不新鲜，只是细节不为人知。算法读取购物行为、位置、个人特征与购买记录，估算这个人愿意付多少，再据此定价。这一切在服务器上完成，消费者看不到自己看到的价格曾被自己的数据影响过。",
+    "议会随法案公布了几个调查案例。一项针对大型生鲜配送平台的调查发现，该平台做过定价实验，部分商品在不同消费者之间的报价差异最高达到 23%。另一项调查发现，一台电视标价 499.99 美元，等顾客把车开进停车场后变成 599.99 美元。一位曾在一家大型网约车公司工作的行为经济学家还披露：应用会把手机电量低当作信号——电量快没了的人急着回家，于是报价可以更高。",
+    "法案编号 Introduction 891-A，由议长朱莉·梅宁提出。她认为，同一件商品卖出不同价格违背公平交易，也加重了生活成本。法案适用于五个行政区，由消费者和劳工保护局执法，每项违规最高罚款 1000 美元。由于罚款可按消费者或按交易分别计算，一家大规模个性化定价的企业，最终数字会涨得很快。",
+    "豁免条款和禁令同样重要。会员奖励、学生与退伍军人优惠、季节性促销、优惠券、买一赠一仍然合法。商家可以给主动加入会员计划的人、符合公开披露资格的人、或购买记录达标的人打折——但不能把这些信息与其他个人数据结合起来，为某个人设定一个基准价。",
+    "还有一项披露义务：消费者可以询问，为某个具体价格，企业在定价时考虑了哪些个人数据，以及这些数据如何影响了最终数字。相比直接禁止，这是一项温和的权利，但它正是让其余条款可以被检验的那一环。",
+    "符合条件的小企业首次违规有整改期：收到通知后 30 天内证明问题已解决并退还款项，即可不进入处罚程序。",
+    "法案已在议会通过，但尚未生效。它还在等市长签署，成为法律一年后才施行——而考虑到这种做法本身的性质，这一年里没有人能判断自己的价格是不是被单独设定的。"
+  ],
+  "vocab": [
+    {
+      "word": "surveillance pricing",
+      "meaning": "监控式定价"
+    },
+    {
+      "word": "algorithm",
+      "meaning": "算法"
+    },
+    {
+      "word": "quote",
+      "meaning": "报价"
+    },
+    {
+      "word": "civil penalty",
+      "meaning": "民事罚款"
+    },
+    {
+      "word": "borough",
+      "meaning": "行政区"
+    },
+    {
+      "word": "disclosure",
+      "meaning": "披露"
+    },
+    {
+      "word": "individualise",
+      "meaning": "个性化"
+    },
+    {
+      "word": "exemption",
+      "meaning": "豁免"
+    },
+    {
+      "word": "cure period",
+      "meaning": "整改期"
+    },
+    {
+      "word": "fair dealing",
+      "meaning": "公平交易"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6027",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 48.2,
+  "levelMethod": "readen-source-cefr"
+}

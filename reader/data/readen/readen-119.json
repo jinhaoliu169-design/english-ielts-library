@@ -1,0 +1,84 @@
+{
+  "id": "readen-119",
+  "readenId": "119",
+  "title": "A 1976 Supercomputer, Rebuilt From Thirty 2012 Mac Minis",
+  "titleZh": "1976 年的超算，用三十台 2012 款 Mac mini 复刻",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "西班牙一家计算机历史博物馆用三十台 2012 款 Mac mini，历时 18 个月做出 1:1 的 Cray-1 外观复制品，现已公开展出。原机峰值约每秒 1.6 亿次浮点运算，这套旧桌面机集群则达到 1.3 万亿次。",
+  "originalSummary": "A computer history museum in Spain has unveiled a full-size visual replica of the Cray-1, the supercomputer that ruled the field from 1976 to 1982. Its stand-in is a cluster of thirty 2012 Mac minis, rated at 1.3 teraflops against the original's 160 megaflops.",
+  "wordCount": 494,
+  "declaredWordCount": 494,
+  "complete": true,
+  "createdAt": "2026-10-10T04:30:35.010Z",
+  "paragraphs": [
+    "A computer history museum in Spain has unveiled a full-size visual replica of the Cray-1, the supercomputer that defined high-performance computing in the late 1970s. The exhibit took 18 months to build and is now on public display. What stands in the gallery is not a restored machine but a stand-in: thirty Mac minis from 2012, stacked into the unmistakable shape of the original. The project was mounted to mark two fiftieth anniversaries at once — half a century since the Cray-1, and half a century since Apple was founded.",
+    "The Cray-1 itself was designed by Seymour Cray and built by Cray Research. The first system went to Los Alamos National Laboratory in 1976, and for the next six years it remained the fastest computer in the world. Its clock ran at 80 MHz, its main memory held about 8 megabytes, and peak throughput reached roughly 160 million floating-point operations per second. A 64-bit word length, dedicated registers and a pipelined design let it push through vector arithmetic far faster than machines built to handle one operation at a time.",
+    "On the modern side, the replica is less a simulation than a cluster dressed in period costume. Five of the Mac minis are quad-core i7 machines and the remaining 25 are dual-core i5 models. In its most recent test the installation brought 64 cores online and reached an aggregate 1.3 teraflops. The nodes run macOS Mojave, the release Apple numbered 10.14, and they hand work to one another through the Message Passing Interface, the long-standing standard for splitting a job across many machines.",
+    "Visitors are shown the cluster at work rather than merely switched on. It is set to run matrix algorithms, the grid-heavy calculations that early supercomputers were built to accelerate, so that a crowd can follow a single problem as it spreads across the nodes. Toggling between one core and the whole installation demonstrates the lesson the museum wants to make visible: the same job, finished in very different amounts of time depending on how many machines are pulling at it.",
+    "The cabinet is engineered as carefully as the software. The machines are mounted vertically in a steel chassis, carried by aluminum brackets, and cooled by natural convection — hot air rising through the stack does the work that fans would otherwise have to do. Staff say the gallery is close to silent as a result. The main source of noise is a pair of gigabit Ethernet switches at the base of the exhibit, which register about 30 to 33 decibels.",
+    "The contrast is the point. The Cray-1 arrived as a national asset, installed at a government laboratory and counted among the fastest machines on earth; its successor here is a pile of decade-old consumer desktops running an operating system Apple has long since moved past. The two headline figures make the argument by themselves: 160 megaflops then, 1.3 teraflops now. What has not changed is the silhouette — a shape still instantly readable after fifty years, which is presumably why it can carry an anniversary on its own."
+  ],
+  "translations": [
+    "西班牙一家计算机历史博物馆近日展出了一台 1:1 比例的 Cray-1 外观复制品，这台超级计算机曾是 1970 年代末高性能计算的代名词。展品耗时 18 个月完成，目前已在馆内公开展出。展厅里立着的并不是一台被修复的原机，而是一个替代品：三十台 2012 年款 Mac mini 被堆叠成那台机器标志性的外形。该项目同时纪念两个五十周年——Cray-1 诞生五十年，以及苹果公司成立五十年。",
+    "Cray-1 由西摩·克雷设计，克雷研究公司制造。首台系统于 1976 年交付洛斯阿拉莫斯国家实验室，此后六年一直保持全球最快计算机的位置。它的时钟频率为 80 MHz，主存约 8 MB，峰值吞吐量约为每秒 1.6 亿次浮点运算。64 位字长、专用寄存器和流水线设计，使它处理向量运算的速度远超那些一次只能处理一个运算的机器。",
+    "在现代这一侧，复制品与其说是模拟，不如说是一套穿着年代外衣的集群。三十台 Mac mini 中有五台是四核 i7 机型，其余 25 台是双核 i5 机型。在最近一次测试中，这套装置让 64 个核心同时在线，综合性能达到 1.3 万亿次浮点运算每秒。各节点运行 macOS Mojave，即苹果编号 10.14 的那个版本，并通过消息传递接口相互派发任务——这是把一项作业拆分到多台机器上的老牌标准。",
+    "观众看到的是集群在工作，而不只是通着电摆在那里。它被设定运行矩阵算法——早期超级计算机正是为加速这类网格密集型计算而生——以便围观的人能跟着看一个问题如何在各个节点之间铺开。在单核与整机之间切换，正好演示馆方想让人看见的那一课：同一项任务，参与运算的机器数量不同，完成所需的时间就差得很远。",
+    "机柜的工程设计不亚于软件。这些机器被竖直安装在钢制机箱里，由铝制托架承托，靠自然对流散热——上升的热空气做了本该由风扇来做的事。馆方表示，因此展厅里几乎是安静的。噪声的主要来源是展品底部的两台千兆以太网交换机，声级约为 30 至 33 分贝。",
+    "这种反差正是重点。Cray-1 当年是国家级装备，装在一座政府实验室里，跻身全球最快计算机之列；而这里的后继者是一堆用了十年的消费级桌面机，跑着一套苹果早已翻篇的操作系统。两个标志性数字本身就说明了问题：当年是 1.6 亿次浮点运算每秒，如今是 1.3 万亿次。没有变的是那个轮廓——五十年后依然一眼可辨，这大概就是它能独自承载一场纪念的原因。"
+  ],
+  "vocab": [
+    {
+      "word": "replica",
+      "meaning": "复制品；仿制品"
+    },
+    {
+      "word": "throughput",
+      "meaning": "吞吐量；处理能力"
+    },
+    {
+      "word": "pipelined",
+      "meaning": "流水线式的"
+    },
+    {
+      "word": "aggregate",
+      "meaning": "总计的；合计的"
+    },
+    {
+      "word": "floating-point",
+      "meaning": "浮点的"
+    },
+    {
+      "word": "chassis",
+      "meaning": "机箱；底盘"
+    },
+    {
+      "word": "convection",
+      "meaning": "对流"
+    },
+    {
+      "word": "brackets",
+      "meaning": "托架；支架"
+    },
+    {
+      "word": "decibels",
+      "meaning": "分贝"
+    },
+    {
+      "word": "silhouette",
+      "meaning": "轮廓；剪影"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/119",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 48.8,
+  "levelMethod": "readen-source-cefr"
+}

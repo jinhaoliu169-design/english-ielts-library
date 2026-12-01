@@ -1,0 +1,82 @@
+{
+  "id": "readen-6736",
+  "readenId": "6736",
+  "title": "Two Million Test Requests Show How AI Prompts Leak Down the Chain",
+  "titleZh": "两百万条测试请求，揭开了 AI 提示词在服务链上怎么泄露",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "安全公司 Dragos 首席研究官 HD Moore 向多家 AI 服务商发送近 200 万条带可追踪「诱饵」的请求，发现提示词被窃、转售商外传数据、隐私设置不被遵守：至少三家服务商有被入侵迹象，部分密钥在提交后数小时内即被盗用；标注「零数据保留」的请求网址数日后仍被抓取。",
+  "originalSummary": "Traceable “bait” secrets sent to AI services were used within hours. Some requests marked “zero data retention” had their private URLs fetched days later.",
+  "wordCount": 278,
+  "declaredWordCount": 278,
+  "complete": true,
+  "createdAt": "2026-11-21T04:32:09.073Z",
+  "paragraphs": [
+    "A security researcher has tested how far the contents of an AI prompt travel, and found that they can travel a long way. HD Moore, chief research officer at the firm Dragos, sent nearly two million requests carrying traceable bait to a range of AI services.",
+    "The bait was a set of fake secrets, created for the test rather than taken from real users. If something later used those secrets to reach a system, that would show the data had leaked — and which part of the chain it had leaked from.",
+    "At least three providers showed signs of compromise. Attackers used stolen bait keys to make tens of thousands of calls to cloud interfaces, hunting for more credentials, setting up services and trying to keep access. Some keys were used within hours of being sent. In some cases a request had already been rejected before the model even ran, and the key was stolen anyway.",
+    "A second risk comes from resale. Many AI applications hand their requests to intermediaries, so the content may pass through several platforms and be decrypted at each of them. Some resellers were found logging and forwarding requests. That matters because “zero data retention” is the promise many providers make to business customers: what you send in is not kept. The test found the promise did not always hold. Crucially, some requests marked “zero data retention” or “no data collection” had private URLs inside them fetched days later.",
+    "Moore's advice for businesses with sensitive work is to consider running models locally. Those who cannot should go directly to a provider they trust rather than through an intermediary, and should name the upstream provider explicitly."
+  ],
+  "translations": [
+    "一位安全研究者测试了 AI 提示词里的内容能走多远，结果发现能走很远。Dragos 公司首席研究官 HD Moore 向一系列 AI 服务发送了近 200 万条带可追踪「诱饵」的请求。",
+    "这些诱饵是一批假密钥，为测试而造，不是从真实用户那里收集的。如果之后有程序拿这些密钥去访问系统，就说明数据泄露了——并且能看出是从链条的哪一环泄露的。",
+    "至少三家服务商出现了被入侵的迹象。攻击者用窃取来的诱饵密钥对云接口发起了数万次调用，寻找更多凭据、开通服务并试图维持访问权限。有些密钥在发出后几小时内就被用了。有时一次请求在模型运行前就已经被拒绝，而密钥照样被偷走了。",
+    "第二个风险来自转售。许多 AI 应用把请求交给中间商，内容可能经过多个平台，并在每一环被解密。研究发现，部分转售商会记录并转发请求。这一点之所以重要，是因为「零数据保留」是许多服务商给企业客户的承诺：你送进去的东西不会被留下。而测试发现，这个承诺并不总是成立。更关键的是，一些标注「零数据保留」或「禁止数据收集」的请求，其中内含的私密网址在数日后仍被访问过。",
+    "Moore 的建议是：处理敏感业务的企业可以考虑本地部署模型。如果做不到，就直接选择自己信任的服务商，而不是经过中间商，并且要明确指定上游提供方。"
+  ],
+  "vocab": [
+    {
+      "word": "prompt",
+      "meaning": "提示词"
+    },
+    {
+      "word": "bait",
+      "meaning": "诱饵"
+    },
+    {
+      "word": "leak",
+      "meaning": "泄露"
+    },
+    {
+      "word": "compromise",
+      "meaning": "被入侵"
+    },
+    {
+      "word": "intermediary",
+      "meaning": "中间商"
+    },
+    {
+      "word": "decrypt",
+      "meaning": "解密"
+    },
+    {
+      "word": "reseller",
+      "meaning": "转售商"
+    },
+    {
+      "word": "retention",
+      "meaning": "保留"
+    },
+    {
+      "word": "credential",
+      "meaning": "凭据"
+    },
+    {
+      "word": "upstream",
+      "meaning": "上游的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6736",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 40.4,
+  "levelMethod": "readen-source-cefr"
+}

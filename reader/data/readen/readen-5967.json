@@ -1,0 +1,120 @@
+{
+  "id": "readen-5967",
+  "readenId": "5967",
+  "title": "Oceans and forests have absorbed roughly half our carbon emissions for decades, slowing climate change – but can they keep it up?",
+  "titleZh": "几十年来，海洋和森林吸收了人类约一半的碳排放，减缓了气候变化——但它们还能继续撑下去吗？",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/oceans-and-forests-have-absorbed-roughly-half-our-carbon-emissions-for-decades-slowing-climate-change-but-can-they-keep-it-up-296498",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "一种测量全球关键碳汇的新方法发现，海洋迄今不断增强的吸碳能力，未来可能逐渐减弱。",
+  "originalSummary": "A method for measuring the world’s crucial carbon sinks finds that the ocean’s so-far-increasing ability to help might taper off in the future.",
+  "wordCount": 1110,
+  "declaredWordCount": 1141,
+  "complete": true,
+  "createdAt": "2026-11-13T17:43:23.000Z",
+  "paragraphs": [
+    "Over the past two centuries, humans have pumped billions of tons of carbon dioxide into the atmosphere by burning fossil fuels, raising global temperatures in the process.",
+    "Luckily for humanity, Earth has done what it could to soften the impact.",
+    "The world’s oceans have absorbed 35% of carbon dioxide emissions from fossil fuels since 1990, our new research shows, and the forests and other plants of the world have absorbed another 13%.",
+    "The importance of these two enormous natural carbon sinks cannot be overstated as global temperatures rise, fueling heat waves, fires, storms, floods and droughts around the world. Yet there is much that scientists do not understand about these carbon sinks – most importantly, how exactly they’ll behave in the future.",
+    "If the oceans and forests keep absorbing the same amount of carbon dioxide, scientists will have a sense of what to expect in the future and what can be done to slow climate change. And governments will know their remaining carbon budgets – that is, how much carbon dioxide can still be emitted into the atmosphere while keeping global temperatures below agreed-to levels.",
+    "But what if those carbon sinks change?",
+    "We have been working on greenhouse gas measurements for decades. In a new study, published Nov. 12, 2026, in the journal Science, we describe an alternative method for measuring these crucial carbon sinks, and what it shows.",
+    "We found that while the ocean sink has been expanding, meaning the oceans are taking in more carbon dioxide, that expansion might begin to slow down, leaving the oceans less effective at absorbing carbon in the coming decades. We found that the land sink has not been expanding, which was something of a surprise.",
+    "Measuring how much carbon is being taken up by the world’s oceans and forests is devilishly difficult and prohibitively expensive.",
+    "This is because many parts of the land and ocean don’t behave in the same ways. What occurs in one ocean region or forest can be very different from another; and the behavior in one year can be very different in the next, often for reasons scientists do not fully understand.",
+    "Computer models can help overcome some of these complexities, but they too have limitations. Satellites can also help, but they cannot see through clouds, nor can they see what is happening in the soil or mid-to-deep ocean.",
+    "As carbon cycle scientists, we set out to find a different way to measure these carbon sinks.",
+    "Our new study approaches the problem from another angle. We used high-precision measurements of atmospheric oxygen (O₂), combined with atmospheric carbon dioxide (CO₂) measurements, to quantify how the ocean and land carbon sinks takeing up carbon dioxide.",
+    "This works because land, oceans and burning fossil fuels have different effects on oxygen: When fossil fuels are burned, they not only produce CO₂, they consume O₂. On land, when plants take up CO₂ to grow, they simultaneously release O₂. When the oceans take up atmospheric CO₂, there is no corresponding release of O₂.",
+    "This means that if we measure both CO₂ and O₂ in the atmosphere, then we can quantify the ocean and land carbon sinks. It is a straightforward mathematical approach of solving two equations with two unknowns, combined with our knowledge and measurements of the global budgets of CO₂ and O₂.",
+    "When we looked at the ocean and land carbon sinks over the past three decades, the results were surprising and sobering.",
+    "In contrast to most computer model simulations, we did not find the land carbon sink increasing over time to keep pace with increasing fossil fuel emissions. We did, however, find a larger ocean carbon sink than predicted by most models, and we found that it has been increasing as emissions grow.",
+    "If these trends in carbon sinks continue, then in the coming decades, humans will be relying more heavily on the oceans to slow down climate change. But in the next few decades, there are reasons to believe the oceans could become less effective at absorbing carbon.",
+    "For example, warmer waters are not able to hold as much gas, such as carbon dioxide. Warmer surface waters are also less efficient at mixing into the deep ocean, which has the beneficial effect of locking carbon dioxide away from the atmosphere for many hundreds of years.",
+    "The data for the past decade hints at the possibility that while the ocean carbon sink is increasing now, its rate of increase may be slowing down.",
+    "For the oceans, most computer models agree with each other, but, for the historical period, they do not match our oxygen-based results. For the land, models vary widely from each other, and most do not match our oxygen-based results.",
+    "Computer models are essential to provide governments with feasible scenarios to avoid dangerous climate change, but to be effective they need to be better grounded in what real-world observations are showing. Nature is difficult to represent with a series of equations, and observations are few considering the size of the planet.",
+    "We believe our study improves understanding of global carbon sinks and can help lead to more reliable projections of what might happen with climate change in the coming decades. But like any scientific approach, our oxygen method also has drawbacks.",
+    "The measurements themselves are challenging, such that only about 10 research laboratories in the world are routinely doing them. Calibrating the measurements is an ongoing challenge. Earth is not helping: Warmer waters hold less gas, meaning that as oceans warm in response to climate change, they expel some oxygen into the atmosphere. We must account for this in our carbon sink calculations. And to take into account variability in ocean circulation and other ocean processes, we have to average our results over 10-year time frames.",
+    "Policymakers and the public need answers faster. We believe the solution involves both improving the atmospheric oxygen approach and using other independent approaches: measurements of carbon and oxygen in the oceans, computer models and satellites are all essential. Combining these approaches will lead to more robust understanding of the carbon cycle and climate change, and better knowledge of where these valuable carbon sinks and the global climate are headed.",
+    "Andrew Manning has previously received funding from the United Kingdom's Natural Environment Research Council (NERC), and from the European Union's Horizon Europe and European Research Council's research science funding streams.",
+    "Andrew Watson receives funding from the European Commission funded research programs,currently under OceanICU, a multi-partner project researching the ocean carbon cycle. He also receives funding from United Kingdom Research and Innovation, a research funding body of the UK government.",
+    "Eric J. Morgan received funding for this project from the National Science Foundation, the National Oceanic and Atmospheric Administration, and Schmidt Sciences LLC."
+  ],
+  "translations": [
+    "过去两个世纪里，人类燃烧化石燃料，向大气排放了数十亿吨二氧化碳，全球气温也随之升高。",
+    "对人类来说幸运的是，地球尽其所能缓冲了这一冲击。",
+    "我们的新研究显示，自 1990 年以来，全球海洋吸收了化石燃料二氧化碳排放量的 35%，全球森林和其他植物又吸收了另外的 13%。",
+    "在全球气温上升、热浪、火灾、风暴、洪水和干旱在世界各地加剧的背景下，这两大自然碳汇的重要性怎么强调都不为过。然而，科学家对这两个碳汇仍有大量不解之处——最重要的是，它们未来究竟会如何表现。",
+    "如果海洋和森林持续吸收同等数量的二氧化碳，科学家就能对未来有所预判，也知道可以采取哪些措施减缓气候变化。各国政府也能掌握自己剩余的碳预算——也就是在把全球气温控制在各方商定水平以下的前提下，还能向大气排放多少二氧化碳。",
+    "但如果这些碳汇发生变化呢？",
+    "我们研究温室气体测量已有数十年。在 2026 年 11 月 12 日发表于《Science》期刊的一项新研究中，我们介绍了一种测量这些关键碳汇的替代方法，以及它揭示出的结果。",
+    "我们发现，海洋碳汇一直在扩大，也就是说海洋正在吸收更多二氧化碳，但这种扩张可能开始放缓，未来几十年海洋吸收碳的效率会下降。我们还发现陆地碳汇并没有扩大，这多少有些出人意料。",
+    "要测量全球海洋和森林吸收了多少碳，极其困难，而且成本高得令人望而却步。",
+    "这是因为陆地和海洋的许多区域表现并不相同。一片海域或一片森林里发生的情况，可能与另一片截然不同；一年的表现与下一年也可能大相径庭，原因往往连科学家也未能完全弄清。",
+    "计算机模型有助于化解其中一些复杂性，但它们同样有局限。卫星也能帮上忙，却无法穿透云层，也看不到土壤里或中深层海洋中正在发生什么。",
+    "作为碳循环研究者，我们着手寻找一种不同的方法来测量这些碳汇。",
+    "我们的新研究从另一个角度切入这个问题。我们利用大气氧（O₂）的高精度测量，结合大气二氧化碳（CO₂）测量，来量化海洋和陆地碳汇吸收二氧化碳的情况。",
+    "这一方法之所以成立，是因为陆地、海洋和化石燃料燃烧对氧的影响各不相同：化石燃料燃烧时不仅产生 CO₂，还消耗 O₂。在陆地上，植物吸收 CO₂ 生长时会同时释放 O₂。而海洋吸收大气中的 CO₂ 时，并不会相应释放 O₂。",
+    "这意味着，只要同时测量大气中的 CO₂ 和 O₂，就能量化海洋和陆地碳汇。这是一个求解含两个未知量的两个方程的直白数学方法，再结合我们对全球 CO₂ 和 O₂ 收支的知识与测量。",
+    "当我们考察过去三十年的海洋和陆地碳汇时，结果既出人意料，也令人警醒。",
+    "与大多数计算机模型模拟的结果相反，我们没有发现陆地碳汇随时间增强、跟得上化石燃料排放增长的趋势。不过，我们发现海洋碳汇比大多数模型预测的更大，而且随着排放增长一直在增强。",
+    "如果碳汇的这些趋势延续下去，未来几十年人类将更加依赖海洋来减缓气候变化。但在接下来几十年里，也有理由相信海洋吸收碳的效率可能下降。",
+    "例如，水温升高后能容纳的气体（如二氧化碳）会减少。变暖的表层海水与深层海洋混合的效率也更低，而这种混合原本有助于把二氧化碳封存起来，使其在数百年间远离大气。",
+    "过去十年的数据暗示了一种可能：海洋碳汇目前仍在增长，但增速可能正在放缓。",
+    "就海洋而言，大多数计算机模型的结论彼此一致，但在历史时期上，它们与基于氧的测量结果不符。就陆地而言，各模型之间差异很大，且大多与基于氧的测量结果不符。",
+    "计算机模型对于向政府提供避免危险气候变化的可行情景不可或缺，但要真正发挥作用，它们需要更扎实地建立在现实观测所显示的情况之上。用一组方程来刻画大自然并不容易，而相对于地球的规模而言，观测数据又太少。",
+    "我们相信，这项研究加深了对全球碳汇的理解，有助于对未来几十年气候变化可能出现的走向做出更可靠的预测。但和任何科学方法一样，我们的氧方法也有缺陷。",
+    "测量本身颇具挑战，全世界只有约 10 个研究实验室在常规开展。校准这些测量也是一项持续存在的难题。地球还不配合：水温越高，容纳的气体越少，这意味着海洋因气候变化而变暖时，会把一部分氧释放到大气中。我们在计算碳汇时必须把这一点考虑进去。而要兼顾海洋环流及其他海洋过程的变异性，我们还必须对 10 年时间尺度上的结果取平均。",
+    "政策制定者和公众需要更快得到答案。我们认为，解决办法既包括改进大气氧方法，也包括采用其他独立手段：海洋中碳与氧的测量、计算机模型和卫星都不可或缺。把这些手段结合起来，才能更可靠地理解碳循环与气候变化，也才能更清楚地知道这些宝贵碳汇和全球气候将走向何方。",
+    "Andrew Manning 此前曾获得英国自然环境研究理事会（NERC）以及欧盟“地平线欧洲”计划和欧洲研究理事会科研资助渠道的经费支持。",
+    "Andrew Watson 获得欧盟委员会资助的研究项目经费，目前参与 OceanICU——一个研究海洋碳循环的多方合作项目。他还获得英国政府科研资助机构英国研究与创新署（UKRI）的经费支持。",
+    "Eric J. Morgan 的这项研究获得美国国家科学基金会（NSF）、美国国家海洋和大气管理局（NOAA）以及 Schmidt Sciences LLC 的经费支持。"
+  ],
+  "vocab": [
+    {
+      "word": "soften",
+      "meaning": "缓和"
+    },
+    {
+      "word": "absorb",
+      "meaning": "吸收"
+    },
+    {
+      "word": "sink",
+      "meaning": "碳汇"
+    },
+    {
+      "word": "expand",
+      "meaning": "扩张"
+    },
+    {
+      "word": "complexity",
+      "meaning": "复杂性"
+    },
+    {
+      "word": "sobering",
+      "meaning": "发人深省"
+    },
+    {
+      "word": "feasible",
+      "meaning": "可行的"
+    },
+    {
+      "word": "calibrate",
+      "meaning": "校准"
+    }
+  ],
+  "author": "Andrew C. Manning, Visiting Professor of Carbon Cycle Science, Rochester Institute of Technology",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/oceans-and-forests-have-absorbed-roughly-half-our-carbon-emissions-for-decades-slowing-climate-change-but-can-they-keep-it-up-296498",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5967",
+  "levelScore": 54.8,
+  "levelMethod": "readen-source-cefr"
+}

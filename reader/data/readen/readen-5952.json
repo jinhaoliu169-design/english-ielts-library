@@ -1,0 +1,86 @@
+{
+  "id": "readen-5952",
+  "readenId": "5952",
+  "title": "The Architect Behind M1 Says Milliwatts Now Decide Gigawatts",
+  "titleZh": "造 iPhone 芯片的人说，省下的毫瓦乘以百万颗核心",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果前 CPU 首席架构师杰拉德·威廉姆斯三世称，尽管业界追捧 GPU，CPU 仍是 AI 数据中心不可替代的「调度中枢」。他创办的 NUVACORE 用 AI 把性能建模阶段从 7–12 个月压缩到 2–3 个月，并主张把手机芯片的毫瓦级省电用到服务器上。",
+  "originalSummary": "Gerard Williams argues the CPU is the hidden organiser of AI data centres, and that mobile-era power discipline is worth 2–3× compute in the same envelope.",
+  "wordCount": 366,
+  "declaredWordCount": 366,
+  "complete": true,
+  "createdAt": "2026-11-13T04:33:04.357Z",
+  "paragraphs": [
+    "Gerard Williams III, who ran CPU architecture at Apple, argued in a Bloomberg Power On interview that the CPU — not the GPU everyone is chasing — is the part of an AI data centre that actually organises the work.",
+    "Williams led the CPU architecture behind Apple's A-series and M-series chips, from the A7, the first 64-bit mobile processor, to the M1, which moved the Mac off Intel. He left in 2019 to co-found NUVIA, which Qualcomm bought, producing the Oryon core; in 2026 he co-founded NUVACORE, which designs chips for AI data centres.",
+    "His framing: the GPU is the engine, and the CPU is the dispatch centre. Large language models do their parallel arithmetic on accelerators, but memory scheduling, security enforcement, the operating system and the genuinely serial parts of a job all land on CPUs. Strip those out and the accelerators have nothing to accelerate.",
+    "NUVACORE's design is built around what he calls a core-first architecture: the core is developed without committing in advance to x86, ARM or RISC-V, and the instruction set is chosen later, per ecosystem. That is a bet that the core itself, rather than the instruction set, is where the advantage is.",
+    "The timeline claim is the most concrete part of the interview. Designing a high-performance CPU from scratch normally takes two and a half to three years, of which seven to twelve months goes to performance modelling and design evaluation. With AI tools, NUVACORE has compressed that phase to two to three months.",
+    "He is careful about what that means. AI is a capability extension for the design team — it buys engineers time to try more aggressive ideas — but models are not reliably correct, so senior engineers still have to verify the result. A chip that ships with a subtle error does not get a second version next quarter.",
+    "The other thread is power. Mobile chips were designed under a discipline of milliwatts, because battery life depended on it. AI data centres now consume gigawatts. If the same habits transfer to server CPUs, a few milliwatts saved per core multiplied by millions of cores is the difference between one unit of compute and two or three in the same power and space budget."
+  ],
+  "translations": [
+    "曾在苹果主管 CPU 架构的杰拉德·威廉姆斯三世在彭博社 Power On 访谈中提出：AI 数据中心里真正负责组织工作的那一块是 CPU，而不是大家都在追的 GPU。",
+    "威廉姆斯主导了苹果 A 系列与 M 系列的 CPU 架构，从首款 64 位移动处理器 A7，到把 Mac 从 Intel 转向自研的 M1。他 2019 年离开苹果联合创办 NUVIA，该公司被高通收购、产出 Oryon 核心；2026 年他又联合创办了做 AI 数据中心芯片的 NUVACORE。",
+    "他的框架是：GPU 是引擎，CPU 是调度中心。大语言模型的并行算术跑在加速器上，但内存调度、安全机制、操作系统，以及任务中真正串行的部分，都落在 CPU 身上。把这些抽掉，加速器就没有东西可加速。",
+    "NUVACORE 的设计围绕他所说的「核心优先」架构：先做核心，不预先绑定 x86、ARM 或 RISC-V，等核心成型后再针对具体生态选择指令集。这是一个押注——优势在核心本身，而不在指令集。",
+    "访谈里最具体的部分是时间表。从零设计一颗高性能 CPU 通常需要两年半到三年，其中七到十二个月用于性能建模与设计评估。借助 AI 工具，NUVACORE 把这个阶段压缩到了两到三个月。",
+    "他对这意味着什么很谨慎。AI 是设计团队的「能力延伸」——它替工程师省出时间，去尝试更激进的方案——但模型并不可靠，结果仍要由资深工程师验证。一颗带着隐蔽错误出厂的芯片，可没有下个季度再修一次的机会。",
+    "另一条线索是功耗。手机芯片是在毫瓦的纪律下设计出来的，因为续航全靠它。而 AI 数据中心现在以吉瓦计。如果把这套习惯搬到服务器 CPU 上，每颗核心省下的几毫瓦乘以数百万颗核心，就是同样的电力与空间预算里，一份算力与两三份算力的区别。"
+  ],
+  "vocab": [
+    {
+      "word": "architecture",
+      "meaning": "架构"
+    },
+    {
+      "word": "accelerator",
+      "meaning": "加速器"
+    },
+    {
+      "word": "instruction set",
+      "meaning": "指令集"
+    },
+    {
+      "word": "serial",
+      "meaning": "串行的"
+    },
+    {
+      "word": "modelling",
+      "meaning": "建模"
+    },
+    {
+      "word": "aggressive",
+      "meaning": "激进的；大胆的"
+    },
+    {
+      "word": "verify",
+      "meaning": "验证"
+    },
+    {
+      "word": "milliwatt",
+      "meaning": "毫瓦"
+    },
+    {
+      "word": "gigawatt",
+      "meaning": "吉瓦"
+    },
+    {
+      "word": "envelope",
+      "meaning": "（预算）包线；上限范围"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5952",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 47.7,
+  "levelMethod": "readen-source-cefr"
+}

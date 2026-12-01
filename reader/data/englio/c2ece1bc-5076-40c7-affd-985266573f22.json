@@ -1,0 +1,27 @@
+{
+  "id": "c2ece1bc-5076-40c7-affd-985266573f22",
+  "title": "Jersey Officials Warn About Dangers of AI-Generated Images",
+  "titleZh": "泽西岛信息专员与其他官员联合签署声明，警告人工智能生成图像的风险，特别是未经同意制作可识别个人的逼真图像和视频，并发布指导帮助人们保护自己。",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "BBC",
+  "reference": "BBC",
+  "sourceUrl": "https://englio.ai/article/c2ece1bc-5076-40c7-affd-985266573f22",
+  "sourceHome": "https://www.bbc.com/",
+  "summary": "泽西岛信息专员与其他官员联合签署声明，警告人工智能生成图像的风险，特别是未经同意制作可识别个人的逼真图像和视频，并发布指导帮助人们保护自己。",
+  "wordCount": 232,
+  "declaredWordCount": 200,
+  "complete": true,
+  "createdAt": "2026-02-24T03:10:36.028445+00:00",
+  "paragraphs": [
+    "People are being warned about the dangers of AI generated images, by official in Jersey. The island's Information Commissioner Paul Vane is one of a number of officials to sign a statement calling for greater oversight of online image generation. He said: \"It's too easy to think 'it'll never happen to us', and we owe it to our community, and especially our young people, to educate how to use AI ethically and safely.\"",
+    "Along with counterparts in Guernsey, he issued guidance explaining steps individuals could take to protect themselves. The Jersey Office of the Information Commissioner said it had signed the joint statement along with 60 other jurisdictions, following \"serious concerns\" about AI systems being used to generate \"realistic images and videos depicting identifiable individuals without their knowledge and consent\".",
+    "Vane said: \"AI tools that can generate or alter images and video are advancing rapidly. When used responsibly they hold tremendous promise. But as recent reporting makes clear, they are already being used to harm real people\".",
+    "Last week, a social media account which posted \"deeply inappropriate deepfake content\" which \"targeted school staff\" sparked an investigation from police in Jersey.",
+    "Working with counterparts in Guernsey's Office of the Data Protection Authority, guidance has been issued to help people protect themselves. It includes things like limiting what you share online, being cautious with AI platforms and speaking to children about how they use them."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 25.35,
+  "levelMethod": "full-text-cefr-v1"
+}

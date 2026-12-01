@@ -1,0 +1,84 @@
+{
+  "id": "readen-5362",
+  "readenId": "5362",
+  "title": "Ferrari Is Selling Fewer Cars and Making More Money",
+  "titleZh": "法拉利卖得更少，赚得更多",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "法拉利第三季度交付量同比减少 33 辆，调整后 EBITDA 却增长 12% 至 7.53 亿欧元，并上调 2026 年预期。360 万欧元的限量超跑 F80 拉高了产品结构，首款纯电车型 Luce 的 2027 年配额已全部订满。",
+  "originalSummary": "Deliveries fell by 33 cars, profit rose 12%. A €3.6 million limited-run supercar lifted the mix, and the entire 2027 allocation of Ferrari's first EV is already sold.",
+  "wordCount": 280,
+  "declaredWordCount": 280,
+  "complete": true,
+  "createdAt": "2026-11-04T04:31:52.960Z",
+  "paragraphs": [
+    "Ferrari raised its guidance for 2026 on 3 November after third-quarter profit and revenue beat expectations, and its shares rose as much as 4.7%. The company now expects adjusted EBITDA of at least €3.0 billion this year, up from at least €2.97 billion.",
+    "Core profit for the quarter — earnings before interest, tax, depreciation and amortisation, adjusted — climbed 12% to €753 million, ahead of the €739 million analysts had forecast. Revenue also came in above consensus, and Ferrari nudged up its full-year net revenue target. Investors watch this figure closely because it strips out financing and accounting choices and comes close to the cash the business actually generates.",
+    "The striking part is how it got there. Deliveries fell to 3,368 cars, 33 fewer than a year earlier. Profit rose anyway, because the mix moved upward — that is, the balance between cheaper and more expensive models, which is the number luxury carmakers manage most closely. the F80, a limited-run supercar priced at €3.6 million, took a larger share of sales, and the company's customisation business kept earning well.",
+    "That is the luxury-car model in a single quarter — sell fewer vehicles, charge more for each, and let buyers spend again on personalisation. Volume is almost beside the point.",
+    "Demand does not appear to be the constraint. Ferrari says its order book now stretches into 2028, and the entire 2027 allocation of its first electric model, the Luce, is already spoken for. Deliveries of the Luce begin this quarter, with press and customer test drives planned for early 2027.",
+    "Chief executive Benedetto Vigna said the order book was healthy and that geopolitical tension had not dented demand. Two more models are due this year. Investors, at least, were persuaded: the stock, down earlier in the day, finished up 2.9%."
+  ],
+  "translations": [
+    "法拉利在 11 月 3 日上调了 2026 年业绩指引——此前第三季度利润与营收均超出预期，股价一度上涨 4.7%。公司目前预计今年调整后 EBITDA 至少为 30 亿欧元，高于此前至少 29.7 亿欧元的预期。",
+    "当季核心利润（调整后的息税折旧摊销前利润）增长 12% 至 7.53 亿欧元，高于分析师预期的 7.39 亿欧元。营收同样超出市场一致预期，法拉利还小幅上调了全年净营收目标。投资者紧盯这个数字，因为它剔除了融资与会计口径的影响，接近企业真正产生的现金。",
+    "值得注意的是一利润是怎么来的。交付量降至 3368 辆，同比减少 33 辆。利润却仍然上升，因为产品结构在上移——也就是便宜车型与昂贵车型之间的比例，而这正是豪华车企盯得最紧的数字：售价 360 万欧元的限量超跑 F80 占比提高，公司的定制业务也持续贡献可观收入。",
+    "这就是一个季度里的豪华车模式——卖更少的车，每辆收更多钱，再让买家为个性化定制花一次钱。销量几乎不是重点。",
+    "需求看起来并不构成约束。法拉利称订单已排到 2028 年，首款纯电车型 Luce 的 2027 年配额已全部订出。Luce 将在本季度开始交付，面向媒体与客户的试驾安排在 2027 年初。",
+    "首席执行官贝内代托·维尼亚表示订单情况良好，地缘政治紧张并未削弱需求。今年还有两款新车。至少投资者被说服了：股价当日早些时候下跌，最终收涨 2.9%。"
+  ],
+  "vocab": [
+    {
+      "word": "guidance",
+      "meaning": "业绩指引"
+    },
+    {
+      "word": "EBITDA",
+      "meaning": "息税折旧摊销前利润"
+    },
+    {
+      "word": "consensus",
+      "meaning": "市场一致预期"
+    },
+    {
+      "word": "mix",
+      "meaning": "产品结构"
+    },
+    {
+      "word": "allocation",
+      "meaning": "配额；分配量"
+    },
+    {
+      "word": "customisation",
+      "meaning": "个性化定制"
+    },
+    {
+      "word": "dent",
+      "meaning": "削弱；打击"
+    },
+    {
+      "word": "stretch into",
+      "meaning": "延伸至"
+    },
+    {
+      "word": "volume",
+      "meaning": "销量"
+    },
+    {
+      "word": "nudge up",
+      "meaning": "小幅上调"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5362",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 44.4,
+  "levelMethod": "readen-source-cefr"
+}

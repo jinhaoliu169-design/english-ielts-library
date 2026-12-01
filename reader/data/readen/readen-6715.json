@@ -1,0 +1,88 @@
+{
+  "id": "readen-6715",
+  "readenId": "6715",
+  "title": "Google's Gemini Can Now Drive Your Mac, and Apple Has Been Preparing for It",
+  "titleZh": "谷歌的 Gemini 现在能操作你的 Mac 了",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "谷歌为 macOS 版 Gemini 推出「电脑操控」功能：AI 可在后台窗口点击、输入、填表、跨应用完成任务，带实时预览与关键操作确认，用户可选允许访问哪些应用。要求 Apple Silicon、macOS Sequoia 15.0+ 与付费订阅；苹果两天前的权限拆分早于此发布。",
+  "originalSummary": "It clicks, types and fills forms in a background window, with a live preview. Apple's new permission splits landed two days before the launch.",
+  "wordCount": 399,
+  "declaredWordCount": 399,
+  "complete": true,
+  "createdAt": "2026-11-20T00:32:32.690Z",
+  "paragraphs": [
+    "Google has given the Mac version of Gemini a feature called Computer Use, which lets the assistant operate desktop applications, open local files and browse the web to finish tasks that take several steps. It is being rolled out gradually to English-speaking users in the United States.",
+    "You describe the job in ordinary language. Gemini then switches between applications, clicking, typing, filling in forms and working through menus. Google's examples include processing a batch of photographs, pulling information out of a local PDF and putting it into an online form, building a presentation from live data, and listing goods for sale on a second-hand marketplace.",
+    "The assistant works in a separate background window, so it does not take over the main screen or the pointer. A live preview in the chat shows what it is doing, and the task can be paused or stopped at any point. For actions that matter, Gemini asks for confirmation first.",
+    "Permissions are deliberately narrow. Rather than handing over control of the whole machine, the user chooses which applications Gemini may reach.",
+    "The requirements are specific: an Apple Silicon Mac running macOS Sequoia 15.0 or later, a user aged 18 or over, a personal Google account and a subscription to Google AI Plus, Pro or Ultra.",
+    "The timing is the interesting part. Google's launch came two days after Apple's developer note on macOS 27.3 Beta 2, which reworks the permissions around device control, data access and full disk access. The old setting is split, so that a user can name the specific programs an app may control and the folders it may read, and can require confirmation each time rather than granting standing access. Apple is also adding a transparency indicator in the menu bar when one app controls another.",
+    "Apple said full disk access puts many kinds of data on a Mac at risk, and that finer permissions would make clearer what an app can read and control. The Verge reported that the change is connected to the risks that come with AI agents becoming common — while noting that Apple's work began before Google's launch and is not a response to this particular product.",
+    "So the two announcements arrive together, in an order that suits nobody's narrative. An assistant that can drive your desktop is exactly the kind of software Apple's new permission model is built for, and it appeared while that model was still in beta."
+  ],
+  "translations": [
+    "谷歌给 macOS 版 Gemini 增加了一个叫「电脑操控」的功能：这位助手可以操作桌面应用、打开本地文件、浏览网页，完成需要多个步骤的任务。该功能正逐步向美国地区的英语用户开放。",
+    "你用日常语言描述任务，Gemini 就在不同应用之间切换，点击、输入、填写表单、走菜单。谷歌举的例子包括批量处理照片、从本地 PDF 里提取信息填进在线表单、用实时数据做一份演示文稿，以及在二手平台上架商品。",
+    "这个助手在一个独立的后台窗口里工作，不会占用主屏幕和鼠标指针。聊天界面里的实时预览会显示它在做什么，任务可以随时暂停或停止。对于重要的操作，Gemini 会先征得确认。",
+    "权限是有意收窄的。用户不是把整台机器的控制权交出去，而是自己选择 Gemini 可以访问哪些应用。",
+    "要求很具体：搭载 Apple Silicon 芯片、运行 macOS Sequoia 15.0 或更新版本的 Mac；用户年满 18 岁；使用个人 Google 账号，并订阅 Google AI Plus、Pro 或 Ultra。",
+    "有意思的是时间点。谷歌发布的两天前，苹果刚就 macOS 27.3 Beta 2 发出开发者说明，重做了设备控制、数据访问与完全磁盘访问这几项权限。原有设置被拆开，用户可以指定某个应用能控制哪些程序、能读哪些文件夹，也可以要求每次确认而不是一次性长期授权。当一个应用控制另一个应用时，苹果还会在菜单栏加一个透明度提示。",
+    "苹果说，完全磁盘访问会让 Mac 上的多种数据面临风险，更细的权限能让用户更清楚一个应用能读什么、能控什么。《The Verge》报道称，这一改动与 AI 智能体普及带来的风险有关——同时也指出，苹果的工作早于谷歌这次发布，并不是针对这款产品的临时反应。",
+    "于是两条消息一起到来，顺序对谁的说法都不太有利。一个能操控你桌面的助手，正是苹果这套新权限模型为之准备的那类软件；而它出现的时候，这套模型还在测试版里。"
+  ],
+  "vocab": [
+    {
+      "word": "assistant",
+      "meaning": "助手"
+    },
+    {
+      "word": "desktop",
+      "meaning": "桌面"
+    },
+    {
+      "word": "permission",
+      "meaning": "权限"
+    },
+    {
+      "word": "background window",
+      "meaning": "后台窗口"
+    },
+    {
+      "word": "preview",
+      "meaning": "预览"
+    },
+    {
+      "word": "confirmation",
+      "meaning": "确认"
+    },
+    {
+      "word": "subscription",
+      "meaning": "订阅"
+    },
+    {
+      "word": "split",
+      "meaning": "拆分"
+    },
+    {
+      "word": "indicator",
+      "meaning": "提示标识"
+    },
+    {
+      "word": "standing access",
+      "meaning": "长期授权"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6715",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 43.5,
+  "levelMethod": "readen-source-cefr"
+}

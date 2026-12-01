@@ -1,0 +1,88 @@
+{
+  "id": "readen-6719",
+  "readenId": "6719",
+  "title": "A Former Anthropic Researcher Marked Its IPO by Demanding a Ban",
+  "titleZh": "Anthropic 上市当天，前研究员在总部外要求禁止递归自我改进",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Anthropic 前研究员雅各布·考克森在公司上市当天于旧金山总部外与数十名抗议者集会，要求禁止「递归自我改进」——即让 AI 参与训练下一代 AI。他说买不买股票并不重要；Anthropic 招股书写明让 AI 无监督设计下一代模型并不安全。",
+  "originalSummary": "Jacob Coxon and dozens of protesters gathered outside the San Francisco office. “Whether they buy shares is irrelevant,” he said.",
+  "wordCount": 354,
+  "declaredWordCount": 354,
+  "complete": true,
+  "createdAt": "2026-11-20T10:32:40.812Z",
+  "paragraphs": [
+    "Jacob Coxon left Anthropic in September, saying he was worried about where the technology was heading. On Wednesday, the day the company's shares began trading, he stood outside its San Francisco headquarters with dozens of other people and asked for a ban.",
+    "“Whether they buy shares is irrelevant,” he said in an interview. “We have to stop recursive self-improvement.”",
+    "That term needs explaining, because the whole argument turns on it. Recursive self-improvement means letting a powerful AI system take part in training the next one. Each generation is then built with help from the last, and the pace of improvement stops depending on how fast people can work.",
+    "The protesters carried signs and chanted. Speeches came from Coxon, from Daniel Kokotajlo, a former OpenAI researcher, and from the YouTuber Rob Miles. Members of the group Stop AI arrived later and blocked the building entrance.",
+    "Anthropic has not dismissed the concern. Its listing prospectus states that letting AI design the next generation of models entirely on its own, without supervision, is not safe, and that the company is considering changing its policy so that frontier development stays under human control. An independent report from the AI safety group METR also found that AI is helping Anthropic speed up its research.",
+    "Coxon does not think that is enough. He called on the company to lobby the government and to work with other firms for a full ban. “At this point the companies are the problem,” he said. “In 2027 there will be only a few places in the world where recursive self-improvement is possible, and this is one of them.”",
+    "Both he and Kokotajlo said that researchers often express worry in private. Kokotajlo put it bluntly: this is the sort of thing that comic-book mad scientists do.",
+    "The awkwardness of the scene is worth noting. A company that has written the risk into its own filings was being picketed on the day it raised money from the public, by people who say the filings describe a problem the company is not solving. Both statements can be true at once, which is roughly the state of the argument."
+  ],
+  "translations": [
+    "雅各布·考克森今年 9 月离开 Anthropic，说自己担心这项技术会走向哪里。周三，也就是公司股票开始交易的那天，他和其他数十人站在旧金山总部外，要求禁掉它。",
+    "「他们买不买股票根本不重要，」他在一次采访中说，「我们必须阻止递归自我改进。」",
+    "这个词需要解释，因为整场争论都压在它上面。递归自我改进，是指让一个强大的 AI 系统参与训练下一代系统。这样一来，每一代都由上一代帮忙搭出来，改进的速度就不再取决于人能工作多快。",
+    "抗议者举着标语、喊口号。演讲的有考克森、OpenAI 前研究员丹尼尔·科科塔伊洛，以及 YouTuber 罗布·迈尔斯。稍后赶到的组织 Stop AI 成员堵住了办公楼入口。",
+    "Anthropic 并没有否认这个担忧。它的上市招股说明书写明：让 AI 完全自主、在缺乏监督的情况下设计下一代模型，并不安全；公司正在考虑修改政策，让前沿模型的开发仍处在人的掌控之下。AI 安全机构 METR 的一份独立报告也发现，AI 正在帮 Anthropic 加快研究进度。",
+    "考克森认为这还不够。他呼吁公司去游说政府，并与其他企业合作推动全面禁止。「到了这个地步，企业本身就是问题，」他说，「2027 年，全世界只有少数几个地方有可能实现递归自我改进，这里就是其中之一。」",
+    "他和科科塔伊洛都说，研究者私下里常常表达担忧。科科塔伊洛说得更直白：这种事，是漫画里那些疯狂科学家才会干的。",
+    "这一幕的尴尬值得记一笔。一家把风险写进自己文件里的公司，在向公众募资的那天被人堵在门口，而堵门的人说：这些文件描述的是一个公司并没有在解决的问题。两句话可以同时成立——这差不多就是这场争论目前的状况。"
+  ],
+  "vocab": [
+    {
+      "word": "recursive",
+      "meaning": "递归的"
+    },
+    {
+      "word": "self-improvement",
+      "meaning": "自我改进"
+    },
+    {
+      "word": "protest",
+      "meaning": "抗议"
+    },
+    {
+      "word": "chant",
+      "meaning": "喊口号"
+    },
+    {
+      "word": "prospectus",
+      "meaning": "招股说明书"
+    },
+    {
+      "word": "supervision",
+      "meaning": "监督"
+    },
+    {
+      "word": "frontier",
+      "meaning": "前沿的"
+    },
+    {
+      "word": "lobby",
+      "meaning": "游说"
+    },
+    {
+      "word": "ban",
+      "meaning": "禁令"
+    },
+    {
+      "word": "in private",
+      "meaning": "私下"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6719",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 38.9,
+  "levelMethod": "readen-source-cefr"
+}

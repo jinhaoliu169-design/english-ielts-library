@@ -1,0 +1,84 @@
+{
+  "id": "readen-5488",
+  "readenId": "5488",
+  "title": "MUJI's Data Breach Is Wider Than First Disclosed",
+  "titleZh": "无印良品的数据泄露比最初说的更严重",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "良品计划更新泄露通报：影响范围扩大到网络商城用户，部分涉及姓名、地址、电话；约 109 万张「MUJI Card」联名信用卡的完整卡号、卡 ID 与生日泄露，但不含持卡人姓名、有效期与 CVV。",
+  "originalSummary": "The update adds online-store users, names, addresses and phone numbers — and full card numbers for about 1.09 million co-branded cards, though not names, expiry dates or CVVs.",
+  "wordCount": 294,
+  "declaredWordCount": 294,
+  "complete": true,
+  "createdAt": "2026-11-06T00:32:02.420Z",
+  "paragraphs": [
+    "The company behind MUJI has widened its account of a data breach first disclosed on 30 October, when it reported that about 27.26 million customer records had leaked from its app, including email addresses, dates of birth and gender. Credit card data, names and addresses were said at the time to be unaffected.",
+    "The update says otherwise, in part. The affected group now includes users of the online store, not just the app, and for some of them the exposed data extends to names, addresses and telephone numbers.",
+    "The more serious disclosure concerns the MUJI Card, a co-branded credit card issued by Credit Saison. About 1.09 million cards belonging to members who joined before July 2021 are affected, of which roughly 345,000 are still valid. What leaked includes full card numbers, the MUJI Card ID and dates of birth.",
+    "It does not include cardholder names, expiry dates or the CVV code printed on the back — the details that would make a number straightforwardly usable. Separately, about 120 users who had stored card information in the app or the online store may have had their card data accessed, including the cardholder's name; in those cases only the first six and last two digits of the number were exposed.",
+    "The company says it will contact affected customers individually by email or letter, and that Credit Saison will help reach cardholders whose details are too incomplete to contact directly.",
+    "So far, MUJI says it has found no sign of the data appearing on the dark web or elsewhere, and no evidence of fraud or misuse. That is a statement about the present rather than a guarantee about the future, which is why the ordinary advice still holds: watch the card, and treat any message that already knows your date of birth with suspicion."
+  ],
+  "translations": [
+    "经营无印良品的良品计划扩大了对一起数据泄露事件的说明。这起事件最初于 10 月 30 日披露，当时公司称其 App 约有 2726 万条客户信息外泄，涉及电子邮箱、出生日期与性别，并表示信用卡信息、姓名与住址未受影响。",
+    "最新通报部分推翻了这一点。受影响人群现在还包括网络商城的用户，而不只是 App 用户；其中部分人的姓名、地址与电话号码也包含在内。",
+    "更严重的披露涉及「MUJI Card」——由 Credit Saison 发行的联名信用卡。约 109 万张由 2021 年 7 月前入会会员持有的卡片受影响，其中约 34.5 万张仍在有效期内。泄露内容包括完整卡号、MUJI Card ID 与出生日期。",
+    "但不包括持卡人姓名、有效期，以及印在卡背面的 CVV 码——正是这些信息让一串卡号可以被直接使用。另外，约 120 名在 App 或网络商城绑定过信用卡信息的用户，其卡片信息可能被访问，包括持卡人姓名；这些个案中只泄露了卡号前六位与后两位。",
+    "公司表示将通过电子邮件或纸质信函逐一通知受影响客户，对于资料不全、无法直接联系的持卡人，将由 Credit Saison 协助联络。",
+    "截至目前，良品计划称未发现这些数据出现在暗网或其他渠道，也没有证据表明已发生欺诈或滥用。这是对现状的陈述，而不是对未来的保证——所以常规建议依然成立：盯住这张卡，并对任何已经知道你生日的消息保持警惕。"
+  ],
+  "vocab": [
+    {
+      "word": "breach",
+      "meaning": "（数据）泄露事件"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露"
+    },
+    {
+      "word": "leak",
+      "meaning": "泄露"
+    },
+    {
+      "word": "co-branded",
+      "meaning": "联名的"
+    },
+    {
+      "word": "CVV",
+      "meaning": "卡片安全码"
+    },
+    {
+      "word": "expiry date",
+      "meaning": "有效期"
+    },
+    {
+      "word": "dark web",
+      "meaning": "暗网"
+    },
+    {
+      "word": "misuse",
+      "meaning": "滥用"
+    },
+    {
+      "word": "affected",
+      "meaning": "受影响的"
+    },
+    {
+      "word": "suspicion",
+      "meaning": "怀疑"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5488",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 48.1,
+  "levelMethod": "readen-source-cefr"
+}

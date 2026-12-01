@@ -1,0 +1,26 @@
+{
+  "id": "7e247bfe-1123-4fd7-8cb6-d8d2aa042786",
+  "title": "Hyundai's Plan to Deploy 30,000 Humanoid Robots in Car Manufacturing",
+  "titleZh": "",
+  "level": "A2",
+  "levelZh": "A2",
+  "topic": "科技",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/7e247bfe-1123-4fd7-8cb6-d8d2aa042786",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "现代汽车计划在未来十年内使用3万台名为Atlas的人形机器人制造汽车。这些机器人由现代子公司制造，将通过学习人类动作并与人类协作工作，尽管可能导致部分工作岗位减少。",
+  "wordCount": 133,
+  "declaredWordCount": 147,
+  "complete": true,
+  "createdAt": "2026-02-24T00:40:42.739316+00:00",
+  "paragraphs": [
+    "Hyundai has plans to use 30,000 humanoid robots to make its cars. This will happen over the next decade. The humanoids are called Atlas. They are being made by a Hyundai subsidiary.",
+    "Hyundai said Atlas would advance human-robot collaboration, and assist in \"evolving hardware-driven robotics…designed to amplify human potential\". Hyundai acknowledged that people could lose their jobs because of Atlas. It added that people would have to train it.",
+    "A life-sized Atlas was put on show in Las Vegas. It wowed people with its amazing skills. Its movements were very human-like. It swung its arms, marched around, and demonstrated great balance.",
+    "The humanoids will work alongside humans. The robots will learn movements via AI software. The robot's maker said: \"The convergence of robotics and AI…will make human life safer and more enriching.\""
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 14.73,
+  "levelMethod": "full-text-cefr-v1"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "d00c1600-af8b-4914-8d52-2d86d8ffe53c",
+  "title": "Japan's First Female Prime Minister",
+  "titleZh": "",
+  "level": "A1",
+  "levelZh": "A1",
+  "topic": "政治",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/d00c1600-af8b-4914-8d52-2d86d8ffe53c",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "日本迎来首位女首相Sanae Takaichi，她通过与右翼政党合作赢得职位，面临降低食品价格、保障就业和应对老龄化等挑战。她曾在美国生活，有音乐、体育和政治背景，人们期待她推动性别平等和同性婚姻。",
+  "wordCount": 103,
+  "declaredWordCount": 120,
+  "complete": true,
+  "createdAt": "2026-02-24T01:11:32.612801+00:00",
+  "paragraphs": [
+    "Japan has its first female prime minister. Sanae Takaichi is the country's 104th leader. Takaichi made a deal with a right-wing party to win. However, she has a difficult job. Japanese people want lower food prices and job security. They are worried about the growing number of old people.",
+    "Sanae Takaichi has had an interesting life. She played drums in a rock band. She supports Osaka soccer and baseball teams. She also had a powerful motorbike. She lived in the USA and wrote books about politics. She also worked as a TV anchor.",
+    "Women hope Takaichi will support gender equality and same-sex marriage."
+  ],
+  "levelOriginal": "A2",
+  "levelScore": 7.29,
+  "levelMethod": "full-text-cefr-v1"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-752",
+  "readenId": "752",
+  "title": "A Fusion Startup Says It Can Make Gold From Mercury. It Won't Say How Much.",
+  "titleZh": "聚变初创公司称汞可变金，却不肯说产了多少",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "旧金山初创公司 Marathon Fusion 声称，聚变中子可把汞变成黄金，速率是欧洲核子研究组织 2025 年纪录的十倍。但公司没有公布产量、纯度与成本，成果也未经独立验证。",
+  "originalSummary": "A San Francisco fusion startup says neutrons from a deuterium-tritium reaction can turn mercury into gold at ten times the rate of CERN's 2025 record. It has released gamma-ray spectra, but no yield, purity or cost figures, and no outside team has checked the work.",
+  "wordCount": 526,
+  "declaredWordCount": 526,
+  "complete": true,
+  "createdAt": "2026-10-24T04:30:52.986Z",
+  "paragraphs": [
+    "Marathon Fusion, a startup in San Francisco, says the high-energy neutrons released by a fusion reaction can turn mercury into gold, and that it is doing so at ten times the rate of the record CERN published in 2025. What the company has not disclosed is how much gold it actually made. No outside team has verified the result, and Marathon has released no figures for yield, purity, recovery efficiency or production cost. The claim, if it holds up, would move a particle-physics curiosity closer to a manufacturing process.",
+    "The underlying physics is established. In a deuterium-tritium reaction, neutrons emerge with about 14 mega-electronvolts of energy. When one of them strikes a mercury-198 nucleus, the nucleus absorbs it and becomes mercury-197, which is radioactive and decays with a half-life the company puts at roughly 64 hours. The decay product is gold-197, the only stable isotope of gold. Marathon's proposal, sketched in a preprint that has not been peer-reviewed, is to place the mercury inside the reactor's blanket, the layer that absorbs neutrons. There, the same process that makes gold would also breed tritium, the fuel a fusion plant consumes.",
+    "The benchmark Marathon cites is itself minuscule. CERN's ALICE experiment reported in 2025 that four years of lead-ion collisions in the Large Hadron Collider had produced roughly 29 picograms of gold nuclei, far too little to see. Marathon says its rate is ten times higher, but it does not explain what it is measuring: total mass, nuclei per second, or atoms per hour of irradiation. Those are very different claims.",
+    "The company did publish gamma-ray spectra that it says carry the signature of mercury-197 and gold-197. A spectrum is consistent with transmutation, but a spectrum is not an assay. The machine behind it is also small: Marathon's current reactor runs at about 1 kilowatt of fusion power, roughly one-millionth of a gigawatt. Its model projects as much as two tonnes of gold a year, but only on the basis of a gigawatt-scale plant that has not been built.",
+    "Selling the metal would raise a second problem. Freshly made gold would still contain radioactive isotopes, so it would have to be stored while they decay and then processed. Under different assumptions, Marathon's model puts that waiting period somewhere between seven and eighteen years. Gold that cannot be sold for a decade is not the same asset as gold in a vault.",
+    "The more plausible near-term product may not be gold at all. Marathon says it has also bombarded zinc with fusion neutrons to make copper-64 and copper-67, isotopes used in cancer imaging and targeted radiotherapy. Medical demand for those materials already exists, and small quantities command high prices. Confirming any of it, though, still requires primary data that outsiders can examine.",
+    "Marathon was founded in 2023 and closed a $5.9 million seed round the following year. It is building a compact reactor in San Francisco with the aim of setting a power-density record, and lists neutron services and isotope production alongside fusion hardware as its business lines. The long-term goal is ordinary electricity, from a large fusion plant feeding the grid. Gold, if it ever arrives in useful amounts, would be a by-product of getting there."
+  ],
+  "translations": [
+    "旧金山初创公司 Marathon Fusion 声称，聚变反应释放的高能中子可以把汞变成黄金，而且速率是欧洲核子研究组织 2025 年公布纪录的十倍。但公司没有说明究竟造出了多少黄金。目前没有任何外部团队验证过这一结果，Marathon 也没有公布产量、纯度、回收效率或生产成本。这一说法若能成立，一项粒子物理层面的奇观就离制造工艺更近了一步。",
+    "背后的物理原理是成熟的。氘氚聚变放出的中子能量约为 14 兆电子伏特，这样的中子撞上汞-198 原子核后会被吸收，生成放射性的汞-197，公司称其半衰期约为 64 小时。衰变产物正是金-197，也就是金唯一稳定的同位素。Marathon 在一篇尚未经过同行评议的预印本论文中提出的方案，是把汞放进反应堆的包层，也就是吸收中子的那一层；在那里，造金的同一过程还能增殖氚，也就是聚变堆要消耗的燃料。",
+    "Marathon 拿来对标的那个纪录本身小得可怜。欧洲核子研究组织的 ALICE 实验在 2025 年报告称，大型强子对撞机四年的铅离子碰撞总共只产生了约 29 皮克的金原子核，小到根本看不见。Marathon 说自己快十倍，却没有解释比的是什么：总质量、每秒产生的原子核数，还是每小时的照射量。这些说法差别很大。",
+    "公司确实公布了伽马射线能谱，称其中带有汞-197 与金-197 的特征信号。能谱与核嬗变的预期相符，但一张能谱并不等于一次成分检测。它背后的装置也很小：Marathon 现有反应堆的聚变功率约为 1 千瓦，大致相当于 1 吉瓦的百万分之一。其模型推算年产黄金最多两吨，但前提是一座尚未建成的吉瓦级装置。",
+    "要把金子卖出去还有第二道坎。刚生成的黄金仍含有放射性同位素，必须先储存、等待其衰变，再做后续处理。在不同假设下，Marathon 的模型给出的等待时间是七到十八年。十年都卖不出去的黄金，和在金库里的黄金不是一回事。",
+    "近期更现实的产品或许根本不是黄金。Marathon 还声称，用聚变中子照射锌可以造出铜-64 和铜-67，这两种同位素用于癌症影像诊断和靶向放射治疗。医疗领域对它们的需求已经存在，量虽不大，价格却很高。不过要证实其中任何一项，仍然需要外界能够查看的一手数据。",
+    "Marathon 成立于 2023 年，次年完成了 590 万美元的种子轮融资。它正在旧金山建造一座紧凑型反应堆，目标是刷新功率密度纪录，并把中子服务与同位素生产同聚变设备一起列为业务方向。公司的长期目标仍是普通的电：让大型聚变电站向电网供电。黄金即便有一天能量产，也只是通往那里的副产品。"
+  ],
+  "vocab": [
+    {
+      "word": "disclose",
+      "meaning": "公布；披露"
+    },
+    {
+      "word": "half-life",
+      "meaning": "半衰期"
+    },
+    {
+      "word": "isotope",
+      "meaning": "同位素"
+    },
+    {
+      "word": "preprint",
+      "meaning": "预印本"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准；参照标准"
+    },
+    {
+      "word": "irradiation",
+      "meaning": "照射；辐照"
+    },
+    {
+      "word": "transmutation",
+      "meaning": "嬗变；元素转化"
+    },
+    {
+      "word": "assay",
+      "meaning": "测定；化验"
+    },
+    {
+      "word": "plausible",
+      "meaning": "看似合理的；可信的"
+    },
+    {
+      "word": "by-product",
+      "meaning": "副产品"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/752",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55,
+  "levelMethod": "readen-source-cefr"
+}

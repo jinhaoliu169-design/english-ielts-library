@@ -1,0 +1,84 @@
+{
+  "id": "readen-51",
+  "readenId": "51",
+  "title": "Free Cleaning, Filmed: A Robot-Data Startup Wants Inside Your Apartment",
+  "titleZh": "免费打扫的代价：机器人数据公司想拍下你的家",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "德国初创公司 MicroAGI 借 Shift 应用在纽约提供免费上门保洁，条件是保洁员把打扫过程拍成机器人训练数据。公司称画面已在设备端匿名化，却未说明住户能否要求删除。",
+  "originalSummary": "A German startup offers New Yorkers free apartment cleaning through its Shift app, provided cleaners film the work as robot-training data. It says footage is anonymized on the device, but never says whether customers can have it deleted.",
+  "wordCount": 545,
+  "declaredWordCount": 545,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.652Z",
+  "paragraphs": [
+    "New Yorkers can now get their apartments cleaned for nothing, provided they are willing to let a stranger in a camera rig film the whole job. The offer comes from MicroAGI, a German startup that pitches itself as a team of engineers and researchers working to speed up embodied artificial intelligence, and it runs through a new app called Shift. The company began promoting the service on May 28, pairing announcements on X and LinkedIn with a video cut to an upbeat piano riff long associated with the city.",
+    "The mechanics are simple. A customer follows a booking link, hands over a phone number, an email address and a home address, adds instructions for getting inside, and reserves a slot expected to run about two hours. In return, a professional cleaner arrives wearing recording gear and captures first-person footage of the work. Shift describes the material as a way to teach the next generation of household robots, and presents the arrangement as a fair trade: labor for data.",
+    "Privacy is where the pitch gets murky. Shift says names, faces and other identifying details are blurred out automatically — screens, ID cards, loose paper and phones included — before anyone sees the footage. Its privacy policy goes further, describing machine-learning models that run on the glasses or capture device itself and apply irreversible changes, such as face blurring and identifier obfuscation, before anything reaches the company's servers. What the policy does not say is whether a customer can later ask for the video of their home to be pulled from the training sets. Nor does it establish that blurring is enough to keep a viewer from recognizing a particular apartment.",
+    "The label “free” carries conditions. Booking requires payment details on file, and customers can be charged if they cancel inside 24 hours or are not there to open the door. Shift's marketing insists there is no catch, but its terms of service seek to absolve the platform of liability for property damage, theft or injury during a visit.",
+    "The economics explain the generosity. Shift's own privacy policy places the collection of data for robotics training at the core of MicroAGI's business, which makes a free clean less a giveaway than customer acquisition. The app's main job is recruiting: it pays ordinary people to wear a recording headstrap and film short clips of chores and work tasks, at a rate of $20 an hour plus bonuses. Shift's contributor site says more than 10,000 operators have together earned over $5 million in the first quarter of the 2026 fiscal year, and in the promotional video US general manager Harry Kilberg claims the platform has paid tens of thousands of people across 15 countries.",
+    "MicroAGI is not alone in turning everyday labor into training material. Encord and Micro1 have built similar operations, and Micro1 alone has hired thousands of contract workers in 50 countries, among them India, Nigeria and Argentina. To feed its own pipeline, Shift has published dozens of blog posts aimed at New York students, teachers, restaurant staff and delivery drivers, and placed Craigslist ads in Boston. Bercan Kilic, the founder and chief executive, has hinted that London, Munich and Zurich could be next. For residents, the bargain is straightforward and uneasy at once: a spotless apartment in exchange for a permanent record of how it looked."
+  ],
+  "translations": [
+    "如今在纽约，公寓可以免费打扫，条件是屋主愿意让陌生人带着摄像设备进门，把整个过程拍下来。提出这一方案的是德国初创公司 MicroAGI，它自称由一批工程师和研究者组成，目标是加速具身人工智能的发展，服务则通过一款名为 Shift 的新应用落地。该公司从 5 月 28 日开始推广这项服务，在 X 和 LinkedIn 上发布消息，并配了一段以这座城市标志性钢琴旋律为背景的视频。",
+    "流程并不复杂。客户点开预约链接，填写电话号码、邮箱和家庭住址，补充进门方式，再约下一个预计两小时左右的时段。作为交换，上门的专业保洁员会佩戴录制设备，以第一人称视角拍下打扫过程。Shift 称这些素材可用于训练下一代家用机器人，并把整件事包装成一笔公平交易：用劳动换数据。",
+    "隐私恰恰是这套说辞含糊的地方。Shift 表示，姓名、面部及其他身份信息会在任何人看到画面之前被自动模糊处理，屏幕、证件、散落的纸张和手机都在处理范围内。其隐私政策说得更进一步：机器学习模型直接运行在眼镜或拍摄设备上，在数据传回公司服务器之前就完成人脸模糊、标识混淆等不可逆的改动。但政策没有说明，客户日后能否要求把自己家的视频从训练数据集中撤下；也没有说明模糊处理是否足以让观看者认不出某间具体的公寓。",
+    "“免费”二字是有条件的。预约时需留下支付信息，若在 24 小时内取消，或到了约定时间没人开门，客户可能被扣费。Shift 的宣传坚称这里面没有陷阱，但其服务条款试图免除平台对上门期间发生的财物损坏、失窃或人身伤害的责任。",
+    "慷慨背后的账其实很好算。Shift 自己的隐私政策把“为机器人训练收集数据”称作 MicroAGI 业务的核心，于是免费保洁更像获客手段，而不是白送。这款应用真正的主业是招人：付钱请普通人戴上录制头带，拍摄做家务和日常工作的短视频，时薪 20 美元外加奖金。Shift 的招募页面称，已有逾 1 万名“操作员”在 2026 财年第一季度合计拿到超过 500 万美元报酬；宣传视频中，美国区总经理 Harry Kilberg 称平台已在 15 个国家向数万人付过钱。",
+    "把日常劳动变成训练素材的，并不止 MicroAGI 一家。Encord 和 Micro1 也在做类似生意，仅 Micro1 就在 50 个国家雇用了数千名合同工，其中包括印度、尼日利亚和阿根廷。为了给自己的数据管线供料，Shift 发布了数十篇博客文章，面向纽约的高校学生、教师、餐饮与外卖从业者，甚至具体社区的居民，还在波士顿等地投放了 Craigslist 广告。创始人兼首席执行官 Bercan Kilic 暗示，伦敦、慕尼黑和苏黎世可能是下一批城市。对住户而言，这笔交易既直白又令人不安：换来一间一尘不染的公寓，代价是它曾经的样子被永久留存。"
+  ],
+  "vocab": [
+    {
+      "word": "embodied",
+      "meaning": "具身的；有实体的"
+    },
+    {
+      "word": "pitch",
+      "meaning": "推销说辞；推介"
+    },
+    {
+      "word": "footage",
+      "meaning": "影像素材；录像"
+    },
+    {
+      "word": "blurred out",
+      "meaning": "打码；模糊处理"
+    },
+    {
+      "word": "obfuscation",
+      "meaning": "混淆；模糊化"
+    },
+    {
+      "word": "irreversible",
+      "meaning": "不可逆的"
+    },
+    {
+      "word": "absolve",
+      "meaning": "免除（责任）；开脱"
+    },
+    {
+      "word": "liability",
+      "meaning": "法律责任；赔偿责任"
+    },
+    {
+      "word": "giveaway",
+      "meaning": "免费赠送的东西"
+    },
+    {
+      "word": "pipeline",
+      "meaning": "管线；供给流"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/51",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-76",
+  "readenId": "76",
+  "title": "SMILE Satellite Begins Science Phase With Record Aurora Panorama",
+  "titleZh": "SMILE卫星进入科学运行 首获极光全景图",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中欧SMILE任务通过在轨评审，正式进入科学运行，并发布首张连续极光全景图及四台仪器的早期X射线观测结果。",
+  "originalSummary": "The China–Europe SMILE mission has entered science operations after passing its in-orbit review, releasing the first continuous auroral panorama and early X-ray observations from its four instruments.",
+  "wordCount": 490,
+  "declaredWordCount": 490,
+  "complete": true,
+  "createdAt": "2026-09-30T14:29:33.553Z",
+  "paragraphs": [
+    "A satellite built jointly by China and Europe has formally begun science operations, and the first images it sent back include something no spacecraft has managed before: an unbroken panoramic view of the aurora over the northern hemisphere.",
+    "The spacecraft, named SMILE for Solar wind–Magnetosphere–Ionosphere Link Explorer, lifted off on 19 May 2026 from the Kourou space centre in French Guiana. Roughly a month of orbit-raising manoeuvres placed it on 20 June into a long, looping science orbit that dips to 5,120 km from Earth and swings out to 120,900 km. Its payload module and instruments were then powered up one after another, and after commissioning and calibration work they began returning valid data.",
+    "That stretched orbit is central to the mission's purpose. From far out in space, SMILE's instruments can keep the region where the solar wind meets Earth's magnetic field in view all at once, rather than sampling it point by point. The aim is to produce the first overall images of that interaction and to show how energy is exchanged between the two systems over time — the process behind auroras and the space weather that can disrupt technology on and around Earth.",
+    "The clearest early demonstration comes from the ultraviolet auroral imager (UVI), switched on 16 July 2026. Auroral images serve as a visual window on how matter and energy move through the magnetosphere: by watching different structures form, brighten and drift, researchers can read the behaviour of plasma in a region they cannot observe directly. The team says the instrument is the longest- and fastest-sampling auroral panorama imager yet flown, with up to 44 hours of uninterrupted observation and a best time resolution of 5 seconds.",
+    "The soft X-ray imager (SXI), powered up on 27 June 2026 and since calibrated, has a different job. Its first released image shows N132D, the wreck of a giant star that exploded in the Large Magellanic Cloud, roughly 160,000 light-years away. The million-degree remnant glows brightly in X-rays, making it a useful target for checking the instrument. With SXI aboard, SMILE becomes the first spacecraft to make detailed, long-duration X-ray observations of Earth's magnetic field; during science operations it will watch for soft X-rays released when charged particles from the Sun strike the edge of the magnetosphere.",
+    "The magnetometer and the low-energy ion analyser, meanwhile, have returned the first high-resolution measurements taken in very high Earth orbit, according to the National Space Science Center of the Chinese Academy of Sciences. All four science instruments were reported to be in good condition, and every mission unit passed its checks. The academy's team has also carried out all operations of the payload module on its own.",
+    "Both partners gave the test results and the collaboration a strong endorsement. Beyond the engineering milestones, the mission is meant to deepen understanding of how the solar wind and the magnetosphere interact, and in turn to sharpen space weather forecasting — the practical payoff for satellites, power grids and aviation that are exposed to geomagnetic storms."
+  ],
+  "translations": [
+    "一颗由中国和欧洲联合研制的卫星已正式启动科学运行，它传回的首批图像中包括以往任何航天器都未能做到的一件事：北半球极光的完整连续全景图。",
+    "该航天器名为SMILE，即“太阳风—磁层—电离层链路探测器”。它于2026年5月19日从法属圭亚那库鲁航天中心升空。经过约一个月的抬轨机动，它于6月20日进入一条漫长、环绕的科学轨道，近地点距地球5,120公里，远地点则摆至120,900公里。随后，其载荷模块和仪器依次加电，在完成调试和校准工作后开始返回有效数据。",
+    "这条拉长的轨道对实现任务目标至关重要。从太空远处，SMILE的仪器可以一次性把太阳风与地球磁场相遇的区域保持在视野中，而不是逐点采样。其目标是首次生成这一相互作用的全景图像，并揭示两个系统之间能量如何随时间交换——这正是极光以及可能干扰地球及其周边技术的空间天气背后的过程。",
+    "最早的清晰演示来自紫外极光成像仪（UVI），它于2026年7月16日开机。极光图像是一扇直观的窗口，可观察物质和能量如何穿过磁层：通过观察不同结构形成、增亮和漂移，研究人员能够解读他们无法直接观测的区域内等离子体的行为。团队表示，该仪器是迄今升空的采样时间最长、采样速度最快的极光全景成像仪，可连续观测长达44小时，最佳时间分辨率为5秒。",
+    "软X射线成像仪（SXI）于2026年6月27日加电，此后已完成校准，承担着不同的任务。其首张公开图像显示的是N132D，即一颗巨大恒星爆炸后留下的残骸，位于约16万光年外的大麦哲伦云中。这个温度达百万度的遗迹在X射线下明亮发光，因此成为检验该仪器的有用目标。搭载SXI后，SMILE成为首个对地球磁场进行详细、长时间X射线观测的航天器；在科学运行期间，它将监测太阳带电粒子撞击磁层边缘时释放的软X射线。",
+    "与此同时，据中国科学院国家空间科学中心介绍，磁强计和低能离子分析仪已传回在地球极高空轨道上获得的首批高分辨率测量数据。据报道，四台科学仪器均状态良好，所有任务单元也都通过了检查。该中心团队还独立完成了载荷模块的全部操作。",
+    "双方对测试结果和合作给予了高度评价。除工程里程碑外，该任务还旨在加深对太阳风与磁层如何相互作用的理解，进而提升空间天气预报能力——这对暴露于地磁暴中的卫星、电网和航空业具有实际价值。"
+  ],
+  "vocab": [
+    {
+      "word": "formally",
+      "meaning": "正式地"
+    },
+    {
+      "word": "unbroken",
+      "meaning": "连续不断的；未中断的"
+    },
+    {
+      "word": "panoramic",
+      "meaning": "全景的"
+    },
+    {
+      "word": "commissioning",
+      "meaning": "调试；试运行"
+    },
+    {
+      "word": "calibration",
+      "meaning": "校准"
+    },
+    {
+      "word": "uninterrupted",
+      "meaning": "不间断的"
+    },
+    {
+      "word": "remnant",
+      "meaning": "残骸；遗迹"
+    },
+    {
+      "word": "magnetosphere",
+      "meaning": "磁层"
+    },
+    {
+      "word": "space weather",
+      "meaning": "空间天气"
+    },
+    {
+      "word": "geomagnetic storms",
+      "meaning": "地磁暴"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/76",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 63.7,
+  "levelMethod": "readen-source-cefr"
+}

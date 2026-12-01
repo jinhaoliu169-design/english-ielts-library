@@ -1,0 +1,76 @@
+{
+  "id": "readen-5876",
+  "readenId": "5876",
+  "title": "Houseplant hacks: do you really need to feed your plants?",
+  "titleZh": "室内植物小妙招：你真的需要给植物施肥吗？",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/10/houseplant-hacks-do-you-really-need-plant-fertiliser",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "有人说自己的植物不施肥也长得挺好，可那只是勉强活着，而不是本可以茁壮生长？",
+  "originalSummary": "Some say their plants are fine without fertiliser, but are they just surviving when they could be thriving?",
+  "wordCount": 288,
+  "declaredWordCount": 292,
+  "complete": true,
+  "createdAt": "2026-11-10T10:00:35.000Z",
+  "paragraphs": [
+    "The problem Enter a garden centre and you will be overwhelmed by a wall of feeds: liquid concentrates, slow-release, droplet bottles and specialist formulas for every plant going. Many people swear by them, while others say they have never fed their plants and they’re doing just fine. After all, plants in the wild manage perfectly well. So do our houseplants genuinely need feeding, or is it just consumerism?",
+    "The hack Plants get energy from photosynthesis, but not minerals. They come from the soil, and in a houseplant bound by its pot that supply runs out over time. In the wild, roots roam through soil, fed constantly by decaying leaves, rain and living organisms. Adding fertiliser gives your plants the nourishment they need to grow and thrive.",
+    "The method During the growing months, add the correct amount of balanced liquid houseplant fertiliser when watering.",
+    "Related: Houseplant hacks: will trimming brown leaf tips do any harm?",
+    "The test I chose two similar-sized plants I’ve had for years, feeding one with a balanced liquid feed through the growing season and giving the other only water. For the first couple of months, they looked very similar. But by late summer a clear difference emerged: the fed plant produced larger, darker leaves, while the unfed one slowed, paled and produced noticeably less growth. It was surviving, but not thriving.",
+    "The verdict Fertiliser isn’t a con, but often the messaging that you need multiple products is. A single balanced liquid feed, used through the growing season and eased off in winter, is enough for most houseplants. Repotting into fresh compost will sustain your plant for a few months, but after that the fertiliser steps in to provide all the healthy meals your plant needs."
+  ],
+  "translations": [
+    "问题：走进任何一家园艺中心，你都会被一整面墙的肥料淹没：浓缩液肥、缓释肥、滴剂瓶，还有针对各种植物的专用配方。许多人对此深信不疑，也有人表示自己从不施肥，植物照样长得好好的。毕竟，野外的植物本来就活得很好。那么，我们的室内植物真的需要施肥吗，还是这不过是消费主义？",
+    "妙招：植物通过光合作用获取能量，但矿物质不是这样来的。矿物质来自土壤，而室内植物受花盆所限，土壤里的供应会随时间耗尽。在野外，根系在土壤中四处伸展，不断得到腐叶、雨水和生物的补给。施肥就是给你的植物提供生长和茁壮所需的养分。",
+    "方法：在生长季的几个月里，浇水时按正确用量加入均衡型液体室内植物肥料。",
+    "相关阅读：室内植物小妙招：修剪褐色叶尖会有害吗？",
+    "试验：我挑了两株养了多年、大小相近的植物，在整个生长季给其中一株施均衡液肥，另一株只浇水。头两个月，它们看起来非常相似。但到了夏末，明显的差别出现了：施肥的那株长出了更大、更深的叶子，没施肥的那株则生长放缓、颜色变淡，新长出的部分明显少得多。它只是活着，并没有茁壮生长。",
+    "结论：肥料不是骗局，但“你需要买多种产品”的说法往往是。对大多数室内植物来说，一种均衡液肥、在生长季使用、入冬后减量，就足够了。换盆换上新培养土能让植物维持几个月，之后就要靠肥料来提供它所需的全部“健康餐”。"
+  ],
+  "vocab": [
+    {
+      "word": "specialist",
+      "meaning": "专用的"
+    },
+    {
+      "word": "genuinely",
+      "meaning": "真正地"
+    },
+    {
+      "word": "consumerism",
+      "meaning": "消费主义"
+    },
+    {
+      "word": "photosynthesis",
+      "meaning": "光合作用"
+    },
+    {
+      "word": "mineral",
+      "meaning": "矿物质"
+    },
+    {
+      "word": "roam",
+      "meaning": "漫游"
+    },
+    {
+      "word": "fertiliser",
+      "meaning": "肥料"
+    },
+    {
+      "word": "thrive",
+      "meaning": "茁壮成长"
+    }
+  ],
+  "author": "Gynelle Leon",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/10/houseplant-hacks-do-you-really-need-plant-fertiliser",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5876",
+  "levelScore": 54.3,
+  "levelMethod": "readen-source-cefr"
+}

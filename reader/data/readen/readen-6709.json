@@ -1,0 +1,126 @@
+{
+  "id": "readen-6709",
+  "readenId": "6709",
+  "title": "Who are Anthropic’s seven co-founders, now worth $180bn?",
+  "titleZh": "身家 1800 亿美元的 Anthropic 七位联合创始人都是谁？",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/19/who-are-anthropic-founders",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "这家公司的精神领袖中，有物理学家、一名前记者，还有一位与教皇往来密切的人",
+  "originalSummary": "The company counts physicists, a former journalist and an associate of the pope among its guiding lights",
+  "wordCount": 1143,
+  "declaredWordCount": 1164,
+  "complete": true,
+  "createdAt": "2026-11-19T20:05:13.000Z",
+  "paragraphs": [
+    "The paper fortunes of Anthropic’s seven co-founders reached a total of more than $180bn on Thursday as shares in their company started trading at a price ahead of expectations.",
+    "The opening price of $111.50 (£85) per share valued the entrepreneurs’ stakes – including the chief executive, Dario Amodei, and his sister Daniela – at between $26.5bn and $27bn each. The founders have pledged to donate 80% of their shareholdings in Anthropic to philanthropic causes, which would equate to about $150bn at the current share price.",
+    "Other investors generating considerable wealth from the float and the late share price surge include the Hollywood actor Ashton Kutcher and Madonna’s manager, Guy Oseary, whose venture capital firm, Sound Ventures, reportedly owns 0.5% as an early investor. That stake would be worth $10bn at the opening price.",
+    "Anthropic has also committed 5% of its shares to the Anthropic Public Benefit Fund, which will “explore large donations to traditional nonprofits or direct distributions to specific populations”. The company has said some of the proceeds could be used to address AI’s impact on the job market, though fears the technology will lead to significant job losses have yet to be realised.",
+    "Anthropic’s IPO is widely expected to channel vast sums into the coffers of a powerful social movement called effective altruism, via the many millions of dollars that its 5,300 staff will have made from the flotation. EA, as it is known, crystallised on university campuses in the US and UK in the early 2010s. It encourages its members to donate a substantial portion of their income to a set of specific causes which it deems high-priority. These include things like pandemic prevention, biorisk, nuclear safety and – overwhelmingly – the risks posed by advanced AI.",
+    "Anthropic’s co-founders, including Dario Amodei, are associated with EA. Amodei took a pledge to donate his income through the organisation Giving What We Can, which is associated with the movement. However, he now disavows his association and has said he does not consider himself an effective altruist.",
+    "In 2023, he told The New York Times’ Hard Fork podcast he was “sympathetic to a number of the ideas” promoted by EA, but against “dividing people up into tribes”.",
+    "Dario Amodei, 43",
+    "Anthropic’s San Francisco-born chief executive was educated at Stanford and Princeton universities. He worked at the Chinese tech firm Baidu and then at Google before joining OpenAI, the developer of ChatGPT and now Anthropic’s arch-rival, where he had a key position as vice-president of research.",
+    "In 2020, Amodei left OpenAI, and it has been widely reported that his departure was due to conflicting views over safety. “It is incredibly unproductive to try and argue with someone else’s vision,” he said years later.",
+    "AI safety remains a major concern for Amodei. He called for a slowdown in AI development in September after the resignation of an employee who cited concerns AI could wipe out humanity and triggered a wave of concern about the existential threat posed by the technology.",
+    "Amodei is also blunt about the potential impact of AI on jobs, claiming that AI could eliminate half of all white-collar jobs by the end of the decade.",
+    "Daniela Amodei, 39",
+    "Amodei, Dario’s sister, began her career in politics, working in Congress and on a congressional campaign, before switching to tech and taking a job at Stripe, the payment processor. She moved to OpenAI before co-founding Anthropic with her brother. She leads teams on AI model safety and alignment, making sure AI systems adhere to human aims and values.",
+    "Like other Anthropic employees and co-founders, Amodei is tied to the EA movement. She is married to one of its major donors, Holden Karnofsky, who co-founded GiveWell and then the major grant-giving organisation Open Philanthropy.",
+    "Jack Clark, 38",
+    "This Brighton-born former journalist has been catapulted into the list of richest Britons following the Anthropic flotation. His paper wealth of approximately $26.6bn (£20.3bn) compares with £38bn for the London-based Hinduja brothers and puts him above the £18.2bn fortune of the Reform UK donor Christopher Harborne and Manchester United’s co-owner Jim Ratcliffe, who is worth £15.2bn. Clark leads the Anthropic Institute, a thinktank devoted to researching the social implications of advanced AI.",
+    "In a lecture at Oxford University this year, Clark predicted that an AI system will work with humans to make a Nobel prize-winning discovery within 12 months, and that tradespeople will be helped by bipedal robots within two years. He added that it would be better if humans could slow the development of the technology “to give ourselves more time as a species” to deal with the implications of its powers.",
+    "Jared Kaplan, 42",
+    "Anthropic’s chief science officer received a PhD in theoretical particle physics from Harvard before working as a researcher at OpenAI, then co-founding Anthropic. He is known for his work on scaling laws – the idea that AI models grow smarter and more powerful in proportion with the resources that are spent on training them.",
+    "In an interview with the Guardian last year, Kaplan focused on the major AI safety concern which animates much of Anthropic’s work – the power and potential risk of AI systems that can improve themselves. Creating such systems would be “the ultimate risk,” he said.",
+    "Tom Brown, 39",
+    "Anthropic’s chief compute officer, who is in charge of the company’s use and procurement of datacentres, was a senior engineer at OpenAI. Given his job title, he is unsurprisingly supportive of a divisive topic in US politics: whether to build more datacentres. Speaking in September, Brown praised Donald Trump’s social media post stating “let data reign”.",
+    "“He was pointing out that datacentres are just an enormous source of prosperity,” Brown said. The midterm election results indicated that many voters disagree.",
+    "Chris Olah, 34",
+    "Chris Olah dropped out of a maths programme at the University of Toronto, then later took up a fellowship provided by tech billionaire Peter Thiel. This led to work at Google and OpenAI, where he studied neural networks, the technology that underpins large language models, which in turn power chatbots.",
+    "Olah made headlines this year for his close relationship with Pope Leo. He stood beside the pope this May, when the pontiff unveiled his encyclical on the social implications of AI. Olah gave his own remarks, saying he was “grateful to His Holiness and to the church for taking up this work of discernment”.",
+    "Behind the scenes, however, the two reportedly disagreed on whether AI could ever attain consciousness, with the pope saying that equating it with “human intelligence” was wrong.",
+    "Sam McCandlish, 36",
+    "Anthropic’s “chief architect” holds a PhD in theoretical and mathematical physics from Stanford, a university based in the heart of Silicon Valley, where he worked on quantum gravity, which is the study of how to unify Einstein’s theory of general relativity with quantum mechanics.",
+    "Before this, he worked as a researcher at OpenAI. Like Kaplan, he has published research on the field of AI scaling laws, and on other aspects of AI alignment and safety."
+  ],
+  "translations": [
+    "周四，随着 Anthropic 的股票以高于预期的价格开始交易，公司七位联合创始人的账面财富合计超过 1800 亿美元。",
+    "每股 111.50 美元（85 英镑）的开盘价，使这些创业者的持股——包括首席执行官 Dario Amodei 和他的妹妹 Daniela——每人价值在 265 亿至 270 亿美元之间。创始人已承诺把他们在 Anthropic 的 80% 股份捐给慈善事业，按当前股价计算约合 1500 亿美元。",
+    "其他因这次上市和随后的股价飙升而大发其财的投资者中，还包括好莱坞演员 Ashton Kutcher 和 Madonna 的经纪人 Guy Oseary。据报道，后者旗下的风投公司 Sound Ventures 作为早期投资者持有 0.5% 的股份；按开盘价计算，这部分股份价值 100 亿美元。",
+    "Anthropic 还承诺将 5% 的股份投入 Anthropic Public Benefit Fund（Anthropic 公共利益基金），该基金将“探索向传统非营利组织提供大额捐赠，或直接向特定人群发放资金”。公司表示，部分收益可用于应对 AI 对就业市场的影响，不过人们担心这项技术会导致大量失业，这种担忧迄今尚未成真。",
+    "外界普遍预计，Anthropic 的 IPO 将把巨额资金送入一场名为“有效利他主义”（effective altruism）的强大社会运动的金库，渠道是其 5300 名员工将从这次上市中赚到的数以百万计美元。该运动简称 EA，于 2010 年代初在美国和英国的大学校园里成形。它鼓励成员把收入的相当一部分捐给它认定优先级高的一系列特定事业，其中包括大流行病预防、生物风险、核安全，以及——占绝对主导地位的——先进 AI 带来的风险。",
+    "包括 Dario Amodei 在内的 Anthropic 联合创始人都与 EA 有牵连。Amodei 曾通过与该运动有关联的组织 Giving What We Can 立誓捐出自己的收入。但他如今否认这种关联，并表示自己不认为自己是有效利他主义者。",
+    "2023 年，他在《纽约时报》的 Hard Fork 播客中说，他对 EA 倡导的“许多理念抱有同情”，但反对“把人分成一个个部落”。",
+    "Dario Amodei，43 岁",
+    "这位出生于旧金山的首席执行官先后就读于斯坦福大学和普林斯顿大学。他先在中国科技公司百度工作，随后进入 Google，之后加入 ChatGPT 的开发者、如今 Anthropic 的头号对手 OpenAI，并在那里担任研究副总裁这一要职。",
+    "2020 年，Amodei 离开 OpenAI，外界普遍报道称他的出走源于双方在安全问题上观点相左。“试图去和别人的愿景争论，效率低得难以想象。”他多年后这样说。",
+    "AI 安全仍是 Amodei 的一大关切。今年 9 月，在一名员工以担心 AI 可能毁灭人类为由辞职、并引发一波关于这项技术所构成生存性威胁的担忧之后，他呼吁放缓 AI 的发展速度。",
+    "Amodei 对 AI 可能给就业带来的冲击也直言不讳，他声称到本十年结束前，AI 可能让半数白领岗位消失。",
+    "Daniela Amodei，39 岁",
+    "作为 Dario 的妹妹，Amodei 的职业生涯起步于政界，曾在国会工作，也参与过一场国会竞选，之后转投科技行业，在支付处理公司 Stripe 任职。她后来去了 OpenAI，再与哥哥共同创立 Anthropic。她负责领导 AI 模型安全与对齐（alignment）团队，确保 AI 系统遵循人类的目标与价值观。",
+    "与其他 Anthropic 员工和联合创始人一样，Amodei 与 EA 运动关系密切。她的丈夫 Holden Karnofsky 是该运动的主要捐赠人之一，曾参与创办 GiveWell，后又创办大型资助机构 Open Philanthropy。",
+    "Jack Clark，38 岁",
+    "这位出生于布莱顿的前记者在 Anthropic 上市后一举跻身英国富豪榜。他约 266 亿美元（203 亿英镑）的账面财富，可与总部位于伦敦的 Hinduja 兄弟的 380 亿英镑相比，也让他超过了英国改革党（Reform UK）的金主 Christopher Harborne 的 182 亿英镑，以及曼联联合老板 Jim Ratcliffe 的 152 亿英镑。Clark 领导 Anthropic Institute，这是一家专门研究先进 AI 社会影响的智库。",
+    "今年在牛津大学的一场演讲中，Clark 预测，AI 系统将在 12 个月内与人类合作取得一项可获得诺贝尔奖的发现，而体力劳动者将在两年内得到双足机器人的协助。他还说，如果人类能放慢这项技术的发展速度，“为我们作为一个物种争取更多时间”去应对其强大能力带来的后果，那样会更好。",
+    "Jared Kaplan，42 岁",
+    "这位首席科学官在哈佛大学获得理论粒子物理学博士学位，之后在 OpenAI 担任研究员，随后共同创立 Anthropic。他以在“规模法则”（scaling laws）方面的研究著称——该理论认为，AI 模型会随着训练投入的资源而成比例地变得更聪明、更强大。",
+    "去年接受《卫报》采访时，Kaplan 重点谈到驱动 Anthropic 大量工作的那项重大 AI 安全关切——能够自我改进的 AI 系统的能力与潜在风险。他说，创造出这样的系统将是“终极风险”。",
+    "Tom Brown，39 岁",
+    "这位首席算力官负责公司数据中心的使用与采购，此前是 OpenAI 的一名高级工程师。从他的职位头衔看，他支持美国政治中一个颇具争议的话题——是否该建更多数据中心——并不令人意外。Brown 在 9 月发言时称赞了 Donald Trump 的一条社交媒体帖子，帖中写道“让数据统治”（let data reign）。",
+    "“他是在指出，数据中心正是一个巨大的繁荣之源。”Brown 说。中期选举的结果显示，许多选民并不认同。",
+    "Chris Olah，34 岁",
+    "Chris Olah 从多伦多大学的数学项目退学，后来获得了科技亿万富翁 Peter Thiel 提供的一项奖学金。这让他先后在 Google 和 OpenAI 工作，研究神经网络——这项技术是大型语言模型的基础，而大型语言模型又为聊天机器人提供动力。",
+    "Olah 今年因与教皇 Pope Leo 关系密切而登上新闻头条。今年 5 月，这位教皇发布关于 AI 社会影响的通谕时，他就站在教皇身旁。Olah 也发表了讲话，说自己“感谢教皇陛下和教会承担起这项明辨的工作”。",
+    "然而据称，两人私下在 AI 是否可能获得意识这一问题上有分歧，教皇表示，把 AI 等同于“人类智能”是错误的。",
+    "Sam McCandlish，36 岁",
+    "这位 Anthropic 的“首席架构师”拥有斯坦福大学的理论与数学物理学博士学位。斯坦福位于硅谷核心地带，他在那里研究量子引力，也就是研究如何把 Einstein 的广义相对论与量子力学统一起来。",
+    "在此之前，他曾在 OpenAI 担任研究员。与 Kaplan 一样，他发表过关于 AI 规模法则领域的研究，也发表过关于 AI 对齐与安全其他方面的研究。"
+  ],
+  "vocab": [
+    {
+      "word": "stake",
+      "meaning": "股份"
+    },
+    {
+      "word": "philanthropic",
+      "meaning": "慈善的"
+    },
+    {
+      "word": "float",
+      "meaning": "上市"
+    },
+    {
+      "word": "coffers",
+      "meaning": "资金"
+    },
+    {
+      "word": "disavow",
+      "meaning": "否认"
+    },
+    {
+      "word": "blunt",
+      "meaning": "直率的"
+    },
+    {
+      "word": "catapult",
+      "meaning": "一举成名"
+    },
+    {
+      "word": "divisive",
+      "meaning": "有争议的"
+    }
+  ],
+  "author": "Dan Milmo and Aisha Down",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/19/who-are-anthropic-founders",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6709",
+  "levelScore": 74,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "7cc3a848-e691-4b09-b0a1-bf713ddabf9b",
+  "title": "Natural Mummification: How Extreme Environments Preserve Ancient Life",
+  "titleZh": "本文探讨了在冰川融化、沙漠干燥等极端自然条件下形成的木乃伊，以及通过考古学和基因组学研究揭示的古代文化和灭绝动物种群。",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "文化",
+  "source": "National Geographic",
+  "reference": "National Geographic",
+  "sourceUrl": "https://englio.ai/article/7cc3a848-e691-4b09-b0a1-bf713ddabf9b",
+  "sourceHome": "https://www.nationalgeographic.com/",
+  "summary": "本文探讨了在冰川融化、沙漠干燥等极端自然条件下形成的木乃伊，以及通过考古学和基因组学研究揭示的古代文化和灭绝动物种群。",
+  "wordCount": 124,
+  "declaredWordCount": 130,
+  "complete": true,
+  "createdAt": "2026-02-24T07:43:54.621067+00:00",
+  "paragraphs": [
+    "In fantasy books and movies, the undead rise from fire and ice. In the real world, mummies can emerge naturally from melting glaciers and dry desert caves. Others were created when bodies were slowly dried in smoke and ash.",
+    "In this episode of Dead World, our new series about the most fascinating discoveries in archaeology and paleontology, we examine how extreme heat and cold preserved humans and animals for thousands of years.",
+    "From Ötzi the Iceman locked in an Alpine glacier to smoke-dried human mummies in ancient Asia, desiccated desert cheetahs, and a frozen Siberian wolf cub carrying woolly rhino DNA in its gut, these discoveries reveal lost cultures and extinct animal populations.",
+    "Through archaeological and genomic research, scientists are reconstructing their ancient lives."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 28.19,
+  "levelMethod": "full-text-cefr-v1"
+}

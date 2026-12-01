@@ -1,0 +1,84 @@
+{
+  "id": "readen-83",
+  "readenId": "83",
+  "title": "Face ID Moves Beneath the Screen as Apple Chases an iPhone of Solid Glass",
+  "titleZh": "面容 ID 移入屏幕之下，苹果追逐一整块玻璃的 iPhone",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果在 iPhone 18 Pro 与 Pro Max 上把面容 ID 藏进屏幕下方：拉大像素间距让红外光穿过，再局部提亮并加一层滤光膜挡住漏光。这是向乔纳森·艾维“一整块玻璃”构想靠近的一步。",
+  "originalSummary": "Apple has put Face ID under the display on the iPhone 18 Pro and Pro Max: the gaps between pixels are widened so infrared light can pass, the area is brightened, and visible light is filtered out. The change brings Apple closer to Jony Ive's vision of a single sheet of glass.",
+  "wordCount": 448,
+  "declaredWordCount": 448,
+  "complete": true,
+  "createdAt": "2026-10-01T00:29:42.942Z",
+  "paragraphs": [
+    "Apple has moved Face ID beneath the display. On the iPhone 18 Pro and iPhone 18 Pro Max, the facial-recognition module now sits under the panel instead of occupying space above it, and the company is presenting the change as one more step toward an iPhone whose front is a single, unbroken sheet of glass.",
+    "To anyone holding the phone, the trick is meant to be invisible. The sensors leave no obvious trace whether the screen is studied from across a room, photographed, or even shot through a macro lens. Only under a microscope does the pixel grid above the module betray that it was arranged differently from the rest.",
+    "Getting there meant solving three problems at once, and the fixes are easier to follow one by one: make room for infrared light, make up for the brightness lost in the process, and stop visible light from slipping out through the gaps that had to be opened.",
+    "Face ID works by emitting infrared light and reading what comes back, and a conventional display is an obstacle, because its pixels are packed tightly enough to block that light. Apple's engineers redesigned the layout of the panel, deliberately widening the spaces between pixels in the region directly above the TrueDepth module. The gaps are far too small to catch the eye, but infrared passes through them. The cost is local: pixel density in that patch falls by half, roughly the difference between ten bricks in a row and five.",
+    "Half the pixels would normally mean half the light, leaving a dim rectangle that reads as a patch on the screen. Apple compensates by driving that area harder, raising the emission of the pixels so that the brightness the eye perceives matches the rest of the display. A second problem follows close behind. The widened gaps let visible light leak out as well, which would disturb colour and contrast. The answer is a layer built into the display that behaves like a one-way door: infrared passes, visible light does not.",
+    "The seamless front is not a new ambition. Jony Ive, Apple's former chief design officer, argued for an iPhone cut from a single piece of glass, with cameras, sensors and speakers all hidden beneath the surface and nothing on show but an uninterrupted pane. The idea goes back to the earliest discussions of the product, and Ive treated openings, bezels and physical buttons as damage to a pure form, describing an ideal phone as something grown from glass rather than assembled out of it. Under-display Face ID removes one obstacle without clearing the road entirely. The rest of the hardware would have to vanish in the same way before the vision arrives intact."
+  ],
+  "translations": [
+    "苹果已经把面容 ID 移到了屏幕之下。在 iPhone 18 Pro 和 iPhone 18 Pro Max 上，这套面部识别模组不再占据屏幕上方，而是嵌在面板内部；苹果把这一改动说成是朝着“正面由一整块完整玻璃构成”的 iPhone 又迈进了一步。",
+    "对拿起手机的人来说，这项改动本来就该看不出来。无论隔着一段距离端详屏幕、拍照，还是用微距镜头拍摄，传感器都不会留下明显的痕迹。只有在显微镜下，模组上方的像素排列才会显出与其余区域的不同。",
+    "要做到这一点，得同时解决三个问题，而解法逐一拆开看并不难懂：给红外光让出通道，补回过程中损失的亮度，再挡住从新开的缝隙里漏出去的可见光。",
+    "面容 ID 靠发射红外光、再读取反射回来的光来工作，而普通显示屏是个障碍——像素排得足够密，红外光穿不过去。苹果的工程师重新设计了面板的布局，特意把 TrueDepth 模组正上方区域像素之间的间距拉大。这些缝隙小到肉眼根本注意不到，红外光却能穿过去。代价是局部的：这一片的像素密度下降了一半，大致相当于一排十块砖变成五块。",
+    "像素减半通常意味着光也减半，屏幕上就会留下一块发暗的矩形，看起来像打了补丁。苹果的办法是让这块区域更用力地工作，提高像素的发光强度，使人眼感知到的亮度与屏幕其余部分一致。紧接着还有第二个问题。加大的缝隙同样会让可见光漏出来，进而扰乱色彩与对比度。解法是屏幕内部集成的一层膜，它像一扇单向门：红外光通过，可见光被挡下。",
+    "无缝隙的正面并不是新出现的野心。苹果前首席设计官乔纳森·艾维主张，iPhone 应当由一整块玻璃切出来，摄像头、传感器和扬声器全部藏在表面之下，露在外面的只有一块不被打断的玻璃面。这个想法可以追溯到这款产品最早的讨论；艾维把开孔、边框和实体按键都视为对纯粹形态的破坏，他说理想中的手机像是从玻璃里长出来的，而不是用玻璃拼装起来的。屏下面容 ID 只是搬开了一块拦路石，并没有把整条路清干净。其余硬件也得用同样的方式消失，这个愿景才算完整落地。"
+  ],
+  "vocab": [
+    {
+      "word": "unbroken",
+      "meaning": "完整无缺的；不间断的"
+    },
+    {
+      "word": "beneath",
+      "meaning": "在……下方；在……底下"
+    },
+    {
+      "word": "module",
+      "meaning": "模块；组件"
+    },
+    {
+      "word": "infrared",
+      "meaning": "红外线"
+    },
+    {
+      "word": "density",
+      "meaning": "密度"
+    },
+    {
+      "word": "compensates",
+      "meaning": "弥补；补偿"
+    },
+    {
+      "word": "leak",
+      "meaning": "泄漏；漏出"
+    },
+    {
+      "word": "bezels",
+      "meaning": "边框；屏框"
+    },
+    {
+      "word": "seamless",
+      "meaning": "无缝的"
+    },
+    {
+      "word": "emission",
+      "meaning": "发光；发射"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/83",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57.3,
+  "levelMethod": "readen-source-cefr"
+}

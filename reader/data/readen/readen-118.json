@@ -1,0 +1,84 @@
+{
+  "id": "readen-118",
+  "readenId": "118",
+  "title": "EV Buyers Demand Range They Rarely Use, BMW Survey Finds",
+  "titleZh": "宝马调查：电动车买家要求的续航远超日常所需",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "宝马北美公司调查显示，多数美国受访者日常驾驶不超过 121 公里，却期待电动车续航达到 483 公里以上。价格与充电速度同样是影响购买决定的关键因素。",
+  "originalSummary": "A BMW of North America survey of 1,005 American adults found most drive no more than 121 kilometres a day, yet 42% want at least 483 kilometres of range and 18% hold out for 644 or more. Price and charging speed also shape the decision.",
+  "wordCount": 418,
+  "declaredWordCount": 418,
+  "complete": true,
+  "createdAt": "2026-10-10T00:30:44.236Z",
+  "paragraphs": [
+    "Ask American drivers how far they travel on an ordinary day and the answer is modest. Ask what an electric car would have to promise before they bought one and the numbers balloon. A survey commissioned by BMW of North America has put a figure on the gap: nearly three-quarters of the 1,005 adults questioned said they cover no more than 121 kilometres on a typical day, while 42% said they want at least 483 kilometres of range, and 18% would consider a car only if it could manage 644 kilometres or more.",
+    "Respondents were polled over three days in mid-September. Range anxiety has long pushed buyers toward the largest battery packs on the market, and the pattern itself is familiar; what the results make plain is how far apart daily use and stated need have drifted. Most American motoring consists of short hops — the school run, the grocery store, the commute — journeys that draw only a thin slice of a modern battery's capacity, and the survey bears that out.",
+    "Range remains the decisive consideration for 72% of respondents, yet price troubles them more: 51% named the purchase cost as the biggest barrier to going electric. Only 27% cited low running costs as their reason to buy, but 55% said they would consider a used electric car, certified or otherwise, provided the saving were large enough to justify it.",
+    "Charging speed may be the lever with more room to move. Just over half of respondents, 53%, said fast-charging capability would make them more likely to consider an electric vehicle, and the split by age is stark. Among Generation Z the share reaches 70%, and 65% of millennials agree; among baby boomers it falls to 30%.",
+    "Patience with charging stops appears to be growing too. This year 55% said a fast charge of 30 minutes or less was acceptable, against 48% in a comparable survey published by MINI USA in 2024 — a hint that the threshold buyers will tolerate is loosening as chargers improve.",
+    "The image of the electric driver is shifting as well. The share of respondents who still see EV buyers as early adopters of untested technology fell from 62% in BMW's 2025 survey to 56%, while 68% said they would be willing to consider an electric car. Alexander Schleicher, who leads electric mobility for BMW of North America, read the results as evidence of a maturing market: as range and charging improve, he suggested, shoppers are beginning to judge electric cars the way they judge any other vehicle, weighing performance, equipment and value for money rather than clinging to old assumptions about how far a battery can go."
+  ],
+  "translations": [
+    "如果你问美国车主平时一天开多远，答案往往很克制；可要是问他们买电动车时希望车能跑多远，数字立刻膨胀。宝马北美公司委托进行的一项调查量化了这道鸿沟：在受访的 1005 名成年人中，近四分之三表示自己日常用车一天不超过 121 公里，但 42% 的人要求续航至少 483 公里，另有 18% 的人表示，只有续航达到 644 公里以上才会考虑购买。",
+    "调查于 9 月中旬的三天里进行。续航焦虑早已把消费者推向市面上容量最大的电池包，这种趋势本身并不新鲜；调查结果真正说清的是，日常使用与购车时的心理预期已经拉开了多大距离。美国人的驾车出行大多是短途——接送孩子、去超市、上下班——这些行程只用掉现代电池容量的一小部分，调查也印证了这一点。",
+    "续航仍是 72% 受访者眼中具有决定性的因素，但价格带来的顾虑更大：51% 的人把购车成本列为转向电动车最大的障碍。只有 27% 的人把使用成本低作为购买理由，不过 55% 的人表示，只要省下的钱足够多，无论是经过认证的二手电动车还是普通二手电动车，他们都愿意考虑。",
+    "充电速度或许是更有腾挪空间的那个杠杆。略超过一半的受访者（53%）表示，具备快充能力会让他们更愿意考虑电动车，而这一比例在不同年龄群体之间的差距十分悬殊。Z 世代受访者中有 70% 持此看法，千禧一代为 65%；到了婴儿潮一代，这一比例降到 30%。",
+    "人们对充电停留的耐心似乎也在增加。今年有 55% 的受访者认为，快充时间不超过 30 分钟可以接受；MINI 美国公司 2024 年发布的一项同类调查中，这一比例为 48%——这暗示，随着充电设施改善，消费者愿意容忍的门槛正在放宽。",
+    "电动车车主的形象同样在改变。仍把电动车买家视为新技术的早期尝鲜者的受访者比例，从宝马 2025 年调查中的 62% 降至 56%；与此同时，68% 的人表示愿意考虑购买电动车。宝马北美公司负责电动出行业务的亚历山大·施莱歇尔把这些结果解读为市场走向成熟的迹象：随着续航和充电能力提升，消费者开始像挑选其他汽车一样挑选电动车，看重性能、配置与性价比，而不是抱着关于电池能跑多远的旧观念不放。"
+  ],
+  "vocab": [
+    {
+      "word": "range anxiety",
+      "meaning": "续航焦虑"
+    },
+    {
+      "word": "balloon",
+      "meaning": "（数字、数量）猛增，膨胀"
+    },
+    {
+      "word": "put a figure on",
+      "meaning": "给出具体数字；量化"
+    },
+    {
+      "word": "early adopters",
+      "meaning": "早期尝鲜者；最早一批用户"
+    },
+    {
+      "word": "barrier",
+      "meaning": "障碍；阻碍因素"
+    },
+    {
+      "word": "running costs",
+      "meaning": "使用成本；日常开销"
+    },
+    {
+      "word": "lever",
+      "meaning": "杠杆；着力点"
+    },
+    {
+      "word": "split",
+      "meaning": "分化；分化情况"
+    },
+    {
+      "word": "stark",
+      "meaning": "鲜明的；悬殊的"
+    },
+    {
+      "word": "maturing",
+      "meaning": "趋于成熟的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/118",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 41.5,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-737",
+  "readenId": "737",
+  "title": "Protein Design AI Reaches Atomic Precision — and Its Enzymes Work in the Lab",
+  "titleZh": "蛋白质设计 AI 迈入原子精度，造出的酶在实验中真的起效",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "生成式 AI 系统 RFdiffusion3 能逐个原子地设计蛋白质与核酸，它造出的酶已在真实实验中完成预期反应。研究团队在《科学》上公开了这套系统的设计原理。",
+  "originalSummary": "A generative AI system called RFdiffusion3 designs proteins and nucleic acids one atom at a time. Its enzymes have now been shown to run the intended chemistry in real experiments, and the team behind it has set out the design principles in Science.",
+  "wordCount": 548,
+  "declaredWordCount": 548,
+  "complete": true,
+  "createdAt": "2026-10-19T00:30:36.205Z",
+  "paragraphs": [
+    "A generative AI system that designs proteins and nucleic acids one atom at a time has now published the blueprint behind those designs, and the molecules it produces do real chemistry. The system, called RFdiffusion3, came out of an international collaboration involving the University of Washington, the University of Oxford, Nvidia and other institutions. Its paper appeared in the journal Science, describing how the model assembles a protein atom by atom. The result that matters is not the design document but what came out of it: enzymes that carried out the reactions they were built for.",
+    "The work marks a change in what researchers ask AI to do with proteins. For years the task was prediction: read an amino acid sequence and work out the three-dimensional shape it folds into. RosettaFold, built in the lab of David Baker at the University of Washington, learned the spatial relationships between amino acids and used them to infer structure. Baker won the 2024 Nobel Prize in Chemistry for his contributions to computational protein structure prediction. RFdiffusion3 belongs to a later line of work that sets out to invert the problem: specify the shape and the job, then generate a protein that fits.",
+    "The first two RFdiffusion releases grew out of RosettaFold's structure-prediction network and relied on diffusion models, AI systems that learn the distribution of existing data and then sample new data from it. Their output was the placement of amino acids. RFdiffusion3 goes finer, borrowing the architecture of AlphaFold3, another structure-prediction program. It can represent a single amino acid with as many as 14 atoms, and it designs by adjusting each atom's three-dimensional coordinates directly, shifting the unit of design from the residue to the atom.",
+    "Atomic control is what makes enzyme design tractable. An enzyme is a protein that acts as a biological catalyst, speeding up the reactions that keep cells alive, and much of its power comes from a small active site where a handful of atoms must sit with great precision and in exactly the right arrangement. RFdiffusion3 lets researchers specify that geometry, the hydrogen bonds that have to form, and how far particular atoms may stray within the folded protein. Every constraint is imposed at once, and the model returns structures that satisfy all of them rather than a plausible shape that gets the chemistry wrong.",
+    "The team compared it with its predecessor on 41 active sites drawn from known enzymes. In 37 of those tests RFdiffusion3 produced the better design, and it generated structures roughly ten times faster than RFdiffusion2. The gains were not confined to a computer. Two enzymes the model built, one designed to degrade paraoxon and one designed to cleave peptides, performed the intended chemistry in laboratory experiments.",
+    "Speed changes how many ideas a lab can afford to try. A model that proposes a workable enzyme in a fraction of the time pushes the bottleneck toward the bench, where chemists still have to synthesize a candidate and assay it, and where a design that satisfies every constraint on a computer still has to prove itself in a real reaction. The team expects RFdiffusion3 to be applied widely to biomolecular design tasks and to the applications that grow from them. The model's code has been released publicly, and the Science paper sets out the principles behind it."
+  ],
+  "translations": [
+    "一套能逐个原子设计蛋白质与核酸的生成式 AI 系统，如今公开了这些设计背后的蓝图，而它造出的分子确实能参与真实的化学反应。这套系统名为 RFdiffusion3，由华盛顿大学、牛津大学、英伟达等机构组成的国际团队合作完成。相关论文发表在《科学》杂志上，说明了该模型如何一个原子一个原子地搭建蛋白质。真正有分量的并不是设计文档本身，而是它造出来的东西：那些完成了既定反应的酶。",
+    "这项工作标志着研究者让 AI 处理蛋白质的方式发生了转变。多年来任务是预测：读入一段氨基酸序列，推算出它折叠成的三维形状。华盛顿大学戴维·贝克实验室开发的 RosettaFold，学习氨基酸之间的空间关系，并据此推断结构。贝克因在计算机预测蛋白质结构方面的贡献获得 2024 年诺贝尔化学奖。RFdiffusion3 属于更晚的一条路线，它要把问题反过来：先指定形状与功能，再生成一个能对上的蛋白质。",
+    "前两代 RFdiffusion 都依托 RosettaFold 的结构预测网络，依赖扩散模型——这类 AI 系统学习已有数据的分布，再从中采样出新数据。它们输出的结果是氨基酸的位置。RFdiffusion3 做得更细，借鉴了另一款结构预测程序 AlphaFold3 的网络架构。它最多用 14 个原子来表示单个氨基酸，并直接调整每个原子的三维坐标来完成设计，把设计的单位从残基下沉到了原子。",
+    "正是这种原子级控制让酶的设计变得可行。酶是一种充当生物催化剂的蛋白质，能加快维持细胞运转的各类反应，而它的威力很大一部分来自一个小小的活性位点——那里的一小撮原子必须以极高的精度、恰好摆在正确的位置上。RFdiffusion3 让研究者可以指定这一位点的几何形状、必须形成的氢键，以及特定原子在折叠后的蛋白质内部可以偏离多远。所有约束一次给定，模型返回的结构会同时满足它们，而不是给出一个看似合理、化学上却不对的形状。",
+    "研究团队用取自已知酶的 41 个活性位点把它与前代做了对比。在其中 37 组测试里，RFdiffusion3 给出的设计更好，生成结构的速度也大约是 RFdiffusion2 的十倍。这些收益并不只停留在计算机里。模型造出的两种酶——一种用于降解对氧磷，一种用于裂解肽——在实验室实验中完成了预期的化学反应。",
+    "速度决定了一个实验室能试多少想法。一个能在更短时间内提出可用酶的模型，会把瓶颈推向实验台：化学家仍要合成候选分子并做检测，而一个在计算机里满足所有约束的设计，也仍要在真实反应中证明自己。研究团队预计，RFdiffusion3 将被广泛应用于各类生物分子设计任务，以及由此衍生出的应用。该模型的代码已公开发布，《科学》上的论文则阐述了它背后的原理。"
+  ],
+  "vocab": [
+    {
+      "word": "blueprint",
+      "meaning": "蓝图，设计方案"
+    },
+    {
+      "word": "invert",
+      "meaning": "反转，把……倒过来"
+    },
+    {
+      "word": "architecture",
+      "meaning": "架构，体系结构"
+    },
+    {
+      "word": "precision",
+      "meaning": "精度，精确"
+    },
+    {
+      "word": "catalyst",
+      "meaning": "催化剂"
+    },
+    {
+      "word": "constraint",
+      "meaning": "约束，限制条件"
+    },
+    {
+      "word": "plausible",
+      "meaning": "看似合理的，说得通的"
+    },
+    {
+      "word": "degrade",
+      "meaning": "降解，分解"
+    },
+    {
+      "word": "cleave",
+      "meaning": "裂解，切开"
+    },
+    {
+      "word": "assay",
+      "meaning": "检测，测定"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/737",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 52.8,
+  "levelMethod": "readen-source-cefr"
+}

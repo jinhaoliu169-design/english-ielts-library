@@ -1,0 +1,86 @@
+{
+  "id": "readen-89",
+  "readenId": "89",
+  "title": "Burry: A Crash That Keeps OpenAI and Anthropic Off the Market Would Help Humanity",
+  "titleZh": "伯里：一场挡住 OpenAI 与 Anthropic 上市的暴跌，对人类是好事",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "迈克尔·伯里认为，一场足以让 OpenAI 与 Anthropic 无法上市的暴跌反而对人类有好处，因为这两家公司会吸走并毁掉数万亿美元。他还把看空 AI 的判断提前到一年之内兑现。",
+  "originalSummary": "Michael Burry argues that a market slide severe enough to stop OpenAI and Anthropic from listing would benefit humanity, because the two firms would absorb trillions of dollars and then destroy them. He has also brought forward his bearish call on AI to within a year.",
+  "wordCount": 463,
+  "declaredWordCount": 463,
+  "complete": true,
+  "createdAt": "2026-10-01T06:29:35.716Z",
+  "paragraphs": [
+    "Michael Burry, the investor whose bets against the US housing market turned him into the model for The Big Short, has a suggestion for the artificial-intelligence boom: a sell-off severe enough to keep OpenAI and Anthropic off the public market would be a favor to humanity. The remark landed while AI-linked shares were still pressing against record highs, and most investors were treating warnings about the sector as background noise.",
+    "His argument is not that the two model developers will fail, but that they will succeed too well. A listing, in his reading, would let them pull trillions of dollars out of public markets and then destroy that money, and even that would be the least of the harm they could cause. The worry is less about any single company than about what happens when capital on that scale is committed to a technology whose risks are still poorly understood.",
+    "A reader put the point more bluntly, joking that breaking the market was the only way to stop Skynet from going public. Burry replied that this was roughly the idea. Skynet, for anyone who has not seen the Terminator films, is the fictional defense network that turns on its creators, shorthand for the fear that a powerful AI system could slip free of human control.",
+    "The skepticism runs against the industry's own plans. Training frontier models and building the data centers behind them consumes capital on a scale that few private backers can absorb alone, and a listing would widen the pool of investors considerably. Sam Altman, OpenAI's chief executive, has said that going public in 2026 would be unwise while safety questions remain open. Anthropic is expected to follow once November's midterm elections are over, according to a prospectus seen by Reuters.",
+    "Burry's conviction has hardened rather than faded. In a Substack post this week, he said he was more certain than ever that his bearish call on AI would be vindicated within the next year, pulling his previous forecast of 2028 forward. His positions were adjusted to match, with bearish bets spread across Nvidia, Palantir, Micron, Oracle and the Nasdaq 100 index.",
+    "The mechanism he worries about is leverage. Chip plants and data centers financed with debt assume cheap money and steady demand; if borrowing costs rise or spending slows, the arithmetic stops working. Burry's warning is that the strain would not stay confined to a handful of firms. Once the spending cycle turns, he argues, the whole structure could come apart.",
+    "The market has so far declined to take the hint. AI-linked stocks have climbed to fresh records through the year, and the doubts raised by skeptics have been filed away as a problem for later. Whether Burry is early or simply wrong is the question investors are now being asked to price."
+  ],
+  "translations": [
+    "曾因做空美国房地产市场而被视作《大空头》原型的投资人迈克尔·伯里，对人工智能热潮给出了一个建议：一场足以把 OpenAI 和 Anthropic 挡在公开市场之外的抛售，对人类反而算是件好事。这番话出现时，与 AI 相关的股票仍在不断刷新高点，多数投资者把针对该行业的警告当作背景噪音。",
+    "他的论点并不是这两家模型开发商会失败，而是它们会成功得过头。按他的解读，上市会让它们从公开市场抽走数万亿美元，再把这笔钱毁掉，而这还只是它们可能造成的最轻的伤害。他真正担忧的与其说是某一家公司，不如说是当如此规模的资本被投入一项风险仍未被充分理解的技术时会发生什么。",
+    "一位读者把话说得更直白，调侃称搞垮市场是阻止“天网”上市的唯一办法。伯里回应说，大致就是这个意思。对没看过《终结者》系列的人来说，“天网”是片中那个反过来对付创造者的防御网络，也是“强大的 AI 系统可能摆脱人类控制”这一恐惧的代名词。",
+    "这种怀疑与行业自身的计划背道而驰。训练前沿模型、建设支撑它们的算力中心，所需资本之巨，少有私人出资者能独自消化，而上市会大幅拓宽投资者群体。OpenAI 首席执行官萨姆·奥尔特曼曾表示，在安全问题仍未解决的情况下，2026 年上市并不明智。据路透社看到的一份招股说明书，Anthropic 预计会在 11 月美国中期选举结束后跟进。",
+    "伯里的信念没有消退，反而更加坚定。本周他在 Substack 上发文称，他比以往任何时候都更确信自己对 AI 的看空判断会在一年内得到验证，这比他此前预计的 2028 年提前了。他的仓位也做了相应调整，看空押注分布在英伟达、Palantir、美光、甲骨文和纳斯达克 100 指数上。",
+    "他真正担心的是杠杆。靠债务融资建设的芯片工厂和数据中心，前提是廉价资金与稳定需求；一旦借贷成本上升或支出放缓，账就算不过来了。伯里警告说，压力不会只局限在少数几家公司身上。他认为，一旦支出周期转向，整个结构都可能散架。",
+    "到目前为止，市场并不打算理会这个提醒。AI 相关股票在这一年里不断攀升至新高，怀疑者提出的疑问被搁置成“以后再说”的问题。伯里究竟是提前了，还是干脆错了，正是投资者此刻被迫定价的问题。"
+  ],
+  "vocab": [
+    {
+      "word": "sell-off",
+      "meaning": "抛售；暴跌"
+    },
+    {
+      "word": "absorb",
+      "meaning": "吸收；吞下（大量资金等）"
+    },
+    {
+      "word": "frontier",
+      "meaning": "前沿的"
+    },
+    {
+      "word": "prospectus",
+      "meaning": "招股说明书"
+    },
+    {
+      "word": "conviction",
+      "meaning": "坚定的看法；信念"
+    },
+    {
+      "word": "bearish",
+      "meaning": "看空的；看跌的"
+    },
+    {
+      "word": "vindicated",
+      "meaning": "得到验证的；被证明正确的"
+    },
+    {
+      "word": "leverage",
+      "meaning": "杠杆；借贷融资"
+    },
+    {
+      "word": "arithmetic",
+      "meaning": "账目计算；算得过来与否"
+    },
+    {
+      "word": "confined",
+      "meaning": "受局限的；被控制在……范围内的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/89",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.5,
+  "levelMethod": "readen-source-cefr"
+}

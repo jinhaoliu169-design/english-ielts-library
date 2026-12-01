@@ -1,0 +1,86 @@
+{
+  "id": "readen-5856",
+  "readenId": "5856",
+  "title": "24 Hours in the Air: The Flight That Made 23,155 km Possible",
+  "titleZh": "飞了 24 小时 24 分钟：一次为「日出计划」的纪录飞行",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "澳航一架 A350-1000ULR 从墨尔本直飞图卢兹，全程 12503 海里（约 23155 公里），获 FAI 认证并载入吉尼斯纪录。空客通过增设后部中央油箱、强化结构与起落架、提高最大起飞重量、调整发动机，使航程增加最多 1000 海里。",
+  "originalSummary": "A Qantas A350-1000ULR flew Melbourne to Toulouse nonstop, certified as the longest commercial flight. The point was range — 1,000 nautical miles of new range.",
+  "wordCount": 315,
+  "declaredWordCount": 315,
+  "complete": true,
+  "createdAt": "2026-11-10T10:32:20.978Z",
+  "paragraphs": [
+    "A Qantas Airbus A350-1000ULR has flown nonstop from Melbourne to Toulouse, a distance of 12,503 nautical miles — about 23,155 kilometres — and been certified by the FAI as the longest commercial flight ever made.",
+    "The flight departed on 27 July and landed 24 hours and 24 minutes later. On board were three Airbus test pilots, two Qantas pilots, five Airbus flight test engineers, two design engineers and an FAI representative to verify the data, with Flightradar24 tracking the aircraft.",
+    "Getting that far meant changing the aircraft. Airbus added a rear centre tank holding up to 20,900 litres, upgraded fuel lines, pumps and temperature monitoring, and fitted a nitrogen inerting system to reduce the risk of fire or explosion in the fuel system.",
+    "Capacity alone was not enough. The structure around the centre wing box and the landing gear were reinforced, and maximum take-off weight raised, so the aircraft could lift the extra fuel and still carry payload. The Rolls-Royce Trent XWB-97 engines were adjusted for long spells at low thrust — the regime a 24-hour cruise actually uses.",
+    "Together those changes add up to 1,000 nautical miles of range. That is the point of the exercise: it is the difference between a demonstration and a route.",
+    "The cabin was reworked too, because a day in the air is a long time to sit. The aircraft carries 238 seats — deliberately low density — with a wellbeing zone for stretching, hydration stations, larger crew rest areas, and lighting and meal schedules designed to blunt jet lag.",
+    "The record is a step in Project Sunrise, Qantas's plan to fly nonstop from Australia's east coast to London and New York. Today those journeys stop in Singapore, Dubai or Doha, and a single stop can add four hours or more. Going nonstop would let the airline charge more for business and premium leisure seats, and give it a route no competitor can match until someone else buys the same aircraft."
+  ],
+  "translations": [
+    "澳航一架空客 A350-1000ULR 从墨尔本直飞图卢兹，全程 12503 海里（约 23155 公里），获国际航空联合会（FAI）认证为史上最长的商业飞行。",
+    "航班于 7 月 27 日出发，24 小时 24 分钟后落地。机上有三名空客试飞员、两名澳航飞行员、五名空客试飞工程师、两名设计工程师，以及一名负责核验数据的 FAI 代表；Flightradar24 对飞机进行了全程追踪。",
+    "要飞这么远，飞机得改。空客增设了一个最多可装 20900 升的后部中央油箱，升级了燃油管路、油泵与温度监测，并加装氮气惰化系统以降低燃油系统起火或爆炸的风险。",
+    "光有容量还不够。中央翼盒周围的结构与起落架被强化，最大起飞重量提高，让飞机既能带更多燃油又能带载重。罗尔斯·罗伊斯的 Trent XWB-97 发动机也针对长时间低推力巡航做了调整——那正是 24 小时巡航实际所处的工况。",
+    "这些改动加在一起，使航程增加了 1000 海里。这正是整件事的意义所在：它区分了「一次演示」和「一条航线」。",
+    "客舱也重新设计过，因为在空中待一整天实在太久。飞机设 238 个座位——刻意低密度——配有可活动的健康区、饮水站、更大的机组休息区，以及用于减轻时差的照明与供餐时间安排。",
+    "这次纪录是「日出计划」的一步：澳航打算开通从澳大利亚东海岸直飞伦敦与纽约的航线。目前这些行程要在新加坡、迪拜或多哈经停，而一次经停就可能多花四小时以上。直飞能让它向商务与高端休闲旅客收取更高票价，也在别人买同款飞机之前独占这条航线。"
+  ],
+  "vocab": [
+    {
+      "word": "nautical mile",
+      "meaning": "海里"
+    },
+    {
+      "word": "nonstop",
+      "meaning": "直飞的；不间断的"
+    },
+    {
+      "word": "inerting",
+      "meaning": "惰化"
+    },
+    {
+      "word": "take-off weight",
+      "meaning": "最大起飞重量"
+    },
+    {
+      "word": "thrust",
+      "meaning": "推力"
+    },
+    {
+      "word": "cruise",
+      "meaning": "巡航"
+    },
+    {
+      "word": "jet lag",
+      "meaning": "时差反应"
+    },
+    {
+      "word": "density",
+      "meaning": "（座位）密度"
+    },
+    {
+      "word": "stopover",
+      "meaning": "经停"
+    },
+    {
+      "word": "demonstration",
+      "meaning": "演示飞行"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5856",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 49.3,
+  "levelMethod": "readen-source-cefr"
+}

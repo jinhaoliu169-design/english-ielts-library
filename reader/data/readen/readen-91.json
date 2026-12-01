@@ -1,0 +1,86 @@
+{
+  "id": "readen-91",
+  "readenId": "91",
+  "title": "The AI Buildout Is Creating Trade Jobs the Industry Cannot Fill",
+  "titleZh": "AI 建设热潮造出大量技术岗位，行业却填不满",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "谷歌高管称全美有数十万个技术工种岗位空缺，数据中心的加速建设让缺口继续扩大。研究机构预计，到 2030 年约 210 万个同类岗位可能招不到人。",
+  "originalSummary": "Google's Tim Chadwick says several hundred thousand skilled-trade jobs are open across the United States as data center construction accelerates. Analysts expect about 2.1 million of them to go unfilled by 2030, even as executives praise the pay and stability.",
+  "wordCount": 504,
+  "declaredWordCount": 504,
+  "complete": true,
+  "createdAt": "2026-10-01T08:29:45.679Z",
+  "paragraphs": [
+    "The race to build data centers for artificial intelligence has drawn complaints about water use, electricity demand and noise. It has also opened a hiring gap that few people saw coming. Tim Chadwick, who leads Google's data center operations in Ohio and Indiana, wrote that several hundred thousand skilled-trade jobs are waiting to be filled across the United States, from senior electricians to pipefitting foremen and project managers.",
+    "Such roles are in demand and can support a long-term, stable income, he argued. Outside estimates point the same way. A report from the real estate services firm JLL, citing the U.S. Department of Education, projects that about 2.1 million skilled-trade positions in the country could go unfilled by 2030. Thousands of data centers are already in the planning pipeline, and McKinsey estimates that keeping up with demand for computing power will require $6.7 trillion of global data center investment by 2030.",
+    "The shortage matters to workers because it widens the routes into a solid income. A four-year degree is no longer the only way in: vocational training, apprenticeships and experience picked up on the job can lead to the same trades. The executives who run some of the largest technology and automotive companies have begun saying as much in public.",
+    "Jensen Huang, chief executive of Nvidia and a long-standing critic of predictions that AI will end in catastrophe, has described the coming construction wave as the largest infrastructure buildout ever attempted, one that will generate a great many jobs. In a 2025 interview with Britain's Channel 4 News, he predicted a boom in skilled trades in every economy, saying the numbers would have to double, and then double again, year after year.",
+    "Mary Barra, chief executive of General Motors, treats the same gap as a social problem. The United States, she has argued, has long ranked skilled trades below white-collar careers, and high school students need to be told plainly that the trades are a good path. Such work, she suggested, may even be less exposed to AI than some other occupations. Technicians can earn $80,000 to $90,000 a year, she said, and more if they put in longer hours.",
+    "Endorsements and salaries have not closed the gap. For decades, American schools and employers steered young people toward a four-year college, while vocational education and technician training received relatively little investment and carried a lingering stigma. The result is a workforce that is aging faster than it is being replaced: experienced tradespeople retire, and too few newcomers are trained to take their place.",
+    "The nature of the work makes recruitment harder still. The trades are physically demanding, the hours are long, and much of the job happens outdoors in freezing cold or extreme heat. Construction runs project by project, so a crew that finishes one site often moves to the next, sometimes across state lines or across the country. Data centers sharpen the problem. Building one can create hundreds or even thousands of jobs, but once it is running, the staff needed to keep it online drops to a few dozen people."
+  ],
+  "translations": [
+    "为人工智能兴建数据中心的竞赛，已经引来对耗水、用电和噪声的抱怨，也撕开了一个很少有人预料到的用工缺口。负责谷歌在俄亥俄州和印第安纳州数据中心运营的蒂姆·查德威克写道，全美有数十万个技术工种岗位等着人来填补，从高级电工、管道安装领班到项目经理都在其中。",
+    "他认为，这类岗位需求旺盛，也能带来长期稳定的收入。外部估算指向同一个方向。房地产服务公司仲量联行在一份报告中援引美国教育部的数据预计，到 2030 年，美国约有 210 万个技术工种岗位可能招不到人。目前已有数千座数据中心进入规划，麦肯锡估计，要跟上算力需求的增长，到 2030 年全球数据中心投资需达到 6.7 万亿美元。",
+    "对劳动者来说，缺口之所以重要，是因为它拓宽了通往体面收入的路径。四年制大学不再是唯一的入口：职业技术培训、学徒制以及在工作岗位上积累的经验，同样能通向这些行业。执掌一些最大科技与汽车公司的高管，已经开始公开这样表态。",
+    "英伟达首席执行官黄仁勋一向不认同“AI 将走向灾难”的预测。他把即将到来的建设浪潮形容为人类迄今尝试过的最大规模基础设施建设工程，并称这会创造大量就业岗位。在 2025 年接受英国第四频道新闻采访时，他预测每个经济体的技术工种都会迎来繁荣，相关数量必须一年接一年地翻倍、再翻倍。",
+    "通用汽车首席执行官玛丽·博拉则把同一个缺口看作社会问题。她认为，美国长期把技术工种排在白领职业之下，应该直截了当地告诉高中生，这是一条不错的职业道路。她还提出，与一些其他职业相比，这类工作受 AI 冲击的风险或许更低。她说，技术人员年收入可达 8 万至 9 万美元，工作时间更长还能挣得更多。",
+    "认可与薪水都没能填上缺口。几十年来，美国的学校和企业一直把年轻人引向四年制大学，而职业教育与技术人员培训得到的投入相对较少，还长期背着负面标签。结果是劳动力老龄化快于补充速度：有经验的技工不断退休，受过训练来接班的年轻人却太少。",
+    "工作本身的性质让招人更难。技术工种体力消耗大、工时又长，很多活要在严寒或酷热中露天完成。建筑业以项目为单位推进，一支队伍干完一个工地往往要转往下一个，有时还要跨州甚至横跨全国。数据中心让这个问题更加尖锐：建一座数据中心可以创造数百乃至数千个岗位，可一旦投入运行，维持它运转所需的人员会缩减到几十人。"
+  ],
+  "vocab": [
+    {
+      "word": "unfilled",
+      "meaning": "空缺的；未填补的"
+    },
+    {
+      "word": "pipeline",
+      "meaning": "（项目）储备；筹备中的一批"
+    },
+    {
+      "word": "buildout",
+      "meaning": "大规模建设；扩建"
+    },
+    {
+      "word": "vocational",
+      "meaning": "职业的；职业培训的"
+    },
+    {
+      "word": "apprenticeships",
+      "meaning": "学徒制；学徒期"
+    },
+    {
+      "word": "stigma",
+      "meaning": "污名；负面标签"
+    },
+    {
+      "word": "catastrophe",
+      "meaning": "灾难；大祸"
+    },
+    {
+      "word": "white-collar",
+      "meaning": "白领的；文职的"
+    },
+    {
+      "word": "endorsements",
+      "meaning": "公开支持；背书"
+    },
+    {
+      "word": "demanding",
+      "meaning": "要求高的；耗费体力的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/91",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.3,
+  "levelMethod": "readen-source-cefr"
+}

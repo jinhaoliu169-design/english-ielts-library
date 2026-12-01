@@ -1,0 +1,84 @@
+{
+  "id": "readen-4512",
+  "readenId": "4512",
+  "title": "Investors Sour on AI's Price Tag as Nasdaq 100 Sheds $2 Trillion in October",
+  "titleZh": "AI 投入回报遭重估，纳斯达克 100 单月缩水逾 2 万亿美元",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "科技巨头一边交出财报，一边上调 AI 基建支出预期，投资者开始追问这些投入何时回本。借贷成本上升之际，市场对债务融资的依赖也引发新的担忧。",
+  "originalSummary": "Doubts about how fast massive AI infrastructure spending will pay off have knocked more than $2 trillion off the Nasdaq 100 this month. As borrowing costs rise, investors are judging the technology giants on cash burn and debt rather than growth alone.",
+  "wordCount": 534,
+  "declaredWordCount": 534,
+  "complete": true,
+  "createdAt": "2026-10-31T10:32:39.436Z",
+  "paragraphs": [
+    "The Nasdaq 100 is on course to lose more than $2 trillion in market value in October, a decline slightly larger than the entire valuation of SpaceX and a stark marker of how quickly investors have turned against the artificial-intelligence boom. The index has fallen more than 5.8% this month, with the slide gathering pace as the largest technology companies reported earnings and, in the same results, raised their forecasts for AI-related capital spending. The argument is no longer about whether AI matters. It is about how long the money pouring into data centers, chips and power will take to come back.",
+    "That question is harder to answer because a growing share of the spending is funded with borrowed money. With borrowing costs elevated, companies issuing debt to build AI capacity pay more for the privilege and face tougher scrutiny over whether the outlay can ever be justified. Meta plans to raise a record $97.5 billion, stirring concern about dilution. Microsoft, for its part, intends to sell about $25 billion of US investment-grade debt, its first such sale in more than nine years. Over the past four years, Meta, Amazon and Alphabet have raised hundreds of billions of dollars in the bond market, and investors are starting to ask how dependent the sector has become on it.",
+    "The anxiety has spread from equities into credit. If financing costs keep climbing and AI returns disappoint, even companies long regarded as resilient could come under financial pressure, a possibility investors are beginning to price in. Morgan Stanley expects global capital expenditure on AI infrastructure to exceed $1 trillion next year, while JPMorgan sees $5.5 trillion by 2030, including $900 billion in 2026 alone. JPMorgan analysts reckon this year's AI capex at Amazon, Alphabet, Meta, Oracle and Microsoft could match everything the five have invested since ChatGPT arrived in November 2022.",
+    "Earnings have given ammunition to both camps. Alphabet's core search advertising business came in below expectations and its cash consumption accelerated sharply, sending the stock to its largest one-day percentage decline on record on Thursday. Apple reports next week and Nvidia, the industry's bellwether, not until mid-November, leaving investors to trade on incomplete information. Yet Amazon's cloud unit, a principal source of profit, is accelerating; Meta's revenue growth beat forecasts and its outlook was upbeat; and Microsoft told investors to expect continued strength in cloud.",
+    "Microsoft and SpaceX, meanwhile, have posted results suggesting that the AI spending is starting to deliver. John Bilton, head of global strategy research for multi-asset solutions at JPMorgan Asset Management, conceded that the market may have overstated the growth on offer, but noted that these businesses are not shrinking overall. Demand for data, he added, appears to have no end and is still rising.",
+    "The longer record explains why investors were willing to underwrite the spending in the first place. Since ChatGPT's launch, revenue at the biggest US technology groups has been consistently strong, evidence of genuine demand even while the payoff from AI remains unclear. The giants have invested heavily in infrastructure before, building the cloud, online advertising and e-commerce businesses that now generate their profits; the AI race has pushed that outlay to extraordinary levels. Whether the returns arrive before patience runs out is the test the sector now faces."
+  ],
+  "translations": [
+    "纳斯达克 100 指数 10 月市值预计将缩水逾 2 万亿美元，这一规模略高于 SpaceX 的整体估值，也清楚显示出投资者对人工智能热潮的态度转变得多么迅速。该指数本月累计跌幅已超过 5.8%，随着大型科技公司发布财报并在同一份业绩中上调 AI 相关资本开支预期，跌势进一步加快。眼下争论的已不是 AI 是否重要，而是砸向数据中心、芯片和电力的资金要多久才能收回。",
+    "这个问题变得更难回答，因为越来越多的投入靠借来的钱支撑。在借贷成本高企的情况下，靠发债建设 AI 产能的企业要为这笔资金付出更高代价，也要面对更严格的审视：如此庞大的开支是否真的站得住脚。Meta 计划通过创纪录的 975 亿美元融资筹资，引发股权被稀释的担忧。微软则打算发行约 250 亿美元的美国投资级债券，这是它逾九年来首次此类发债。过去四年，Meta、亚马逊和 Alphabet 已在债市筹集数千亿美元，投资者开始追问这个行业对债市的依赖究竟有多深。",
+    "担忧情绪已从股市蔓延到信贷市场。如果融资成本继续攀升而 AI 回报不及预期，就连长期被视为抗风险能力较强的企业也可能面临财务压力，投资者已开始把这种可能性计入价格。摩根士丹利预计明年全球 AI 基础设施资本开支将突破 1 万亿美元；摩根大通则预计到 2030 年将达到 5.5 万亿美元，其中仅 2026 年一年就有 9000 亿美元。摩根大通分析师认为，亚马逊、Alphabet、Meta、甲骨文和微软今年的 AI 资本开支，可能相当于这五家企业自 2022 年 11 月 ChatGPT 问世以来的累计投入。",
+    "财报给多空双方都提供了弹药。Alphabet 的核心搜索广告业务不及预期，现金消耗速度又急剧加快，股价周四创下历史最大单日百分比跌幅。苹果要到下周才披露业绩，行业风向标英伟达更要等到 11 月中旬，投资者只能在信息不完整的情况下交易。但亚马逊的云计算业务这一主要利润来源正在加速增长；Meta 营收增速超出预期，前景展望乐观；微软也告诉投资者，预计云业务将保持强劲。",
+    "微软和 SpaceX 的业绩则表明，这笔 AI 投入开始见效。摩根大通资产管理多资产解决方案部门全球战略研究主管约翰·比尔顿承认，市场可能高估了增长潜力，但这些企业整体上并没有萎缩。他表示，对数据的需求似乎没有尽头，而且还在上升。",
+    "更长的历史记录解释了投资者最初为何愿意为这些支出买单。自 ChatGPT 推出以来，美国大型科技公司的营收一直表现强劲，这说明需求是真实的，尽管 AI 的回报仍不明朗。这些巨头过去就曾大举投资基础设施，建起了如今贡献利润的云计算、网络广告和电商业务；AI 竞赛把开支推到了惊人的量级。回报能否在耐心耗尽之前到来，是这个行业当下要面对的考验。"
+  ],
+  "vocab": [
+    {
+      "word": "on course",
+      "meaning": "预计将会；有望"
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "审视；严格审查"
+    },
+    {
+      "word": "outlay",
+      "meaning": "支出；开支"
+    },
+    {
+      "word": "dilution",
+      "meaning": "（股权）稀释"
+    },
+    {
+      "word": "elevated",
+      "meaning": "高企的；偏高的"
+    },
+    {
+      "word": "resilient",
+      "meaning": "有韧性的；抗风险能力强的"
+    },
+    {
+      "word": "bellwether",
+      "meaning": "风向标；领头羊"
+    },
+    {
+      "word": "upbeat",
+      "meaning": "乐观的；积极的"
+    },
+    {
+      "word": "price in",
+      "meaning": "计入价格；提前反映"
+    },
+    {
+      "word": "underwrite",
+      "meaning": "为……出资；承担风险地支持"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4512",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66.2,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-5483",
+  "readenId": "5483",
+  "title": "A Chinese Team Trained an RNA Model to Learn Shape, Not Just Sequence",
+  "titleZh": "中科大开源 RNA 基础模型，把结构知识写进预训练",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国科大发布开源 RNA 基础模型 structRFM：先用约 2100 万条带二级结构注释的序列做预训练，让模型同时学习序列上下文与结构依赖；推理时只输入序列，即可用于结构预测与功能推断，成果发表于《自然》。",
+  "originalSummary": "structRFM was pretrained on 21 million sequences paired with predicted secondary structures. It then needs only a sequence to predict folding and function.",
+  "wordCount": 342,
+  "declaredWordCount": 342,
+  "complete": true,
+  "createdAt": "2026-11-05T04:31:44.593Z",
+  "paragraphs": [
+    "Researchers at the University of Science and Technology of China have released an open RNA foundation model called structRFM, which they say improves predictions of how RNA molecules fold and what they do. The work was published in Nature on 5 November.",
+    "RNA is the molecule that carries instructions from DNA and, in many cases, does the work itself: building proteins, regulating genes, splicing messages. Its behaviour depends on shape. A single strand pairs with itself to form a secondary structure, which then folds into a three-dimensional one, and that shape decides what the molecule can bind to and how active it is.",
+    "The bottleneck has always been data rather than ideas. Sequencing has produced enormous numbers of RNA sequences, but experimental structures are scarce, so a model trained on sequence alone learns the alphabet without learning the grammar.",
+    "structRFM's approach is to put structure into the pretraining. The team built a dataset of about 21 million sequences paired with computationally annotated secondary structures, then trained the model to learn sequence context and structural dependence at the same time. Afterwards the model needs only a sequence as input, and produces features at three levels: whole sequence, individual nucleotide, and nucleotide pair.",
+    "In tests it classified RNA families it had never seen, improved secondary-structure prediction, and improved three-dimensional predictions when its features were plugged into existing folding models. It also handled functional tasks — predicting splice sites, identifying internal ribosome entry sites, and classifying non-coding RNAs — and held up better than comparable models on newly published RNA families.",
+    "The code, the model weights and the paired dataset have all been released. That matters more than usual here: in a field where structural data is the scarce resource, reproducibility is the difference between a benchmark number and a tool other laboratories can actually use.",
+    "The paper's first author is Zhu Heqin of the university's biomedical engineering school, with Zhou Shaohua and Xiong Peng as corresponding authors. It is the university's sixteenth paper in Nature, Science or Cell this year with the institution as first and corresponding author."
+  ],
+  "translations": [
+    "中国科学技术大学的研究人员发布了一款名为 structRFM 的开源 RNA 基础模型，称其提升了关于 RNA 分子如何折叠、以及它做什么的预测能力。相关成果于 11 月 5 日发表在《自然》上。",
+    "RNA 是负责携带 DNA 指令的分子，很多时候还亲自干活：合成蛋白质、调控基因、剪接信息。它的行为取决于形状。单链会与自身配对形成二级结构，再折叠成三维构象，而这个形状决定了它能与什么结合、活性有多高。",
+    "瓶颈一直是数据，而不是想法。测序已经产出海量 RNA 序列，但实验解析出的结构却很少，所以只用序列训练的模型学到了字母表，却没学到语法。",
+    "structRFM 的思路是把结构写进预训练。团队构建了约 2100 万条序列与计算注释二级结构配对的数据集，然后训练模型同时学习序列上下文与结构依赖。此后模型只需输入序列，就能输出三个层次的特征：整条序列、单个核苷酸，以及核苷酸对。",
+    "在测试中，它能对从未见过的 RNA 家族进行分类，提升了二级结构预测，并在把其特征接入现有折叠模型后改善了三​​维结构预测。它还胜任功能类任务——预测剪接位点、识别内部核糖体进入位点、对非编码 RNA 分类——在新发表的 RNA 家族上也比同类模型表现更好。",
+    "代码、模型权重与配对数据集都已公开。这在眼下格外重要：在一个结构数据本身就是稀缺资源的领域，可复现性决定了一个结果只是榜单上的数字，还是其他实验室真能使用的工具。",
+    "论文第一作者为中国科大生物医学工程学院的朱河勤博士，周少华教授与熊鹏特任研究员为共同通讯作者。这是该校今年以第一署名及通讯单位在《自然》《科学》《细胞》上发表的第 16 篇论文。"
+  ],
+  "vocab": [
+    {
+      "word": "nucleotide",
+      "meaning": "核苷酸"
+    },
+    {
+      "word": "secondary structure",
+      "meaning": "二级结构"
+    },
+    {
+      "word": "fold",
+      "meaning": "折叠"
+    },
+    {
+      "word": "pretraining",
+      "meaning": "预训练"
+    },
+    {
+      "word": "splice",
+      "meaning": "剪接"
+    },
+    {
+      "word": "non-coding",
+      "meaning": "非编码的"
+    },
+    {
+      "word": "reproducibility",
+      "meaning": "可复现性"
+    },
+    {
+      "word": "corresponding author",
+      "meaning": "通讯作者"
+    },
+    {
+      "word": "scarce",
+      "meaning": "稀缺的"
+    },
+    {
+      "word": "family",
+      "meaning": "（分子）家族"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5483",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 75.8,
+  "levelMethod": "readen-source-cefr"
+}

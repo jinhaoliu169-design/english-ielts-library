@@ -1,0 +1,84 @@
+{
+  "id": "readen-5877",
+  "readenId": "5877",
+  "title": "An AI Proved Signal's Encryption Works, Which Is Not the Same as Testing It",
+  "titleZh": "AI 给 Signal 做了一次数学证明",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "谷歌 DeepMind 用可自主执行的 AI 智能体完成 Signal 协议的形式化验证，以数学方式证明其在模型允许的所有情形下满足安全承诺。验证对象是协议本身而非整个应用；团队沿用既有成果，耗时约四周。",
+  "originalSummary": "Formal verification shows a protocol meets its claims in every case its model allows. The catch: it was the protocol, not the app, and Google will not say what it cost.",
+  "wordCount": 310,
+  "declaredWordCount": 310,
+  "complete": true,
+  "createdAt": "2026-11-11T00:31:31.619Z",
+  "paragraphs": [
+    "Google DeepMind has used AI to formally verify the Signal protocol, the encryption scheme widely treated as the gold standard for end-to-end messaging and also used by WhatsApp and Google Messages. The result is being described as a landmark.",
+    "The distinction that matters is between testing and proof. Testing runs a system against known attacks and finds known problems; passing tells you nothing about the attack nobody has thought of. Formal verification instead builds a mathematical argument that the protocol meets its security claims in every case its model allows.",
+    "Doing that with AI agents that can act on their own is what makes the work notable in both cryptography and machine learning. It is also expensive: Google told Wired it cannot yet say whether the approach is practical at larger scale.",
+    "The caveats are worth stating plainly. What was verified is the protocol, not the Signal application as a whole — an important difference, since software can implement a sound protocol badly. The team also did not start from nothing: it built on earlier formal verification work, some of it done without AI. The analysis took about four weeks, and Google has not disclosed the compute involved.",
+    "One result is more persuasive than a proof of something already believed. The researchers ran the method against old versions of the protocol with known vulnerabilities. The AI identified them and judged that those versions fail verification — a test the method could have failed.",
+    "Swarat Chaudhuri, a research scientist at DeepMind, framed it as a milestone rather than a finish line: scaling the technique to all the world's software is a long way off, and that is the stated goal. The significance lies in the direction. AI already helps write and check code; the claim here is that it can also establish, by proof, that a security mechanism actually does what it says."
+  ],
+  "translations": [
+    "谷歌 DeepMind 用 AI 对 Signal 协议做了形式化验证。这套加密方案长期被视为端到端消息的黄金标准，WhatsApp 与谷歌信息也在使用它。外界把这一结果称为里程碑式的进展。",
+    "值得说清的区别，是「测试」与「证明」。测试是拿已知攻击去打系统、找出已知问题；通过了，并不能说明那个还没人想到的攻击不存在。形式化验证则是构造一个数学论证：在该模型允许的所有情形下，协议都满足它的安全承诺。",
+    "用能自主行动的 AI 智能体来做这件事，正是它在密码学与机器学习两边都值得关注的原因。代价也不小：谷歌对《连线》表示，目前还无法判断这套方法在更大规模上是否可行。",
+    "需要直说的保留意见有几点。被验证的是协议本身，而非整个 Signal 应用——这个区别很重要，因为软件完全可能把一个本身可靠的协议实现得很糟。团队也不是从零开始：他们沿用了此前的部分形式化验证成果，其中一些并未借助 AI。整个分析耗时约四周，谷歌没有公布消耗的算力。",
+    "有一个结果比「证明了大家本来就相信的事」更有说服力。研究者把同一套方法用在含有已知漏洞的旧版协议实现上，AI 识别出了这些问题，并判定这些版本通不过验证——这是一次该方法本可能失败的检验。",
+    "DeepMind 研究科学家斯瓦拉特·乔杜里把它定位为里程碑而非终点：要把这项技术推广到全世界所有软件，路还很长，而这正是他们想达到的目标。它的意义在于方向——AI 已经在帮忙写代码、查代码，而这里的主张是：它还能用证明来确定一套安全机制是否真的做到了它声称的事。"
+  ],
+  "vocab": [
+    {
+      "word": "formal verification",
+      "meaning": "形式化验证"
+    },
+    {
+      "word": "protocol",
+      "meaning": "协议"
+    },
+    {
+      "word": "end-to-end",
+      "meaning": "端到端的"
+    },
+    {
+      "word": "gold standard",
+      "meaning": "黄金标准"
+    },
+    {
+      "word": "caveat",
+      "meaning": "保留意见"
+    },
+    {
+      "word": "compute",
+      "meaning": "算力"
+    },
+    {
+      "word": "vulnerability",
+      "meaning": "漏洞"
+    },
+    {
+      "word": "implement",
+      "meaning": "实现"
+    },
+    {
+      "word": "milestone",
+      "meaning": "里程碑"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5877",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 38.8,
+  "levelMethod": "readen-source-cefr"
+}

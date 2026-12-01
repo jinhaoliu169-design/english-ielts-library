@@ -1,0 +1,81 @@
+{
+  "id": "readen-5869",
+  "readenId": "5869",
+  "title": "Headteachers consider leaving jobs earlier than planned after new Ofsted inspection",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "教育",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/education/2026/nov/10/headteachers-consider-leaving-job-earlier-than-planned-new-ofsted-inspection",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "More than two-thirds of school leaders polled say new regime is much more intense than previous framework",
+  "originalSummary": "More than two-thirds of school leaders polled say new regime is much more intense than previous framework",
+  "wordCount": 620,
+  "declaredWordCount": 629,
+  "complete": true,
+  "createdAt": "2026-11-10T00:01:22.000Z",
+  "paragraphs": [
+    "More than half of headteachers in England who were polled after their schools were inspected under Ofsted’s new regime are considering cutting short their careers as a result of the experience.",
+    "In response to the question “Has the inspection affected how long you intend to stay in your role?”, 52% of those who responded said they were thinking of leaving their job sooner than planned.",
+    "Amost two-thirds (64%) said the new inspections were “much more intense” than under the previous framework, while nearly nine in 10 (86%) struggled with their mental health and wellbeing while inspectors were on site.",
+    "The findings from the survey by the National Association of Head Teachers (NAHT) are a damning indictment of the new regime that is the result of a radical overhaul after the suicide of the primary school headteacher Ruth Perry in January 2023.",
+    "The changes, which were introduced a year ago, were intended to reduce the strain and workload caused by the inspection process, but many school leaders say they have made things worse.",
+    "One primary headteacher who took part in the survey said: “Not sure my physical or mental health could cope with another inspection like this framework. Have been a head for 15 years across three schools and have never felt less able to do my job than I did during the inspection.”",
+    "Related: New Ofsted inspection regime damaging teachers, survey says",
+    "A deputy head at an all-through school said: “I previously had aspirations for headship. I will now never go for headship. The stress and anxiety of the inspection has ended that dream … this is the most challenging Ofsted I have ever completed in a career of over 20 years.”",
+    "A primary school chief executive said: “I’m very tired of the high stakes, the stress, the worry that comes from the whole process. It’s on a different level.”",
+    "A headteacher at a secondary special school said: “I will not do another inspection as head. I will leave before the next one – it made too much of an impact on my personal life – I didn’t see my children for months on the run up to going into window.”",
+    "The general secretary of the NAHT, Paul Whiteman, said the survey findings showed “the unmitigated failure of an unaccountable and out of control inspectorate” and said Ofsted’s actions were driving experienced leaders from schools.",
+    "The education secretary, Lucy Powell, has indicated she is looking at further changes to Ofsted, but Whiteman said that “another belated rearranging of the deckchairs which sidelines the profession is wholly insufficient”.",
+    "The survey, which had 242 responses between June and October, comes after teaching unions declared no confidence in the schools watchdog and threatened strike ballots unless significant wellbeing issues caused by the new inspection framework were fixed.",
+    "An Ofsted spokesperson said many leaders had found inspections helpful and constructive over the last year, but acknowledged that others had highlighted the impact on their workload and wellbeing.",
+    "“That’s why we’re working with the secretary of state on ways to reduce the pressure felt by heads and teachers, without losing our shared focus on the best interests of children and their families,” the spokesperson said.",
+    "A Department for Education spokesperson said teachers do extraordinary work and inspections should support improvement without adding to pressures already on schools.",
+    "“That’s why we are working with Ofsted and school leaders to ensure accountability is collaborative, fair, proportionate and focused on helping every school get better, so every child gets the education they deserve.”",
+    "• In the UK and Ireland, Samaritans can be contacted on freephone 116 123. In the US, you can call or text the 988 Suicide & Crisis Lifeline at 988 or chat at 988lifeline.org. In Australia, the crisis support service Lifeline is 13 11 14. Other international helplines can be found at befrienders.org"
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "headteacher",
+      "meaning": "校长"
+    },
+    {
+      "word": "poll",
+      "meaning": "进行民调"
+    },
+    {
+      "word": "regime",
+      "meaning": "制度"
+    },
+    {
+      "word": "career",
+      "meaning": "职业生涯"
+    },
+    {
+      "word": "intend",
+      "meaning": "打算"
+    },
+    {
+      "word": "intense",
+      "meaning": "高强度"
+    },
+    {
+      "word": "wellbeing",
+      "meaning": "身心健康"
+    },
+    {
+      "word": "overhaul",
+      "meaning": "全面改革"
+    }
+  ],
+  "author": "Sally Weale Education correspondent",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/education/2026/nov/10/headteachers-consider-leaving-job-earlier-than-planned-new-ofsted-inspection",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5869",
+  "levelScore": 58.8,
+  "levelMethod": "readen-source-cefr"
+}

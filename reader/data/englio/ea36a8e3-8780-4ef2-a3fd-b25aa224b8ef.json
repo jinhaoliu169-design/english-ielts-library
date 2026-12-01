@@ -1,0 +1,25 @@
+{
+  "id": "ea36a8e3-8780-4ef2-a3fd-b25aa224b8ef",
+  "title": "Australia's Social Media Age Restrictions",
+  "titleZh": "澳大利亚禁止16岁以下儿童使用社交媒体，要求社交媒体公司验证用户年龄，并建议年轻人参与体育和音乐活动以替代社交媒体。",
+  "level": "A1",
+  "levelZh": "A1",
+  "topic": "社会",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/ea36a8e3-8780-4ef2-a3fd-b25aa224b8ef",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "澳大利亚禁止16岁以下儿童使用社交媒体，要求社交媒体公司验证用户年龄，并建议年轻人参与体育和音乐活动以替代社交媒体。",
+  "wordCount": 106,
+  "declaredWordCount": 113,
+  "complete": true,
+  "createdAt": "2026-02-24T00:33:56.494743+00:00",
+  "paragraphs": [
+    "Children under 16 in Australia cannot use social media sites. They cannot open accounts with famous sites like TikTok. Social media companies must make sure all users are 16 or above. Australia will fine them if children access the sites. The companies will check the age of their users. All new users must scan their faces.",
+    "Australia's leader said social media harms young minds. He told children to start a new sport or learn a musical instrument. He said they should spend time with family and friends.",
+    "Children aged 10-15 look at harmful information on eating disorders and suicide. Some children say they will be lonely without social media."
+  ],
+  "levelOriginal": "A2",
+  "levelScore": 9.6,
+  "levelMethod": "full-text-cefr-v1"
+}

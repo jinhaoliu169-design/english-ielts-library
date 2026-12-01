@@ -1,0 +1,84 @@
+{
+  "id": "readen-6116",
+  "readenId": "6116",
+  "title": "Anthropic Wins Approval to List on Nasdaq Under the Ticker ANT",
+  "titleZh": "Anthropic 获准在纳斯达克上市，股票代码 ANT",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国 SEC 文件显示，Anthropic 的 A 类普通股已获准在纳斯达克全球精选市场上市，代码 ANT，发行价区间维持每股 70–78 美元。拟发行 8.25 亿股，按 74 美元中值估算募资约 611 亿美元，另有 260 亿美元同步私募配售；IPO 后亚马逊持股约 14.7%、谷歌 13.7%。",
+  "originalSummary": "At the $74 midpoint the offering raises about $61 billion, before a $26 billion private placement with Google, Nvidia, Microsoft and TSMC.",
+  "wordCount": 277,
+  "declaredWordCount": 277,
+  "complete": true,
+  "createdAt": "2026-11-18T00:33:06.149Z",
+  "paragraphs": [
+    "Anthropic has won approval to list its Class A shares on the Nasdaq Global Select Market, according to a filing published by the US Securities and Exchange Commission on 17 November. The ticker will be ANT, and the price range is unchanged at $70 to $78 a share.",
+    "The filing covers 825 million Class A shares, of which the company will issue about 801.4 million and existing shareholders will sell about 23.65 million. At the $74 midpoint that is roughly $61 billion of stock, before underwriters exercise an option on up to 123.75 million more.",
+    "Alongside the public offering there is a $26 billion concurrent private placement, with Google, Nvidia, AMD, Microsoft, Broadcom, Micron and TSMC among the participants. Combining both at the midpoint gives expected net proceeds of about $84.6 billion, rising to about $93.7 billion if the overallotment is taken in full.",
+    "The document also puts a number on stock-based compensation. About 47 million restricted stock units, approved earlier, come to roughly $3.5 billion at the midpoint; a change to the vesting schedule for another 67 million adds about $3 billion. Together, about $6.5 billion.",
+    "Ownership after listing is worth reading closely. Amazon is expected to hold about 14.7% of the shares in circulation and Google about 13.7%; if Amazon's convertible notes are all converted, its stake could reach as high as 23.8%.",
+    "Demand appears to be strong. Reports put subscription interest at close to seven times the shares on offer, and because the company is prioritising existing investors, some new buyers may receive less than they asked for. Whether this becomes the largest IPO on record depends on where the final price lands inside the range — and on a market that has spent the past fortnight selling AI stocks on any sign of doubt."
+  ],
+  "translations": [
+    "一份 11 月 17 日公示的 SEC 文件显示，这家公司拿到了上市许可——上的是纳斯达克三个层级里门槛最高的那一档，代码定为 ANT，价格区间仍为每股 70 至 78 美元，没有调整。",
+    "文件涵盖 8.25 亿股 A 类普通股，其中公司新发行约 8.014 亿股，现有股东出售约 2365 万股。按 74 美元中值计算，这部分股票价值约 611 亿美元——这还不算承销商可额外认购的最多 1.2375 亿股。",
+    "公开募股之外，还有一笔 260 亿美元的同步私募配售，参与方包括谷歌、英伟达、AMD、微软、博通、美光与台积电。按中值把两者相加，预计净募资约 846 亿美元；若超额配售权全额行使，则约为 937 亿美元。",
+    "文件也给股权激励记了账：此前批准的约 4700 万份限制性股票单位，按中值约合 35 亿美元；另有约 6700 万份的归属时间被调整，新增约 30 亿美元。合计约 65 亿美元。",
+    "上市后的股权结构值得细看。亚马逊预计持有约 14.7% 的流通股本，谷歌约 13.7%；如果亚马逊的可转债全部转换，其持股比例最高可达 23.8%。",
+    "需求看起来相当旺。据报道，认购需求接近发行股份数量的七倍；由于公司优先配售给现有投资者，部分新买家拿到的额度可能低于预期。至于这会不会成为史上最大 IPO，要看最终定价落在区间哪个位置——也要看一个在过去两周里「一有风吹草动就抛售 AI 股」的市场。"
+  ],
+  "vocab": [
+    {
+      "word": "IPO",
+      "meaning": "首次公开募股"
+    },
+    {
+      "word": "ticker",
+      "meaning": "股票代码"
+    },
+    {
+      "word": "midpoint",
+      "meaning": "中值"
+    },
+    {
+      "word": "private placement",
+      "meaning": "私募配售"
+    },
+    {
+      "word": "overallotment",
+      "meaning": "超额配售"
+    },
+    {
+      "word": "proceeds",
+      "meaning": "募资额"
+    },
+    {
+      "word": "vesting",
+      "meaning": "归属（期）"
+    },
+    {
+      "word": "convertible notes",
+      "meaning": "可转换债券"
+    },
+    {
+      "word": "stake",
+      "meaning": "持股比例"
+    },
+    {
+      "word": "allocation",
+      "meaning": "配售额度"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6116",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 44.5,
+  "levelMethod": "readen-source-cefr"
+}

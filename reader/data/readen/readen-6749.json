@@ -1,0 +1,88 @@
+{
+  "id": "readen-6749",
+  "readenId": "6749",
+  "title": "Amazon Told New York Shoppers a Delivery Law Would Cost Them $5 an Order",
+  "titleZh": "亚马逊告诉纽约顾客：这项法案会让每单多花 5 美元",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "亚马逊反击纽约市《配送保护法》（第 518 号提案）：该法案要求企业直接雇佣送货司机，而非外包给配送服务伙伴。亚马逊在应用弹窗警告每单配送费或涨 5 美元，并称危及 40 多家合作企业、5000 多名员工；市长马姆达尼支持法案，议长梅宁批评其「误导性宣传」。",
+  "originalSummary": "The bill would put delivery drivers on Amazon's own payroll. Amazon put the warning in its app, next to the Black Friday deals.",
+  "wordCount": 355,
+  "declaredWordCount": 355,
+  "complete": true,
+  "createdAt": "2026-11-22T00:31:17.083Z",
+  "paragraphs": [
+    "Amazon is fighting a New York City labour bill known as the Delivery Protection Act, or Intro 518, which would require companies to employ delivery drivers directly rather than contracting the work out.",
+    "The company is also telling its customers what it thinks the bill would cost them. A pop-up in its app warns that if the bill becomes law, delivery could cost up to $5 more per order.",
+    "The bill would change who the driver actually works for. Today a driver in an Amazon vest, driving an Amazon van, monitored by Amazon's AI cameras, is usually employed by a small Delivery Service Partner inside Amazon's network, not by Amazon.",
+    "Under the proposal, Amazon would have to put the drivers who regularly serve its delivery stations onto its own payroll if it wants to keep running those stations in the five boroughs. Part-time drivers count too, if they deliver more than eight hours in any 30-day window. So do the staff who sort parcels inside the stations.",
+    "There is also protection for people already doing the job. If Amazon ends a partner contract in order to comply, and the partner lays off its drivers, Amazon would have to offer those drivers their old jobs first, as employees, on terms no worse than before, before hiring anyone else.",
+    "Mayor Zohran Mamdani supports the bill. He argues that subcontracting lets Amazon avoid responsibility for the people who do the work. Amazon says the bill would put at risk more than 40 partner firms in the city and the 5,000-plus people they employ, and has not ruled out moving its delivery stations out of New York — which, it says, would mean higher prices and slower parcels for residents.",
+    "The company did not keep that argument to itself. It put the message in its app and on its website, shown alongside Black Friday deals, with an “Act now” button that opens a pre-written note asking the reader's city council member to vote against the bill.",
+    "Julie Menin, the City Council speaker, answered directly. If Amazon believes misleading campaigning can threaten New Yorkers and intimidate the Council, she said, it is badly mistaken."
+  ],
+  "translations": [
+    "亚马逊正在反击纽约市一项名为《配送保护法》（第 518 号提案）的劳工法案，该法案将要求企业直接雇佣送货司机，而不是把工作外包出去。",
+    "公司同时也在告诉顾客它认为这项法案会让顾客付出什么。其应用里的弹窗警告称，如果法案成为法律，每笔订单的配送费可能要多花 5 美元。",
+    "法案改变的是司机究竟为谁工作。今天，一个穿着亚马逊马甲、开着亚马逊货车、被亚马逊 AI 摄像头监控的司机，通常受雇于亚马逊体系内的一家小型「配送服务伙伴」，而不是亚马逊本身。",
+    "按照提案，如果亚马逊想继续在五个区运营配送站，就必须把定期服务这些站点的司机列入自己的工资名册。兼职司机也算，只要在任意 30 天内送货超过 8 小时；在站内分拣包裹的员工同样适用。",
+    "对已经在做这份工作的人还有保护条款。如果亚马逊为合规而终止合作合同、导致合作企业裁掉司机，那么亚马逊必须先以员工身份、以不低于原先的条件把这些司机请回来，之后才能招别人。",
+    "市长佐赫兰·马姆达尼支持这项法案。他认为分包让亚马逊避开了对一线干活的人的责任。亚马逊则说，法案会危及该市 40 多家合作企业及其雇用的 5000 多人，并且不排除把配送站迁出纽约——按它的说法，那意味着居民要付更高的价、包裹也会更慢。",
+    "公司没有把这套说法只留给自己。它把这条信息放进应用和网站，与黑色星期五的优惠放在一起，旁边一个「立即行动」按钮，点开是一段写好的话，要求读者所在选区的市议员投反对票。",
+    "市议会议长朱莉·梅宁直接回应。她说，如果亚马逊以为靠这种误导性的宣传就能威胁纽约市民、恐吓市议会，那就大错特错了。"
+  ],
+  "vocab": [
+    {
+      "word": "bill",
+      "meaning": "法案"
+    },
+    {
+      "word": "contract out",
+      "meaning": "外包"
+    },
+    {
+      "word": "payroll",
+      "meaning": "工资名册"
+    },
+    {
+      "word": "borough",
+      "meaning": "行政区"
+    },
+    {
+      "word": "part-time",
+      "meaning": "兼职的"
+    },
+    {
+      "word": "subcontract",
+      "meaning": "分包"
+    },
+    {
+      "word": "pop-up",
+      "meaning": "弹窗"
+    },
+    {
+      "word": "intimidate",
+      "meaning": "恐吓"
+    },
+    {
+      "word": "misleading",
+      "meaning": "误导性的"
+    },
+    {
+      "word": "resident",
+      "meaning": "居民"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6749",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 38.2,
+  "levelMethod": "readen-source-cefr"
+}

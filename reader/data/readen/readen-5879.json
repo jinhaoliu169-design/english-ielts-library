@@ -1,0 +1,84 @@
+{
+  "id": "readen-5879",
+  "readenId": "5879",
+  "title": "Nintendo Will Absorb Rising Costs, Until It Cannot",
+  "titleZh": "任天堂能扛多久，古川俊太郎给了个说法",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "任天堂社长古川俊太郎称零部件涨价但希望维持 Switch 2 售价：适度上涨靠生产效率消化、超出部分公司自行承担；若中长期成本超出可承受范围、利润结构难以维持，才考虑调整价格。软件按内容价值定价。",
+  "originalSummary": "President Shuntaro Furukawa set out the policy: efficiency first, company absorbs the rest, price change only if margins break. Memory chips are stockpiled for now.",
+  "wordCount": 281,
+  "declaredWordCount": 281,
+  "complete": true,
+  "createdAt": "2026-11-11T00:31:31.989Z",
+  "paragraphs": [
+    "Nintendo wants to hold the price of the Switch 2 despite rising component costs, its president said — but not indefinitely.",
+    "Shuntaro Furukawa told investors after the earnings release that the company depends on many partners for parts, which leaves it exposed when the supply chain is disrupted by forces outside its control.",
+    "The policy he described is absorb first, pass on later. Moderate cost increases are to be offset by production efficiency and, where necessary, absorbed by the company to keep prices stable. If the medium- and long-term cost impact exceeds what Nintendo can carry, and the existing model can no longer produce a healthy margin, then a price change becomes necessary.",
+    "Software is less exposed, he said, though cartridge costs are affected by the same component prices. Nintendo's pricing is not uniform: each game is priced on the value of its content rather than a single standard figure.",
+    "In the near term there appears to be little risk. Nintendo says it has stockpiled enough memory chips to ride out current shortages, and it raised the console's price earlier this year — a second increase so soon would be hard to justify either commercially or to customers.",
+    "The tension is one every console maker faces. A higher price improves the margin on each unit but may push buyers who were ready to purchase into waiting for a discount instead, and nobody knows how long that wait would be. Switch 2 sales are down 37% year on year, though still ahead of the original Switch and the PlayStation 5 at the same stage. Shawn Layden, the former PlayStation executive, has argued that the industry's real innovation would be cheaper consoles — back to $300 — rather than higher frame rates."
+  ],
+  "translations": [
+    "任天堂希望即使零部件成本上涨，也维持 Switch 2 的现有售价——但社长说，这不是能无限期坚持下去的事。",
+    "古川俊太郎在财报发布后回应投资者时说，公司依赖众多合作伙伴供应零件，因此当供应链被外部力量打断时，暴露的风险也更大。",
+    "他描述的策略是「先消化、后转嫁」：适度的成本上涨靠生产效率抵消，必要时由公司自行承担，以维持价格稳定；若中长期成本影响超出任天堂能承受的范围，且现有模式已无法产生健康的利润率，那就有必要调整价格。",
+    "软件受影响较小，他说，但游戏卡带的制造成本同样受零部件价格牵动。任天堂的定价并不统一：每款游戏按内容价值定价，而不是一个标准数字。",
+    "短期内似乎风险不大。任天堂表示已储备足够的存储芯片以应付当前的供应紧张；而且公司今年早些时候才上调过这台主机的售价——这么快再涨一次，无论从商业还是从对消费者的交代上都难以说清。",
+    "这种张力每家主机厂商都要面对。涨价能提高单台毛利，却可能把本来准备立刻下手的买家推去等折扣，而没人知道要等多久。Switch 2 销量同比下滑 37%，但仍好于初代 Switch 与 PlayStation 5 在同期的表现。前 PlayStation 高管肖恩·莱登曾说，这个行业真正的创新应该是把主机价格降回去——回到 300 美元——而不是一味追求更高的帧率。"
+  ],
+  "vocab": [
+    {
+      "word": "component",
+      "meaning": "零部件"
+    },
+    {
+      "word": "absorb",
+      "meaning": "自行承担"
+    },
+    {
+      "word": "margin",
+      "meaning": "利润率"
+    },
+    {
+      "word": "stockpile",
+      "meaning": "囤积；储备"
+    },
+    {
+      "word": "cartridge",
+      "meaning": "卡带"
+    },
+    {
+      "word": "uniform",
+      "meaning": "统一的"
+    },
+    {
+      "word": "deter",
+      "meaning": "使打消念头"
+    },
+    {
+      "word": "console",
+      "meaning": "游戏主机"
+    },
+    {
+      "word": "frame rate",
+      "meaning": "帧率"
+    },
+    {
+      "word": "justify",
+      "meaning": "论证其合理性"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5879",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 38.8,
+  "levelMethod": "readen-source-cefr"
+}

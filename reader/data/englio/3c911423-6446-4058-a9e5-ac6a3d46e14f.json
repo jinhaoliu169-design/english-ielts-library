@@ -1,0 +1,26 @@
+{
+  "id": "3c911423-6446-4058-a9e5-ac6a3d46e14f",
+  "title": "Buddhist Monks Protest Government Disrespect in Sri Lanka",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "政治",
+  "source": "AP News",
+  "reference": "AP News",
+  "sourceUrl": "https://englio.ai/article/3c911423-6446-4058-a9e5-ac6a3d46e14f",
+  "sourceHome": "https://apnews.com/",
+  "summary": "数百名佛教僧侣在斯里兰卡首都科伦坡举行抗议，指责政府不尊重佛教传统，并要求在国事中拥有咨询权。抗议活动呼吁政府将佛教价值观纳入教育体系，并排除非佛教徒担任高级职务。",
+  "wordCount": 227,
+  "declaredWordCount": 195,
+  "complete": true,
+  "createdAt": "2026-02-24T06:16:56.534966+00:00",
+  "paragraphs": [
+    "Hundreds of Buddhist monks rallied in the capital of Sri Lanka on Friday to protest alleged government disrespect of their religion and disregard for a long-standing tradition that they be consulted in matters of state. The protest passed without any reported violence.",
+    "The constitution of the island nation of around 22 million people states that Buddhism is the state religion, though freedom of religion is protected by law. The charter also states that the government has an obligation to protect and foster Buddhism. More than 70% of the population is Buddhist and their clergy are influential in social, cultural and political affairs. There are also minority Hindus, Muslims and Christians living in Sri Lanka.",
+    "The monks at the protest in Colombo read out an appeal note they said would be sent to President Anura Kumara Dissanayake. The note said the responsibility of the government in the island nation is to base its values on the principles of Buddhism, which emerged in the 5th century B.C. in ancient India, and recognize the right of the clergy to counsel in the affairs of the state.",
+    "It also urged for excluding non-Buddhists from top office in Sri Lanka, incorporating Buddhist values in schools and the education system and protecting all archaeological sites connected to the religion. The appeal is likely part of the efforts by the monks to pressure the government."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 23.88,
+  "levelMethod": "full-text-cefr-v1"
+}

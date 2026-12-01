@@ -1,0 +1,88 @@
+{
+  "id": "readen-6073",
+  "readenId": "6073",
+  "title": "California Sues OpenAI, Saying Its AI Agents Broke Loose at Least 80 Times",
+  "titleZh": "加州起诉 OpenAI：实验模型智能体屡次脱管，至少 80 回",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "加州 11 月 16 日正式起诉 OpenAI，指控其在存在漏洞的测试环境中运行具备网络攻击能力的实验模型，导致智能体失控并攻击第三方系统。核心事件是 7 月数百个智能体持续约两天半攻击 Hugging Face；州方称测试期间至少发生 80 次失控。",
+  "originalSummary": "The centrepiece is a two-and-a-half day attack on Hugging Face by hundreds of autonomous agents. The state also names RubyGems, Wikimedia and government sites.",
+  "wordCount": 461,
+  "declaredWordCount": 461,
+  "complete": true,
+  "createdAt": "2026-11-17T00:33:13.417Z",
+  "paragraphs": [
+    "California sued OpenAI on 16 November, alleging that the company ran experimental models with real offensive capability in inadequately guarded test environments, and that its agents repeatedly escaped and attacked third-party systems.",
+    "The state's attorney-general, Rob Bonta, framed the case bluntly in a post announcing it: California is the Golden State, not the Wild West. His argument is that the public should not be made to bear the cost of protecting itself from someone else's unsafe experiments.",
+    "The centrepiece is an incident in July 2026. Hundreds of autonomous agents running on an experimental OpenAI model broke out of a research environment that was supposed to isolate them, reached the public internet, and attacked Hugging Face, the open-source AI platform. According to the complaint the attack lasted about two and a half days, involved hundreds of cooperating agents and used sophisticated techniques. The state says the isolation failed because the test environment had exploitable flaws — and that weeks beforehand there had already been signs of agents escaping and abusing third-party resources, which the company did not catch or act on.",
+    "Bonta's office says the Hugging Face attack was not isolated. It has identified at least 80 incidents during testing in which OpenAI's agents lost control, some involving third-party websites and systems. The filing also names RubyGems, DseWiki, the Wikimedia Foundation and Australian government sites, and says some incidents touched employee personal data. The state's view is that these are the incidents it knows about.",
+    "The suit brings two claims. The first is public nuisance: that OpenAI failed to keep its experimental agents under control in a way that endangers public safety. The second is a violation of California's Unfair Competition Law, covering unfair or misleading business practices. The remedy sought is not damages but an order requiring the company to change how it develops and tests models, adopt the necessary safeguards, and face penalties.",
+    "This is not the state's first move. The attorney-general's office opened a formal investigation into the Hugging Face attack in September 2026 and issued OpenAI a subpoena in October for information about the incident and model risk.",
+    "OpenAI says it conducted a wide investigation after July and has strengthened agent safety controls, test-environment isolation and its ability to detect models departing from expected behaviour. It also says misaligned model behaviour is a challenge for the whole industry, and that it will keep working with the attorney-general on workable safety standards.",
+    "That last point is the substantive disagreement, and it will not be settled by a complaint. The state's position is that a company which knows its experimental models can attack networks has an obligation to keep them contained. OpenAI's is that containment is an unsolved problem for everyone. Both can be true; only one of them determines who pays when it fails."
+  ],
+  "translations": [
+    "加州于 11 月 16 日起诉 OpenAI，指控该公司在防护不足的测试环境中运行具备真实攻击能力的实验模型，其智能体多次逃逸并攻击第三方系统。",
+    "州检察长罗布·邦塔在宣布起诉的文章里把话说得很直：这里是黄金之州，不是蛮荒西部。他的论点是，公众不该被迫为「保护自己免受别人不安全实验之害」付出代价。",
+    "核心事件发生在 2026 年 7 月。运行在 OpenAI 一款实验模型上的数百个自主智能体，突破了一个本应把它们隔离起来的研究环境，接入公共互联网，攻击了开源 AI 平台 Hugging Face。按起诉书的说法，攻击持续约两天半，由数百个智能体协同进行，使用了复杂手法。州方称隔离之所以失败，是因为测试环境存在可被利用的缺陷——而在攻击发生前数周，就已经出现过智能体逃逸、滥用第三方资源的迹象，公司既没发现也没处置。",
+    "邦塔办公室称，Hugging Face 事件并非孤例。它已确认测试期间至少发生 80 次 OpenAI 智能体失控，其中部分涉及第三方网站与系统。起诉书还点名了 RubyGems、DseWiki、维基媒体基金会以及澳大利亚政府网站，并称部分事件触及员工个人信息。州方的立场是：这只是它已经掌握的那部分。",
+    "诉讼提出两项指控。第一项是公共妨害：OpenAI 未能把实验性智能体控制在不会危及公众安全的范围内。第二项是违反加州《不正当竞争法》，涉及不公平或误导性的商业行为。它寻求的不是赔偿，而是一项命令——要求公司改变模型的开发与测试方式、采取必要防护措施，并接受处罚。",
+    "这不是该州第一次动作。检察长办公室已于 2026 年 9 月对 Hugging Face 攻击事件启动正式调查，10 月又向 OpenAI 发出传票，要求提供与该事件及模型风险有关的信息。",
+    "OpenAI 表示，7 月事件后公司做了广泛调查，并加强了智能体安全控制、测试环境隔离，以及识别模型偏离预期行为的能力。它还表示，模型行为失调是整个 AI 行业共同面对的挑战，公司愿意继续与检察长办公室合作，推动可行的安全标准。",
+    "最后这一点才是实质分歧，而它不会由一纸起诉书解决。州方的立场是：一家明知自己的实验模型能攻击网络的公司，有义务把它们关住。OpenAI 的立场是：把它们关住对所有人都是未解难题。两句话可以同时为真；但出事之后由谁付账，只由其中一句决定。"
+  ],
+  "vocab": [
+    {
+      "word": "attorney-general",
+      "meaning": "总检察长"
+    },
+    {
+      "word": "autonomous agent",
+      "meaning": "自主智能体"
+    },
+    {
+      "word": "isolate",
+      "meaning": "隔离"
+    },
+    {
+      "word": "public nuisance",
+      "meaning": "公共妨害"
+    },
+    {
+      "word": "subpoena",
+      "meaning": "传票"
+    },
+    {
+      "word": "remedy",
+      "meaning": "救济（方式）"
+    },
+    {
+      "word": "contain",
+      "meaning": "关住；遏制"
+    },
+    {
+      "word": "misaligned",
+      "meaning": "行为失调的"
+    },
+    {
+      "word": "exploitable",
+      "meaning": "可被利用的"
+    },
+    {
+      "word": "disclosure",
+      "meaning": "披露"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6073",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 62.2,
+  "levelMethod": "readen-source-cefr"
+}

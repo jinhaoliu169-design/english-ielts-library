@@ -1,0 +1,86 @@
+{
+  "id": "readen-5490",
+  "readenId": "5490",
+  "title": "A Reactor That Cannot Melt Down Is Being Built at Commercial Scale",
+  "titleZh": "第四代核电开建：这种反应堆靠物理，而不是靠人来防熔毁",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "江苏徐圩高温气冷堆「炽龙一号」核岛建设启动，与两台华龙一号耦合，总装机 3076MW，既发电又供工业蒸汽。燃料为球形元件，可耐 1620℃；失去冷却时链式反应自行停止，「堆芯熔毁」在物理上被极大抑制。",
+  "originalSummary": "China has started the nuclear island for a high-temperature gas-cooled reactor at Xuwei, pairing it with two Hualong One units to supply both power and industrial steam.",
+  "wordCount": 411,
+  "declaredWordCount": 411,
+  "complete": true,
+  "createdAt": "2026-11-06T04:32:13.482Z",
+  "paragraphs": [
+    "Construction has begun on the nuclear island of a high-temperature gas-cooled reactor at Xuwei in Jiangsu — part of a plant that will supply both electricity and industrial steam. The reactor, called Chiron-1, is the commercial scale-up of a design China has been developing since 2006.",
+    "What makes the design unusual is what happens when things go wrong. The fuel is not a bundle of rods but hundreds of thousands of spherical pebbles, each with a kernel of uranium wrapped in layers of silicon carbide and graphite. Those layers hold fission products in at temperatures around 1,620°C. If cooling is lost entirely, the core sheds heat through its own surfaces and settles without melting.",
+    "That is a stronger claim than “passive safety”, the phrase used for reactors that need no pumps for 72 hours. Here the physics does the work: as the core heats towards roughly 1,600°C, the chain reaction slows by itself — partly through Doppler broadening, the effect that makes uranium absorb more neutrons as it warms — and that temperature stays below what the fuel can survive. A meltdown is suppressed by the material, not by an operator or a backup system.",
+    "The coolant is helium, which does not become radioactive and does not react. Because it leaves the core at about 750°C, the plant can make steam at 541°C and still reach efficiencies above 40% on an ordinary steam cycle — but more importantly, it can supply heat, not just electricity. That matters for industries that need high-temperature steam: oil refining, coal chemicals, heavy-oil recovery, and eventually hydrogen.",
+    "The reference plant is at Shidaowan in Shandong, which went commercial in December 2023 as the world's first operating fourth-generation reactor. Its equipment was 93.4% made in China, and the project produced 2,201 items that had never been built before.",
+    "Xuwei takes a different approach. It pairs two Hualong One pressurised water reactors with one gas-cooled unit, 3,076 megawatts in total: the Hualong One units make saturated steam, and the gas-cooled reactor reheats it to a higher quality, so the site runs as combined heat and power. The first unit is due in 2030 and the whole plant in 2031, with annual output of 32.5 million tonnes of industrial steam and more than 11.5 terawatt-hours of electricity.",
+    "The fourth-generation label covers several very different machines. The Generation IV International Forum picked six concepts in 2002 — sodium-cooled, lead-cooled, gas-cooled and supercritical water reactors, molten salt, and the very-high-temperature gas-cooled design. China is pursuing more than one, and the gas-cooled line is the one now furthest along."
+  ],
+  "translations": [
+    "江苏徐圩的高温气冷堆核岛已开工建设——这是同时供应电力与工业蒸汽的电站的一部分。这座名为「炽龙一号」的反应堆，是中国自 2006 年起研发的堆型的商业化放大。",
+    "这种设计的不同之处，在于出事时会发生什么。它的燃料不是一束束燃料棒，而是数十万个球形元件，每个球里是一颗铀芯，外面包着碳化硅与石墨的层层外壳。这些外壳在约 1620℃ 下仍能把裂变产物留在里面。如果完全失去冷却，堆芯会通过自身表面散热并稳定下来，而不会熔毁。",
+    "这比常说的「非能动安全」更强一层。非能动指的是断电后 72 小时内不需要泵；而在这里，干活的是物理本身：堆芯升温到约 1600℃ 时，链式反应会自行减弱——部分源于多普勒展宽效应，温度升高会让铀吸收更多中子——而这个温度仍低于燃料能承受的上限。熔毁是被材料压住的，不是靠操纵员或备用系统。",
+    "冷却剂是氦气，它不会变成放射性物质，也不参与化学反应。由于氦气以约 750℃ 离开堆芯，电站可以产生 541℃ 的蒸汽，即便走常规蒸汽循环，效率也能超过 40%——但更重要的是，它能供热，而不只是发电。对需要高温蒸汽的行业来说这一点很关键：石油炼制、煤化工、稠油热采，以及未来的制氢。",
+    "参考电站位于山东石岛湾，于 2023 年 12 月投入商业运行，是全球首座运行的第四代反应堆。其设备国产化率 93.4%，工程中诞生了 2201 台套此前从未制造过的设备。",
+    "徐圩走的是另一条路：两台「华龙一号」压水堆搭配一台高温气冷堆，总装机 3076 兆瓦——华龙一号产生饱和蒸汽，高温气冷堆对其二次再热、提升品质，整个厂区按热电联供运行。首台机组计划 2030 年投产，2031 年全部建成，届时年产工业蒸汽 3250 万吨、发电超过 115 亿千瓦时。",
+    "「第四代」这个标签其实涵盖了几种很不一样的机器。第四代核能系统国际论坛在 2002 年从上百种概念中选出六种：钠冷快堆、铅冷快堆、气冷快堆、超临界水冷堆、熔盐堆，以及超高温气冷堆。中国在多条路线上并行推进，其中气冷堆这条走得最远。"
+  ],
+  "vocab": [
+    {
+      "word": "pebble",
+      "meaning": "球（球形燃料元件）"
+    },
+    {
+      "word": "fission products",
+      "meaning": "裂变产物"
+    },
+    {
+      "word": "meltdown",
+      "meaning": "堆芯熔毁"
+    },
+    {
+      "word": "coolant",
+      "meaning": "冷却剂"
+    },
+    {
+      "word": "superheated steam",
+      "meaning": "过热蒸汽"
+    },
+    {
+      "word": "reheat",
+      "meaning": "再热"
+    },
+    {
+      "word": "inherent safety",
+      "meaning": "固有安全"
+    },
+    {
+      "word": "terawatt-hour",
+      "meaning": "太瓦时（十亿千瓦时）"
+    },
+    {
+      "word": "couple",
+      "meaning": "耦合"
+    },
+    {
+      "word": "combined heat and power",
+      "meaning": "热电联供"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5490",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 61.5,
+  "levelMethod": "readen-source-cefr"
+}

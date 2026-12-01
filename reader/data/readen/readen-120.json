@@ -1,0 +1,86 @@
+{
+  "id": "readen-120",
+  "readenId": "120",
+  "title": "China Drafts Rules to Stop Carmakers Overselling Novel Features",
+  "titleZh": "中国拟出台新规，约束车企对新功能的宣传",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "工信部等四部门就汽车产品创新设计管理征求意见，要求车企如实说明新功能的使用边界与测试情况，不得虚假夸大宣传，并在发现缺陷后主动召回。",
+  "originalSummary": "A draft notice from China's industry ministry and three other departments would make carmakers describe new features honestly, spell out their limits and answer for them after a crash. Companies that find defects must file a recall plan and carry out the recall themselves.",
+  "wordCount": 567,
+  "declaredWordCount": 567,
+  "complete": true,
+  "createdAt": "2026-10-10T10:30:38.335Z",
+  "paragraphs": [
+    "Carmakers in China would have to describe new vehicle features honestly, spell out their limits to buyers and answer for them after a crash, under a draft notice put out for public comment by the Ministry of Industry and Information Technology and three other departments. The rules follow a product the whole way, from bench testing to the recall yard, and they keep returning to one principle: the manufacturer, not the buyer, is responsible for knowing what a feature can and cannot do.",
+    "Marketing gets its own set of limits. Advertising should be truthful and should say where a feature works, where it stops working and how much testing stands behind it. False, exaggerated or misleading claims are out. So are promotional scenes that break traffic rules, and any pitch that invites drivers to treat safe driving as optional. The point, the draft says, is that buyers should understand what they are getting and use it correctly.",
+    "Before a car reaches showrooms, its maker must test it against national, industry or company standards and comply with two technical documents issued alongside the policy: a guide to innovative design and a specification for research, testing and validation. The results have to be written up honestly. Companies are also told to police their supply chains so that cars leaving the factory match the specifications of the models type-approved in the ministry's published catalogue and certified under China's compulsory product certification scheme, known as CCC. Production consistency is the phrase used, and the aim is safer, cleaner vehicles rather than paperwork. If a defect turns up anyway, the company must file a recall plan with the State Administration for Market Regulation and conduct the recall itself.",
+    "Handing over the car carries duties too. Manufacturers must produce manuals and user-training materials that are short, plain and illustrated, and they must set out correct use, functional boundaries, the conditions a feature needs, what to do in an emergency and the usual cautions. Companies are told to disclose technical limitations rather than conceal them, and to present the material in a form ordinary users can absorb, so that the risk of misuse falls.",
+    "After the sale, companies are expected to honour their quality guarantees, publish what their after-sales service and emergency arrangements promise, and keep supplying parts that meet the grade, repairs and advice for as long as the warranty lasts. They are also urged to get better at settling disputes. Buying product liability insurance for the systems and components tied to the new features is encouraged, but not required.",
+    "The final section deals with what happens when things go wrong. Once a company learns that one of its vehicles has suffered a safety event, a malfunction in a new feature for instance, or has been in a crash, it must investigate on its own initiative, hunt for the underlying risk, and record the data needed to understand the case while keeping that data authentic and complete. If police open an investigation into a traffic accident, the manufacturer must hand over data and technical assistance without delay.",
+    "Read together, the clauses push responsibility back onto the manufacturer at every stage: proving the design, describing it accurately, explaining it to the buyer, servicing the car, and accounting for it after a crash. A feature that behaves unexpectedly is treated as a safety defect to be documented, not as a selling point to be polished."
+  ],
+  "translations": [
+    "中国工业和信息化部等四部门发布征求意见稿，拟要求车企如实介绍汽车新功能、向购车者讲清其能力边界，并在发生事故后作出交代。文件覆盖产品从台架测试到召回的全过程，反复强调一个原则：功能能做到什么、不能做到什么，责任在生产厂家，而不在消费者。",
+    "营销环节另有一套边界。宣传应当真实客观，说明功能在哪些场景可用、在哪些场景失效，以及背后做了多少测试验证。虚假、夸大或引人误解的宣传不被允许；用违反道路交通法规的场景做演示同样不行；任何暗示驾驶人可以放松安全驾驶责任的表述都在禁止之列。草案的用意，是让消费者明白自己买到的是什么，并能正确使用。",
+    "车辆上市之前，企业须依据国家标准、行业标准或企业标准开展测试，并遵循随政策一同发布的两份技术文件——创新设计技术指南与研发测试验证技术规范。测试结果必须据实形成材料。企业还要管好供应链，确保出厂车辆与工信部《公告》中型式批准车型、以及通过中国强制性产品认证（CCC）的车型规格参数一致。文件用“生产一致性”概括这一要求，落点是更安全、更环保的汽车，而不是一堆纸面材料。若仍发现缺陷，企业须向市场监管总局备案召回计划，并主动实施召回。",
+    "交车环节同样附带义务。企业须编制简洁易懂、图文并茂的使用说明书与用户培训材料，完整写明正确使用方式、功能边界、使用条件、应急处置方法与注意事项。文件要求企业披露技术局限而非加以隐瞒，并把这些内容以普通用户能理解的方式呈现，以降低误用风险。",
+    "售后阶段，企业应履行质量担保义务，明示售后服务承诺与应急措施，并在担保期内持续提供质量合格的备件、维修与咨询服务，同时提升争议处理能力。文件鼓励而非强制企业为创新设计涉及的系统与部件购买产品责任险。",
+    "最后一部分针对出问题之后。企业一旦获知其车辆发生安全事件——例如某项新功能异常——或发生碰撞事故，须主动开展调查分析，排查风险隐患，记录分析所需的关键数据，并保证数据真实、完整。公安机关依法调查交通事故时，企业须及时提供数据与技术协助。",
+    "把这些条款放在一起看，责任被逐环压回生产企业：证明设计、准确描述、向用户讲清、做好服务，并在事故之后作出交代。表现异常的功能被当作需要记录归档的安全缺陷，而不是可以继续打磨的卖点。"
+  ],
+  "vocab": [
+    {
+      "word": "exaggerated",
+      "meaning": "夸大的"
+    },
+    {
+      "word": "misleading",
+      "meaning": "误导性的"
+    },
+    {
+      "word": "validation",
+      "meaning": "验证；确认"
+    },
+    {
+      "word": "consistency",
+      "meaning": "一致性"
+    },
+    {
+      "word": "comply",
+      "meaning": "遵守；符合"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露；公开"
+    },
+    {
+      "word": "warranty",
+      "meaning": "保修；质量担保"
+    },
+    {
+      "word": "liability",
+      "meaning": "责任；赔偿责任"
+    },
+    {
+      "word": "malfunction",
+      "meaning": "故障；功能异常"
+    },
+    {
+      "word": "authentic",
+      "meaning": "真实的；可靠的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/120",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 54,
+  "levelMethod": "readen-source-cefr"
+}

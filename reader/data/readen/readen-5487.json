@@ -1,0 +1,88 @@
+{
+  "id": "readen-5487",
+  "readenId": "5487",
+  "title": "A Cloud of Atoms on China's Space Station Reached 9.7 Picokelvin",
+  "titleZh": "中国空间站把原子冷却到 9.7 皮开尔文",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国空间站梦天舱用全光阱把铷原子云冷却到 9.7 皮开尔文，较室温低 14 个数量级、稳定观测 7 秒，刷新纪录。微重力是关键：地面因重力需更强束缚场，稳定观测仅约 0.05 秒。成果发表于《科学》。",
+  "originalSummary": "Weightlessness let the team hold the cloud with a very weak laser trap for seven seconds. The previous record, 38 picokelvin, came from a German team and lasted about two.",
+  "wordCount": 398,
+  "declaredWordCount": 398,
+  "complete": true,
+  "createdAt": "2026-11-06T00:32:02.237Z",
+  "paragraphs": [
+    "A cloud of rubidium atoms on China's space station has been cooled to 9.7 picokelvin — about fourteen orders of magnitude below room temperature, and the coldest matter anyone has recorded. It stayed cold, and observable, for seven seconds.",
+    "A picokelvin is a trillionth of a kelvin. Absolute zero, the floor thermodynamics allows, cannot be reached; the game is getting close and staying there long enough to measure something.",
+    "The previous record, set by a German team in 2021, reached 38 picokelvin and held for about two seconds. The new result is roughly a quarter of that temperature, with a window more than three times longer — which matters, because the physics at these temperatures is faint and needs time to show itself.",
+    "The enabling condition is weightlessness. On Earth, gravity pulls the cloud downwards, so it has to be held in a stronger trap, and the trap itself adds energy — which puts a floor under how cold the atoms can get. Ground experiments keep a stable cloud for about 0.05 seconds. In orbit, the atoms can float almost freely, so a very weak optical trap is enough.",
+    "That trap is where the approach differs. The team used an all-optical trap built from focused laser beams, rather than the magnetic chip traps other groups favour. An optical trap is less sensitive to magnetic disturbance and extends more naturally into the optical-lattice experiments that usually follow.",
+    "Getting the apparatus into orbit was a project in itself. The ground version occupied about 20 cubic metres and weighed 10 tonnes; the flight version fits into 0.7 cubic metres at roughly 500 kilograms. More than twenty laser beams converge on a cloud a few tens of micrometres across, aligned to within 5 micrometres — about a tenth of the width of a human hair.",
+    "At these temperatures the rubidium cloud becomes a Bose-Einstein condensate, in which atoms that would normally mill about thermally begin to behave as a single quantum object. The condensate held about 20,000 atoms. The paper, published in Science on 6 November, describes it as the first quantum degenerate gas produced with an all-optical trap in microgravity.",
+    "The uses are mostly instruments. Ultracold atoms underpin atom interferometers and quantum sensors, and serve as frequency references in space — useful for mapping gravity, for inertial navigation and for testing physical constants. They are also a platform for questions that are hard to ask on the ground, such as how quantum gases behave out of equilibrium."
+  ],
+  "translations": [
+    "中国空间站上的一团铷原子被冷却到 9.7 皮开尔文——比室温低约十四个数量级，是目前有记录以来最冷的物质。它保持在这个温度、并且可以被观测的时间长达 7 秒。",
+    "一皮开尔文是一万亿分之一开尔文。热力学允许的温度下限绝对零度无法达到；真正要比的，是谁能更接近它，并且停留足够久以便测到东西。",
+    "此前的纪录由德国团队在 2021 年创造，达到 38 皮开尔文，维持约 2 秒。新结果把温度压到约四分之一，观测窗口延长了三倍多——这很重要，因为在这个温度下的物理信号极其微弱，需要时间才显现。",
+    "实现它的前提是失重。在地面上，重力会把原子云往下拽，所以必须用更强的束缚场托住它，而束缚场本身会注入能量，等于给「能冷到多低」设了下限。地面实验能维持稳定原子云约 0.05 秒。而在轨道上，原子几乎可以自由漂浮，因此极弱的光学束缚就够了。",
+    "差别正在这个「阱」上。团队使用的是由聚焦激光构成的全光阱，而不是其他团队惯用的原子芯片磁阱。光阱对磁场干扰不那么敏感，也更容易延伸到后续通常要做的光晶格实验。",
+    "把装置送上天本身就是一项工程。地面版本占地约 20 立方米、重 10 吨；飞行版本被压缩进 0.7 立方米、约 500 公斤。二十多束激光要汇聚到直径仅几十微米的原子云上，对准误差控制在 5 微米以内——大约是一根头发丝直径的十分之一。",
+    "在这样的温度下，铷原子云成为玻色-爱因斯坦凝聚体：原本各自做热运动的原子，开始表现得像一个单一的量子客体。该凝聚体包含约 2 万个原子。相关论文于 11 月 6 日发表在《科学》上，称这是首次在微重力环境下用全光阱制备出量子简并气体。",
+    "它的用途主要是做仪器。超冷原子是原子干涉仪与量子传感器的基础，也可在太空中充当频率基准——用于测绘重力场、惯性导航以及检验物理常数。它同时还是研究地面难以提出的问题的平台，比如量子气体在非平衡状态下如何表现。"
+  ],
+  "vocab": [
+    {
+      "word": "picokelvin",
+      "meaning": "皮开尔文（万亿分之一开尔文）"
+    },
+    {
+      "word": "absolute zero",
+      "meaning": "绝对零度"
+    },
+    {
+      "word": "trap",
+      "meaning": "（物理）阱；束缚场"
+    },
+    {
+      "word": "condensate",
+      "meaning": "凝聚体"
+    },
+    {
+      "word": "micrometre",
+      "meaning": "微米"
+    },
+    {
+      "word": "weightlessness",
+      "meaning": "失重"
+    },
+    {
+      "word": "degenerate gas",
+      "meaning": "简并气体"
+    },
+    {
+      "word": "interferometer",
+      "meaning": "干涉仪"
+    },
+    {
+      "word": "inertial navigation",
+      "meaning": "惯性导航"
+    },
+    {
+      "word": "out of equilibrium",
+      "meaning": "非平衡的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5487",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 70.4,
+  "levelMethod": "readen-source-cefr"
+}

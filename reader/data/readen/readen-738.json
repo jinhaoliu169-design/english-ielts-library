@@ -1,0 +1,84 @@
+{
+  "id": "readen-738",
+  "readenId": "738",
+  "title": "A Startup Will Fix Your Plumbing for Free, as Long as It Can Film the Job",
+  "titleZh": "只要允许拍下整个作业过程，这家创业公司就免费修水管",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "HUMXN 在三座城市补贴水管、电工、暖通与清洁上门服务，代价是全程录像。公司称，机器人需要真实维修过程的影像，而非只靠网络上的文本和图片。",
+  "originalSummary": "HUMXN is covering the cost of plumbing, electrical, HVAC and cleaning visits in three cities, on the condition that the work is filmed. The company says robots need footage of real repairs, not just text and images from the web.",
+  "wordCount": 432,
+  "declaredWordCount": 432,
+  "complete": true,
+  "createdAt": "2026-10-19T04:30:32.894Z",
+  "paragraphs": [
+    "Homeowners in three cities can now get their plumbing, wiring or heating fixed for nothing. The only condition is that they allow the repair to be filmed inside their own home. The offer comes from HUMXN, a laboratory that collects real-world data to train robots, and it amounts to one of the more inventive attempts by an AI company to secure the raw material of its industry.",
+    "HUMXN says it will subsidize visits from plumbers, electricians, heating and cooling engineers, duct cleaners and carpet cleaners. Residents pay nothing. In exchange, they agree to admit workers wearing portable recording equipment, who trail the job from start to finish. The tradespeople themselves are paid as usual.",
+    "Thomas Unise, the company's founder, argues that the next generation of artificial intelligence will not be built from text and images alone. Robots, he says, need to understand how skilled professionals actually interact with the physical world, and home-service technicians carry out millions of technically demanding jobs every day. That expertise, he adds, rarely exists in a standardized form that AI systems can learn from. HUMXN wants to build the infrastructure that connects it to the firms developing next-generation devices, while making sure the people who create the value share in the returns.",
+    "HUMXN contends that a laboratory is a poor place to record the natural movements of a tradesperson. By working inside ordinary houses, the company can gather footage across different buildings, equipment, faults, personal work styles and weather conditions. The resulting material, it says, follows a job through its whole arc: sizing up the problem, testing the system, choosing the right tools, the willingness to improvise when a fitting will not budge, and the judgment to decide whether the work would pass muster.",
+    "In effect, HUMXN is paying households for permission to record video and mine training data inside their homes, although the payment arrives as a subsidized service rather than a fee. The first phase covers Minneapolis, Chicago and Miami, a spread chosen to observe how systems behave in different climates. Residents of those cities with a repair on their hands can check a dedicated page to see whether they qualify.",
+    "The approach stands out against the industry's recent record. Meta, Nvidia, OpenAI and other developers of AI have faced accusations of scraping text, images and video without permission to train their models. Paying for footage, filmed with consent, is a departure. It may also be a preview: if next-generation systems cannot be trained on a web crawl alone, the companies building them will increasingly have to pay for what happens in the physical world."
+  ],
+  "translations": [
+    "三座城市的房主现在可以免费修水管、修电路或修暖通设备，唯一的条件是允许整个维修过程在自己家里被拍摄下来。提出这一方案的是 HUMXN，一家以采集真实世界数据来训练机器人的实验室；这也可以看作 AI 公司为拿到本行业的“原材料”而做出的颇为别致的尝试之一。",
+    "HUMXN 表示，将补贴水管工、电工、暖通工程师、风道清洁和地毯清洁等上门服务。居民不用掏钱。作为交换，他们同意让佩戴便携录制设备的工作人员进门，把整个作业过程从头拍到尾。技工本人照常领取报酬。",
+    "公司创始人托马斯·尤尼斯认为，下一代人工智能不可能只靠文本和图片建成。他说，机器人需要理解专业技术人员究竟如何与物理世界互动，而居家服务技师每天要完成数以百万计的技术性工作。他还表示，这类专业知识极少以 AI 系统可以直接学习的标准化形式存在。HUMXN 想搭建一套基础设施，把它与开发下一代设备的企业对接起来，同时确保创造价值的人能够分享收益。",
+    "HUMXN 认为，实验室并不是记录技工自然动作的好地方。通过在普通住宅里作业，公司可以采集到不同房屋、不同设备、不同故障、不同个人操作风格以及不同天气条件下的影像。按照公司的说法，这些素材会完整呈现一项工作的脉络：判断问题、测试系统、挑选合适的工具、在零件拧不动时随机应变，以及最后判断活儿是否合格。",
+    "实际上，HUMXN 是在向住户付费，换取在其家中录制视频、采集训练数据的许可，只不过这笔钱以补贴服务的形式出现，而不是一笔现金。项目第一阶段覆盖明尼阿波利斯、芝加哥和迈阿密，这样选择是为了观察设备在不同气候下的表现。这三座城市里有维修需求的居民，可以在一个专门页面上查询自己是否符合条件。",
+    "在行业近年的记录映衬下，这种做法显得格外突出。Meta、英伟达、OpenAI 等人工智能开发商都曾被指未经许可抓取文本、图片和视频来训练模型。为经同意拍摄的影像付费，是一种转向。这或许也是一种预告：如果下一代系统无法只靠网络爬虫抓取的数据训练出来，那么开发它们的公司就不得不越来越多地为物理世界中发生的事情买单。"
+  ],
+  "vocab": [
+    {
+      "word": "trail",
+      "meaning": "跟随，尾随"
+    },
+    {
+      "word": "raw material",
+      "meaning": "原材料"
+    },
+    {
+      "word": "subsidize",
+      "meaning": "补贴，资助"
+    },
+    {
+      "word": "tradesperson",
+      "meaning": "技术工人，手艺人"
+    },
+    {
+      "word": "improvise",
+      "meaning": "临场应对，即兴发挥"
+    },
+    {
+      "word": "pass muster",
+      "meaning": "达到要求，过得去"
+    },
+    {
+      "word": "departure",
+      "meaning": "偏离，转向"
+    },
+    {
+      "word": "scraping",
+      "meaning": "抓取（数据）"
+    },
+    {
+      "word": "crawl",
+      "meaning": "爬取（网页）"
+    },
+    {
+      "word": "consent",
+      "meaning": "同意，许可"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/738",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 50.7,
+  "levelMethod": "readen-source-cefr"
+}

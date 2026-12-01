@@ -1,0 +1,76 @@
+{
+  "id": "readen-6664",
+  "readenId": "6664",
+  "title": "Anthropic sets share price at $83 for stock market debut, above expected range",
+  "titleZh": "Anthropic 将上市发行价定为每股 83 美元，高于预期区间",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "这家 AI 公司有望跻身史上规模最大的 IPO 之列，交易预计于周四开始",
+  "originalSummary": "Artificial intelligence firm positioned for one of the biggest IPOs in history, with trading slated to begin Thursday",
+  "wordCount": 315,
+  "declaredWordCount": 319,
+  "complete": true,
+  "createdAt": "2026-11-18T21:39:15.000Z",
+  "paragraphs": [
+    "Anthropic set the share price for its debut on the US stock market at $83 on Wednesday, positioning the artificial intelligence company for one of the biggest initial public offerings in history. The firm is slated to begin trading on Thursday under the ticker symbol ANT, with CEO Dario Amodei and other co-founders ringing the bell to open the Nasdaq exchange.",
+    "The San Francisco-based company, founded in 2021, set a preliminary share price of $70 to $78 last week. With all shares counted, those prices put Anthropic’s initial public offering (IPO) from $1.26tn to $1.41tn, which would rank it as the second-biggest market offering ever. Elon Musk’s SpaceX debuted on Wall Street in June with a $1.77tn valuation.",
+    "Amodei is planning to sell about $260m worth of shares with the IPO, as are his six fellow co-founders. At the top of the price range, the co-founders’ stakes will be worth more than $18bn each.",
+    "Anthropic’s main expenditure listed in its investor prospectus is computing power from datacenters. The company has compute purchase commitments and lease agreements of more than $70bn over the next 12 months and more than $450bn by 2030, with a further $450bn due by 2045.",
+    "Anthropic is the first company at the forefront of the generative AI boom to go public, and its performance is likely to affect investors’ enthusiasm. Its competitor OpenAI was slated to hit Wall Street later this year, but CEO Sam Altman has said that the company opted to delay its IPO until it can overcome safety concerns.",
+    "Anthropic’s IPO comes during a volatile time for AI and the stock market. Last month, the industry saw a broader slowdown, with share prices dropping at several companies amid growing concern about the technology. Then, last week, Nvidia, which designs the chips AI companies use to power their chatbots, was racked with a scandal that led to CEO Jensen Huang resigning after reports of multiple extramarital affairs."
+  ],
+  "translations": [
+    "周三，Anthropic 将其在美国股市上市的首发股价定为 83 美元，使这家 AI 公司有望跻身史上规模最大的首次公开募股（IPO）之列。该公司预计于周四以股票代码 ANT 开始交易，CEO Dario Amodei 与其他联合创始人将敲响开市钟，为 Nasdaq 交易所开市。",
+    "这家总部位于旧金山的公司成立于 2021 年，上周其初步定价区间为 70 至 78 美元。若计入全部股份，上述价格意味着 Anthropic 的首次公开募股（IPO）规模在 1.26 万亿至 1.41 万亿美元之间，将使其成为史上第二大上市发行。Elon Musk 的 SpaceX 于 6 月登陆华尔街，估值为 1.77 万亿美元。",
+    "Amodei 计划在此次 IPO 中出售约 2.6 亿美元的股份，他的六位联合创始人也同样如此。按定价区间上限计算，这些联合创始人的持股各价值超过 180 亿美元。",
+    "Anthropic 在投资者招股书中列出的主要支出是数据中心的算力。未来 12 个月内，公司的算力采购承诺与租赁协议金额超过 700 亿美元，到 2030 年将超过 4500 亿美元，另有 4500 亿美元需在 2045 年前支付。",
+    "Anthropic 是生成式 AI 热潮中首家上市的前沿公司，其表现很可能影响投资者的热情。竞争对手 OpenAI 原定于今年晚些时候登陆华尔街，但 CEO Sam Altman 表示，公司选择推迟 IPO，直到能够克服安全方面的顾虑。",
+    "Anthropic 的 IPO 正值 AI 与股市动荡之际。上个月，整个行业出现更广泛的放缓，随着人们对这项技术的担忧加剧，多家公司股价下跌。接着在上周，为 AI 公司设计聊天机器人所用芯片的 Nvidia 陷入丑闻，在传出多起婚外情报道后，CEO Jensen Huang 辞职。"
+  ],
+  "vocab": [
+    {
+      "word": "debut",
+      "meaning": "首次亮相"
+    },
+    {
+      "word": "preliminary",
+      "meaning": "初步的"
+    },
+    {
+      "word": "fellow",
+      "meaning": "同伴的"
+    },
+    {
+      "word": "stakes",
+      "meaning": "持股"
+    },
+    {
+      "word": "expenditure",
+      "meaning": "支出"
+    },
+    {
+      "word": "commitments",
+      "meaning": "承诺"
+    },
+    {
+      "word": "forefront",
+      "meaning": "前沿"
+    },
+    {
+      "word": "volatile",
+      "meaning": "易变的"
+    }
+  ],
+  "author": "Dara Kerr",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/18/anthropic-share-price-stock-market-ipo",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6664",
+  "levelScore": 69.4,
+  "levelMethod": "readen-source-cefr"
+}

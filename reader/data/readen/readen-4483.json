@@ -1,0 +1,84 @@
+{
+  "id": "readen-4483",
+  "readenId": "4483",
+  "title": "371 Titles, One AI Pipeline, and a Publishing Industry at Odds",
+  "titleZh": "371 部作品、一条 AI 流水线：出版业为何坐立不安",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "南非一位小说家称，她在约 20 个月里借助 AI 出版了 371 本书，累计销量破百万册，仅今年收入就超过 100 万美元。批评者斥之为“AI 垃圾”，她则认为销量才是唯一标准。",
+  "originalSummary": "A South African novelist says she has published 371 AI-assisted books in about 20 months, sold more than a million copies and earned over $1 million this year alone. Critics call the output slop; she says sales are the only verdict that counts.",
+  "wordCount": 492,
+  "declaredWordCount": 492,
+  "complete": true,
+  "createdAt": "2026-10-27T10:30:30.640Z",
+  "paragraphs": [
+    "Coral Hart says she has published 371 books in about 20 months, and that they have sold more than a million copies between them. The South African novelist, who writes under a pen name, puts her earnings since the start of 2026 alone above $1 million. She is also, by her own account, one of the most divisive figures in publishing: her inbox has filled with tens of thousands of abusive messages, including what she describes as repeated death threats.",
+    "None of it is hidden. Hart is in her forties and spent 14 years in the book trade before she began experimenting with AI in February 2025, having already written dozens of novels on her own. She then took about three months to study how various models behaved and to assemble a workflow around them. She does not pretend the software is incidental.",
+    "Most of the catalog is commercial fiction aimed at readerships she picks through market research; romance accounts for a sizeable share. One of her novels, she says, climbed into the top 100 of Amazon's bestseller rankings. That mix of volume, targeting and a chart placing is what turned a curiosity into an argument about how books get made.",
+    "Hart rejects the suggestion that she types one instruction and publishes whatever comes back. She begins with the concept, the cast, the narrative voice and a chapter-by-chapter outline, then runs that scaffolding through a customized workflow to produce a first draft. Several rounds of AI-assisted revision follow, hunting for holes in the plot, thin character development and breaks in continuity. Human proofreaders finish the job, removing the verbal tics that still betray a machine. Her argument is that asking a model to write a whole novel in one go rarely yields anything publishable; the framework and the iteration are what make the output usable. Different models, she adds, suit different tasks, so the choice of tool matters as much as the prompt.",
+    "Critics are unpersuaded. Some established authors and readers have dismissed the results as \"AI slop\", arguing that industrial-scale, machine-assisted production erodes quality standards and floods a market already struggling to reward original work. Hart answers with sales figures: readers are buying the books and finishing them, she says, which suggests the stories serve a demand the industry has not met. The vilification is a separate matter, and she has kept documenting her process in detail despite it, on the grounds that the industry needs to confront the shift rather than pretend it is not happening.",
+    "She is also selling the method. Hart has started running courses for hundreds of authors and is preparing to release Authorythm, software for people who write with AI, covering drafting, editing and the operational side of publishing. Whether her novels last is almost beside the point: the more consequential product of the experiment may be a template that treats books as a managed production line, and a test of whether publishers and readers can agree on where the line should fall."
+  ],
+  "translations": [
+    "珂拉尔 · 哈特称，她在约 20 个月里出版了 371 本书，累计销量超过 100 万册。这位以笔名写作的南非小说家仅 2026 年以来的收入就超过 100 万美元。按她自己的说法，她也是出版界争议最大的人物之一：社交平台涌入数以万计的辱骂信息，其中多次是死亡威胁。",
+    "这一切并不隐蔽。哈特 40 多岁，在 2025 年 2 月开始试水 AI 之前，她已在图书行业待了 14 年，独立写过数十部小说。此后她花了约三个月研究各家模型的表现，并围绕它们搭起一套工作流程。她从不讳言软件在其中扮演的角色。",
+    "书单上大多是面向特定读者群的商业小说，选题来自市场调研，其中言情占相当比例。她说自己有一部小说曾进入亚马逊畅销榜前 100 名。作品数量、精准定位再加上一次上榜，使这件事从一则猎奇新闻变成了关于“书该怎么写”的争论。",
+    "哈特否认自己只是输入一句指令，然后把生成的东西直接出版。她会先定下故事概念、人物、叙事口吻和分章大纲，再把这套骨架交给定制工作流生成初稿。之后是数轮 AI 辅助修改，专门找情节漏洞、单薄的人物成长和前后脱节之处。最后由人工校对收尾，清掉那些仍会暴露机器痕迹的口头禅。她认为，让模型一次性写完一部长篇，很少能得到可以出版的东西；真正决定成品质量的是框架和反复打磨。她还说，不同模型各有所长，选对工具和写好提示词同样重要。",
+    "批评者并不买账。一些成名作家和读者把这些作品斥为“AI 垃圾”，认为工业化、机器辅助的生产会拉低质量标准，让本已难以回报原创的市场更加拥挤。哈特用销量回应：读者愿意买、也读得下去，说明这些故事满足了一部分行业没能满足的需求。至于铺天盖地的攻击，她视之为另一回事，仍坚持详细公开自己的创作流程，理由是行业必须正视这次变化，而不是假装它没有发生。",
+    "她也在出售这套方法。哈特已开始为数百名作者开课，并准备推出面向 AI 写作者的软件 Authorythm，覆盖初稿、编辑与出版运营等环节。她的小说能否留下来，或许已不那么重要：这场实验更有分量的产物，可能是一套把写书当作流水线来管理的模板，以及一次检验——出版方与读者能否就说清楚这条线该划在哪里。"
+  ],
+  "vocab": [
+    {
+      "word": "divisive",
+      "meaning": "引起分歧的；造成对立的"
+    },
+    {
+      "word": "assemble",
+      "meaning": "组装；搭建"
+    },
+    {
+      "word": "catalog",
+      "meaning": "目录；作品清单"
+    },
+    {
+      "word": "continuity",
+      "meaning": "连贯性；前后一致"
+    },
+    {
+      "word": "iteration",
+      "meaning": "迭代；反复打磨的一轮"
+    },
+    {
+      "word": "betray",
+      "meaning": "暴露；无意中显出"
+    },
+    {
+      "word": "unpersuaded",
+      "meaning": "未被说服的"
+    },
+    {
+      "word": "erodes",
+      "meaning": "侵蚀；逐步削弱"
+    },
+    {
+      "word": "floods",
+      "meaning": "充斥；大量涌入"
+    },
+    {
+      "word": "consequential",
+      "meaning": "重要的；影响深远的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4483",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-755",
+  "readenId": "755",
+  "title": "SoftBank-Backed XAG Wants a Robot on Every Farm, and No Pilot in Sight",
+  "titleZh": "软银投资的极飞：要让每块农田都有机器人，不再需要飞手",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "软银投资的中国无人机企业极飞，押注自动机场把飞手从植保作业里解放出来。在农业劳动力流失、极端天气加剧的背景下，它把市场想象成数百万架机器的规模。",
+  "originalSummary": "XAG, the SoftBank-backed Chinese drone maker, is betting that automated docking stations can take the pilot out of crop spraying. With farm labour draining away and the weather turning harsher, it sees a market measured in millions of machines.",
+  "wordCount": 524,
+  "declaredWordCount": 524,
+  "complete": true,
+  "createdAt": "2026-10-25T04:30:30.988Z",
+  "paragraphs": [
+    "The pitch from XAG, a Chinese maker of agricultural drones backed by SoftBank, is not really about aircraft. It is about removing the person who flies them. The company wants a machine on every farm, one that lifts off, sprays, then returns to a docking station that washes it, recharges it and refills its tank of crop chemicals before the software sends it out along the next route it has mapped for itself. With rural labour shrinking and temperatures climbing, XAG argues that this kind of unattended crop protection is how growers answer both problems at once.",
+    "The obstacle it is trying to design away is the pilot. Gong Jiaqin, a senior vice-president, says farms struggle to hire anyone willing to come out and spray, and that the pilots they do find are always in a hurry: each wants to finish a field and move on to the next job, which leaves distant or awkward plots badly served. That is why the company treats autonomy as the breakthrough rather than a bonus feature. In his account, every farmer ends up with a robot of their own, and the change matters because the shortage of pilots, more than the hardware, has been the binding constraint on the industry's growth.",
+    "The second force pushing automation is the speed at which farm labour is disappearing. Gong frames his business in deliberate opposition to the way AI companies usually describe their opportunity. They size a market by how many workers they can replace; he sizes his by how many workers agriculture is about to lose. About 12 million people leave China's countryside for its cities each year, by his estimate. At that pace the country would need roughly 3 million drones within three years, and as many as 12 million if every cultivated hectare is to be covered.",
+    "XAG sells drones, ground vehicles and field sensors in nearly 70 countries, among them Brazil, the United States, and markets across Africa and Southeast Asia. The map is shifting. Washington's restrictions on sales of new Chinese drones have pushed the United States from XAG's biggest overseas market down to second place, with Brazil taking the lead. Gong expects the American market to become harder still, though he notes that the company recently won regulatory approval to sell its newest model there.",
+    "The company has been flying since 2007, when it began by building model aircraft for hobbyists, and it now ranks as the world's second-largest agricultural drone maker by revenue, behind DJI. It is preparing a listing in Hong Kong. Caplight estimates that it was valued at about $1.5 billion in a 2023 funding round, with SoftBank holding a 12.9% stake.",
+    "Climate is the third pressure, and possibly the one that changes minds fastest. Extreme weather has made farming less predictable, and Gong says that even growers most attached to traditional methods are rethinking their resistance to new tools. Technology, weather and a missing workforce now arrive together, he argues, leaving farmers to juggle a set of problems that has grown genuinely complicated and is landing on them all at once. His forecast for the coming decade: farms outside China alone may need between 5 million and 10 million drones."
+  ],
+  "translations": [
+    "由软银投资的中国农业无人机制造商极飞所讲的，其实并不是飞行器本身。它要拿掉的是开飞机的那个人。这家公司想让每块农田都有一台机器：起飞、喷洒，然后回到自动机场，由机场替它清洗、充电、补满药液，随后软件再把它自己规划好的下一条航线派给它。在乡村劳动力不断萎缩、气温持续升高的背景下，极飞认为，这种无人值守的植保作业正是农户同时应对两个难题的办法。",
+    "它想从设计上消除的障碍，是飞手。高级副总裁龚槚钦说，农场很难请到愿意上门打药的人，而能找到的飞手总是很赶：每个人都想喷完一块地就赶去下一单，偏远或地形别扭的地块因此很难被照顾到。这也是公司把自主作业当作突破口、而非附加功能的原因。按他的说法，最终每个农民都会有一台自己的机器人；这一变化之所以重要，是因为制约行业增长的最大瓶颈一直是飞手短缺，而不是硬件。",
+    "推动自动化的第二股力量，是农业劳动力消失的速度。龚槚钦刻意把生意放在与 AI 公司惯常叙事的对立面上：它们用能替代多少人来衡量市场，他则用农业即将失去多少人衡量需求。按他的估算，中国每年约有 1200 万人从乡村迁往城市。照这个速度，中国三年内需要约 300 万架无人机；若要覆盖每一亩耕地，需求最高可达 1200 万架。",
+    "极飞的无人机、地面无人车和田间传感器销往近 70 个国家，其中包括巴西、美国，以及非洲和东南亚的多个市场。版图正在移动。美国对销售新款中国无人机的限制，已使美国从极飞最大的海外市场退到第二位，巴西升至首位。龚槚钦预计美国市场还会更难做，不过他提到，公司最近刚获得监管批准，可以在美国销售最新型号。",
+    "这家公司从 2007 年起步，最初做的是面向爱好者的航模，如今按营收计已是全球第二大农业无人机制造商，仅次于大疆。它正在筹备赴港上市。Caplight 估算，极飞在 2023 年一轮融资中的估值约为 15 亿美元，软银持有 12.9% 的股份。",
+    "气候是第三重压力，或许也是最能让态度转变的一重。极端天气让耕作变得更难预判，龚槚钦说，即便是最依恋传统方式的农户，也在重新考虑自己对新技术的抵触。他认为，技术、天气和缺人如今同时到来，让农户要同时应付一堆已经变得十分复杂的问题，而且这些问题是一起压下来的。他对未来十年的预测是：仅中国以外的农场，就可能需要 500 万至 1000 万架无人机。"
+  ],
+  "vocab": [
+    {
+      "word": "docking station",
+      "meaning": "自动机场；自动充电补给站"
+    },
+    {
+      "word": "unattended",
+      "meaning": "无人值守的"
+    },
+    {
+      "word": "autonomy",
+      "meaning": "自主性；自主作业能力"
+    },
+    {
+      "word": "binding constraint",
+      "meaning": "最大瓶颈；硬约束"
+    },
+    {
+      "word": "plots",
+      "meaning": "地块"
+    },
+    {
+      "word": "cultivated",
+      "meaning": "已耕作的；种植的"
+    },
+    {
+      "word": "hectare",
+      "meaning": "公顷"
+    },
+    {
+      "word": "regulatory approval",
+      "meaning": "监管批准"
+    },
+    {
+      "word": "resistance",
+      "meaning": "抵触；抗拒"
+    },
+    {
+      "word": "juggle",
+      "meaning": "疲于应付；同时兼顾"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/755",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 58,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "readen-5978",
+  "readenId": "5978",
+  "title": "How it feels to battle with a flood of AI-generated complaints | Letters",
+  "titleZh": "与洪水般的 AI 生成投诉周旋，是什么感受 | 读者来信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/13/how-it-feels-to-battle-with-a-flood-of-ai-generated-complaints",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信：一位调查员写道，人手写的投诉至少能立刻切中问题要害。另有 Dexter Jandoo 与 Pete Bibby 的来信",
+  "originalSummary": "Letters: An investigator writes that a human-written grievance at least gets to the heart of the issue immediately. Plus letters from Dexter Jandoo and Pete Bibby",
+  "wordCount": 439,
+  "declaredWordCount": 449,
+  "complete": true,
+  "createdAt": "2026-11-13T17:53:05.000Z",
+  "paragraphs": [
+    "Re your article (‘AI clog’: UK public bodies battle onslaught of chatbot-generated complaints, 8 November), I’m a complaint investigator for a housing association. I’ve worked here for nine years, and the scope of my job has completely changed within a few months. I am well-versed in policy and legislation, and I love my job, but it can be unbearable sifting through hundreds of pages of extremely wordy complaints.",
+    "You only need to look at the awful case of Awaab Ishak to know how important it is that a housing provider’s complaints process is accessible to tenants, but AI-generated complaints don’t help with this. Sending a complaint can be intimidating and time-consuming, and using AI can give someone confidence, but when we speak to customers in person or over the phone, and reference the same technical language that’s in their AI-generated complaint letter, they often don’t understand what we are saying.",
+    "It is much better to receive a human-written complaint (even with spelling mistakes and expletives), because at least it comes from the person, and gets to the heart of the issue. It means we can help you to the best of our ability, because you have told us exactly what you need. Additionally, AI enables our regular complainants.",
+    "“Frequent flyers” are part of any complaints role, but receiving multiple, massive, AI-generated complaints a month from someone makes us feel as if they don’t see us as people worthy of respect. Our organisation is considering classing this as a form of harassment, and it can’t come soon enough. Name and address supplied",
+    "• I am wholly unsurprised at the AI clog phenomenon, though I view it through a different lens. Using AI as an assistant to seek support or remediation for crumbling public services should not be seen as a nuisance. It is the democratisation of recourse for wrongs that would normally be reserved for those with the time and resources to pursue them. Public bodies, especially councils, need to face their problems and start using AI assistance (with a human in the loop) to work through the likely legitimate complaints, regardless of how they are written. Dexter Jandoo Transformation consultant, London",
+    "• The fact that AI has been used to write a complaint doesn’t necessarily invalidate it. It might be that AI enfranchises those who by reason of lack of education or inarticulacy have until now been unable to express a grievance. The “clog” might just be a metric of previous powerlessness. Pete Bibby Sheffield",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "关于贵报的文章（《“AI 堵塞”：英国公共机构疲于应对聊天机器人生成的投诉》，11 月 8 日）：我是某住房协会的投诉调查员。我在这里工作了九年，但几个月之内，我的工作范围已经完全改变。我熟悉政策与法规，也热爱我的工作，可是要翻检数百页絮絮叨叨的投诉，实在令人难以忍受。",
+    "只要看看 Awaab Ishak 那起惨痛的案例，就知道住房提供方的投诉流程对租户来说是否好用有多么重要，但 AI 生成的投诉对此毫无帮助。提出投诉可能令人生畏、耗时费力，使用 AI 能给人一些底气；可当我们当面或通过电话与客户交流，引用他们那封 AI 生成投诉信里的同一套专业措辞时，他们往往听不懂我们在说什么。",
+    "收到人手写的投诉要好得多（哪怕有拼写错误、有脏话），因为它至少出自本人，能直击问题核心。这意味着我们能尽全力帮你，因为你已经准确告诉了我们你需要什么。此外，AI 还让我们的“常客”如虎添翼。",
+    "任何投诉岗位都少不了“老主顾”，但每个月都收到某人多封、篇幅巨大的 AI 生成投诉，会让我们觉得对方并不把我们当作值得尊重的人。我们机构正在考虑将这种行为归类为一种骚扰，这一步来得再早也不为过。姓名与地址已提供",
+    "• 对“AI 堵塞”这一现象，我一点也不意外，只是我看待它的角度不同。把 AI 当作助手，为摇摇欲坠的公共服务寻求支持或补救，不应被视为一种滋扰。这是一条救济渠道的民主化——过去，纠正不公往往只有那些有时间、有资源去追究的人才用得上。公共机构，尤其是地方议会，需要正视自身问题，开始借助 AI（并保留人工把关）来处理那些很可能是合理的投诉，而不论投诉是怎么写出来的。Dexter Jandoo 转型顾问，London",
+    "• 一封投诉是用 AI 写的，并不必然使它失效。AI 或许恰恰赋予了那些因教育不足或表达不畅而至今无法诉说委屈的人以发声的能力。所谓的“堵塞”，也许只是衡量他们过去何等无力的一个指标。Pete Bibby Sheffield",
+    "• 对今天在《卫报》读到的任何内容有看法？请把您的来信发给我们，我们将考虑在读者来信版刊登。"
+  ],
+  "vocab": [
+    {
+      "word": "onslaught",
+      "meaning": "猛攻"
+    },
+    {
+      "word": "investigator",
+      "meaning": "调查员"
+    },
+    {
+      "word": "legislation",
+      "meaning": "法规"
+    },
+    {
+      "word": "sift",
+      "meaning": "筛选"
+    },
+    {
+      "word": "intimidating",
+      "meaning": "令人生畏"
+    },
+    {
+      "word": "harassment",
+      "meaning": "骚扰"
+    },
+    {
+      "word": "nuisance",
+      "meaning": "麻烦事"
+    },
+    {
+      "word": "grievance",
+      "meaning": "不满"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/13/how-it-feels-to-battle-with-a-flood-of-ai-generated-complaints",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5978",
+  "levelScore": 55.4,
+  "levelMethod": "readen-source-cefr"
+}

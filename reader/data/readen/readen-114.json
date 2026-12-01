@@ -1,0 +1,86 @@
+{
+  "id": "readen-114",
+  "readenId": "114",
+  "title": "China Drafts Rules to Curb Algorithmic Power Over Gig Workers",
+  "titleZh": "中国拟出台新规，限制算法对零工劳动者的支配",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国拟出台规章，要求平台在停派单、封号等决定上必须人工审核，并为网约车司机、骑手、主播等设定报酬、休息与安全底线。征求意见截至11月8日。",
+  "originalSummary": "China's human resources ministry has published a draft regulation that would require human review before platforms suspend dispatch or ban accounts, and would set pay, rest and safety floors for app-based workers. Public comment runs until 8 November.",
+  "wordCount": 515,
+  "declaredWordCount": 515,
+  "complete": true,
+  "createdAt": "2026-10-08T10:30:41.125Z",
+  "paragraphs": [
+    "China's human resources ministry has published a draft regulation that would bar platforms from suspending work assignments or shutting down an account on the strength of an automated decision alone, requiring a person to review any move that seriously affects a worker's livelihood. The proposal, issued by the Ministry of Human Resources and Social Security, is open for public comment until 8 November and would cover the fast-growing ranks of people who earn a living through apps: ride-hailing drivers, delivery riders, freight drivers and livestreamers.",
+    "The draft matters less for any single clause than for whom it reaches. For the first time, a joint departmental regulation would extend the labor-law system to workers whom companies manage but who do not fully meet the legal test of an employment relationship — a gap that has left many platform workers outside minimum-wage, safety and injury-protection guarantees. The text is presented as a floor for working conditions rather than a new employment category, and it lays out protections covering equal access to work, pay, rewards and penalties, hours and intensity, rest, occupational safety, harsh-weather protection, training, social insurance, personal data and collective bargaining.",
+    "Several provisions are concrete. Pay for normal work may not fall below the minimum wage in the place where the work is done. Anyone who has worked four hours without a break must be granted adequate rest. Work on statutory holidays, or in severe weather, must be paid at a higher rate. Platforms would also have to release earnings on the schedule they promised, without deducting handling fees, and a new occupational injury insurance scheme would cover people hurt on the job.",
+    "On discipline, the draft steers platforms away from punitive fines, an abuse it singles out, and toward positive incentives. It asks companies to be transparent about rest arrangements and to build in breaks between jobs, and it orders extra protection for outdoor work in bad weather.",
+    "Platform liability is the other pillar. The text regulates the rules and algorithms that govern dispatch, spells out a platform's own protection duties and those it carries when it works through subcontractors, and bans arrangements designed to dodge employment responsibility. It also establishes a mechanism meant to trace liability through layers of contracting.",
+    "Perhaps the most closely watched section deals with algorithms. Companies would have to explain to workers the basic principles and operating mechanisms of the systems that assign their work, and algorithmic discrimination would be prohibited. Decisions that touch a worker's vital interests — halting dispatch, banning an account — could no longer be made automatically; a human would have to sign off. Inside companies, workers who dispute pay, hours, performance ratings or a ban would get a human answer within 48 hours through standing communication and appeal channels.",
+    "The proposal lands after years in which platform work expanded faster than the rules around it. Withheld earnings, punishing hours and thin safety cover have drawn public attention, and the draft is explicitly aimed at the sense that workers are governed by systems they cannot see or question. The ministry is collecting feedback through its website, by post and by email."
+  ],
+  "translations": [
+    "人力资源和社会保障部公布一份规章草案，规定平台不得仅凭自动决策就停止派单或封禁账号，凡严重影响劳动者生计的处理决定，都必须经过人工审核。这份征求意见稿面向社会公开征求意见至11月8日，适用对象是以App谋生的从业者——网约车司机、配送骑手、货运司机和网络主播等，这一群体规模正在快速扩大。",
+    "这份草案的分量，与其说在单一条款，不如说在它覆盖了谁。这是首次以部门联合规章的形式，把由企业管理、但不完全符合劳动关系认定情形的劳动者纳入劳动法律制度保护——正是这一空档，使许多平台从业者长期落在最低工资、安全与职业伤害保障之外。文件把自身定位为劳动条件的底线，而非新的用工类别，并列出了平等就业与自由择业、报酬、奖惩、工时与劳动强度、休息、劳动安全卫生、恶劣天气保护、职业培训、社会保险、个人信息保护和集体协商等保障内容。",
+    "其中若干规定相当具体：正常劳动的报酬不得低于工作所在地最低工资标准；连续工作满4小时仍未休息的，应当保障适当休息时间；在法定节假日或恶劣天气下工作，应当支付更高报酬。平台还须按承诺的周期发放劳动报酬，不得收取手续费；同时建立职业伤害保障制度，覆盖在工作中受伤的从业者。",
+    "在奖惩方面，草案引导平台不再依赖惩罚性罚款——这一滥用做法正是文件点名针对的问题——转而采用正向激励。文件要求企业公开休息安排、在接单之间留出间歇，并对恶劣天气下的户外作业提出额外保护要求。",
+    "平台责任是另一根支柱。草案规范了调度所依据的劳动规则和算法，明确了平台自身的劳动保护责任，以及在合作用工情形下应当承担的责任，并禁止以各种安排规避用工责任。它还建立了旨在穿透层层承包、追溯用工责任的机制。",
+    "最受关注的部分或许是算法。企业须向劳动者解释派单系统的基本原理和运行机制，算法歧视被明令禁止。涉及劳动者重大利益的决定——停止派单、封禁账号——不得再由系统自动作出，必须有人签字确认。在企业内部，劳动者就报酬、工时、考核评价或封号提出异议的，应通过常态化的沟通与申诉渠道，在48小时内得到人工答复。",
+    "这份草案出台之前，平台用工的扩张已多年快于规则建设。克扣报酬、工时过长、安全保障薄弱等问题引发公众关注，而草案正是针对“劳动者被自己看不见、也无从质疑的系统所支配”这一感受而来。人社部通过网站、信函和电子邮件收集意见。"
+  ],
+  "vocab": [
+    {
+      "word": "livelihood",
+      "meaning": "生计；谋生手段"
+    },
+    {
+      "word": "automated",
+      "meaning": "自动化的"
+    },
+    {
+      "word": "clause",
+      "meaning": "条款"
+    },
+    {
+      "word": "extend",
+      "meaning": "扩展；扩大到"
+    },
+    {
+      "word": "guarantees",
+      "meaning": "保障；保证"
+    },
+    {
+      "word": "provisions",
+      "meaning": "条款；规定"
+    },
+    {
+      "word": "deducting",
+      "meaning": "扣除"
+    },
+    {
+      "word": "punitive",
+      "meaning": "惩罚性的"
+    },
+    {
+      "word": "subcontractors",
+      "meaning": "分包商；转包方"
+    },
+    {
+      "word": "discrimination",
+      "meaning": "歧视"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/114",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55.9,
+  "levelMethod": "readen-source-cefr"
+}

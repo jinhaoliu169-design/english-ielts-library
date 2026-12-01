@@ -1,0 +1,84 @@
+{
+  "id": "readen-4516",
+  "readenId": "4516",
+  "title": "Memory Chip Makers Out-Earn the US Tech Giants for the First Time",
+  "titleZh": "存储芯片厂商季度利润首次反超美国五大科技巨头",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "AI 带动的存储需求让铠侠、三星、SK 海力士、美光与闪迪的季度营业利润和净利润总额首次超过美国五大科技公司，合计营业利润达 32 万亿日元，对方为 25 万亿日元。",
+  "originalSummary": "Rising AI demand for memory has lifted the five big memory chip makers past Alphabet, Microsoft, Amazon, Meta and Apple on quarterly operating and net profit for the first time, at 32 trillion yen against 25 trillion yen. Their operating margins have climbed close to 70%.",
+  "wordCount": 469,
+  "declaredWordCount": 469,
+  "complete": true,
+  "createdAt": "2026-11-01T00:31:04.022Z",
+  "paragraphs": [
+    "The world's five largest memory chip makers have overtaken the five biggest American technology companies on profit. In the quarter to September, Kioxia, Samsung, SK Hynix, Micron and SanDisk together booked about 32 trillion yen in operating profit — roughly ten times the year-earlier total and well ahead of the 25 trillion yen earned by Alphabet, Microsoft, Amazon, Meta and Apple, according to figures compiled by QUICK FactSet. It is the first time the memory group's combined operating and net profit has come out on top. The comparison is not quite like for like: Micron's quarter ran from June to August, and Apple has yet to report, so its number is a market estimate.",
+    "Behind the swing is a shortage. Demand for memory has outrun the capacity that factories can add. AI investment is behind the gap, and it has turned a business long treated as a commodity into a bottleneck. The two products at the centre of it do different jobs: high-bandwidth memory sits beside a processor and feeds it data at speed, while NAND flash holds data when the power is off. The handful of firms that make them now enjoy unusual pricing power, and their operating margins show it — about 10% in the first half of 2025, close to 70% now.",
+    "No company illustrates the change better than Kioxia. The Japanese maker's operating profit reached 1.99 trillion yen in the quarter, 23 times the year-earlier figure, while net profit of 1.36 trillion yen was 33 times higher and carried it above 1 trillion yen for the first time in a single quarter. Among Japanese companies whose fiscal year ends in March, only a handful — Toyota Motor and SoftBank Group among them — earn at that scale. Kioxia expects net profit of 1.36 trillion yen again in the current quarter, 15 times the year-earlier number, with data-centre demand for NAND flash the main driver.",
+    "Samsung Electronics went further still. Operating profit of about 107 trillion won was close to nine times the year-earlier figure and made it the first technology company anywhere to clear 100 trillion won in a quarter. The company says its high-bandwidth memory output for next year is already sold out.",
+    "The cash behind that demand comes from the companies the memory makers have now out-earned. All of the American five except Apple have been pouring money into data centres, which has tightened supply further and handed the upstream suppliers their windfall. Their combined operating profit still grew about 20%, to 25 trillion yen, but the gap with their suppliers has narrowed sharply.",
+    "Whether the spending can hold at this pace is another matter. Amazon reported a wider free cash flow deficit for the quarter and its shares fell sharply in after-hours trading; Alphabet also posted negative free cash flow, and its stock slid. For the memory makers, the risk is not demand but the durability of the capital spending behind it."
+  ],
+  "translations": [
+    "全球最大的五家存储芯片厂商在利润上已经超过美国五大科技公司。截至 9 月的季度里，铠侠、三星、SK 海力士、美光与闪迪合计实现营业利润约 32 万亿日元，约为上年同期的十倍，也明显高于 Alphabet、微软、亚马逊、Meta 与苹果合计的 25 万亿日元——数据来自 QUICK FactSet 的统计。这是存储阵营的营业利润与净利润合计首次实现反超。两组数字并非完全可比：美光的季度为 6 月至 8 月，苹果尚未发布财报，其数据为市场预测值。",
+    "推动这一逆转的是供给短缺。存储需求的增长已经超过工厂能够增加的产能。缺口背后是 AI 投资，而这也让一个长期被视作大宗商品的行业变成了瓶颈环节。处在焦点的两类产品分工不同：高带宽内存紧邻处理器、高速为其输送数据，NAND 闪存则负责断电后保存数据。能生产这些产品的少数厂商如今拥有罕见的价格主导权，营业利润率便是明证——2025 年上半年还只有约 10%，如今已接近 70%。",
+    "没有哪家公司比铠侠更能说明这种变化。这家日本厂商该季度营业利润达 1.99 万亿日元，是上年同期的 23 倍；净利润 1.36 万亿日元，为上年同期的 33 倍，并首次在单个季度突破 1 万亿日元。在财年于 3 月结束的日本企业中，能达到这一盈利规模的只有丰田汽车、软银集团等少数几家。铠侠预计本季度净利润仍将达 1.36 万亿日元，为上年同期的 15 倍，主要动力来自数据中心对 NAND 闪存的需求。",
+    "三星电子走得更远。其营业利润约 107 万亿韩元，接近上年同期的九倍，并使其成为全球首家单季营业利润突破 100 万亿韩元的科技企业。公司称明年的高带宽内存产品已全部售罄。",
+    "支撑这些需求的钱来自那些已被存储厂商反超的公司。除苹果外，美国五大科技公司都在大举投资数据中心，这进一步收紧了供应，也让上游供应商收获了这笔意外之财。它们的营业利润合计仍增长约 20%，达到 25 万亿日元，但与供应商之间的差距已明显缩小。",
+    "这样的投入能否维持，则是另一个问题。亚马逊该季度自由现金流缺口扩大，股价在盘后交易中大幅下跌；Alphabet 同样录得负自由现金流，股价随之下挫。对存储厂商而言，风险不在需求，而在于支撑需求的资本开支能持续多久。"
+  ],
+  "vocab": [
+    {
+      "word": "bottleneck",
+      "meaning": "瓶颈；卡点"
+    },
+    {
+      "word": "outrun",
+      "meaning": "超过；跑得比……快"
+    },
+    {
+      "word": "pricing power",
+      "meaning": "定价权；价格主导权"
+    },
+    {
+      "word": "operating margins",
+      "meaning": "营业利润率"
+    },
+    {
+      "word": "commodity",
+      "meaning": "大宗商品"
+    },
+    {
+      "word": "windfall",
+      "meaning": "意外之财；暴利"
+    },
+    {
+      "word": "clear",
+      "meaning": "突破；越过（某个数值）"
+    },
+    {
+      "word": "free cash flow",
+      "meaning": "自由现金流"
+    },
+    {
+      "word": "deficit",
+      "meaning": "缺口；赤字"
+    },
+    {
+      "word": "durability",
+      "meaning": "持久性；可持续性"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4516",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 43.3,
+  "levelMethod": "readen-source-cefr"
+}

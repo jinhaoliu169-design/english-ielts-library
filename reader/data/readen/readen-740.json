@@ -1,0 +1,84 @@
+{
+  "id": "readen-740",
+  "readenId": "740",
+  "title": "One-Gram Wireless Microscope Records Thousands of Neurons in Freely Moving Mice",
+  "titleZh": "一克重无线显微镜，让自由活动的小鼠一次记录数千神经元",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国团队研制出重约 1 克的无线显微镜，可在小鼠自由活动时于 6 毫米视场内一次记录 8500 多个神经元，约为同类设备的 25 倍，成果发表于《自然》。",
+  "originalSummary": "A Chinese-led team has built a one-gram wireless microscope that recorded more than 8,500 neurons at once across six millimeters of a mouse's cortex, about 25 times what comparable devices manage, while the animal moved freely. The work appears in Nature.",
+  "wordCount": 432,
+  "declaredWordCount": 432,
+  "complete": true,
+  "createdAt": "2026-10-20T00:30:30.546Z",
+  "paragraphs": [
+    "Chinese researchers have built a wireless microscope that weighs about one gram and, by their account, is the lightest of its kind. The device is mesoscopic — it images a broad swath of tissue while still resolving single cells — and in a mouse it recorded more than 8,500 neurons at once across a six-millimeter field of view, roughly 25 times the tally of comparable instruments. The work appeared in the journal Nature.",
+    "That pairing of breadth and precision has been hard to achieve. Microscopes able to pick out individual neurons have for years delivered clear views of large cortical regions, but only when the animal's head is clamped beneath the lens or tethered by a cable. Either arrangement keeps the mouse still, which makes it difficult to study how neural activity gives rise to natural behavior: foraging, exploring unfamiliar ground, meeting another animal. Watching many cells at once across wide areas during such activity is what researchers need in order to explain how the brain orchestrates complex behavior.",
+    "The instrument, named Airscope, comes from a collaboration between Dai Qionghai, a professor at Tsinghua University and an academician of the Chinese Academy of Engineering, and Dai Pu's team at the Chinese PLA General Hospital. Instead of assembling standard parts, the researchers redesigned the optical path around four aspheric lenses and optimized the system as a whole. The payoff is single-cell resolution across the entire six-millimeter field, with the instrument able to distinguish structures four to six micrometers apart.",
+    "Weight was the other constraint. Conventional head-mounted miniaturized microscopes usually weigh more than three grams, enough to load a mouse down and distort the behavior under study. Airscope dispenses with the cable and much of the bulk. A two-megapixel image sensor handles compression on the device itself, so megapixel-scale frames can be sent over a wireless link rather than a wire. Wu Jiamin, an associate professor in Tsinghua's department of automation, described the design as wireless, light, wide-field and high-throughput.",
+    "Without the tether, the team ran experiments that had been impractical before. In one, several mice explored a five-square-meter natural habitat while their cortical activity was recorded simultaneously. In another, individual animals roamed a large maze with 32 endpoints over long stretches of time. Across the recordings, cortical activity shifted systematically with the patch of terrain a mouse occupied.",
+    "The team presents the microscope as a tool for probing the neural foundations of intelligence and for pushing optical brain-computer interfaces toward more precise neural readouts. They also expect it to travel beyond neuroscience, into immunology and oncology, where it could let researchers follow a disease from beginning to end."
+  ],
+  "translations": [
+    "中国研究人员研制出一台无线显微镜，重约 1 克，按他们的说法是同类设备中最轻的。它属于介观尺度——能对较广的组织范围成像，同时仍能分辨单个细胞——在小鼠实验中，它在 6 毫米视场内一次记录了 8500 多个神经元，约为同类仪器记录数量的 25 倍。相关成果发表于《自然》期刊。",
+    "广度与精度的这种结合一向难以实现。能够分辨单个神经元的显微镜多年来已能清晰呈现大片皮层区域，但前提是把动物头部固定在镜头下，或者用线缆把它“拴”住。这两种安排都会让小鼠保持静止，也就难以研究神经活动如何产生自然行为：觅食、探索陌生地域、与同类相遇。在这样的活动中同步观测大范围的大量细胞，正是研究者解释大脑如何调控复杂行为所必需的。",
+    "这台名为 Airscope 的仪器由清华大学教授、中国工程院院士戴琼海与解放军总医院戴朴团队合作研制。研究团队没有拼装标准部件，而是围绕 4 片非球面镜片重新设计了光路，并对系统作了整体优化。最终的效果是：在整个 6 毫米视场内保持单细胞分辨率，即可分辨相距 4 至 6 微米的结构。",
+    "重量是另一道难关。常规头戴式微型显微镜通常超过 3 克，足以给小鼠带来负担，并扭曲所要观察的行为本身。Airscope 去掉了线缆，也去掉了大部分体积与重量。一枚 200 万像素的图像传感器在设备端完成压缩，因此百万像素级的画面可以通过无线链路而非导线传出。清华大学自动化系副教授吴嘉敏把这一设计概括为无线、轻巧、宽视场、高通量。",
+    "摆脱线缆束缚后，团队开展了一些过去无法实现的实验。在其中一项实验里，多只小鼠在 5 平方米的自然栖息地中探索，它们的皮层活动被同步记录；另一项实验中，单只动物在拥有 32 个末端的大型迷宫里长时间自主活动。综合这些记录可以看到，皮层活动会随小鼠所处的地貌区域发生系统性变化。",
+    "团队把这台显微镜定位为探究智能神经基础的工具，也是推动光学脑机接口走向更精准神经读取的一步。他们还预期它能走出神经科学，进入免疫学与肿瘤学——在那里，它或许能让研究者从头到尾追踪一种疾病的发生过程。"
+  ],
+  "vocab": [
+    {
+      "word": "mesoscopic",
+      "meaning": "介观的；介于微观与宏观之间的"
+    },
+    {
+      "word": "field of view",
+      "meaning": "视场；视野范围"
+    },
+    {
+      "word": "tethered",
+      "meaning": "被拴住的；用线缆固定的"
+    },
+    {
+      "word": "cortical",
+      "meaning": "皮层的；大脑皮质的"
+    },
+    {
+      "word": "aspheric lenses",
+      "meaning": "非球面镜片"
+    },
+    {
+      "word": "high-throughput",
+      "meaning": "高通量的"
+    },
+    {
+      "word": "compression",
+      "meaning": "压缩"
+    },
+    {
+      "word": "systematically",
+      "meaning": "系统地；有规律地、成体系地"
+    },
+    {
+      "word": "distort",
+      "meaning": "扭曲；使失真"
+    },
+    {
+      "word": "foundations",
+      "meaning": "基础；根基"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/740",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 71.5,
+  "levelMethod": "readen-source-cefr"
+}

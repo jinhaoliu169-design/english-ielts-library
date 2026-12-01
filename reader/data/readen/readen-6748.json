@@ -1,0 +1,86 @@
+{
+  "id": "readen-6748",
+  "readenId": "6748",
+  "title": "Britain Quietly Disconnected Thousands of Fridges to Stop Hackers",
+  "titleZh": "英国悄悄切断了数千台冰箱的网线，为了挡住黑客",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "英国开展保密网络安全行动，保护超市、仓库、餐厅、加油站与场馆内数万台冰箱冷柜。10 月下旬研究人员发现一处重大漏洞，NCSC、Defra 与 FSA 联合行业日夜预警，数千台控制器被切离公网，部分需现场拔网线并人工测温。欧洲此前攻击已致数百家门店数吨食品变质。",
+  "originalSummary": "Staff were told to pull the cable and check temperatures by hand, after researchers found a flaw that could have spoiled millions of pounds of food.",
+  "wordCount": 316,
+  "declaredWordCount": 316,
+  "complete": true,
+  "createdAt": "2026-11-22T00:31:16.924Z",
+  "paragraphs": [
+    "Britain has carried out a secret cyber security operation to protect tens of thousands of fridges and freezers inside supermarkets, warehouses, restaurants, petrol stations and sports venues. The aim was to keep hackers out of them.",
+    "The threat was not hypothetical. A series of attacks in Europe had already spoiled tonnes of food at hundreds of stores, with losses running into millions of pounds.",
+    "Britain was thought to have escaped that wave, because its refrigeration industry uses different equipment. In fact there was a weakness sitting there too, and the industry had been working to close it.",
+    "In late October, security researchers found a serious flaw. Had hackers found it first, the damage could have been far worse. After that, researchers, company IT teams and the National Cyber Security Centre worked around the clock, warning dozens of businesses.",
+    "The BBC held the story back until the work was done, to avoid pointing anyone at the weakness. It was a staff member at a refrigeration consultancy, Omega Solutions, who spotted the problem. Experts at Pen Test Partners then verified it and helped raise the alarm across the industry. The NCSC was joined by the environment department and the Food Standards Agency.",
+    "The fix was blunt. Thousands of controllers that run tens of thousands of cooling units were cut off from the public internet. Some were dealt with remotely; others needed someone on site, and staff were told to unplug the network cable and check the temperature by hand.",
+    "Most large supermarket chains had to pull IT staff off other work to handle it. One employee at a big chain said they took hundreds of devices offline every day for a week. There was a sense of racing against the clock, they said, because another round of fridge attacks was expected. The warehouse held millions of pounds of food, and if attackers learned the method, it could spoil."
+  ],
+  "translations": [
+    "英国开展了一次保密的网络安全行动，保护超市、仓库、餐厅、加油站与体育场馆里的数万台冰箱和冷柜，目的是把黑客挡在外面。",
+    "威胁并不是假设的。欧洲一连串攻击已经让数百家门店的数吨食品变质，损失达数百万英镑。",
+    "外界原以为英国躲过了这一波，因为英国的制冷行业用的是不同类型的设备。实际上那里同样存在一个弱点，行业一直在设法补上。",
+    "10 月下旬，安全研究人员发现了一处严重漏洞。如果黑客先找到它，后果会严重得多。此后，研究人员、企业 IT 团队与国家网络安全中心连轴转，向数十家企业发出警告。",
+    "BBC 把这条消息压到工作完成之后才发布，以免把弱点指给别人看。发现问题的是制冷咨询公司 Omega Solutions 的一名员工；Pen Test Partners 的专家随后做了验证，并协助向全行业发出警报。环境部与食品标准局也加入了国家网络安全中心的行动。",
+    "修补的方式很直接：数千台控制着数万台制冷设备的控制器被切断了与公共互联网的连接。有些通过远程处理，有些则需要人到现场，工作人员被要求拔掉网线、手动测量温度。",
+    "多数大型连锁超市只能抽调 IT 人员来处理。一家大型连锁店的员工说，他们在一周里每天都要下线数百台设备。他说当时确实像在跟时间赛跑，因为预计还会有新一轮冰箱攻击。仓库里存着价值数百万英镑的食品，一旦攻击者掌握了这个方法，就可能变质。"
+  ],
+  "vocab": [
+    {
+      "word": "hacker",
+      "meaning": "黑客"
+    },
+    {
+      "word": "flaw",
+      "meaning": "漏洞"
+    },
+    {
+      "word": "freezer",
+      "meaning": "冷冻柜"
+    },
+    {
+      "word": "spoiled",
+      "meaning": "变质的"
+    },
+    {
+      "word": "controller",
+      "meaning": "控制器"
+    },
+    {
+      "word": "unplug",
+      "meaning": "拔掉插头"
+    },
+    {
+      "word": "monitor",
+      "meaning": "监测"
+    },
+    {
+      "word": "round the clock",
+      "meaning": "昼夜不停"
+    },
+    {
+      "word": "warehouse",
+      "meaning": "仓库"
+    },
+    {
+      "word": "loss",
+      "meaning": "损失"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6748",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 29.8,
+  "levelMethod": "readen-source-cefr"
+}

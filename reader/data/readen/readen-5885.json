@@ -1,0 +1,86 @@
+{
+  "id": "readen-5885",
+  "readenId": "5885",
+  "title": "New York Will Require AI Labs to Report Serious Incidents in 72 Hours",
+  "titleZh": "纽约给前沿 AI 立了规矩：72 小时报事故",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "纽约州开放 AI 监管登记平台，年营收超 5 亿美元的前沿开发商须在 2027 年 1 月 1 日前注册。RAISE 法案要求公布安全框架、72 小时内上报重大事故、发布模型透明度报告，单次违规最高罚 100 万美元。",
+  "originalSummary": "Developers above $500 million in revenue must register by January 2027, publish a safety framework and file transparency reports. Fines run to $1 million per violation.",
+  "wordCount": 352,
+  "declaredWordCount": 352,
+  "complete": true,
+  "createdAt": "2026-11-11T10:31:47.618Z",
+  "paragraphs": [
+    "New York is preparing to enforce one of the most substantial AI safety laws in the United States. The state opened a regulatory registry on Tuesday, and large frontier developers — Anthropic and OpenAI among them — must register by 1 January 2027.",
+    "The law, the Responsible AI Safety and Education Act, takes effect early in 2027. It applies to developers with annual revenue above $500 million and requires three things: publish a safety framework on their own websites, report any major safety incident to regulators within 72 hours, and publish model transparency reports.",
+    "Enforcement sits with a new office for digital innovation, governance, integrity and trust. Penalties run to $1 million per violation, and up to $3 million for repeat offences. The state has also reserved the right to act against companies that fail to register, though a spokesperson declined to say what that would involve.",
+    "Governor Kathy Hochul framed the law against the industry's own narrative. “Tech giants tell us the path of AI development is inevitable,” she said. “They tell us to keep up or be left behind — and that any collateral damage is worth it, as long as we win the race to the AI cliff.”",
+    "She also announced an AI responsibility and research centre at Binghamton University, funded with $55 million, which will independently assess the safety and reliability of advanced systems and review the frameworks companies submit.",
+    "RAISE is not the state's only AI law. Last year New York began enforcing rules on AI companion services, requiring operators to remind users periodically that they are talking to a chatbot and to take reasonable steps to detect suicidal or self-harming intent. In October the governor signed a law on chatbot safety for minors, restricting deceptive anthropomorphic behaviour, emotionally manipulative or purely flattering replies, and any encouragement of suicide or disordered eating. It takes effect on 1 June 2027.",
+    "Other states are moving the same way. California's SB 53 took effect in January and requires frontier labs to publish safety frameworks, protect internal whistleblowers and report major incidents within 15 days. Illinois' SB 315 is due early in 2027 and adds independent safety compliance audits — the element New York's law does not yet have."
+  ],
+  "translations": [
+    "纽约正准备执行美国最实质性的 AI 安全法规之一。该州周二开放了监管登记平台，大型前沿开发商——包括 Anthropic 与 OpenAI——必须在 2027 年 1 月 1 日前完成注册。",
+    "这部名为《负责任人工智能安全与教育法案》（RAISE）的法规于 2027 年初生效，适用于年营收超过 5 亿美元的开发商，要求三件事：在自家网站公布安全框架、在重大安全事故发生后 72 小时内向监管机构报告、发布模型透明度报告。",
+    "执法权归属一个新设的数字创新、治理、诚信与信任办公室。单次违规罚款最高 100 万美元，再犯最高 300 万美元。该州还保留了对接未注册企业采取行动的权力，但一位发言人拒绝说明具体会怎么做。",
+    "州长凯西·霍楚尔用行业自己的话术来为这部法定位。「科技巨头告诉我们，AI 发展的道路是不可避免的。」她说，「他们让我们跟上，否则就被时代抛下——还说只要赢下这场奔向 AI 悬崖的竞赛，任何附带损害都值得。」",
+    "她还宣布在宾汉姆顿大学设立一个 AI 责任与研究中心，投入 5500 万美元，独立评估先进系统的安全性与可靠性，并审阅企业提交的安全框架。",
+    "RAISE 并不是该州唯一的 AI 法规。去年纽约已开始执行针对 AI 陪伴服务的规则，要求运营方定期提醒用户「你正在与聊天机器人对话」，并采取合理措施识别自杀或自残倾向。今年 10 月，州长又签署了一部针对未成年人的聊天机器人安全法，限制欺骗性拟人化表现、带情感操纵性质或一味迎合的回复，以及任何鼓励自杀或进食障碍的内容，该法于 2027 年 6 月 1 日生效。",
+    "其他州也在往同一方向走。加州 SB 53 已于今年 1 月生效，要求前沿实验室公布安全框架、保护内部举报人，并在重大事故后 15 天内报告。伊利诺伊州 SB 315 预计 2027 年初生效，并增加了独立的安全合规审计——这正是纽约这部法目前还没有的一环。"
+  ],
+  "vocab": [
+    {
+      "word": "registry",
+      "meaning": "登记平台；注册表"
+    },
+    {
+      "word": "frontier",
+      "meaning": "前沿的"
+    },
+    {
+      "word": "incident",
+      "meaning": "事故；事件"
+    },
+    {
+      "word": "enforce",
+      "meaning": "执行；执法"
+    },
+    {
+      "word": "penalty",
+      "meaning": "处罚"
+    },
+    {
+      "word": "violation",
+      "meaning": "违规"
+    },
+    {
+      "word": "transparency",
+      "meaning": "透明度"
+    },
+    {
+      "word": "framework",
+      "meaning": "框架"
+    },
+    {
+      "word": "whistleblower",
+      "meaning": "举报人"
+    },
+    {
+      "word": "audit",
+      "meaning": "审计"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5885",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66.7,
+  "levelMethod": "readen-source-cefr"
+}

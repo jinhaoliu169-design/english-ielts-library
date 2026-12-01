@@ -1,0 +1,84 @@
+{
+  "id": "readen-5341",
+  "readenId": "5341",
+  "title": "France Backs a Per-Gigabyte Tax on Data Delivered by Big Tech",
+  "titleZh": "法国支持按 GB 向科技巨头征收数据流量税",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "法国国民议会以 11 票对 10 票通过一项预算修正案，拟按每 GB 0.055 欧元向内容提供商收费，谷歌、Meta、Netflix 等巨头是主要目标。",
+  "originalSummary": "French lawmakers have narrowly backed an amendment that would charge large content providers 0.055 euros for every gigabyte they deliver to users in France, a levy aimed at Google, Meta, Netflix and Amazon.",
+  "wordCount": 464,
+  "declaredWordCount": 464,
+  "complete": true,
+  "createdAt": "2026-11-01T10:31:03.810Z",
+  "paragraphs": [
+    "France's National Assembly has narrowly endorsed a plan to charge the world's biggest technology and streaming companies for the volume of data they deliver to French users, bolting a per-gigabyte levy onto the country's next budget. Lawmakers backed the measure by 11 votes to 10 on 30 October, according to the chamber's published record, overcoming fierce objections from both the government and the rapporteur of its finance committee.",
+    "The levy would be billed to content providers at 0.055 euros for every gigabyte sent to audiences in France. It was drafted as an amendment by Laurent Lhardit, and it is aimed at data traffic itself rather than at the advertising revenue, profits or subscription income that platforms book in the country. The text is short, but its reach is broad: any provider that streams video, serves feeds or ships pages to French visitors would be caught by a formula that counts bytes rather than earnings.",
+    "The numbers behind the proposal are substantial. Roughly 200 billion gigabytes of data pass through French internet service providers each year, and about five companies account for half of that flow, according to the amendment's explanatory notes. Lhardit reckons the tax could raise around 10 billion euros annually. The notes single out Google, Meta, Netflix, Amazon and Akamai — a content delivery network that caches and distributes traffic on behalf of publishers — as the most likely contributors.",
+    "Opposition has been sharp. The government and the finance committee's rapporteur both fought the amendment, and the single-vote margin in the chamber reflects how contentious the idea remains. Lhardit counters that the cost would land almost entirely on global technology groups, since they generate most of the traffic heading to French users, and he dismisses the argument that consumers would end up paying. Many of the services concerned are free, he notes, so there is no obvious mechanism for passing a per-gigabyte charge on to the people who use them.",
+    "The measure is not law yet. It still has to survive further parliamentary scrutiny, and the budget bill carrying it must complete its passage before a single euro is collected. Even so, the vote has pushed an unusual idea — taxing the pipe rather than the profit — onto the legislative agenda, at a time when governments are hunting for new ways to draw revenue from platforms that serve their citizens.",
+    "If it holds, the levy would put France among the first countries to tax internet traffic as such. For the companies named in the notes, the distinction is practical: a charge on volume grows with how much video and how many feeds they push into French homes, whatever they earn from French subscribers or advertisers. Five and a half cents a gigabyte sounds trivial; multiplied by the hundreds of billions of gigabytes that cross French networks each year, it is not."
+  ],
+  "translations": [
+    "法国国民议会以微弱优势支持一项计划：按科技与流媒体巨头向法国用户传输的数据量收费，并把一项按 GB 计价的税收条款塞进了下一财年预算案。根据议会公布的会议记录，议员在 10 月 30 日以 11 票对 10 票支持该条款，政府与财政委员会报告员的激烈反对未能阻止它过关。",
+    "这项税收将向内容提供商开出账单：每向法国受众发送 1 GB，需缴纳 0.055 欧元。它由洛朗·拉尔迪（Laurent Lhardit）以修正案形式提出，针对的是数据流量本身，而非平台在法国账面确认的广告收入、利润或订阅收入。条文很短，覆盖面却很广：任何向法国访客传送视频、信息流或网页的服务商，都会被这套按字节而非按盈利计算的公式覆盖。",
+    "提案背后的数字并不小。据修正案说明文件，每年约有 2000 亿 GB 数据经由法国互联网服务提供商传输，其中约五家公司占到这一流量的一半。拉尔迪估算，该税收每年可带来约 100 亿欧元收入。说明文件点名谷歌、Meta、Netflix、亚马逊，以及代表发布方缓存并分发流量的内容分发网络 Akamai，认为它们是最可能的纳税人。",
+    "反对声音相当强烈。政府与财政委员会报告员都反对这项修正案，议会里仅一票之差的表决结果，也说明这个想法依然极具争议。拉尔迪反驳说，成本几乎会完全落在全球科技集团身上，因为流向法国用户的流量大部分由它们产生；他同样不认可最终由消费者承担的说法。他指出，相关服务大多是免费的，因此并没有明显机制能把按 GB 计的费用转嫁给使用者。",
+    "该条款尚未成为法律。它还需经过后续的议会审查，承载它的预算案也必须走完全部程序，才可能收到第一欧元。即便如此，这次表决已把一个不寻常的思路——对管道而非对利润征税——推上了立法议程，而此时各国政府都在寻找从服务本国民众的平台身上获取收入的新办法。",
+    "如果它能存活下来，法国将成为最早对互联网流量本身征税的国家之一。对说明文件点名的公司来说，这一区别很实际：按流量计费意味着账单会随它们向法国家庭推送的视频与信息流增多而上涨，与它们在法国赚取的订阅或广告收入无关。每 GB 五分半欧元听上去微不足道，但乘以每年穿越法国网络的数千亿 GB，就不再是小事。"
+  ],
+  "vocab": [
+    {
+      "word": "levy",
+      "meaning": "征税；税款"
+    },
+    {
+      "word": "endorse",
+      "meaning": "支持；认可"
+    },
+    {
+      "word": "amendment",
+      "meaning": "修正案"
+    },
+    {
+      "word": "rapporteur",
+      "meaning": "报告员"
+    },
+    {
+      "word": "contentious",
+      "meaning": "有争议的"
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "审查；仔细检查"
+    },
+    {
+      "word": "revenue",
+      "meaning": "收入；税收"
+    },
+    {
+      "word": "dismiss",
+      "meaning": "不予理会；驳回"
+    },
+    {
+      "word": "mechanism",
+      "meaning": "机制"
+    },
+    {
+      "word": "volume",
+      "meaning": "数量；流量"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5341",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.7,
+  "levelMethod": "readen-source-cefr"
+}

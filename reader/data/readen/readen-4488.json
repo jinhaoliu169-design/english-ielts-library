@@ -1,0 +1,84 @@
+{
+  "id": "readen-4488",
+  "readenId": "4488",
+  "title": "Netflix Keeps Its Subscribers but Loses Their Evenings",
+  "titleZh": "奈飞留住了订户，却留不住他们的晚间时光",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "奈飞用户打开应用的频率和人均观看时长都在下滑，这一趋势自 2022 年整治密码共享后开始。公司股价年内已跌超 30%，营收增速连续三个季度放缓。",
+  "originalSummary": "Netflix users are opening the app on fewer days and watching less than they once did, a slide that began after the company cracked down on password sharing in 2022. The stock is down more than 30% this year and revenue growth has slowed for a third straight quarter.",
+  "wordCount": 604,
+  "declaredWordCount": 604,
+  "complete": true,
+  "createdAt": "2026-10-28T10:31:35.215Z",
+  "paragraphs": [
+    "Netflix still signs people up. What it increasingly struggles to do is get them to watch. Subscribers open the app on fewer days each month than they did a few years ago, and the hours they spend inside it have fallen too. The pattern took hold after the company moved against password sharing in 2022, when people watching on others' logins were pushed to open accounts of their own. Executives assumed the dip would be temporary, reasoning that fewer people now shared each subscription. It has not been. The company's internal gauge of habit is a measure it calls qualified play days, and by that yardstick the slide has continued.",
+    "The arithmetic is uncomfortable. In the first half of 2026, total hours spent in the Netflix app grew by only a few percentage points, and almost all of that increase came from a larger subscriber base rather than from anyone watching more. Falling engagement can mean one of two things: that subscribers value the service less than they once did, or that they are giving their time to rivals. Neither reading is welcome at a company whose pitch to advertisers and investors rests on the attention it commands.",
+    "On the wider contest for American television time, the scoreboard is not flattering. Nielsen's The Gauge, published in July 2026, put YouTube at 14.2% of US TV viewing, nearly twice Netflix's 7.8%. Netflix's share of that market has stopped growing, while free, advertising-supported services keep pulling viewers away. The stock is down more than 30% this year, and the worry driving the sell-off is not that subscribers are cancelling. According to the research firm Antenna, churn in the United States has held steady near 2%, among the lowest in the industry. The worry is that they are quietly drifting.",
+    "Revenue is where the drift starts to bite. Netflix has now posted three consecutive quarters of slowing growth, and it has told investors to expect the current quarter to slow further. It also trimmed its advertising forecast for the year by roughly $300 million, citing new ad products that have reached the market more slowly than planned; the target for 2026 now sits at about $2.7 billion, down from $3 billion. Advertising was supposed to be the next leg of growth. Instead it is arriving late and small.",
+    "Content is the other soft spot. Netflix has produced fewer breakaway hits in recent years than rivals such as Apple TV, and follow-up seasons of shows that once travelled well have struggled to hold their audiences. Management has floated several explanations without settling on one: a redesigned interface, sharper competition, uneven quality and too little marketing beyond the app itself. Third-party tracking points the same way. Apptopia found that in the third quarter of 2026 the share of US Netflix subscribers who did not open the app at all was 16.6% higher than a year earlier, a measure of how many people pay without engaging.",
+    "Executives are not pretending otherwise. On a call with analysts this week, co-chief executive Ted Sarandos conceded that viewing growth in the United States had fallen short both of what was achievable and of what the company had expected. In a town hall with employees, Peters said the business was still growing and still profitable, and that a good deal of work remained. Netflix has raised its content budget, pushed into podcasts and live sport, and reshuffled its senior ranks: Peter Rice, a former Disney executive, becomes chief content officer on 26 October, succeeding Bela Bajaria across television, film and live events. The company has also cut about 6% of its staff. Whether any of this brings the habit back is the question the next few quarters will settle."
+  ],
+  "translations": [
+    "奈飞依然能不断拉来新订户，越来越难做到的，是让他们真的去看。与几年前相比，用户每月打开应用的次数变少了，在应用里待的时间也在下降。这一走势始于 2022 年公司动手整治密码共享之后——原先借着别人的账号看片的人，被推着去开了自己的账户。管理层当时以为这只是暂时的，理由是每个订阅背后的人数变少了。但情况并没有回稳。公司内部用来衡量使用习惯的指标叫“有效播放日”（qualified play days），按这把尺子量，下滑仍在继续。",
+    "这笔账算起来并不好看。2026 年上半年，奈飞应用内的总使用时长只增长了几个百分点，而且几乎全部来自订户规模的扩大，而不是谁看得更多了。参与度下降可能意味着两件事：订户觉得这项服务不如从前值钱，或者他们把时间给了对手。对一家靠所掌握的注意力向广告主和投资者讲增长故事的公司来说，这两种解读都不受欢迎。",
+    "放到美国电视时间的整体争夺里看，记分牌也不好看。尼尔森 2026 年 7 月发布的《The Gauge》显示，YouTube 占美国电视观看份额的 14.2%，接近奈飞 7.8% 的两倍。奈飞在这一市场的份额已经停止增长，而免费、靠广告支撑的服务还在不断把观众拉走。公司股价今年以来跌超 30%，推动这轮抛售的担忧并不是订户正在退订。据研究机构 Antenna 的数据，美国市场的流失率稳定在 2% 左右，处于行业最低之列。真正让人担心的是，他们在悄悄走开。",
+    "收入是这种流失开始见血的地方。奈飞已连续三个季度营收增速放缓，并已告诉投资者本季度还会更慢。它还下调了全年广告收入预期，幅度约 3 亿美元，理由是部分新广告产品投放到市场的时间晚于计划；2026 年的目标如今落在约 27 亿美元，低于此前的 30 亿美元。广告本来被当作下一条增长曲线，结果来得又晚、量又小。",
+    "内容则是另一处软肋。近些年奈飞拿出的爆款比 Apple TV 等对手要少，一些曾经很能打的剧集，续到第二季、第三季也难以留住观众。管理层给出过几种解释，但没有定论：改版后的界面、更激烈的竞争、参差不齐的质量，以及应用之外的营销投入不足。第三方数据也指向同一方向。Apptopia 发现，2026 年第三季度，美国奈飞订户中完全没有打开过应用的人群占比同比上升 16.6%，这衡量的是有多少人在付钱却不使用。",
+    "高管层并没有回避这一点。在本周与分析师举行的电话会议上，联席首席执行官泰德·萨兰多斯承认，美国市场的观看量既没达到可以达到的水平，也没达到公司自己的预期。在一次员工大会上，彼得斯说业务仍在增长、仍在盈利，但还有大量工作要做。奈飞已提高内容预算，向播客和体育直播扩张，并重整了高层：前迪士尼高管彼得·赖斯自 10 月 26 日起出任首席内容官，接替贝拉·巴贾里亚，统管剧集、电影与直播活动。公司还裁掉了约 6% 的员工。这些动作能否把观看习惯拉回来，未来几个季度会给出答案。"
+  ],
+  "vocab": [
+    {
+      "word": "gauge",
+      "meaning": "衡量标准；指标"
+    },
+    {
+      "word": "yardstick",
+      "meaning": "衡量尺度；标准"
+    },
+    {
+      "word": "engagement",
+      "meaning": "参与度；用户活跃度"
+    },
+    {
+      "word": "churn",
+      "meaning": "客户流失率"
+    },
+    {
+      "word": "sell-off",
+      "meaning": "抛售；股价大跌"
+    },
+    {
+      "word": "trim",
+      "meaning": "削减；下调"
+    },
+    {
+      "word": "drift",
+      "meaning": "渐渐走开；流失"
+    },
+    {
+      "word": "concede",
+      "meaning": "承认；让步"
+    },
+    {
+      "word": "reshuffle",
+      "meaning": "改组；重新调整人事"
+    },
+    {
+      "word": "consecutive",
+      "meaning": "连续的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4488",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 44.2,
+  "levelMethod": "readen-source-cefr"
+}

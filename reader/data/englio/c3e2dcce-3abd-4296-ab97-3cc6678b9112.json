@@ -1,0 +1,26 @@
+{
+  "id": "c3e2dcce-3abd-4296-ab97-3cc6678b9112",
+  "title": "Trump's Use of AI in Military Conflicts",
+  "titleZh": "文章报道特朗普政府使用人工智能进行军事行动，包括针对委内瑞拉和伊朗的政权更迭计划，并探讨了AI在冲突中的危险转折点。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "政治",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://englio.ai/article/c3e2dcce-3abd-4296-ab97-3cc6678b9112",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "文章报道特朗普政府使用人工智能进行军事行动，包括针对委内瑞拉和伊朗的政权更迭计划，并探讨了AI在冲突中的危险转折点。",
+  "wordCount": 135,
+  "declaredWordCount": 117,
+  "complete": true,
+  "createdAt": "2026-03-19T02:20:51.003713+00:00",
+  "paragraphs": [
+    "In the past three months, Donald Trump’s White House has reportedly used AI twice to effect regime change – once in its capture of Venezuela’s president, Nicolás Maduro, and more recently to help plan the strikes that killed Iran’s supreme leader, Ayatollah Ali Khamenei.",
+    "The most recent strikes coincided with the end of the Pentagon’s relationship with the AI company Anthropic over concerns its AI tool Claude was being used for purposes the company had explicitly prohibited. The government swiftly signed a new contract with Open AI.",
+    "To find out what this means for the use of AI in forthcoming conflicts, Madeleine Finlay speaks to technology journalist Chris Stokel-Walker. He explains why he thinks this moment represents a dangerous turning point.",
+    "Trump is using AI to fight his wars – this is a dangerous turning point"
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 23.75,
+  "levelMethod": "full-text-cefr-v1"
+}

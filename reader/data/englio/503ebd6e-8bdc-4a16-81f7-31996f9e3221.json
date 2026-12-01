@@ -1,0 +1,30 @@
+{
+  "id": "503ebd6e-8bdc-4a16-81f7-31996f9e3221",
+  "title": "Former UK Ambassador Arrested in Epstein Investigation",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "政治",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "https://englio.ai/article/503ebd6e-8bdc-4a16-81f7-31996f9e3221",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "伦敦警方逮捕了前英国驻华盛顿大使彼得·曼德尔森，调查其与已故性犯罪者杰弗里·爱泼斯坦的关系。这是英国对爱泼斯坦相关案件调查的最新进展，此前前王子安德鲁也曾被短暂拘留。",
+  "wordCount": 230,
+  "declaredWordCount": 206,
+  "complete": true,
+  "createdAt": "2026-02-24T03:25:08.664735+00:00",
+  "paragraphs": [
+    "LONDON — Police have arrested Peter Mandelson, the former British ambassador to Washington, as part of an investigation into his ties with Jeffrey Epstein.",
+    "London's Metropolitan Police said it arrested a 72-year-old man Monday on suspicion of \"misconduct in public office.\" The brief statement did not name Mandelson per official protocol.",
+    "But TV footage showed the veteran Labour Party politician being led out of his home in north London by plainclothes officers around dusk Monday. He got into a car waiting outside. Mandelson was not handcuffed.",
+    "Police are investigating whether Mandelson passed confidential government information to the late sex offender Epstein, when Mandelson was a U.K. Cabinet minister between 2008 and 2010, at the height of the global banking crisis.",
+    "It is the latest development in investigations into prominent figures over their suspected dealings with Epstein that have roiled the United Kingdom. Four days ago, police arrested and released the former Prince Andrew — making a statement using similar language about an unnamed man suspected of misconduct in public office — in an Epstein-related investigation.",
+    "Neither the former prince or Mandelson has commented on the specific allegations in the case, and neither has been charged.",
+    "The latest batch of Epstein files released by the U.S. Justice Department include email correspondences, purportedly between Mandelson and Epstein. Mandelson has not been accused of sexual misconduct.",
+    "He did not respond to NPR's phone calls late Monday."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 23.04,
+  "levelMethod": "full-text-cefr-v1"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-102",
+  "readenId": "102",
+  "title": "With the Codebook Gone, an AI Model Reads a 217-Year-Old Napoleon Letter",
+  "titleZh": "密码本早已失传，AI模型读懂了217年前的拿破仑密信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一名AI工程师称，OpenAI的GPT-6 Astra用约六小时还原了拿破仑1809年一封密码信的文本，补上了因密码本失传而无法解读的法军部署细节。",
+  "originalSummary": "An AI engineer says OpenAI's GPT-6 Astra recovered the text of a coded letter Napoleon wrote in 1809, filling in details of French troop movements that the lost codebook had kept out of reach.",
+  "wordCount": 520,
+  "declaredWordCount": 520,
+  "complete": true,
+  "createdAt": "2026-10-04T07:30:34.343Z",
+  "paragraphs": [
+    "A coded letter that Napoleon Bonaparte wrote in March 1809 has finally surrendered its contents. The document had long been preserved, but its message stayed out of reach for 217 years, until the cipher met a model with an unusual appetite for pattern-finding. Carter Church, an AI engineer at the security firm SentinelOne, says he recovered the text in roughly six hours by turning OpenAI's GPT-6 Astra loose on a scan of the surviving document, letting the model handle everything from parsing the image to reasoning about a cipher that no specialist had managed to decipher.",
+    "The letter belongs to a moment of mounting tension. Austria was preparing for war with France, and Napoleon was writing to his stepson, Eugène de Beauharnais, the viceroy of Italy, with an instruction to relay military information to Marshal Auguste de Marmont through encrypted correspondence. What survives opens with a single line of ordinary French; the 24 lines that follow are an intricate thicket of digits, letters and invented symbols.",
+    "Cracking it was never a simple substitution puzzle. The cipher runs to roughly 1,300 units drawn from 155 distinct symbols. Scholars had pinned down 33 of them, but with the codebook lost, the remainder held firm. Church's model began by dividing the scanned image into regions and identifying the symbols in each one. It then attacked the underlying structure, using techniques such as simulated annealing — a search method that tests small variations and gradually settles on better solutions — to explore huge numbers of possible assignments.",
+    "To judge which readings were plausible, the system checked them against the statistical habits of historical French prose, drawing on a body of writing that included works by Alexandre Dumas and Victor Hugo as well as texts connected to Marmont. It also worked out that some symbols do not stand for single letters at all but for complete French words, which changed how the recovered text had to be assembled.",
+    "The recovered text is a snapshot of French planning on the eve of the 1809 campaign against Austria. It sets out troop levels across several theaters — Bavaria, Poland, Saxony and Italy among them — and notes Russian forces advancing toward Austria. It also fills gaps in the historical record, adding detail about Austrian troop dispositions, about where Marmont was and about French intentions. Marmont was then stationed in Dalmatia, far from Napoleon's main army, which helps explain why the letter sets out the wider picture before he moves.",
+    "Church argues that a person could in principle have done the same work, but it would have demanded painstaking effort and a rare combination of expertise. Historians, linguists and cryptographers normally divide such a task among themselves; here one system carried out document recognition, symbol classification, cipher reasoning and textual reconstruction in a single pass, and finished in six hours.",
+    "Verification came next. To rule out the possibility that the model was merely reproducing known history, Church reran the analysis with reference texts about Napoleon and Marmont removed; the reading came out the same. Satoshi Tomokiyo, who maintains the historical cipher database Cryptiana, has since endorsed the result, and the database now lists the Marmont letter as solved."
+  ],
+  "translations": [
+    "一封拿破仑·波拿巴写于1809年3月的密码信，如今终于交出了它的内容。这份文件一直被保存着，但因为密码无法破解，217年来始终无人能读懂。安全公司SentinelOne的AI工程师卡特·丘奇表示，他把这封留存文件的扫描件交给OpenAI的GPT-6 Astra，仅用约六个小时就还原了文本——从解析图像到推理密码，全部交由模型完成。",
+    "这封信写于局势日趋紧张之时。奥地利正准备对法国开战，拿破仑写信给继子、意大利总督欧仁·德·博阿尔内，要求他通过加密信件向奥古斯特·德·马尔蒙元帅传递军事情报。留存下来的文件开头是一行普通法语，随后的24行则是由数字、字母和自创符号组成的复杂密文。",
+    "破译它从来不是简单的替换游戏。密文约有1300个单元，来自155种不同符号。学者此前只确定了其中33个符号的含义；由于密码本遗失，其余部分始终无法破解。丘奇的模型先把扫描图像划分为多个区域，识别出每个区域里的符号，再着手破解底层结构，运用模拟退火等方法来测试大量可能的对应组合。",
+    "为了判断哪些解读更合理，系统将它们与历史法语散文的统计规律进行比对，参考资料包括大仲马和维克多·雨果的作品，以及与马尔蒙有关的文本。模型还发现，有些符号根本不代表单个字母，而是对应完整的法语单词，这也改变了还原文本时的组合方式。",
+    "还原出的文本，是1809年对奥战争前夕法军筹划的一个切片。信中列出了多个方向的兵力，包括巴伐利亚、波兰、萨克森和意大利，并提到正向奥地利推进的俄军。它还补上了历史记录中的空白，为奥军部署、马尔蒙所在位置以及法方意图增添了细节。马尔蒙当时驻扎在达尔马提亚，远离拿破仑的主力部队，这也解释了这封信为何要先向他交代整体战局。",
+    "丘奇认为，这项工作理论上人工也能完成，但需要极大的耐心和罕见的复合专业能力。历史学家、语言学家和密码学家通常会分工完成这类任务；而在这次工作中，一个系统在单次流程里就完成了文档识别、符号分类、密码推理和文本重建，并且只用了六个小时。",
+    "接下来是验证。为了排除模型只是复述已知历史的可能，丘奇删去与拿破仑和马尔蒙有关的参考文本，重新运行了分析；得到的解读仍然相同。历史密码研究数据库Cryptiana的维护者Satoshi Tomokiyo此后认可了这一结果，该数据库现已将马尔蒙的信件列为已破解。"
+  ],
+  "vocab": [
+    {
+      "word": "cipher",
+      "meaning": "密码；密文"
+    },
+    {
+      "word": "codebook",
+      "meaning": "密码本"
+    },
+    {
+      "word": "decipher",
+      "meaning": "破译；解读"
+    },
+    {
+      "word": "relay",
+      "meaning": "转达；传递"
+    },
+    {
+      "word": "dispositions",
+      "meaning": "（军队的）部署，配置"
+    },
+    {
+      "word": "plausible",
+      "meaning": "看似合理的；可信的"
+    },
+    {
+      "word": "simulated annealing",
+      "meaning": "模拟退火"
+    },
+    {
+      "word": "intricate",
+      "meaning": "错综复杂的；繁复的"
+    },
+    {
+      "word": "painstaking",
+      "meaning": "费尽心思的；艰苦细致的"
+    },
+    {
+      "word": "reconstruction",
+      "meaning": "重建；还原"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/102",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 73.5,
+  "levelMethod": "readen-source-cefr"
+}

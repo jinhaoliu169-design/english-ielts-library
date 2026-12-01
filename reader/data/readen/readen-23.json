@@ -1,0 +1,84 @@
+{
+  "id": "readen-23",
+  "readenId": "23",
+  "title": "JWST Confirms a Bare Supermassive Black Hole With Almost No Stars Around It",
+  "titleZh": "韦布望远镜确认一个几乎没有恒星的巨型黑洞",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "天文学家利用韦布空间望远镜确认，早期宇宙天体 QSO1 实为一颗几乎没有恒星环绕的超大质量黑洞，系统三分之二以上的质量集中在其内部。",
+  "originalSummary": "Using the James Webb Space Telescope, astronomers have confirmed that an early-universe object called QSO1 is a supermassive black hole largely bare of stars, with more than two-thirds of the system's mass locked inside it.",
+  "wordCount": 542,
+  "declaredWordCount": 542,
+  "complete": true,
+  "createdAt": "2026-05-28T04:22:58.561Z",
+  "paragraphs": [
+    "An object that has puzzled astronomers since it appeared in James Webb Space Telescope images of the early universe now looks less like an odd galaxy and more like a supermassive black hole with almost nothing attached to it. The body, catalogued as Abell 2744-QSO1 and known for short as QSO1, holds so few stars around it that the team behind the new work has taken to putting the word \"galaxy\" in quotation marks.",
+    "QSO1 belongs to a population that has resisted easy explanation since JWST began turning it up: compact, reddish objects strewn through the early universe. It is an active galactic nucleus, its light dust-reddened and bent by strong gravitational lensing from material lying between it and Earth. The prevailing view places its birth roughly 700 million years after the Big Bang, when the cosmos had barely begun assembling large structures. What powered it, and how much ordinary matter shared its neighbourhood, has been hard to pin down.",
+    "To settle that, an international team reconstructed a detailed picture of the environment around QSO1, comparing the brightness of different regions and tracking the hydrogen emission lines that trace moving gas. Shifts in those lines towards the red end of the spectrum mark gas moving away from Earth; shifts towards the blue mark gas approaching. The measurements showed one side of the object receding and the other advancing, the classic signature of material orbiting a common centre.",
+    "The team then went further, using the spread of velocities, or velocity dispersion, to test whether the gas was being corralled by a single dominant gravitational source rather than drifting in a loose group. Fitting the data against several competing models, they found the best match was an enormous point mass at the centre with matter circling it. That mass comes out at roughly 50 million times the mass of the Sun. The stars around it, meanwhile, add up to no more than about 20 million solar masses, which means more than two-thirds of the system's mass sits inside the black hole.",
+    "That imbalance makes QSO1 the most stripped-down massive black hole known, a system in which the black hole effectively stands alone. It also sharpens an older question: how could something so heavy assemble so soon after the Big Bang? The paper weighs three routes. One is primordial black holes, formed in the first moments of cosmic history. Another is the direct collapse of a massive gas cloud, which would skip star formation altogether and fall straight into a black hole. The third is a chain of mergers, with many black holes in a dense early star cluster coalescing step by step into a giant.",
+    "The merger route runs into an immediate obstacle. QSO1 shows no sign of the dense stellar cluster such a sequence would need, and without a rich supply of seed black holes there is little to merge. Direct collapse fares no better in this case: many versions of that model call for powerful ultraviolet sources and a greater mass of surrounding material than QSO1 displays. Primordial black holes, by comparison, fit the observations more comfortably, though the paper stops well short of calling the case closed. A single object, after all, is a thin basis for rewriting the opening chapters of cosmic history."
+  ],
+  "translations": [
+    "自詹姆斯·韦布空间望远镜的早期宇宙图像中出现以来，一个天体一直让天文学家困惑。如今它看起来不太像一座奇特的星系，倒更像一颗几乎没有附着物的超大质量黑洞。这个天体编号为 Abell 2744−QSO1，简称 QSO1，周围恒星之少，以至于负责这项新研究的团队干脆给“星系”二字加上了引号。",
+    "QSO1 属于一类自韦布望远镜开始大量发现以来就难以解释的天体：散布在早期宇宙中的致密偏红天体。它是一座活跃星系核，光芒被尘埃染红，又被介于它与地球之间的物质产生的强引力透镜效应弯折。主流看法认为它诞生于大爆炸后约 7 亿年，那时宇宙才刚刚开始组装大型结构。究竟是什么在供能，又有多少普通物质与它共处一隅，一直难以确定。",
+    "为厘清这一点，一支国际团队重建了 QSO1 周边环境的细节图像，比较不同区域的亮度，并追踪标示气体运动的氢发射线。谱线向红端移动，表示气体远离地球；向蓝端移动，则表示气体靠近。测量结果显示，天体一侧在退行、另一侧在接近，这正是物质绕共同中心旋转的典型特征。",
+    "团队随后更进一步，利用速度的分布——即速度弥散——来判断气体究竟是被单一主导引力源约束，还是在松散群体中漂移。将数据与多种相互竞争的模型逐一拟合后，最吻合的情形是中心存在一个极大的点质量，物质围绕它运转。估算出的质量约为太阳的 5000 万倍。而周围的恒星加起来不超过约 2000 万个太阳质量，这意味着系统三分之二以上的质量都集中在黑洞内部。",
+    "这种失衡使 QSO1 成为已知最“精简”的大质量黑洞，黑洞在这个系统中几乎是独自撑场。它也让一个更老的问题变得更加尖锐：如此沉重的东西，怎么能在宇宙诞生后这么短的时间里聚拢起来？论文权衡了三条路径。其一是原初黑洞，形成于宇宙历史的最初时刻。其二是大质量气体云直接坍缩，完全跳过恒星形成阶段，径直落入黑洞。其三是并合链条，早期致密星团中的大量黑洞一步步合并成庞然大物。",
+    "并合路径立刻遇上障碍。QSO1 周围看不到这类过程所需的致密星团，而没有充足的种子黑洞，也就无从合并。直接坍缩模型在此同样不占优势：这类模型的许多版本要求存在强紫外辐射源，以及比 QSO1 观测到更多的周边物质。相比之下，原初黑洞与观测结果更为契合——不过论文远未宣称此案已结。毕竟，仅凭一个天体就要改写宇宙史的开篇，依据实在单薄。"
+  ],
+  "vocab": [
+    {
+      "word": "catalogued",
+      "meaning": "编入目录；登记编号"
+    },
+    {
+      "word": "dust-reddened",
+      "meaning": "被尘埃染红的"
+    },
+    {
+      "word": "gravitational lensing",
+      "meaning": "引力透镜效应"
+    },
+    {
+      "word": "pin down",
+      "meaning": "确定；查清"
+    },
+    {
+      "word": "receding",
+      "meaning": "退行的；远去的"
+    },
+    {
+      "word": "velocity dispersion",
+      "meaning": "速度弥散"
+    },
+    {
+      "word": "stripped-down",
+      "meaning": "精简到极致的；只剩骨架的"
+    },
+    {
+      "word": "coalescing",
+      "meaning": "合并；结合"
+    },
+    {
+      "word": "fare",
+      "meaning": "进展；表现"
+    },
+    {
+      "word": "primordial",
+      "meaning": "原初的；太初的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/23",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60.6,
+  "levelMethod": "readen-source-cefr"
+}

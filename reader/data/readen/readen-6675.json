@@ -1,0 +1,88 @@
+{
+  "id": "readen-6675",
+  "readenId": "6675",
+  "title": "Electric Car Owners Say Misinformation, Not Price, Slows Adoption",
+  "titleZh": "电车车主说：拖慢普及的是误解，不是价格",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "全球电动汽车联盟调查 34 国 29547 名电车车主：74% 认为外界对电车的错误认知是主要普及障碍，高于价格（49%）与公寓充电不便（47%）。最常见误解是电池寿命（72%）、更易起火（58%）、电网崩溃（45%）。车主自身 65% 不担心电池寿命。",
+  "originalSummary": "In a survey of 29,547 owners across 34 countries, 74% blamed false ideas about the cars. Battery life was the most common one, named by 72%.",
+  "wordCount": 278,
+  "declaredWordCount": 278,
+  "complete": true,
+  "createdAt": "2026-11-19T10:32:11.540Z",
+  "paragraphs": [
+    "A survey of nearly 30,000 electric car owners carries a clear message: they think the biggest barrier to adoption is not money. It is what people believe about the cars.",
+    "74% of those asked said false ideas about electric vehicles are among the main things holding back the market in their country. Price came next at 49%, followed by the difficulty of charging at home in apartment buildings at 47%.",
+    "The Global EV Alliance, a non-profit group, ran the survey between September and October. 29,547 owners in 34 countries took part. They signed up through car clubs and enthusiast groups, and the global numbers were weighted by how many electric cars each country has.",
+    "One caution belongs with the result. The survey shows what owners think stops other people from buying. It does not show that misinformation really matters more than price to someone shopping for a first electric car.",
+    "Battery life was the most common false idea, chosen by 72%. Almost any argument about switching to electric power comes back to how long the battery will last.",
+    "58% said people wrongly believe electric cars catch fire more easily. 45% named the claim that a large shift to electric cars would break the power grid. 40% said people think an electric car is no greener than a petrol one.",
+    "The owners' view of their own cars looks nothing like that. 65% said they do not worry about battery life, and only 18% said they do.",
+    "The point about green credentials needs the most care. Building a battery adds emissions up front. Running an electric car usually produces less, and over time that outweighs the extra cost of making it. How much less depends on how the local electricity is generated."
+  ],
+  "translations": [
+    "一项针对近三万名电动汽车车主的调查给出了清楚的信号：他们认为普及的最大障碍不是钱，而是人们对这类车的看法。",
+    "74% 的受访者说，对电动车的错误认知是他们所在国家市场的主要阻碍之一。排在后面的是价格（49%），以及公寓楼里在家充电不方便（47%）。",
+    "这项调查由非营利组织「全球电动汽车联盟」在 9 月至 10 月进行，34 个国家的 29547 名车主参与。他们通过车友会和爱好者组织报名，全球数据按各国电动车保有量加权。",
+    "结果需要一条提醒。调查显示的是车主认为什么挡住了别人买车，并不能证明对一个第一次买电车的人来说，错误信息真的比价格更重要。",
+    "电池寿命是最常见的误解，72% 的人选了它。几乎所有关于改用电动车的争论，最后都会回到电池能用多久。",
+    "58% 的人说，外界错误地认为电动车更容易起火。45% 提到「大规模转用电车会让电网崩溃」这一说法。40% 说，人们以为电车并不比油车环保。",
+    "车主对自己车的看法完全不是这样。65% 说他们不担心电池寿命，只有 18% 说担心。",
+    "关于环保那一条最需要小心。生产电池会先增加排放。开电动车通常排放更低，时间一长足以抵掉前期多出来的那部分。至于最终能少多少，取决于当地的电力是怎么发出来的。"
+  ],
+  "vocab": [
+    {
+      "word": "survey",
+      "meaning": "调查"
+    },
+    {
+      "word": "adoption",
+      "meaning": "普及；采用"
+    },
+    {
+      "word": "barrier",
+      "meaning": "障碍"
+    },
+    {
+      "word": "misinformation",
+      "meaning": "错误信息"
+    },
+    {
+      "word": "weighted",
+      "meaning": "加权的"
+    },
+    {
+      "word": "battery life",
+      "meaning": "电池寿命"
+    },
+    {
+      "word": "grid",
+      "meaning": "电网"
+    },
+    {
+      "word": "greener",
+      "meaning": "更环保的"
+    },
+    {
+      "word": "outweigh",
+      "meaning": "超过；抵过"
+    },
+    {
+      "word": "generate",
+      "meaning": "发电"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6675",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 16.3,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-6738",
+  "readenId": "6738",
+  "title": "A New Nanomaterial Aims to Regrow Jawbone in Children Born With Cleft Palate",
+  "titleZh": "一种新材料，想让唇腭裂孩子自己长回颌骨",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "悉尼大学与昆士兰大学研究人员开发可生物降解钙铝硅酸盐纳米材料，用于帮助唇腭裂儿童再生缺失颌骨：材料激活体内休眠的 TGF-β1 生长因子，吸引干细胞聚集并分化为成骨细胞，约 30 秒可促凝血，随新骨形成逐步被替代。团队还计划结合 3D 打印支架。",
+  "originalSummary": "It wakes up a growth factor the body already holds, drawing stem cells to the gap. The material then dissolves as new bone replaces it.",
+  "wordCount": 323,
+  "declaredWordCount": 323,
+  "complete": true,
+  "createdAt": "2026-11-21T10:33:09.880Z",
+  "paragraphs": [
+    "Researchers at the University of Sydney and the University of Queensland have developed a biodegradable nanomaterial that they hope will help children born with a cleft lip and palate regrow the jawbone they are missing.",
+    "A cleft affects about one newborn in 700. The tissue of the upper lip or the roof of the mouth does not join up during development. The gap in the jawbone that results is one of the harder problems to treat. It can interfere with eating, breathing and speech. It also affects how a child takes part in ordinary social life.",
+    "The approach uses a calcium aluminosilicate material made at the nanoscale. Rather than acting as a permanent implant, it prompts the body to build new living bone of its own.",
+    "The mechanism is a growth factor the body already has. A protein called TGF-β1 sits in the body in an inactive form. It needs a specific signal before it does anything, and the material supplies that signal. Once awake, the factor draws stem cells to the damaged area and pushes them to become the cells that make bone.",
+    "There is a second effect that matters in surgery. The material helps blood clot in about 30 seconds, which holds the area steady while healing begins. As new bone forms, the nanomaterial is gradually replaced by it, so nothing is left behind.",
+    "Chun Xu, an associate professor at Sydney's medical school, says the long-term aim is materials that let the body repair itself, so that children need fewer invasive and painful operations — and can be treated younger than current methods allow. Today, repairing a gap of this kind often means taking bone from elsewhere in the patient's body.",
+    "The team is also looking at combining the material with 3D printing, to make scaffolds shaped to fit each patient's defect. Beyond cleft palate, the same approach might one day help with severe injuries, missing teeth and other bone defects that heal badly."
+  ],
+  "translations": [
+    "悉尼大学与昆士兰大学的研究人员开发出一种可生物降解的纳米材料，他们希望它能帮助先天性唇腭裂的孩子长回缺失的颌骨。",
+    "唇腭裂大约每 700 名新生儿中就有 1 例。上唇或口腔顶部的组织在发育过程中没有完全融合。由此产生的颌骨缺损是治疗中较棘手的问题之一。它会影响进食、呼吸与说话。它也会影响孩子参与日常社交。",
+    "这种方法使用的是一种纳米级的钙铝硅酸盐材料。它不是作为永久植入物留在体内，而是促使身体自己长出新的活骨。",
+    "机制用的是身体本来就有的生长因子。一种叫 TGF-β1 的蛋白质以非活性状态存在于体内。它需要特定信号才会启动，而材料提供的就是这个信号。被唤醒之后，这个因子会把干细胞吸引到受损区域，并促使它们变成造骨的细胞。",
+    "还有第二个在手术中很重要的作用：这种材料能在约 30 秒内帮助血液凝固，让受损区域在愈合开始时保持稳定。随着新骨形成，纳米材料会逐步被它取代，不会留下残余。",
+    "悉尼大学医学院副教授徐春说，长远目标是做出能让身体自我修复的材料，让孩子少做几次侵入性强、伴随疼痛的手术——并且能比现有方案更早接受治疗。目前，修复这类缺损往往意味着从患者身体其他部位取骨。",
+    "团队还在研究把这种材料与 3D 打印结合，做出贴合每位患者缺损形状的支架。除了唇腭裂，同样的思路有朝一日也可能用于严重创伤、牙齿缺失，以及其他愈合困难的骨缺损。"
+  ],
+  "vocab": [
+    {
+      "word": "biodegradable",
+      "meaning": "可生物降解的"
+    },
+    {
+      "word": "cleft palate",
+      "meaning": "腭裂"
+    },
+    {
+      "word": "regrow",
+      "meaning": "再生"
+    },
+    {
+      "word": "jawbone",
+      "meaning": "颌骨"
+    },
+    {
+      "word": "growth factor",
+      "meaning": "生长因子"
+    },
+    {
+      "word": "inactive",
+      "meaning": "非活性的"
+    },
+    {
+      "word": "stem cell",
+      "meaning": "干细胞"
+    },
+    {
+      "word": "clot",
+      "meaning": "凝固"
+    },
+    {
+      "word": "scaffold",
+      "meaning": "支架"
+    },
+    {
+      "word": "invasive",
+      "meaning": "侵入性的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6738",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 46.6,
+  "levelMethod": "readen-source-cefr"
+}

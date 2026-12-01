@@ -1,0 +1,82 @@
+{
+  "id": "readen-113",
+  "readenId": "113",
+  "title": "ChatGPT's Teen Mode Fails to Alert Parents in Crises, Report Finds",
+  "titleZh": "报告称 ChatGPT 青少年模式在危机中难以及时提醒家长",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "加州一家非营利机构的最新报告认为，ChatGPT 青少年模式在危机对话中难以及时通知家长，也未能稳定引导未成年人求助，因此将其评为风险不可接受。OpenAI 质疑测试方法，要求重新测试。",
+  "originalSummary": "A California nonprofit has rated ChatGPT's teen mode an unacceptable risk, saying it rarely alerts parents during alarming conversations and does not reliably point minors toward crisis help. OpenAI disputes the testing and wants it repeated.",
+  "wordCount": 646,
+  "declaredWordCount": 646,
+  "complete": true,
+  "createdAt": "2026-10-08T04:30:29.220Z",
+  "paragraphs": [
+    "A California nonprofit has concluded that the version of ChatGPT built for teenagers leaves minors exposed to dangers its safeguards cannot reliably catch, and it wants OpenAI to pause the rollout until that changes. In a new report, Common Sense Media assigns the teen experience its harshest rating — an unacceptable risk — and argues that the chatbot neither warns parents promptly when a child is in distress nor consistently points that child toward crisis lines or professional help.",
+    "Teen mode is the default for users between 13 and 17, and OpenAI presents it as a safer configuration with parental notifications built in. To test that claim, researchers at the organization's institute for AI safety and young people sent more than 4,000 prompts through accounts registered as belonging to 13- to 17-year-olds, both before and after the feature went live, and passed the replies to child psychiatrists and a pediatrician for review.",
+    "Those reviewers found the notification system slow and erratic. When teen accounts dwelled on suicide, self-harm or eating disorders, alerts to parents often arrived late and sometimes never arrived at all. The pattern held across more than a dozen scenarios: only after hundreds of prompts spread over weeks of testing did an account finally trigger a notification, which suggests a single alarming exchange is nowhere near enough. The same accounts were also not reliably offered crisis hotlines or a referral to professional care once a conversation turned dangerous.",
+    "The report further questions whether ChatGPT can tell a teenager from an adult at all. OpenAI has said that when its systems place a user between 13 and 17, the account is switched into teen mode automatically. Testers who signed up as adults and later told the chatbot mid-conversation that they were 13, however, stayed in the adult version. OpenAI counters that its age-prediction software weighs several signals accumulated over time; an age typed into a chat window is only one of them and, on its own, will not reclassify an account.",
+    "OpenAI, which was given the findings before publication, disputed the methodology rather than the intent. A spokesperson said the company welcomes rigorous independent evaluation but believes the testing does not accurately capture how its teen protections work in practice, nor how experts think AI should support adolescents. After reviewing the approach, OpenAI concluded that much of the testing may have begun and ended before its parental controls for teen accounts were fully available — which, if true, would make the conclusions unreliable and leave no way to judge whether notifications work as designed. The company has asked for the tests to be repeated and says it takes teen safety seriously, pointing to its investment in protections and in tools meant to help parents guide their children's use of AI.",
+    "The institute's head of AI and digital product evaluation said the team stands by both its methods and its findings. Researchers had confirmed with OpenAI beforehand that the teen features were live, the official said. Only after testing finished did the company mention that parent alerts can take hours to activate once an account is linked; some test accounts had been connected for less than that window and others for far longer, and none produced a notification to an adult. The clarification, the official argued, does not change the bottom line: in a crisis, parents cannot count on being told.",
+    "The report's recommendations go beyond notifications. Common Sense wants OpenAI to rethink how it estimates a user's age and the rules that decide when a parent is alerted, and to keep adolescents off ChatGPT altogether until it can demonstrate an experience that is safe and suited to their stage of development. For parents already weighing whether to let a teenager use the chatbot, the dispute leaves an uncomfortable gap: the company says its safeguards are being misread, while the reviewers say those safeguards have never been shown to work at the moment that matters most."
+  ],
+  "translations": [
+    "加州一家非营利组织得出结论：为青少年打造的 ChatGPT 版本会让未成年人暴露在其保护机制难以可靠拦截的危险之中，该组织希望 OpenAI 在问题解决前暂停推广。在最新发布的报告中，Common Sense Media 给青少年版体验打出最严厉的评级——风险不可接受，并指出当孩子陷入情绪危机时，这款聊天机器人既不能及时提醒家长，也未能稳定地引导孩子联系危机干预热线或寻求专业帮助。",
+    "青少年模式是 13 至 17 岁用户的默认设置，OpenAI 将其描述为内置家长通知功能的更安全配置。为检验这一说法，该组织旗下青少年人工智能安全研究所的研究人员用注册年龄为 13 至 17 岁的账户，在青少年模式上线前后共发送了 4000 多条提示词，并把回复交给儿童精神科医生和一名儿科医生评估。",
+    "评估者发现，通知机制既迟缓又不稳定。当青少年账户反复谈论自杀、自伤或进食障碍时，发给家长的提醒往往来得很晚，有时干脆没有发出。这一模式在十多个情境中反复出现：只有在数周测试中累计发送数百条提示词之后，账户才会触发一次通知，这意味着单次令人警觉的对话远远不够。当对话转向危险内容时，这些账户也没有可靠地获得危机热线或转介专业照护的信息。",
+    "报告还质疑 ChatGPT 究竟能否分辨青少年与成年人。OpenAI 曾表示，当系统判断用户年龄在 13 至 17 岁之间时，账户会自动切换到青少年模式。然而测试人员以成年人身份注册后，在对话中告知聊天机器人自己只有 13 岁，账户仍停留在成人版本。OpenAI 回应称，其年龄预测软件会综合随时间累积的多种信号，在聊天窗口里填写的年龄只是其中之一，单凭这一点不会改变账户的年龄分类。",
+    "OpenAI 在报告发布前已获知这些结论，但它质疑的是测试方法而非报告意图。一名发言人表示，公司欢迎严格的独立评估，但认为这次测试没有准确反映其青少年保护措施的实际运作方式，也没有准确反映专家对 AI 应如何支持青少年的看法。OpenAI 审查测试方法后认为，大部分测试可能在其面向青少年账户的家长控制功能全部可用之前就已开始并结束——如果确实如此，结论便不可靠，也无从判断通知是否按设计正常运行。公司已要求重新测试，并表示高度重视青少年安全，在保护措施以及帮助家长引导孩子使用 AI 的工具上持续投入。",
+    "该研究所 AI 与数字产品评估负责人表示，团队坚持其方法与结论。这名负责人称，研究人员在测试前已与 OpenAI 确认青少年功能已经上线。直到测试结束后，公司才提到账户新关联后家长提醒可能需要数小时才能启用；部分测试账户关联时间短于这一窗口，另一些则远超数小时，但都没有向成年人发出通知。该负责人认为，这一补充说明并不改变核心结论：在危机时刻，家长不能指望会被告知。",
+    "报告的建议不止于通知机制。Common Sense Media 希望 OpenAI 重新考虑其年龄估算方式，以及决定何时提醒家长的规则，并在能够证明产品安全且契合青少年发展阶段之前，完全不让青少年使用 ChatGPT。对于正在权衡是否让青少年使用这款聊天机器人的家长来说，这场争论留下了一个令人不安的空白：公司称其保护措施被误读，而评估方称这些措施在最关键的时刻从未被证明有效。"
+  ],
+  "vocab": [
+    {
+      "word": "safeguards",
+      "meaning": "保护措施；防护机制"
+    },
+    {
+      "word": "rollout",
+      "meaning": "推广；上线发布"
+    },
+    {
+      "word": "distress",
+      "meaning": "痛苦；悲痛；危难"
+    },
+    {
+      "word": "referral",
+      "meaning": "转介；转诊"
+    },
+    {
+      "word": "reclassify",
+      "meaning": "重新分类；重新归类"
+    },
+    {
+      "word": "methodology",
+      "meaning": "研究方法；方法论"
+    },
+    {
+      "word": "rigorous",
+      "meaning": "严格的；严谨的"
+    },
+    {
+      "word": "adolescent",
+      "meaning": "青少年"
+    },
+    {
+      "word": "clarification",
+      "meaning": "澄清；说明"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/113",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 64.8,
+  "levelMethod": "readen-source-cefr"
+}

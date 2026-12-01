@@ -1,0 +1,84 @@
+{
+  "id": "readen-5412",
+  "readenId": "5412",
+  "title": "Nearly 7 in 10 professors report being bullied, often by students over grades",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "教育",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/nearly-7-in-10-professors-report-being-bullied-often-by-students-over-grades-244397",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "The rates are similar to high-stress workplaces like emergency services.",
+  "originalSummary": "The rates are similar to high-stress workplaces like emergency services.",
+  "wordCount": 641,
+  "declaredWordCount": 660,
+  "complete": true,
+  "createdAt": "2026-11-03T13:04:08.000Z",
+  "paragraphs": [
+    "Faculty and university staff members report being bullied in two ways: by their colleagues and supervisors, and by their students over grades, according to an international study I conducted with colleagues Zahra Moradi and Deborah Circo.",
+    "Researchers define workplace bullying as harmful acts of mistreatment between people that go beyond incivility and cross the line to intentionally cause harm. In other words, it’s behavior any reasonable person would know isn’t OK.",
+    "Junior faculty and staff faced more workplace bullying from peers. Faculty members and staff who are Black, Indigenous or people of color were targeted more frequently.",
+    "Senior faculty were more likely than younger educators to report being bullied by students over grades. Although bullying usually runs down the chain of power – for example, from a boss to an employee – grade bullying flips that. Researchers call it contrapower harassment – when someone with less formal power targets someone with more.",
+    "More than 30% of adult workers in the U.S. and Canada experience bullying, harassment and sexual abuse in the workplace at any given time, harming both individuals and organizations.",
+    "That rate is more than double in academia, where bullying rates are as high as 68% at some institutions, far exceeding those in general workplaces and aligning with high-stress fields like emergency services, according to our peer-reviewed findings published in the October 2026 Journal of Multidisciplinary Research and Practice.",
+    "Academic bullying undermines both the well-being of staff and faculty and the integrity of higher education institutions.",
+    "Thirty percent of our survey respondents reported that students pressured them for a better grade. Students’ tactics included threatening grade appeals, malicious complaints, negative online reviews, emotional manipulation and intimidation. Women and minority faculty are particularly affected. Over time, the bullying creates a toxic environment that damages relationships between faculty and students and hurts the quality of education for everyone.",
+    "Such pressure could result in mental health issues like anxiety and depression, decreased job satisfaction and reduced productivity. These dynamics not only affect individual faculty members but can also lead to long-term damage to the reputation of institutions and negatively impact students’ educational experiences.",
+    "We surveyed 189 faculty and staff at colleges and universities in Canada, the U.S. and U.K.",
+    "Anonymous respondents reported how often they’d faced 22 common forms of mistreatment from colleagues and supervisors. A separate set of questions asked about pressure from students over grades.",
+    "The most common issues related to colleagues weren’t shouting or threats. They were easier to dismiss: unmanageable workloads, withheld information and impossible deadlines.",
+    "Pressure from students over grades was reported more frequently than bullying from colleagues.",
+    "Gaps remain in understanding the root causes of bullying of faculty.",
+    "Studies that follow the same faculty over several years could show how grade bullying builds over time, and whether it pushes people to leave or lose trust in their institutions. One likely pattern is that grade bullying escalates when it works, wearing faculty down until they either give in or leave their jobs.",
+    "Researchers need to test what actually works to stop bullying, and whether those fixes hold up at different kinds of colleges and universities.",
+    "Bigger studies would help. So would sitting down with faculty and hearing their experiences in their own words to add context that a survey can’t capture.",
+    "Future research could also explore interventions to mitigate bullying and measure their effectiveness across diverse educational contexts.",
+    "Bullying at work is a form of violence. The harm is psychological rather than physical, but it’s real. Change starts with higher standards of conduct for everyone, from first-year students to senior administrators and leaders committed to enforcing respectful rules.",
+    "The Research Brief is a short take on interesting academic work.",
+    "Jason Walker does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "faculty",
+      "meaning": "全体教员"
+    },
+    {
+      "word": "bully",
+      "meaning": "欺凌"
+    },
+    {
+      "word": "incivility",
+      "meaning": "无礼行为"
+    },
+    {
+      "word": "intentionally",
+      "meaning": "故意地"
+    },
+    {
+      "word": "Indigenous",
+      "meaning": "原住民的"
+    },
+    {
+      "word": "harassment",
+      "meaning": "骚扰"
+    },
+    {
+      "word": "integrity",
+      "meaning": "正直诚信"
+    },
+    {
+      "word": "tactic",
+      "meaning": "策略"
+    }
+  ],
+  "author": "Jason Walker, Associate Professor of Psychology, Health and Wellness, Adler University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/nearly-7-in-10-professors-report-being-bullied-often-by-students-over-grades-244397",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5412",
+  "levelScore": 61.8,
+  "levelMethod": "readen-source-cefr"
+}

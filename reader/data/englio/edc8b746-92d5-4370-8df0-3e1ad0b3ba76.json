@@ -1,0 +1,24 @@
+{
+  "id": "edc8b746-92d5-4370-8df0-3e1ad0b3ba76",
+  "title": "Ocean Acidification Damages Shark Teeth",
+  "titleZh": "研究表明，海洋酸化正在腐蚀鲨鱼的牙齿，可能导致鲨鱼进食困难，进而对整个海洋生态系统产生连锁反应。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "环境",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/edc8b746-92d5-4370-8df0-3e1ad0b3ba76",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "研究表明，海洋酸化正在腐蚀鲨鱼的牙齿，可能导致鲨鱼进食困难，进而对整个海洋生态系统产生连锁反应。",
+  "wordCount": 146,
+  "declaredWordCount": 150,
+  "complete": true,
+  "createdAt": "2026-03-19T02:19:45.563634+00:00",
+  "paragraphs": [
+    "The climate crisis may be a threat to the existence of sharks. The acidification of oceans is decaying sharks' teeth. Scientists already know that increasing ocean acidity is damaging corals and sea creatures with shells. Biologists looked at whether shark teeth are at similar risk. Many sharks swim with their mouths open and are constantly exposed to seawater. The researcher concluded that even the teeth of sharks are now vulnerable to damage.",
+    "The researcher analyzed teeth from blacktip reef sharks. He put the teeth in separate water tanks for eight weeks. The salt water in one had an acidity level similar to current ocean averages. The water in the other tank was more acidic. The teeth in the more acidic water had visible damage, including cavities, root decay, and structural deterioration. Ongoing damage could impact how sharks feed. This could trigger \"domino effects\" across marine ecosystems."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 20.12,
+  "levelMethod": "full-text-cefr-v1"
+}

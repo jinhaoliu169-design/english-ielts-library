@@ -1,0 +1,84 @@
+{
+  "id": "readen-6",
+  "readenId": "6",
+  "title": "Kazakhstan Opens Central Asia's First Driverless Light Rail",
+  "titleZh": "哈萨克斯坦首都开通中亚首条无人驾驶轻轨线路",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "哈萨克斯坦首都阿斯塔纳开通中亚首条全自动无人驾驶轻轨，线路全长约 22.4 公里，设 18 座车站，主要由中企承建，采用中国装备、技术与标准。",
+  "originalSummary": "Kazakhstan has opened Central Asia's first fully automated, driverless light rail line, a 22.4-kilometre route built mainly by Chinese contractors and equipped with Chinese trains, signalling and engineering standards.",
+  "wordCount": 327,
+  "declaredWordCount": 327,
+  "complete": true,
+  "createdAt": "2026-05-16T16:06:37.031Z",
+  "paragraphs": [
+    "Kazakhstan's capital has opened Central Asia's first fully automated, driverless light rail line, a project built mainly by Chinese contractors and equipped with Chinese trains, signalling and engineering standards. The first phase of the Astana system, 22.4 kilometres long with 18 stations, entered service on 16 May. On a fully automated line the trains run without a driver on board, a step beyond the semi-automatic operation found on many older metro systems.",
+    "The alignment runs south from Nazarbayev International Airport to a new railway station in the north of the city, linking the capital's main business districts with the residential areas around them. Nineteen trains are assigned to the route, each able to carry more than 600 passengers when full. Services are timetabled every five to six minutes, and trains have a maximum speed of 80 kilometres per hour.",
+    "Each train is 60 metres long, 3.8 metres high and 2.8 metres wide, formed of four cars, and the bodies have been treated to cut noise and vibration for passengers. The line runs from 6am to 11pm.",
+    "Riders can pay fares in more ways than on a conventional metro. As well as a dedicated LRT card and single-ride tickets, the gates accept bank cards, phones and smartwatches — part of a wider shift in urban transport towards letting people tap whatever device they already carry.",
+    "Tianjin Rail Transit Group, one of the Chinese companies involved, said its work spanned construction consulting, joint commissioning and testing, staff training, comprehensive acceptance checks and preparations for opening. The group is expected to stay on for the operation and maintenance of the line in the years after launch.",
+    "For Chinese suppliers the value of such a contract lies as much in the standards as in the hardware: trains, signalling and operating procedures are exported together, which makes it easier to bid for similar work elsewhere. Fully automated light rail is still rare in Central Asia, and the Astana line is the region's first close look at the technology in everyday service."
+  ],
+  "translations": [
+    "哈萨克斯坦首都已开通中亚首条全自动无人驾驶轻轨，项目主要由中国企业承建，采用中国的列车、信号系统与工程标准。阿斯塔纳轻轨一期线路全长 22.4 公里，设 18 座车站，于 5 月 16 日正式投入运营。在全自动线路上，列车无需司机在车上驾驶，比许多老旧地铁采用的半自动运行又进了一步。",
+    "线路南起纳扎尔巴耶夫国际机场，北至城中新建的火车站，把首都的主要商业区与周边的居民区连接起来。全线配备 19 列列车，满载时每列可搭载 600 余名乘客。发车间隔为 5 至 6 分钟，列车最高运行时速 80 公里。",
+    "每列列车长 60 米、高 3.8 米、宽 2.8 米，由 4 节车厢组成，车体经过处理，以降低乘客感受到的噪声与振动。线路运营时间为 6 时至 23 时。",
+    "乘客支付车费的方式比传统地铁更多。除轻轨专用交通卡和单次车票外，闸机还接受银行卡、手机和智能手表，这也是城市交通让乘客随手刷手边设备这一趋势的一部分。",
+    "参与项目的中国企业之一天津轨道交通集团表示，其工作涵盖建设咨询、联调联试、人员培训、综合验收以及开通筹备。开通之后，该集团预计还将在未来数年参与线路的运营与维保。",
+    "对中国供应商而言，这类合同的价值既在硬件，也在标准：列车、信号系统与操作规程是一起输出的，这让它们更容易在别处竞标类似项目。全自动轻轨在中亚仍属少见，阿斯塔纳线路是该地区第一次近距离看到这项技术投入日常运营。"
+  ],
+  "vocab": [
+    {
+      "word": "automated",
+      "meaning": "自动化的"
+    },
+    {
+      "word": "driverless",
+      "meaning": "无人驾驶的"
+    },
+    {
+      "word": "contractors",
+      "meaning": "承包商"
+    },
+    {
+      "word": "alignment",
+      "meaning": "线路走向；线位"
+    },
+    {
+      "word": "commissioning",
+      "meaning": "调试；试运行"
+    },
+    {
+      "word": "comprehensive",
+      "meaning": "全面的；综合的"
+    },
+    {
+      "word": "conventional",
+      "meaning": "传统的；常规的"
+    },
+    {
+      "word": "fares",
+      "meaning": "车费；票价"
+    },
+    {
+      "word": "signalling",
+      "meaning": "信号系统"
+    },
+    {
+      "word": "bid",
+      "meaning": "投标；竞标"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 40.9,
+  "levelMethod": "readen-source-cefr"
+}

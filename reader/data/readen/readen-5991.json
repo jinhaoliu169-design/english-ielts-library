@@ -1,0 +1,126 @@
+{
+  "id": "readen-5991",
+  "readenId": "5991",
+  "title": "How Microsoft outage has affected key public services in the UK",
+  "titleZh": "微软服务中断如何影响英国的关键公共服务",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/13/how-microsoft-outage-has-affected-key-public-services-in-the-uk",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "医院、全科医生、警队与房产中介不得不为微软产品另寻变通办法",
+  "originalSummary": "Hospitals, GPs, police forces and property agents have had to find a workaround for Microsoft packages",
+  "wordCount": 1030,
+  "declaredWordCount": 1039,
+  "complete": true,
+  "createdAt": "2026-11-13T19:45:43.000Z",
+  "paragraphs": [
+    "Hospitals, GPs, police forces and property agents across the UK have been hit by the global Microsoft outage. Here’s how the disruption to email and other IT facilities has affected key services.",
+    "The NHS experienced “serious” and “widespread” disruption across the UK on Friday as a result of the Microsoft outage, with hundreds of hospitals, GP surgeries and community health services affected, senior health sources said.",
+    "While some doctors, hospital workers and NHS night staff told the Guardian they first noticed problems accessing emails during the early hours of Friday morning, the severity of the problem became apparent to most from about 6am.",
+    "The NHS.net Connect system – which more than one million NHS staff use for emails, meetings, calendars, file access and other tasks – is powered by Microsoft. The outage meant many could not log in, perform basic duties, or send and receive patient data needed for the delivery of healthcare.",
+    "NHS sources said the outage caused disruption to a range of Microsoft 365 services relied upon by staff, including Outlook, Teams, SharePoint, OneDrive and Copilot. The Medicines and Healthcare products Regulatory Agency also said it was experiencing problems sending and receiving emails.",
+    "Some staff resorted to using patients’ paper records after being unable to access email and other IT facilities. An NHS England spokesperson said: “Local NHS services are enacting longstanding measures to manage IT outages and ensure critical services and appointments can continue for patients today.”",
+    "Patients were urged to attend appointments on Friday unless advised otherwise, and to continue using 999 for emergency situations.",
+    "Inevitably though, some operations and appointments were cancelled. Some staff said they were unable to send urgent messages about referrals for cancer and other serious conditions. NHS community services staff expressed concerns that patients who usually contact them via email, sometimes with very urgent needs and requirements, were unable to do so.",
+    "Some local NHS organisations posted on social media requests for patients to contact them by telephone. However, some GP surgery staff told the Guardian they were inundated with patients calling on Friday to check whether appointments were going ahead.",
+    "By Friday afternoon, some NHS doctors reported being able to send and receive emails again. The full extent and impact of Friday’s disruption on the NHS will probably not be clear for some days.",
+    "Cases at magistrates, crown and civil courts were cancelled or delayed, as the Courts and Tribunals Judiciary relies on Microsoft platforms, including Outlook, for email.",
+    "Minshull Street crown court in Manchester was among those affected, with Judge Maurice Greene sending jurors home for the weekend on Friday morning as their case, in which nine men are on trial accused of raping a woman who was drugged by her husband, was abandoned for the day.",
+    "Greene told the jury that staff had been hunting for a fax machine as an alternative to email. “Many institutions rely on Microsoft 365, as do the court and various institutions connected to the court, so there have all been sort of delays because of this,” he said.",
+    "The outage affected all levels of the court system, right the way up to the supreme court, the highest court in the land. “The Court is currently not receiving emails, but the Portal and contact forms are still functioning as normal,” it said in a post on X. Civil court cases, including in the family courts, were also affected, with planned judgments unable to be handed down. These are normally sent remotely, by email, meaning that some judgments have been delayed until Monday.",
+    "The Scottish Courts and Tribunals Service said that all civil and criminal courts are running, but that “some hearings are subject to delays”.",
+    "A Downing Street spokesperson said people should “continue to attend courts and tribunal systems where they are able to”.",
+    "The main reported casualty for policing was the service for people to report crimes or concerns online.",
+    "Forces said emergency calls to 999 were unaffected. Instead, back office roles, including communication departments, HR and some internal email systems, were worst hit.",
+    "One senior source in a southern English force said: “It was more of an inconvenience rather than an operational challenge.”",
+    "A spokesperson for Durham constabulary, in north eastern England said: “Frontline services and our ability to respond to incidents remain unaffected. Although our online crime reporting service has been down for several hours, our 999 and 101 lines have remained in constant operation for the public.",
+    "“Our primary issue has been around the loss of email, which means we anticipate a potential backlog of non-urgent demand once the outage is fully resolved.”",
+    "Britain’s biggest force, the Metropolitan police, which covers London, said: “Officers and staff were unable to access emails via Outlook, but are now starting to see this service resume. Business continuity plans were put in place to reduce the impact on services. ”",
+    "One force said when Microsoft started to work again, about 80 emails were waiting, but none of them urgent.",
+    "Indirect effects may include the need for officers who were due to attend court cases to book time off regular duties to attend rescheduled cases.",
+    "Police officers increasingly communicate by email – but Friday saw a return to calling up their colleagues.",
+    "The property industry said “old-fashion common sense” saved the day during the Microsoft outage as parties spoke directly and made hand deliveries to get sales over the line.",
+    "The end of the week is a popular choice to move house as people use the weekend to settle in.",
+    "Ian Harris, president at property professionals’ body NAEA (National Association of Estate Agents) Propertymark said that many agents, lenders and conveyancers use purpose-built online portals that would have been unaffected by the outage.",
+    "David Strank, who runs Kent-based Stranks Removals & Storage, told the Guardian that the moves of two customers had been disrupted by the outage but after a nervous wait were eventually able to go ahead.",
+    "He suggested the email-based “exchange of contracts” stage of deals would have been more affected by the technical issues than actual completions and house moves.",
+    "Jeremy Leaf, principal of Jeremy Leaf + Co in north London, said on Friday morning: “As a contingency, we’re advising customers to try to use telephones or even communicate by hand where possible.”"
+  ],
+  "translations": [
+    "英国各地的医院、全科医生、警队和房产中介都受到了这次全球性微软服务中断的冲击。以下是电子邮件及其他 IT 设施中断对关键服务造成的影响。",
+    "资深卫生系统消息人士称，周五，由于微软服务中断，NHS 在全英范围内遭遇了“严重”且“大范围”的中断，数百家医院、全科诊所和社区卫生服务机构受到影响。",
+    "一些医生、医院工作人员和 NHS 夜班人员告诉《卫报》，他们最早在周五凌晨就发现无法访问电子邮件，但对大多数人来说，问题的严重性从早上 6 点左右才显现出来。",
+    "NHS.net Connect 系统由微软提供技术支持，超过一百万 NHS 员工用它处理邮件、会议、日历、文件访问等事务。这次中断意味着许多人无法登录、无法履行基本职责，也无法收发提供医疗服务所需的患者数据。",
+    "NHS 消息人士称，这次中断扰乱了员工依赖的一系列 Microsoft 365 服务，包括 Outlook、Teams、SharePoint、OneDrive 和 Copilot。英国药品和健康产品管理局（MHRA）也表示，其收发电子邮件出现问题。",
+    "在无法访问电子邮件和其他 IT 设施之后，一些员工只能改用患者的纸质病历。NHS England 的一位发言人说：“各地 NHS 服务部门正在启动长期以来的既定措施来应对 IT 中断，确保今天的关键服务和患者预约能够继续进行。”",
+    "官方敦促患者除非被告知有变，否则周五照常赴约，并在紧急情况下继续拨打 999。",
+    "但不可避免地，一些手术和预约被取消。有员工表示，他们无法发送关于癌症及其他严重疾病转诊的紧急信息。NHS 社区服务人员担心，那些通常通过电子邮件联系他们、有时需求非常紧急的患者，如今联系不上了。",
+    "一些地方 NHS 机构在社交媒体上发帖，请患者改用电话联系。然而，一些全科诊所的员工告诉《卫报》，周五大量患者打来电话询问预约是否照常进行，让他们应接不暇。",
+    "到周五下午，一些 NHS 医生表示已能重新收发电子邮件。周五这次中断对 NHS 造成的完整影响范围，可能还要过些天才能看清。",
+    "治安法院、刑事法院和民事法院的庭审被取消或推迟，因为法院与审裁处司法机构依赖包括 Outlook 在内的微软平台收发邮件。",
+    "曼彻斯特的 Minshull Street 刑事法院就是受影响者之一。周五上午，法官 Maurice Greene 让陪审员回家过周末，因为他们的案件当天无法继续审理——该案中九名男子被控强奸一名被丈夫下药的女子。",
+    "Greene 告诉陪审团，工作人员一直在找传真机来代替电子邮件。他说：“许多机构都依赖 Microsoft 365，法庭以及与法庭相关的各个机构也是如此，所以这一切都因此出现了某种程度的延误。”",
+    "这次中断波及法院系统的各个层级，直至英国最高法院。最高法院在 X 上发帖称：“本院目前无法接收电子邮件，但门户网站和联系表单仍正常运行。”民事案件（包括家事法庭的案件）也受到影响，原定的判决无法下达。这类判决通常通过电子邮件远程送达，这意味着部分判决被推迟到周一。",
+    "苏格兰法院与审裁处服务局表示，所有民事和刑事法庭都在运转，但“部分听证会有延误”。",
+    "唐宁街一位发言人说，民众应“在条件允许的情况下继续前往法院和审裁处”。",
+    "警务方面报告的主要受损环节，是供民众在线报案或反映问题的服务。",
+    "各警队表示，拨打 999 的紧急求助电话未受影响。受影响最严重的是后台岗位，包括通讯部门、人力资源部门和一些内部邮件系统。",
+    "英格兰南部某警队的一位高级消息人士说：“这更多是一种不便，算不上行动层面的挑战。”",
+    "英格兰东北部 Durham 警队的一位发言人说：“一线服务和我们对事件的响应能力未受影响。虽然我们的在线报案服务中断了数小时，但我们的 999 和 101 热线一直为公众持续开放。",
+    "“我们最主要的问题是电子邮件无法使用，这意味着我们预计在中断完全解决后，可能会出现一波非紧急需求的积压。”",
+    "英国最大的警队——负责伦敦地区的 Metropolitan Police 表示：“警员和工作人员此前无法通过 Outlook 访问电子邮件，但现在这项服务已开始恢复。我们已启动业务连续性预案，以减少对服务的影响。”",
+    "一个警队表示，当微软服务恢复后，约有 80 封邮件在等待处理，但都不紧急。",
+    "间接影响可能包括：原本要出庭的警员需要从日常勤务中请假，去参加改期后的庭审。",
+    "警员越来越多地通过电子邮件沟通——但周五他们又回到了给同事打电话的方式。",
+    "房地产行业表示，在微软服务中断期间，“老派的常识”救了场：各方直接通话、亲手递送文件，让交易得以最终成交。",
+    "周末前夕是搬家的热门时段，因为人们可以利用周末安顿下来。",
+    "房地产专业机构 NAEA（National Association of Estate Agents）Propertymark 主席 Ian Harris 表示，许多中介、贷款机构和产权过户律师使用的是专门搭建的在线门户，本不会受这次中断影响。",
+    "在 Kent 经营 Stranks Removals & Storage 的 David Strank 告诉《卫报》，两位客户的搬家因这次中断受到影响，但在焦急等待之后最终得以进行。",
+    "他认为，交易中通过电子邮件完成的“合同交换”环节，比实际的成交和搬家更容易受技术问题影响。",
+    "伦敦北部 Jeremy Leaf + Co 的负责人 Jeremy Leaf 周五上午说：“作为应急方案，我们建议客户尽量使用电话，甚至在可能的情况下改用当面递交的方式沟通。”"
+  ],
+  "vocab": [
+    {
+      "word": "disruption",
+      "meaning": "中断"
+    },
+    {
+      "word": "widespread",
+      "meaning": "广泛的"
+    },
+    {
+      "word": "apparent",
+      "meaning": "明显的"
+    },
+    {
+      "word": "enact",
+      "meaning": "实施"
+    },
+    {
+      "word": "referral",
+      "meaning": "转诊"
+    },
+    {
+      "word": "inundate",
+      "meaning": "使应接不暇"
+    },
+    {
+      "word": "casualty",
+      "meaning": "受害者"
+    },
+    {
+      "word": "backlog",
+      "meaning": "积压"
+    }
+  ],
+  "author": "Vikram Dodd, Hannah Al-Othman",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/13/how-microsoft-outage-has-affected-key-public-services-in-the-uk",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5991",
+  "levelScore": 54,
+  "levelMethod": "readen-source-cefr"
+}

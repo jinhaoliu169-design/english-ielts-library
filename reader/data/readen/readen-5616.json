@@ -1,0 +1,86 @@
+{
+  "id": "readen-5616",
+  "readenId": "5616",
+  "title": "Apple's Robot Walked Into Rooms It Had Never Seen and Finished the Job",
+  "titleZh": "苹果让人形机器人走进没见过的房间",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果在 arXiv 公开人形机器人控制系统 HALO：三层结构（视觉语言模型编排 + 动作生成 + 50Hz 跟踪器），重模型跑在机器人背包里的 Mac mini 上。6 个未建图真实环境 360 次单项任务平均成功率 91%，但复合长任务仅 50–70%。",
+  "originalSummary": "HALO stacks a vision-language model, a motion generator and a 50 Hz tracker, with the heavy models running on a Mac mini strapped to the robot's back. 91% on 360 trials.",
+  "wordCount": 386,
+  "declaredWordCount": 386,
+  "complete": true,
+  "createdAt": "2026-11-07T10:31:46.635Z",
+  "paragraphs": [
+    "Apple's research group has published a paper describing HALO, a control system that lets a humanoid robot walk into a room it has never seen and do a job. The paper, “Perceptive Humanoid Motion from Simulation”, appeared on arXiv on 4 November, along with code for data generation, training and deployment.",
+    "The hardware is not Apple's. The team used a Unitree G1, the Chinese humanoid that has become a common research platform, and bolted a 3D-printed shell to its back containing a Mac mini with an M4 Pro chip and 64 GB of memory. The Mac runs the expensive parts: a vision-language model that decides what to do, and a diffusion model that generates the motion. The robot's own board handles the fast loop — a reinforcement-learning policy that tracks and executes the movement, 50 times a second.",
+    "The stack has three tiers. At the top, a vision-language model orchestrates the task, by default a Qwen model with 35 billion parameters, or a cloud model through an API. In the middle, a smaller Qwen model generates motion. At the bottom, the tracker turns that into joint commands.",
+    "The results are the interesting part. Across six real environments with no prior scanning or mapping, the system ran 360 single-task trials and succeeded on 91% of them on average. That is a high number for a robot working without a prepared map, and it is the kind of figure that only became reachable recently, as simulation started producing usable training data at scale.",
+    "Longer tasks were harder. In one real scene, three composite tasks were each run ten times, averaging 70% success. The hardest — duck under an obstacle, walk to a target, push a box — worked five times out of ten.",
+    "The training pipeline is costly but describable: 250 H100 GPUs for about 48 hours to synthesise the main dataset, 64 B200s for imitation learning on the motion generator, and 4 H100s for the reinforcement learning and distillation behind the tracker.",
+    "The paper is candid about what still needs people. New physical tasks still require a human to write prompts and design keyframes, and some motions came from human video or motion capture. More fundamentally, the robot relies on vision and cannot feel contact; when an object leaves the camera's view or is occluded, tasks that involve touching it get worse. Adding touch is the stated next step."
+  ],
+  "translations": [
+    "苹果研究团队发表了一篇论文，介绍一套名为 HALO 的控制系统：它让人形机器人走进一个从未见过的房间，并把活干完。论文题为《Perceptive Humanoid Motion from Simulation》，11 月 4 日提交至 arXiv，同时公开了数据生成、训练与部署的代码。",
+    "硬件不是苹果的。团队使用的是宇树 G1——一款已成为常见研究平台的中国产人形机器人——并在其背部加装了一个 3D 打印外壳，里面放一台 M4 Pro 芯片、64GB 内存的 Mac mini。计算量大的部分跑在这台 Mac 上：一个决定做什么的视觉语言模型，以及一个生成动作的扩散模型。机器人自带的主板负责快循环——一个跟踪并执行动作的强化学习策略，每秒运行 50 次。",
+    "整套系统分三层。最上层是视觉语言模型负责任务编排，默认使用一个 350 亿参数的千问模型，也可经 API 调用云端模型；中间层用较小的千问模型生成动作；最底层的跟踪器再把它变成关节指令。",
+    "真正有意思的是结果。在六个未经预先扫描或建图的真实环境中，系统完成了 360 次单项任务试验，平均成功率 91%。对一台没有预制地图的机器人来说，这个数字很高；而这类数字也只有到最近才可能出现——仿真开始成规模地产出可用的训练数据。",
+    "更长的任务更难。在一个真实场景里，三种复合任务各做十次，平均成功率 70%；最难的那个——俯身钻过障碍、走向目标、推动箱子——十次成功五次。",
+    "训练流程昂贵但说得清楚：用 250 张 H100 跑约 48 小时合成主数据集，用 64 张 B200 做动作生成器的模仿学习，再用 4 张 H100 完成跟踪器背后的强化学习与策略蒸馏。",
+    "论文对仍需人工介入的部分很坦率。新的物理任务仍需要人来写提示词、设计关键帧，部分动作来自真人视频或动捕素材。更根本的是，机器人依赖视觉、感觉不到接触；一旦物体离开相机视野或被遮挡，涉及触碰的任务就会变差。加入触觉是论文给出的下一步。"
+  ],
+  "vocab": [
+    {
+      "word": "humanoid",
+      "meaning": "人形的"
+    },
+    {
+      "word": "orchestrate",
+      "meaning": "编排；协调"
+    },
+    {
+      "word": "diffusion model",
+      "meaning": "扩散模型"
+    },
+    {
+      "word": "keyframe",
+      "meaning": "关键帧"
+    },
+    {
+      "word": "occlude",
+      "meaning": "遮挡"
+    },
+    {
+      "word": "synthesise",
+      "meaning": "合成"
+    },
+    {
+      "word": "tier",
+      "meaning": "层；层级"
+    },
+    {
+      "word": "trial",
+      "meaning": "试验"
+    },
+    {
+      "word": "distillation",
+      "meaning": "（策略）蒸馏"
+    },
+    {
+      "word": "candid",
+      "meaning": "坦率的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5616",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 43.4,
+  "levelMethod": "readen-source-cefr"
+}

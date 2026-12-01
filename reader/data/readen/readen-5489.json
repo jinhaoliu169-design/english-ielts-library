@@ -1,0 +1,84 @@
+{
+  "id": "readen-5489",
+  "readenId": "5489",
+  "title": "A Quarter of Teenagers Did Not Manage One Active Hour on Any Day Last Week",
+  "titleZh": "全球四分之一青少年，一周里没有一天动够一小时",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "世卫组织汇总 140 个国家、389 项调查、超 320 万青少年的研究发现：约 2.4 亿 11–17 岁青少年过去一周没有任何一天达到 60 分钟中高强度活动；平均每周 2.7 天，仅 14% 七天全达标，女孩明显低于男孩。",
+  "originalSummary": "A WHO study pooling 389 surveys and 3.2 million young people found average activity on 2.7 days a week, with a persistent gap between girls and boys.",
+  "wordCount": 268,
+  "declaredWordCount": 268,
+  "complete": true,
+  "createdAt": "2026-11-06T00:32:02.650Z",
+  "paragraphs": [
+    "About 240 million adolescents aged 11 to 17 — roughly a quarter of the world's total — did not manage an hour of moderate-to-vigorous physical activity on a single day in the past week, according to a World Health Organization report published on 4 November.",
+    "The study, in the Lancet Global Health, pools 389 surveys from 140 countries covering more than 3.2 million young people. On average they were active enough on 2.7 days a week; only 14% managed all seven. Sixty minutes a day is the WHO's own recommendation for this age group.",
+    "“In the past 15 years there has been almost no progress,” said WHO director-general Tedros Adhanom Ghebreyesus, adding that the situation for girls is especially concerning. He argued that asking adolescents to try harder is not a strategy: schools, streets and neighbourhoods have to become places where daily activity is safe and convenient.",
+    "The gender gap is persistent and wide. Twenty-eight per cent of girls reported no day at all with 60 minutes of activity, against 22% of boys; 11% of girls met the target every day, against 17% of boys. In almost every country surveyed, and in every WHO region, girls were less active than boys.",
+    "The stakes are not abstract. Physical inactivity is a significant risk factor for heart disease, type 2 diabetes and some cancers, and habits formed in adolescence tend to persist into adulthood.",
+    "The causes are plural, and mostly environmental: where young people live and study, how they travel, whether public space is safe, whether walking and cycling are practical, what activities cost, what is socially expected of them, and how much of the day goes to screens. None of those is a matter of willpower."
+  ],
+  "translations": [
+    "据世界卫生组织 11 月 4 日发布的报告，约 2.4 亿 11 至 17 岁青少年——大致相当于全球总数的四分之一——在过去一周里没有任何一天完成过一小时的中高强度身体活动。",
+    "这项发表在《柳叶刀-全球健康》上的研究汇总了 140 个国家的 389 项调查、覆盖超过 320 万名青少年。他们平均每周只有 2.7 天达到活动量标准；仅 14% 的人七天全部达标。每天 60 分钟正是世卫组织对这一个年龄段给出的建议量。",
+    "「过去 15 年里几乎没有进展。」世卫组织总干事谭德塞说，并指出女孩的处境尤其令人担忧。他认为，要求青少年「再努力一点」并不构成策略：学校、街道和社区必须变成日常活动既安全又方便的地方。",
+    "性别差距既持久又明显。28% 的女孩表示过去一周没有任何一天达到 60 分钟活动量，男孩为 22%；每天达标的女孩占 11%，男孩占 17%。在几乎所有受调查国家以及世卫组织所有区域，女孩的活动水平都低于男孩。",
+    "代价并不抽象。身体活动不足是心脏病、2 型糖尿病和部分癌症的重要风险因素，而在青春期养成的习惯往往会延续到成年。",
+    "原因是多方面的，且大多与环境有关：年轻人在哪里生活与学习、如何通勤、公共空间是否安全、步行与骑行是否可行、活动要花多少钱、社会对他们有什么期待，以及一天中有多少时间交给了屏幕。这些没有一项是「意志力」的问题。"
+  ],
+  "vocab": [
+    {
+      "word": "moderate-to-vigorous",
+      "meaning": "中等至高强度的"
+    },
+    {
+      "word": "adolescent",
+      "meaning": "青少年"
+    },
+    {
+      "word": "pool",
+      "meaning": "汇总"
+    },
+    {
+      "word": "persistent",
+      "meaning": "持续存在的"
+    },
+    {
+      "word": "inactivity",
+      "meaning": "缺乏活动"
+    },
+    {
+      "word": "risk factor",
+      "meaning": "风险因素"
+    },
+    {
+      "word": "neighbourhood",
+      "meaning": "社区；街区"
+    },
+    {
+      "word": "habit",
+      "meaning": "习惯"
+    },
+    {
+      "word": "target",
+      "meaning": "目标"
+    },
+    {
+      "word": "abstract",
+      "meaning": "抽象的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5489",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 40.4,
+  "levelMethod": "readen-source-cefr"
+}

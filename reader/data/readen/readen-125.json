@@ -1,0 +1,84 @@
+{
+  "id": "readen-125",
+  "readenId": "125",
+  "title": "Turning a Graphics Card Sideways Cuts 14°C Off the Hotspot — and Cools the CPU",
+  "titleZh": "把显卡侧过来装，热点温度降 14℃，CPU 也跟着凉了",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一位硬件实验者把 RTX 3080 挪到机箱原本没打算放显卡的位置，并锁定全机风扇转速做对比。他最终选定的布局让 GPU 热点温度下降 14℃，CPU 温度同时低了 3.3℃。",
+  "originalSummary": "A YouTube experimenter strapped an RTX 3080 into positions its case was never designed for, keeping every fan at a fixed speed. The layout he finally chose cut the GPU hotspot by 14°C and the CPU temperature by 3.3°C at once.",
+  "wordCount": 497,
+  "declaredWordCount": 497,
+  "complete": true,
+  "createdAt": "2026-10-12T04:30:29.049Z",
+  "paragraphs": [
+    "PC builders treat the graphics card slot as fixed furniture: the card goes in, the radiator goes up top, and the fans blow one way. A YouTube hardware experimenter decided to ignore all of that, and his results suggest the convention may be costing owners a surprising amount of cooling headroom. Shifting an RTX 3080 into positions the case was never designed for cut the GPU hotspot by as much as 19°C. More usefully, the layout he settled on lowered the hotspot by 14°C while also dropping CPU temperatures by 3.3°C, with no new cooler installed.",
+    "The baseline was a conventional desktop: an air-cooled, three-fan RTX 3080 in its usual slot and a 360mm all-in-one liquid cooler for the processor. To keep the comparison honest, every fan in the system was pinned to a fixed speed, so the only variable was where the hardware sat. The machine then ran a loop of 3DMark Time Spy and the built-in 7-Zip benchmark, two workloads that keep the chips warm for long stretches and give each layout a steady thermal load to work against.",
+    "From there, TrashBench began moving parts around. The graphics card went to the floor of the case, then stood vertically against the side panel, then sat at a series of angles and orientations. On the processor side, the liquid cooler's fans were flipped between two jobs: pushing air out of the case and pulling it in. Each arrangement was left to stabilize before temperatures were read.",
+    "The extreme layouts delivered the biggest single number. In some of the oddest positions, the GPU hotspot fell by up to 19°C. That gain came with a bill, though: the processor ran hotter. With the card parked where it could shed heat most freely, the airflow feeding the CPU cooler was evidently the loser, and the machine simply moved its thermal problem from one chip to the other.",
+    "The final configuration was a compromise that behaved like an upgrade. The card was mounted vertically, its fans facing the side-panel intake head-on, while the CPU's liquid cooler kept its conventional exhaust direction. In that arrangement the GPU hotspot dropped 14°C and the CPU temperature fell 3.3°C at the same time. Nothing was replaced and no fan curve was touched; the improvement came entirely from where the hardware sat and which way the air moved.",
+    "Hotspot temperature is not the same as average core temperature. It is the reading from the hottest sensor on the die, the number that decides when a card reaches its thermal limit and starts pulling back clock speed, so a 14°C reduction is a large margin for a change that involves no new hardware. The caveats are worth stating plainly. This was one machine, not a controlled laboratory study, and reproducing it requires a PCIe riser cable; the experiment used several of different lengths. Case designs differ enough that owners will have to test their own. Still, the result is a reminder that airflow layout remains an underused lever."
+  ],
+  "translations": [
+    "装机的常规几乎把显卡插槽当成固定家具：显卡插进槽里，冷排往上一放，风扇朝一个方向吹。一位 YouTube 硬件实验者把这些惯例整套推翻，结果显示，这种惯例可能让用户白白丢掉不少散热余量。他把一块 RTX 3080 挪到机箱原本没打算放显卡的位置，GPU 热点温度最多下降了 19℃。更有参考价值的是他最终选定的布局：热点温度降 14℃，同时 CPU 温度也低了 3.3℃，而且没有加装任何新散热器。",
+    "基准是一台常规台式机：三风扇风冷的 RTX 3080 插在惯常位置，处理器用 360mm 一体式水冷。为了让对比站得住，全机所有风扇都被锁定在固定转速，唯一变量只剩硬件摆在哪里。随后机器循环运行 3DMark Time Spy 和 7-Zip 内置基准测试——这两个负载能让芯片长时间保持高温，从而给每种布局一个稳定的热负载。",
+    "接下来就是挪件。显卡先被放到机箱底部，再竖起来贴住侧板，然后依次摆成不同角度和朝向。处理器一侧，水冷风扇在两种职责之间来回切换：把空气排出机箱，或者把空气吸进来。每种摆法都先静置到温度不再变化，再读取数据。",
+    "极端布局交出了全场最大的单个数字：在最古怪的几种摆法下，GPU 热点温度最多下降 19℃。但这份收益是有代价的——处理器更热了。显卡被安置在散热最自由的位置时，给 CPU 散热器供风的气流显然成了输家，整台机器只是把热问题从一个芯片挪到了另一个芯片。",
+    "他最终定下的方案是一种折中，效果却像一次升级。显卡垂直安装，风扇正对侧板进风口；CPU 水冷则保留传统的向外排风。在这个布局下，GPU 热点温度下降 14℃，CPU 温度同时降低 3.3℃。没有更换任何部件，也没有改动风扇曲线，改善全部来自硬件摆在哪里、空气往哪个方向走。",
+    "热点温度并不等于核心平均温度。它是芯片裸片上最热那只传感器的读数，决定显卡何时撞上温度阈值、开始回撤频率，因此对一次不换硬件的改动来说，14℃ 的降幅相当可观。需要注意的地方也该说清楚：这是单台机器，不是实验室级别的对照研究；要复现还得用 PCIe 延长线，实验中他用了几种不同长度。机箱结构差异很大，用户只能自己实测。不过这个结果至少提醒人们：风道布局仍是一根没被用足的杠杆。"
+  ],
+  "vocab": [
+    {
+      "word": "headroom",
+      "meaning": "余量，富余空间"
+    },
+    {
+      "word": "baseline",
+      "meaning": "基准，对照组"
+    },
+    {
+      "word": "hotspot",
+      "meaning": "热点（芯片上最热的点位）"
+    },
+    {
+      "word": "stabilize",
+      "meaning": "稳定下来，趋于平稳"
+    },
+    {
+      "word": "shed",
+      "meaning": "散掉，排出"
+    },
+    {
+      "word": "intake",
+      "meaning": "进风口，进气"
+    },
+    {
+      "word": "exhaust",
+      "meaning": "排风（口），排气"
+    },
+    {
+      "word": "die",
+      "meaning": "裸片，芯片晶粒"
+    },
+    {
+      "word": "caveat",
+      "meaning": "告诫，需要留意的条件"
+    },
+    {
+      "word": "lever",
+      "meaning": "杠杆，可调动的抓手"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/125",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 38,
+  "levelMethod": "readen-source-cefr"
+}

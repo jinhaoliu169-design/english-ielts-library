@@ -1,0 +1,84 @@
+{
+  "id": "readen-4492",
+  "readenId": "4492",
+  "title": "Nvidia's $12.93 Billion Hugging Face Deal Draws Antitrust Questions",
+  "titleZh": "美反垄断官员追问英伟达收购 Hugging Face 交易",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国司法部正就英伟达 129.3 亿美元收购 Hugging Face 如何影响人工智能竞争展开问询，针对这家芯片公司的多年反垄断审查仍在继续。",
+  "originalSummary": "The US Justice Department is asking how Nvidia's $12.93 billion purchase of Hugging Face would affect competition in artificial intelligence, as a years-long antitrust examination of the chipmaker continues.",
+  "wordCount": 453,
+  "declaredWordCount": 453,
+  "complete": true,
+  "createdAt": "2026-10-29T00:31:41.887Z",
+  "paragraphs": [
+    "The US Justice Department has been asking how Nvidia's $12.93 billion acquisition of Hugging Face would reshape competition in artificial intelligence, according to two people familiar with the matter. The questions are unfolding as antitrust enforcers continue a years-long examination of the chip designer's conduct, and they place one of the industry's best-known open-source platforms at the centre of that broader fight.",
+    "Those recent inquiries range widely, according to the people: they cover the businesses Nvidia has bought, the outside investments it has made, the way it sells its chips, and whether it has leaned on customers — nearly every lever the company pulls in the market. On Hugging Face, officials are focusing on a narrower question — whether owning the platform would give Nvidia control of a central distribution point for AI software, shaping which models developers can find and, in turn, which hardware they choose to run those models on.",
+    "Hugging Face is a vast catalogue of open models and datasets that developers use to download, share and test AI software, which makes it a de facto marketplace for the building blocks of the field — and a place where a single owner could influence which models gain traction. Nvidia has said it expects the transaction to close in the first half of 2027, and it has stressed that Hugging Face will stay open and remain compatible with, and supportive of, a wide range of chips, cloud services and AI vendors. That pledge speaks directly to the access concerns now driving the review.",
+    "Any formal action by the department would reach well beyond a single transaction. It could unsettle the wider chip industry and directly challenge the investment-and-acquisition strategy through which Nvidia has extended its influence over artificial intelligence — a playbook that has included stakes in other companies as well as outright purchases, all aimed at owning more of the layers beneath AI models. How the Hugging Face review ends will help determine how far that strategy can go.",
+    "The review is not confined to Hugging Face. One of the people said the department has also examined Nvidia's acquisition of SchedMD, a December 2025 deal that alarmed AI specialists who feared access to the company's open-source software might be restricted. That software is used to schedule work on supercomputers, including machines tied to national security, and Nvidia has promised that access and support will remain open.",
+    "Opening an inquiry is not evidence of wrongdoing, and it does not necessarily lead to a lawsuit; such reviews often end without any action at all. A Justice Department spokesperson declined to comment, citing a long-standing policy of not discussing matters under examination. Nvidia also declined to comment, and representatives for Hugging Face did not respond to a request for comment."
+  ],
+  "translations": [
+    "据两位知情人士透露，美国司法部一直在询问英伟达以 129.3 亿美元收购 Hugging Face 会如何重塑人工智能领域的竞争格局。这些问询与反垄断执法部门对这家芯片设计公司持续多年的审查同时进行，也把业内最知名的开源平台之一推到了这场较量的中心。",
+    "知情人士称，近期的问询范围相当广：既涉及英伟达已经买下的公司、它对外做出的投资、芯片的销售方式，也涉及它是否向客户施加过压力——几乎涵盖了这家公司在市场上的每一种手段。就 Hugging Face 而言，官员们关心的则是一个更窄的问题：收购该平台是否会令英伟达掌控人工智能软件的一个核心分发节点，从而左右开发者能找到哪些模型，以及他们最终选择用什么硬件来运行这些模型。",
+    "Hugging Face 汇集了大量开放模型与数据集，开发者在这里下载、分享和测试人工智能软件，它也因此成为这一领域基础组件的实际交易场所，而一旦由一家公司拥有，它就有可能影响哪些模型能获得关注。英伟达表示，预计交易将在 2027 年上半年完成，并强调 Hugging Face 将保持开放，兼容并支持各类芯片、云服务和人工智能供应商。这一承诺正好回应了当下推动此次审查的准入担忧。",
+    "司法部的任何正式行动，影响都不会限于一笔交易。它可能搅动整个芯片行业，并直接挑战英伟达借以扩大人工智能影响力的投资与收购策略——这套打法既包括入股其他公司，也包括整体收购，目的都是掌握人工智能模型之下更多的层级。Hugging Face 审查的走向，将在一定程度上决定这套策略还能走多远。",
+    "审查并不只限于 Hugging Face。其中一位知情人士称，司法部还审查了英伟达对 SchedMD 的收购，这笔 2025 年 12 月的交易曾令人工智能专家感到不安，他们担心获取该公司开源软件的渠道会受到限制。该软件用于在超级计算机上调度任务，其中也包括与国家安全相关的机器，英伟达已承诺保持开放获取与支持。",
+    "启动问询本身并不等于存在违法行为，也未必会走向诉讼；此类审查常常以不采取任何行动告终。美国司法部发言人拒绝对正在审查中的事项置评，理由是长期以来的政策。英伟达同样拒绝置评，Hugging Face 的代表则未回应置评请求。"
+  ],
+  "vocab": [
+    {
+      "word": "antitrust",
+      "meaning": "反垄断的"
+    },
+    {
+      "word": "acquisition",
+      "meaning": "收购；并购"
+    },
+    {
+      "word": "inquiry",
+      "meaning": "问询；调查"
+    },
+    {
+      "word": "lever",
+      "meaning": "手段；杠杆"
+    },
+    {
+      "word": "leaned on",
+      "meaning": "向……施压；倚靠"
+    },
+    {
+      "word": "de facto",
+      "meaning": "事实上的"
+    },
+    {
+      "word": "catalogue",
+      "meaning": "目录；名录"
+    },
+    {
+      "word": "unsettle",
+      "meaning": "使不安；搅动"
+    },
+    {
+      "word": "playbook",
+      "meaning": "套路；策略手册"
+    },
+    {
+      "word": "stakes",
+      "meaning": "股份；股权"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4492",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55,
+  "levelMethod": "readen-source-cefr"
+}

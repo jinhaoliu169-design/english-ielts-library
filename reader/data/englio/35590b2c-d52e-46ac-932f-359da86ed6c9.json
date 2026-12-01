@@ -1,0 +1,30 @@
+{
+  "id": "35590b2c-d52e-46ac-932f-359da86ed6c9",
+  "title": "Microsoft's Laser-Etched Glass for Long-Term Data Storage",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "Scientific American",
+  "reference": "Scientific American",
+  "sourceUrl": "https://englio.ai/article/35590b2c-d52e-46ac-932f-359da86ed6c9",
+  "sourceHome": "https://www.scientificamerican.com/",
+  "summary": "微软研究团队开发了一种使用激光在玻璃块上蚀刻数据的新存储技术，理论上可在室温下保存数据超过一万年。该技术通过堆叠三维像素层实现高密度存储，适用于气候测量和历史记录等档案资料。",
+  "wordCount": 645,
+  "declaredWordCount": 478,
+  "complete": true,
+  "createdAt": "2026-02-24T08:25:31.665192+00:00",
+  "paragraphs": [
+    "A Microsoft Research study suggests glass blocks etched with lasers could provide enduring data archives. A team at Microsoft Research combined lasers, machine learning and tiny glass rectangles to demonstrate a new robotic data storage system that could, in theory, still be readable 10,000 years from now—twice as long as humans have been writing things down to date. The process, described recently in Nature, is designed for archiving records that don’t need to be accessed often, such as certain climate measurements, historical records and other reference materials. If scaled, the technology could someday store mountains of humanity’s accumulated knowledge in libraries made of glass.",
+    "“This is an exciting and very promising development,” says Doris Möncke, a glass chemist and an associate professor for glass science at Alfred University in New York State, who wasn’t involved in the study. “They sure went farther than anything I have seen recently at glass conferences.”",
+    "The new system can write, read and store 4.8 terabytes of data in a minuscule piece of glass with a surface of 12 centimeters squared and a thickness of two millimeters. It crams that much information into such a small space by etching 301 layers of three-dimensional pixel-like holes called voxels stacked on top of one another. To record information, a laser zaps data into precise depths of the glass using a series of energy pulses that each last for about one quadrillionth of a second. Filling the glass “book” with data requires 48.9 kilojoules of energy, or about the calories contained in half a brussels sprout.",
+    "Because the data are stacked, reading a single layer is a bit complex; a microscope focuses on each layer in the glass, and the resulting images are processed with machine learning to determine matching symbols. Data systems can introduce errors when they are reading or writing or even during storage, so some of the glass book’s storage space is dedicated to error correction. The researchers tested how much extra space was needed to reliably read and write a sector in the glass and determined that different locations required varying levels of redundancy.",
+    "To figure out how long data stored in the glass might be readable, the team heated it in a furnace at increasing temperatures up to 500 degrees Celsius and then measured how light passed through the glass to see how it had changed. Extrapolating the data indicated the glass books would remain stable at 290 degrees C for more than 10,000 years—and even longer at room temperature.",
+    "Möncke expects the new glass to have “high longevity” as long as it isn’t melted, broken or “forgotten in a damp basement.” She had previously studied radiation damage to glass, and that glass showed changes in structure 10 to 20 years after the damage occurred. But the defects weren’t cavities like those etched to record data. “I believe those cavities are indeed long-term stable,” Möncke says, because the laser writing process causes more permanent changes to the Microsoft Research team’s glass. And because the cavities are contained within the glass rather than exposed to the outside world, they’re less likely to cause cracks, she adds, though “it’s certainly worth a long-time study!”",
+    "The new research did not account for mechanical stress or corrosion as part of longevity testing, and both are likely to affect the readability of the data over a long time. Also, for the data to be readable across centuries, every single person or robot who ever handles the glass must avoid accidentally losing it or mistaking it for part of a futuristic domino set.",
+    "Regardless, the technology could be a big improvement over current archival storage systems, such as hard drives, which may last a decade or two before they need to be replaced. DNA that can be used as a dense, efficient archive is also under development, although it’s much more challenging to extract the data from that medium."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 27.19,
+  "levelMethod": "full-text-cefr-v1"
+}

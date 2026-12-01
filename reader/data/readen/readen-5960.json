@@ -1,0 +1,110 @@
+{
+  "id": "readen-5960",
+  "readenId": "5960",
+  "title": "Voters rejected data centers in dozens of communities, fueling the narrative that opposition to the AI infrastructure contributed to the 2026 blue wave",
+  "titleZh": "数十个社区的选民否决了数据中心，助长了“反对 AI 基础设施助推 2026 年蓝色浪潮”的说法",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/voters-rejected-data-centers-in-dozens-of-communities-fueling-the-narrative-that-opposition-to-the-ai-infrastructure-contributed-to-the-2026-blue-wave-295950",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "对许多美国人来说，反对数据中心是他们投票时的考量因素之一。",
+  "originalSummary": "For many Americans, opposition to data centers was a factor in their votes.",
+  "wordCount": 974,
+  "declaredWordCount": 991,
+  "complete": true,
+  "createdAt": "2026-11-09T13:43:02.000Z",
+  "paragraphs": [
+    "Data centers were on the ballot, both directly and indirectly, in the 2026 midterm elections.",
+    "A total of 41 local ballot initiatives concerning data centers in 10 states were up for a vote. All but one resulted in measures to restrict or limit their development.",
+    "The centers also may have played a role in several high-profile contests. In Ohio’s race for a U.S. Senate seat, Democratic challenger Sherrod Brown hammered incumbent Jon Husted for his past support of data centers. In Texas, Gina Hinojosa made Republican Gov. Greg Abbott’s track record of supporting tax breaks for data centers a focal point of her winning campaign. Her victory marked a historic break with decades of Republican control in the state. As governor-elect, she immediately reaffirmed her campaign pledge to pursue legislation protecting Texans from data centers.",
+    "According to NBC exit poll data, 56% of voters felt that data centers were a major or even a crucial factor in influencing their congressional vote. For Black voters, the share was even higher, at 68%.",
+    "Data centers are key components in artificial intelligence infrastructure, housing the computing resources used to train AI models. These massive facilities guzzle energy and water and are very noisy. Many Americans argue that their costs, in terms of land use, higher utility bills and environmental degradation, outweigh the benefits.",
+    "I’m a professor of political science who studies political parties, electoral politics and technology. My forthcoming book, “Democratic Intelligence: Navigating Electoral Politics in an AI World,” examines how the adoption of this technology is reshaping established practices and power dynamics in campaigns.",
+    "Before the midterms, it had already appeared to be disrupting some partisan alignments. Following those historic elections, which have thoroughly shaken up America’s political geography, the widespread pushback against data centers is now part of the narrative explaining the dramatic results of the 2026 midterms.",
+    "In contrast to many other issues, concern about data centers is relatively bipartisan. The Annenberg Public Policy Center asked Americans in mid-2026 whether they support or oppose having data centers in their communities. Opposition was stronger among Democrats, at 69%, than Republicans, at 54%, but it crossed party lines.",
+    "Local ballot measures restricting data centers also cut across traditional political alignments. Communities as disparate as deeply red Edgewater, Florida, and solidly blue Alhambra, California, voted to prohibit them. The margins for the restrictions were large, averaging 49 percentage points.",
+    "The one restrictive local measure that failed to pass was in Harwood, North Dakota, population around 800. With a data center project already in progress, political and economic leaders prevailed in arguing that restrictions would cut into local revenue and stifle economic development more generally.",
+    "Exit polls taken during the midterm elections also detected a degree of bipartisanship. Of the 56% of voters who said data centers played a “major” or “crucial” role in their vote, approximately two-thirds were Democrats and one-third Republicans. Exit polls, however, should be interpreted with care, given their methodological limitations.",
+    "These responses hint at why the narrative that opposition to data centers helped fuel the Democrats’ historic midterm victory emerged right away.",
+    "The seeds of this argument were in place before the election, picking up on unusual alliances that marked the data center opposition. In cities and counties, zoning fights are drawing a diverse kind of resistance: environmentalists, voters reeling under high electricity costs, local-control advocates and farmers concerned that data centers eat up land. They unite in opposition to projects backed by powerful corporate interests.",
+    "Some of the bipartisanship around this issue has even seeped into Congress. Several weeks before Election Day, the House passed the Ratepayer Protection Act by a 417-3 vote. The bill would require states to consider adopting a policy that data centers pay for the upgrades necessary to meet their high electricity needs. The three nay House votes were from progressives who felt the bill’s measures, which would be voluntary, didn’t go far enough to protect consumers.",
+    "Similar concerns killed the Senate version, a reminder that even allies sometimes follow different strategic paths. Some proponents of tighter regulation will accept incremental progress, while others push for more sweeping change.",
+    "Brookings Institution scholars anticipate that the newly elected Congress will take up the issue again, this time with a directive to states to establish mandatory, not voluntary, requirements.",
+    "As the midterm elections approached, candidates up and down the ballot blanketed the airwaves and digital platforms with ads against data centers. President Donald Trump pushed back, suggesting that data center opponents want their communities to be “backwards and poor.”",
+    "Some Republican candidates walked a fine line between responding to voters’ concerns and not alienating the president.",
+    "It matters little whether the data center electoral narrative is accurate, and so far, the reported evidence is limited. We need to know where losing candidates stood on data centers, not just the winners. That voters considered data centers important says nothing about which direction they leaned. And despite a 98% success rate across the 41 local ballot measures, it’s hard to gauge how much resistance there is to the more than 600 proposed data centers that are slated to be built.",
+    "What does matter is that many people apparently are accepting the narrative because that alone will affect politics and the economy. Consider Elon Musk’s post on Nov. 4 on X, his social media platform: “Data centers in space looking pretty appealing right now,” and the sell-off of data center-related stocks the next day.",
+    "As the 2028 presidential primaries come into focus, I believe we should expect to see many Democratic and Republican hopefuls emphasizing their support for data center restrictions and bans as they throw their hats into the ring.",
+    "Some parts of this article appeared in a previous article published on Oct. 26, 2026",
+    "Barbara A. Trish does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "在 2026 年中期选举中，数据中心直接或间接地成了选票上的议题。",
+    "10 个州共有 41 项与数据中心有关的地方公投提案付诸表决。除一项外，其余全部通过了限制或约束其发展的措施。",
+    "数据中心也可能在几场备受关注的选战中发挥了作用。在俄亥俄州的联邦参议员竞选中，民主党挑战者 Sherrod Brown 猛烈抨击现任议员 Jon Husted 过去对数据中心的支持。在得克萨斯州，Gina Hinojosa 把共和党州长 Greg Abbott 支持给予数据中心税收优惠的过往记录作为她胜选竞选的核心议题。她的胜利标志着该州数十年共和党掌控局面的历史性终结。当选州长后，她立即重申了竞选承诺，将推动立法保护得州人免受数据中心之扰。",
+    "根据 NBC 的出口民调数据，56% 的选民认为数据中心是影响他们国会选举投票的重要因素，甚至是关键因素。黑人选民的这一比例更高，达 68%。",
+    "数据中心是人工智能基础设施的关键组成部分，承载着用于训练 AI 模型的计算资源。这些庞大的设施耗电耗水，而且噪音很大。许多美国人认为，它们在土地利用、推高公用事业账单和环境退化方面的代价超过了带来的好处。",
+    "我是一名政治学教授，研究政党、选举政治与技术。我即将出版的著作《Democratic Intelligence: Navigating Electoral Politics in an AI World》探讨这项技术的采用正在如何重塑竞选活动中的既有做法与权力格局。",
+    "在中期选举之前，它似乎已经在打乱一些党派阵营的格局。在这场彻底撼动美国政治版图的历史性选举之后，对数据中心的广泛抵制如今已成为解释 2026 年中期选举戏剧性结果的说法的一部分。",
+    "与许多其他议题不同，对数据中心的担忧相对而言是跨党派的。Annenberg Public Policy Center 在 2026 年中期询问美国人，是否支持在自己社区建设数据中心。民主党人的反对比例更高，为 69%，共和党人为 54%，但反对情绪跨越了党派界线。",
+    "限制数据中心的地方公投措施同样跨越了传统的政治阵营。从深红的佛罗里达州 Edgewater 到深蓝的加州 Alhambra，差异巨大的社区都投票禁止数据中心。限制措施的通过优势很大，平均领先 49 个百分点。",
+    "唯一未获通过的限制性地方措施出现在北达科他州人口约 800 人的 Harwood。当地一个数据中心项目已在推进，政治和经济界领袖成功论证了限制措施会削减地方财政收入，并在更广层面上抑制经济发展。",
+    "中期选举期间进行的出口民调也发现了一定程度的跨党派共识。在表示数据中心对自己的投票起到“重要”或“关键”作用的 56% 选民中，约三分之二是民主党人，三分之一是共和党人。不过，鉴于出口民调在方法上的局限，解读时应保持谨慎。",
+    "这些回答暗示了为何“反对数据中心助推民主党中期选举历史性胜利”的说法会立刻出现。",
+    "这一论调的种子在选举前就已埋下，它捕捉到了围绕反对数据中心的非同寻常的联盟。在各级城市和县，分区规划之争正吸引着多样的抵制力量：环保主义者、被高电价压得喘不过气的选民、主张地方自治的人，以及担心数据中心吞噬土地的农民。他们联合起来，反对由强大企业利益集团支持的项目。",
+    "围绕这一议题的跨党派倾向甚至渗入了国会。选举日前几周，众议院以 417 票对 3 票通过了《Ratepayer Protection Act》。该法案将要求各州考虑采纳一项政策，让数据中心为其高电力需求所需的电网升级买单。众议院投反对票的三位议员是进步派，他们认为法案的措施是自愿性的，在保护消费者方面力度不够。",
+    "类似的担忧使参议院版本夭折，这也提醒人们：即便是盟友，有时也会走不同的策略路径。一些支持更严格监管的人愿意接受渐进式进展，另一些人则力推更彻底的变革。",
+    "Brookings Institution 的学者预计，新一届国会将再次处理这一问题，这一次会要求各州制定强制性而非自愿性的规定。",
+    "随着中期选举临近，从地方到联邦的各级候选人用反对数据中心的广告铺满了广播电视和数字平台。总统 Donald Trump 出面反驳，暗示反对数据中心的人是想让自己的社区“落后而贫穷”。",
+    "一些共和党候选人在回应选民关切与不得罪总统之间小心拿捏分寸。",
+    "数据中心这一选举叙事是否准确，其实关系不大，而且迄今公开的证据有限。我们需要知道落选候选人在数据中心问题上的立场，而不只是胜选者的立场。选民认为数据中心重要，并不能说明他们倾向于哪个方向。而且，尽管 41 项地方公投措施的成功率达 98%，仍很难判断计划建设的 600 多个数据中心会遭遇多大阻力。",
+    "真正重要的是，许多人显然接受了这一叙事，因为仅此一点就会影响政治和经济。再想想 Elon Musk 11 月 4 日在其社交平台 X 上的发帖：“现在把数据中心放到太空看起来相当有吸引力”，以及次日数据中心相关股票遭到的抛售。",
+    "随着 2028 年总统初选逐渐成为焦点，我认为我们应当预料到，许多民主党和共和党的有志者会在宣布参选时强调自己支持限制乃至禁止数据中心。",
+    "本文部分内容曾刊于 2026 年 10 月 26 日发表的一篇文章。",
+    "Barbara A. Trish 不为任何可能因本文获益的公司或组织工作、提供咨询、持有股份或接受资助，并已披露除学术任职外无其他相关隶属关系。"
+  ],
+  "vocab": [
+    {
+      "word": "ballot",
+      "meaning": "选票"
+    },
+    {
+      "word": "initiative",
+      "meaning": "公民动议"
+    },
+    {
+      "word": "restrict",
+      "meaning": "限制"
+    },
+    {
+      "word": "incumbent",
+      "meaning": "现任者"
+    },
+    {
+      "word": "guzzle",
+      "meaning": "大量消耗"
+    },
+    {
+      "word": "degradation",
+      "meaning": "恶化"
+    },
+    {
+      "word": "bipartisan",
+      "meaning": "跨党派的"
+    },
+    {
+      "word": "disparate",
+      "meaning": "迥然不同的"
+    }
+  ],
+  "author": "Barbara A. Trish, Professor of Political Science, Grinnell College",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/voters-rejected-data-centers-in-dozens-of-communities-fueling-the-narrative-that-opposition-to-the-ai-infrastructure-contributed-to-the-2026-blue-wave-295950",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5960",
+  "levelScore": 69.6,
+  "levelMethod": "readen-source-cefr"
+}

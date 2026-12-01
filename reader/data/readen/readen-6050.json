@@ -1,0 +1,88 @@
+{
+  "id": "readen-6050",
+  "readenId": "6050",
+  "title": "Microsoft identifies months-old bug as a root cause of global outage",
+  "titleZh": "微软认定一个存在数月的缺陷是全球大规模宕机的根本原因",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/16/microsoft-global-outage-cause",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "报告指出导致服务中断的三个因素：一个缺陷、内部连接故障和服务器容量",
+  "originalSummary": "Report identifies three factors that led to blackout: a bug, malfunctioning internal connections and server capacity",
+  "wordCount": 523,
+  "declaredWordCount": 526,
+  "complete": true,
+  "createdAt": "2026-11-16T20:54:40.000Z",
+  "paragraphs": [
+    "Microsoft has identified the root causes of the global outage that crippled Outlook, Exchange and a host of other vital office software last week.",
+    "The office software giant issued an initial report on Monday that identified three factors that led to the 24-hour blackout of its services: a months-old bug, malfunctioning internal connections , and server capacity. Each of these factors may have easily been resolved on their own, but, when taken together, they led to a major outage that was harder to mitigate, Microsoft executives said.",
+    "The disruption began Thursday with US users reporting interrupted access to their Outlook email accounts. As it continued into the next day, millions of people worldwide said they could not access their email in any capacity as well as other Office 365 services. Jails could not release prisoners, hospitals turned to paper records, schools lost contact with parents, and police departments could not receive crime reports. Microsoft said it had resolved the issue and restored service by Saturday, also issuing an apology. The company did not attribute the blackout to a cybersecurity breach.",
+    "Related: Microsoft outage shakes up companies, schools and local governments across US",
+    "In a post on X on Monday, Charles Lamanna, the executive vice-president of Copilot, Agents, and Platform at Microsoft, said there was a latent bug or defect from July that caused Microsoft’s servers to “become overwhelmed and unresponsive”.",
+    "Lamanna wrote that the company typically has two available networking gateways, or entry and exit points that connect separate systems and allow data to pass between them. However, one of them was not working for Microsoft Teams which overwhelmed the primary gateway. Subsequently, over 14% of the company’s server capacity was also not working due to an unrelated issue from the previous day.",
+    "“Taken together, the increased load and the reduced server capacity, caused the network gateway to encounter the latent bug from July,” Lamanna wrote. “This caused requests to build up until servers ultimately stopped responding. This occurred during the peak window of traffic in the United States.”",
+    "The company also had trouble mitigating the bug because it originated months before, Lamanna said, so it would not be easy as rolling back a recent change to undo the defect.",
+    "“Recovery took longer than usual because as servers returned to service, they were immediately overwhelmed by waiting traffic and became unresponsive again,” he wrote. “Our normally automated recovery processes were not designed to restore service from this broad unresponsive state. Additionally, since the main code defect was a latent bug from several months previous, our normal rollback, flighting, and feature flags were unable to quickly revert the change.”",
+    "The company plans to publish a final report which will include more information, he said.",
+    "Analysts say Microsoft’s global outage highlights the need for companies to examine how much they rely on a single operating system.",
+    "“This is a prime example of the importance of not only cyber resilience, but business resilience,” said Matt Hull, vice-president of cyber intelligence and response at NCC Group. “Reports that hospitals, schools and other essential services are affected demonstrate the wide impact that a system outage can have, regardless of the cause.”"
+  ],
+  "translations": [
+    "微软已查明上周导致 Outlook、Exchange 及其他许多关键办公软件瘫痪的全球性宕机的根本原因。",
+    "这家办公软件巨头周一发布初步报告，指出导致其服务中断 24 小时的三个因素：一个存在数月之久的缺陷、内部连接故障，以及服务器容量。微软高管表示，这些因素单独来看都不难解决，但叠加在一起就造成了一次更难缓解的重大宕机。",
+    "故障始于周四，美国用户报告 Outlook 邮箱访问中断。随着问题延续到第二天，全球数以百万计的人表示完全无法访问邮箱，也无法使用其他 Office 365 服务。监狱无法释放囚犯，医院改用纸质病历，学校与家长失去联系，警察部门无法接收犯罪报案。微软称已在周六解决问题并恢复服务，同时致歉。公司没有将此次中断归因于网络安全入侵。",
+    "相关报道：微软宕机冲击全美企业、学校和地方政府",
+    "周一，微软 Copilot、Agents 与平台业务执行副总裁 Charles Lamanna 在 X 上发帖称，有一个 7 月遗留的潜伏缺陷（latent bug），导致微软服务器“不堪重负、失去响应”。",
+    "Lamanna 写道，公司通常有两个可用的网络网关，即连接不同系统、允许数据在两者之间传输的入口和出口。然而，其中一个对 Microsoft Teams 而言无法工作，这使得主网关不堪重负。随后，由于前一天一个不相关的问题，公司超过 14% 的服务器容量同样无法使用。",
+    "“负载上升与服务器容量下降叠加在一起，使网络网关撞上了 7 月就存在的那个潜伏缺陷，”Lamanna 写道，“这导致请求不断堆积，直到服务器最终停止响应。这发生在美国流量高峰时段。”",
+    "Lamanna 表示，公司也难以缓解这个缺陷，因为它产生于数月之前，所以不可能像回滚最近的改动那样轻松地消除它。",
+    "“恢复耗时比平常更久，因为服务器恢复服务后立刻被等待中的流量淹没，再次失去响应，”他写道，“我们通常的自动化恢复流程并不是为从这种大范围无响应状态中恢复服务而设计的。此外，由于主要的代码缺陷是几个月前遗留的潜伏缺陷，我们常规的回滚、灰度发布和功能开关都无法快速撤销该变更。”",
+    "他说，公司计划发布一份包含更多信息的最终报告。",
+    "分析人士称，微软这次全球宕机凸显出企业有必要审视自己对单一操作系统的依赖程度。",
+    "“这是说明网络韧性乃至业务韧性都至关重要的一个典型例子，”NCC Group 网络情报与响应业务副总裁 Matt Hull 说，“有关医院、学校和其他基本服务受到影响的报道表明，无论原因是什么，一次系统宕机都可能造成广泛影响。”"
+  ],
+  "vocab": [
+    {
+      "word": "outage",
+      "meaning": "中断"
+    },
+    {
+      "word": "capacity",
+      "meaning": "容量"
+    },
+    {
+      "word": "mitigate",
+      "meaning": "减轻"
+    },
+    {
+      "word": "disruption",
+      "meaning": "干扰"
+    },
+    {
+      "word": "breach",
+      "meaning": "漏洞"
+    },
+    {
+      "word": "latent",
+      "meaning": "潜伏的"
+    },
+    {
+      "word": "overwhelmed",
+      "meaning": "不堪重负"
+    },
+    {
+      "word": "resilience",
+      "meaning": "韧性"
+    }
+  ],
+  "author": "Johana Bhuiyan",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/16/microsoft-global-outage-cause",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6050",
+  "levelScore": 61.4,
+  "levelMethod": "readen-source-cefr"
+}

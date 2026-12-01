@@ -1,0 +1,106 @@
+{
+  "id": "readen-5494",
+  "readenId": "5494",
+  "title": "NASA’s Swift telescope has burned up, months after a robot sent to save it failed – here’s why it’s so hard to boost a satellite",
+  "titleZh": "NASA 的 Swift 望远镜已经烧毁：前去救援的机器人失败数月之后，它没能撑住——为什么给卫星抬轨如此困难",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/nasas-swift-telescope-has-burned-up-months-after-a-robot-sent-to-save-it-failed-heres-why-its-so-hard-to-boost-a-satellite-295538",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "在轨道上撞一下航天器，它就可能开始失控翻滚。要救一颗正在下坠的卫星，救援者必须极其稳定、极其精准。",
+  "originalSummary": "If you bump a spacecraft in orbit, it may start tumbling uncontrollably. To save a falling satellite, the rescuer must be incredibly steady and precise.",
+  "wordCount": 912,
+  "declaredWordCount": 951,
+  "complete": true,
+  "createdAt": "2026-11-04T20:09:29.000Z",
+  "paragraphs": [
+    "NASA’s Neil Gehrels Swift Observatory took its last look at the sky on Oct. 20, 2026, while orbiting about 171 miles (275 kilometers) above Earth. NASA ended the telescope’s mission three days later, because Swift had sunk so low that drag from the thin air there meant its telescopes couldn’t hold steady. The telescope reentered the atmosphere on Nov. 4 above the North Sumatra region of Indonesia and largely burned up, an abrupt ending to two decades spent observing powerful cosmic explosions.",
+    "Swift’s reentry comes after a failed rescue mission in the summer of 2026. LINK, a commercial robotic spacecraft sent to raise Swift into a safer orbit, reentered Earth’s atmosphere in September. The machine designed to save a falling satellite burned up first.",
+    "As a Ph.D. candidate in aerospace engineering, I know that rescuing satellites is hard. I research how spacecraft approach and capture satellites, including objects that tumble uncontrollably.",
+    "Swift’s loss points to a new hazard for the young industry that repairs, refuels and moves spacecraft around in orbit. If something goes wrong, the spacecraft doing the rescuing can become another problem.",
+    "The plan was for LINK to approach Swift, grab it with one of its three robotic arms and fire its thrusters to push the telescope back up to about 373 miles (600 kilometers) above Earth’s surface, where it could keep observing for years.",
+    "In late July, LINK lost two of its three reaction wheels, which are heavy wheels inside a spacecraft that help it turn without using fuel. That loss, combined with problems with its propulsion system, sent the spacecraft into an uncontrolled spin.",
+    "Without working wheels, a spacecraft steers with its thrusters instead, and every burn spends propellant.",
+    "Engineers eventually slowed LINK’s rotation by firing its thrusters against the spin. NASA reported in August that they had cut its spin from about nine degrees per second to roughly one and a half degrees per second.",
+    "NASA and Katalyst Space, LINK’s builder, called off the capture and boost later in August. The team still flew LINK within 7.5 to 9 miles (12 to 15 kilometers) of Swift, where it deployed LINK’s three robotic arms and tested its electric thrusters. It never got close enough to grab the telescope.",
+    "A servicing spacecraft, like LINK, launches with a finite supply of propellant. Engineers split that fuel supply among the mission’s jobs, from reaching the target and approaching it safely to capturing it and moving it to a new orbit. They also pack some extra fuel in case of surprises.",
+    "Think of a tow truck that burns most of its gas getting itself out of a ditch. Even if it reaches a broken-down car, it may not have enough fuel left to tow it home.",
+    "That scenario is close to what happened to LINK. Even after engineers brought its spin under control, Katalyst said the spacecraft no longer had enough propellant to capture Swift and raise its orbit safely.",
+    "A fuel budget that covers only the planned steps leaves nothing for recovering from a fault. But every extra pound of propellant also makes a spacecraft heavier, and heavier spacecraft cost more to launch and take more fuel to move.",
+    "Starting in 2024, solar activity swelled Earth’s upper atmosphere, and the extra drag pulled Swift down faster than expected. Once NASA saw how quickly Swift was falling, the agency had to move fast to try to save the observatory. Space missions typically take years to develop and launch, but in this case, a slow, conventional development program risked arriving too late.",
+    "NASA awarded Katalyst a US$30 million contract in September 2025. The company had less than a year to design, build, test and launch LINK. LINK launched on July 3, 2026.",
+    "Speed comes with trade-offs. In engineering, a compressed schedule can leave less time for repeated testing, building spare hardware and planning recovery options. Public reports do not say whether that trade-off played any part in LINK’s faults.",
+    "NASA has said that even though LINK didn’t succeed, the effort gave the agency experience in quickly building, launching and operating a servicing spacecraft. Engineers also showed they could upload new control software to steady a damaged servicing spacecraft with the hardware it had left. And LINK tested its arms and fired all three thrusters at once in orbit.",
+    "While Swift was the most pressing case for a boost mission, it’s not the only one. NASA’s Hubble Space Telescope could one day use a similar boost, and news reports suggested it would have been next in line had this mission worked.",
+    "Future missions are pursuing two complementary approaches for rescuing satellites. Astroscale’s ELSA-M is built to capture satellites that carry a docking plate installed before launch, which would make it easier for a rescuer to snag and boost them if the satellite eventually got into trouble. The European Space Agency’s ClearSpace-1 is planned for 2029 and aims to capture the Proba-1 satellite, which doesn’t have a docking plate or anything to help ClearSpace-1 capture it, and remove it from orbit.",
+    "LINK’s mission showed that a rescue takes more than a robotic arm and enough thrust to reach a target. It also takes a servicer spacecraft that can stay stable, recover from its own faults and keep enough propellant reserved to finish the job. In Swift’s case, the rescuer fell short before the rescue could begin.",
+    "Wanjiku Chebet Kanjumba does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "2026年10月20日，NASA 的 Neil Gehrels Swift 天文台在距地面约171英里（275公里）的轨道上完成了最后一次巡天。三天后，NASA 结束了这台望远镜的任务，因为 Swift 已下沉得太低，稀薄大气产生的阻力使它无法保持稳定指向。11月4日，该望远镜在印度尼西亚北苏门答腊（North Sumatra）地区上空再入大气层，大部分烧毁，为其二十年观测宇宙剧烈爆发的工作画上突兀的句点。",
+    "Swift 再入之前，2026年夏天的一次救援任务已经失败。被派去把 Swift 推升到更安全轨道的商用机器人航天器 LINK，已于9月再入地球大气层。这台为拯救下坠卫星而造的机器，反而先一步烧毁了。",
+    "作为一名航空航天工程博士生，我知道救援卫星很难。我的研究方向是航天器如何接近并捕获卫星，包括那些正在失控翻滚的目标。",
+    "Swift 的损失，为这个尚属年轻的产业——在轨维修、加注燃料、搬运航天器——揭示出一种新的风险：一旦出岔子，负责救援的航天器自己就会变成新的麻烦。",
+    "按计划，LINK 应接近 Swift，用三条机械臂中的一条抓住它，再点火推进，把这台望远镜推回距地表约373英里（600公里）的轨道，让它还能继续观测多年。",
+    "7月下旬，LINK 的三台反作用轮中有两台失效。反作用轮是航天器内部的沉重飞轮，帮助它不耗燃料就能转向。这两台的失效，加上推进系统的问题，使航天器陷入失控旋转。",
+    "飞轮不能工作，航天器就只能靠推进器来调整姿态，而每一次点火都要消耗推进剂。",
+    "工程师最终通过逆着旋转方向点火，减缓了 LINK 的自转。NASA 在8月通报称，他们已把转速从约每秒9度降到约每秒1.5度。",
+    "8月晚些时候，NASA 与 LINK 的制造商 Katalyst Space 取消了捕获和推升计划。团队仍让 LINK 飞到距 Swift 7.5至9英里（12至15公里）的范围内，在那里展开 LINK 的三条机械臂并测试其电推进器。但它始终没能靠近到足以抓住望远镜的距离。",
+    "像 LINK 这样的服务航天器，发射时携带的推进剂是有限的。工程师要在任务的各个环节之间分配燃料：抵达目标、安全接近、捕获目标、把它送入新轨道，还要留出一部分以应对意外。",
+    "可以想象一辆拖车，为了把自己从沟里弄出来就烧掉了大半箱油。即便它赶到了抛锚的车旁，也可能已没有足够的油把它拖回家。",
+    "LINK 的遭遇与此十分接近。Katalyst 表示，即便工程师把自转控制住了，这艘航天器剩余的推进剂也已不足以安全地捕获 Swift 并抬升其轨道。",
+    "一份只覆盖计划步骤的燃料预算，没有给故障恢复留下余地。但每多带一磅推进剂，航天器就更重，而更重的航天器发射成本更高，移动时也更费燃料。",
+    "从2024年开始，太阳活动使地球高层大气膨胀，额外的阻力把 Swift 拖拽得比预期更快下坠。NASA 一旦发现 Swift 掉得这么快，就必须迅速行动，设法挽救这座天文台。航天任务通常需要数年研发和发射准备，但在这种情况下，按部就班的常规研制流程很可能赶不上。",
+    "2025年9月，NASA 把一份3000万美元的合同授予 Katalyst。该公司只有不到一年时间来完成 LINK 的设计、建造、测试和发射。LINK 于2026年7月3日升空。",
+    "追求速度总要付出代价。在工程上，被压缩的进度意味着留给反复测试、制造备份硬件和筹划故障恢复方案的时间更少。公开报道并未说明这种取舍是否与 LINK 的故障有关。",
+    "NASA 表示，尽管 LINK 未能成功，这次努力仍让该机构积累了快速建造、发射和运营服务航天器的经验。工程师还证明，他们可以上传新的控制软件，用受损服务航天器残存的硬件把它稳定下来。LINK 也在轨道上测试了机械臂，并同时点燃了三台推进器。",
+    "Swift 是最迫切需要抬轨的任务，但并非唯一一个。NASA 的哈勃空间望远镜（Hubble Space Telescope）有朝一日也可能需要类似的抬轨；有新闻报道称，如果这次任务成功，哈勃本该是下一个。",
+    "未来的救援任务正沿着两条互补的技术路线推进。Astroscale 的 ELSA-M 用于捕获那些在发射前就装好对接板的卫星——这些卫星日后一旦出问题，救援者就能更容易地抓住并推升它们。欧洲空间局（European Space Agency）的 ClearSpace-1 计划于2029年实施，目标是捕获 Proba-1 卫星并将其移出轨道，而这颗卫星既没有对接板，也没有任何便于 ClearSpace-1 捕获它的装置。",
+    "LINK 的任务说明，一次救援不只需要一条机械臂和足以抵达目标的推力。还需要一艘能保持稳定、能从自身故障中恢复，并留有足够推进剂把活干完的服务航天器。就 Swift 而言，救援者在救援真正开始之前就已经力有不逮。",
+    "Wanjiku Chebet Kanjumba 不为任何可能从本文获益的公司或组织工作、提供咨询、持有股份或接受资助，除学术任职外未披露其他相关利益关联。"
+  ],
+  "vocab": [
+    {
+      "word": "observatory",
+      "meaning": "天文台"
+    },
+    {
+      "word": "orbit",
+      "meaning": "轨道"
+    },
+    {
+      "word": "drag",
+      "meaning": "阻力"
+    },
+    {
+      "word": "reenter",
+      "meaning": "重返"
+    },
+    {
+      "word": "abrupt",
+      "meaning": "突然的"
+    },
+    {
+      "word": "tumble",
+      "meaning": "翻滚"
+    },
+    {
+      "word": "propulsion",
+      "meaning": "推进"
+    },
+    {
+      "word": "propellant",
+      "meaning": "推进剂"
+    }
+  ],
+  "author": "Wanjiku Chebet Kanjumba, Ph.D. Candidate in Aerospace Engineering, University of Florida",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/nasas-swift-telescope-has-burned-up-months-after-a-robot-sent-to-save-it-failed-heres-why-its-so-hard-to-boost-a-satellite-295538",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5494",
+  "levelScore": 49.9,
+  "levelMethod": "readen-source-cefr"
+}

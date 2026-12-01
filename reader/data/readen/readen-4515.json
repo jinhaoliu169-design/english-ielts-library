@@ -1,0 +1,86 @@
+{
+  "id": "readen-4515",
+  "readenId": "4515",
+  "title": "Haiyang Starts Two More Reactors in Push for World's Largest Passive Nuclear Site",
+  "titleZh": "海阳两台新机组动工，瞄准全球最大非能动核电基地",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "山东海阳核电三期 10 月 31 日开工，两台 CAP1000 机组单机功率提升至 130 万千瓦。建成后，该基地将成为全球最大的非能动核电基地。",
+  "originalSummary": "Construction began on Oct. 31 on two more reactors at Shandong's Haiyang plant, each rated at 1.30 gigawatts. Once running, they are meant to make the site the world's largest nuclear base built entirely on passive pressurized-water technology.",
+  "wordCount": 424,
+  "declaredWordCount": 424,
+  "complete": true,
+  "createdAt": "2026-11-01T00:31:03.820Z",
+  "paragraphs": [
+    "Construction started on Oct. 31 at the Haiyang nuclear station in Shandong province, eastern China, where two more reactors are to make the site the world's largest fleet built entirely on passive pressurized-water technology. The units, numbered 5 and 6, won State Council approval in late April 2025 and have since been issued construction permits, making them the first nuclear project to break ground in the province during the country's 15th Five-Year Plan period.",
+    "The reactors use the CAP1000, a domestically built third-generation design. Engineers have raised the rated output of each unit to 1.30 gigawatts, from 1.25 gigawatts for the CAP1000 units in the site's second phase, and the operator, the Shandong arm of State Power Investment Corporation, says the change lifts the efficiency with which energy and resources are used. The new units will also provide clean heating to five county-level cities.",
+    "What sets the design apart is its passive safety. Its systems do not depend on pumps and valves driven by alternating current. Even if a plant loses every source of power, on-site and off-site alike, it can keep the core cool and the containment intact for 72 hours using only gravity and natural circulation, without any action by operators.",
+    "The Haiyang site is laid out for six million-kilowatt-class units across three phases, for 7.6 gigawatts in total. Units 1 and 2 came online in October 2018 and January 2019. Units 3 and 4 are in main construction and are expected to enter service in 2027. With the third pair now under way, the station enters a period of building and operating several reactors at once.",
+    "Once units 5 and 6 are running, the station is projected to produce 60.9 billion kilowatt-hours of electricity a year and to serve more than 150 million square meters of heating across 25 county-level cities. That would save about 18.56 million tons of standard coal and avoid roughly 48.63 million tons of carbon dioxide annually.",
+    "Heating is not a side business here. A plant built alongside the first phase began supplying heat in 2019 as the country's first commercial nuclear heating project. A second expansion in 2021 made Haiyang the first city in China to be heated with zero carbon, and a third in 2023 carried the network across municipal lines; it now covers some 400,000 residents in Haiyang and nearby Rushan. The new reactors will stretch that radius and the number of towns it reaches.",
+    "The third phase is also a test of ownership. Its shareholding structure keeps state entities in control while private shareholders hold minority stakes, a setup officials describe as a model exploration of how private capital can join major national clean-energy projects in the nuclear sector."
+  ],
+  "translations": [
+    "10 月 31 日，位于中国东部山东省的海阳核电站正式开工两台新机组，这两台机组建成后，该厂址将成为全球规模最大的、完全采用非能动压水堆技术的核电基地。此次开工的 5、6 号机组于 2025 年 4 月下旬获国务院核准，随后取得建造许可证，也是山东省在“十五五”期间首个开工的核电项目。",
+    "机组采用国产化的三代核电技术 CAP1000。工程师把单台机组的额定电功率从二期 CAP1000 机组的 125 万千瓦提升到 130 万千瓦。业主方国家电投山东核电表示，这一改动提高了能源与资源的利用效率；新机组还将为 5 个县级市提供清洁供暖。",
+    "这套设计的不同之处在于非能动安全。其系统不依赖由交流电驱动的泵和阀门：即便厂内厂外电源全部丧失，也能仅靠重力和自然循环，在 72 小时内维持堆芯冷却与安全壳完整，全程无需操纵员干预。",
+    "海阳厂址按三期规划建设 6 台百万千瓦级机组，总装机 760 万千瓦。一期 1、2 号机组已分别于 2018 年 10 月和 2019 年 1 月投产；二期 3、4 号机组处于主体工程建设阶段，预计 2027 年投运。随着第三对机组开工，海阳进入群堆建设与群堆运行并行的阶段。",
+    "5、6 号机组投运后，海阳核电年发电量预计可达 609 亿千瓦时，供热面积超过 1.5 亿平方米，覆盖 25 个县级市，每年可节约标准煤约 1856 万吨、减排二氧化碳约 4863 万吨。",
+    "核能供热在海阳并非副业。依托一期机组建设的供热工程于 2019 年投运，是我国首个核能商用供热项目；2021 年的扩建使海阳成为我国首个“零碳”供暖城市；2023 年的又一次扩容把管网延伸到相邻城市，目前为海阳、乳山两市约 40 万居民供暖。新机组将进一步扩大供热半径和覆盖城镇数量。",
+    "三期工程同时也是股权结构上的一次试验。其股权安排由国家资本控股、民间资本参股，官方将其表述为核电领域支持民间资本参与国家重大清洁能源项目的典型探索。"
+  ],
+  "vocab": [
+    {
+      "word": "break ground",
+      "meaning": "破土动工"
+    },
+    {
+      "word": "fleet",
+      "meaning": "机队；（核电）机组群"
+    },
+    {
+      "word": "rated output",
+      "meaning": "额定功率"
+    },
+    {
+      "word": "efficiency",
+      "meaning": "效率"
+    },
+    {
+      "word": "passive",
+      "meaning": "非能动的；被动的"
+    },
+    {
+      "word": "containment",
+      "meaning": "安全壳；封闭结构"
+    },
+    {
+      "word": "natural circulation",
+      "meaning": "自然循环"
+    },
+    {
+      "word": "radius",
+      "meaning": "半径；覆盖范围"
+    },
+    {
+      "word": "standard coal",
+      "meaning": "标准煤"
+    },
+    {
+      "word": "shareholders",
+      "meaning": "股东"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4515",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 45.6,
+  "levelMethod": "readen-source-cefr"
+}

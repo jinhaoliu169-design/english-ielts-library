@@ -1,0 +1,86 @@
+{
+  "id": "readen-133",
+  "readenId": "133",
+  "title": "McKinsey Puts a Simulated Client in the Interview Room",
+  "titleZh": "麦肯锡把模拟客户请进面试现场",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "麦肯锡在部分初级咨询岗位面试中试水十分钟的 AI 客户模拟，合伙人在场观察候选人如何应对追问与信息变化。公司强调虚拟形象不打分，只为看清临场反应。",
+  "originalSummary": "McKinsey is testing a ten-minute AI client simulation in interviews for junior consulting roles, with partners watching how candidates handle pushback and shifting information. The firm says the avatar does not grade anyone; the point is to see how applicants think on their feet.",
+  "wordCount": 572,
+  "declaredWordCount": 572,
+  "complete": true,
+  "createdAt": "2026-10-15T00:30:51.219Z",
+  "paragraphs": [
+    "Getting a junior job at McKinsey now involves a new kind of stress test: a ten-minute argument with an artificial client. The consulting giant is adding a simulated client conversation to the interview process for some entry-level candidates this fall, asking applicants to handle a fictional stakeholder who may push back, demand evidence, or change the subject without warning. The exercise is designed to reveal how candidates think on their feet and how they would behave in front of a paying client. Partners and interviewers watch the exchange in person.",
+    "The conversation happens on a laptop inside an actual McKinsey office, after the traditional case interview in which candidates solve a business problem in real time. A digital avatar plays the client. McKinsey says the avatar has been trained on several client personality types, including the scholarly sort who wants to understand the guts of a recommendation before accepting it. The tool does not grade anyone. Its job is to create a plausible scene, leaving judgment to the humans in the room.",
+    "Saleem Zafar, a Dallas-based partner who helped design the pilot, said the aim is not to simulate a client who loses their temper or sets verbal traps. Instead, the avatar is meant to reproduce the kind of encounter that accounts for roughly four out of five situations consultants face day to day. What interviewers listen for, he said, is whether a candidate picks up the important detail in what the client just said and answers it, or quietly ignores it; whether the candidate clings to a prepared script and forces it on the client; and how quickly the candidate adjusts when new information arrives.",
+    "The pilot is running this fall in selected North American offices, with undergraduates applying for business analyst positions. McKinsey expects several hundred candidates to take part. If the results look good, the firm intends to extend the format to other roles next year.",
+    "The change reflects a wider scramble in hiring. Employers across industries are reworking how they assess people as AI tools become part of the job, adding automated screening on one side and cheating detection on the other. McKinsey's motive is narrower. Blair Ciesil, who co-leads global recruiting, said the simulation lets the firm gauge how a candidate deals with people without the distorting effect of rehearsal. Many applicants arrive with a polished pitch they have delivered dozens of times. The experience may be impressive, she suggested, but it hides the underlying person, making it harder for interviewers to see what a candidate is really like.",
+    "Zafar offered a hypothetical. A city hires McKinsey to advise on where to build a new sports stadium. The avatar plays the mayor, who has her own priorities and wants a recommendation, then raises fresh concerns or adds context as the consultant talks. The candidate has to absorb each new piece and respond, rather than march through a memorized deck.",
+    "Not every employer is eager to put AI in the hiring loop. Some worry about baked-in bias or about running afoul of fast-moving rules on automated hiring. McKinsey's partners argue the opposite: role-play sessions vary with the temperament of the human interviewer, and a consistent virtual client could make the process fairer. Underlying all of it is the question Zafar says hiring always tries to answer — whether someone will be able to do the job — and, increasingly, what that person is actually like when the script runs out."
+  ],
+  "translations": [
+    "如今，想拿下麦肯锡的初级岗位，得先过一道新关卡：和一位人工智能客户辩论十分钟。这家咨询巨头今年秋季在部分初级岗位的面试中加入了模拟客户对话，让应聘者面对一位虚构的利益相关方——对方可能反问、索要依据，也可能毫无预兆地转移话题。这一环节用来考察候选人临场应变的能力，以及他们在付费客户面前会有怎样的表现。合伙人和其他面试官会全程在场旁观。",
+    "对话在麦肯锡真实的办公室里通过笔记本电脑进行，安排在传统的案例面试之后——候选人要在案例面试中现场解决一个商业问题。数字虚拟形象扮演客户。麦肯锡称，这个形象学习过多种客户性格类型，其中一种像学者，在接受建议之前要先弄清方案的里里外外。这套工具本身不给任何人打分，它的任务只是搭出一个可信的场景，评判仍交给在场的人。",
+    "参与设计该试点的达拉斯办公室合伙人萨利姆·扎法尔表示，目的并不是模拟一个情绪失控、或故意在言语里设套的客户。虚拟形象要还原的，是顾问日常工作中大约五分之四场合都会遇到的那种交谈。他说，面试官留意的是：候选人有没有抓住客户刚说出的关键细节并作出回应，还是悄悄忽略过去；会不会死守一份准备好的说辞硬塞给客户；以及当新信息出现时，候选人调整得有多快。",
+    "该试点今年秋季在北美部分办公室开展，对象是申请商业分析师岗位的本科生。麦肯锡预计将有数百名候选人参与。如果效果理想，公司打算明年把这种形式推广到其他岗位。",
+    "这一变化折射出招聘领域更广泛的角力。随着 AI 工具成为工作的一部分，各行各业的企业都在重新设计评估人的方式，一边加装自动化筛选，一边部署防作弊检测。麦肯锡的动机要具体得多。负责全球招聘工作的联合负责人布莱尔·西塞尔说，模拟让公司可以在不受演练干扰的情况下，衡量候选人跟人打交道的能力。许多应聘者带着一套打磨过、讲过几十遍的说辞前来。她表示，这些经历也许很亮眼，却掩盖了背后那个真实的人，让面试官更难看清候选人的本来面目。",
+    "扎法尔举了一个假设场景：某座城市聘请麦肯锡，为新体育场馆的选址提供建议。虚拟形象扮演市长，她有自己的优先考量，也想听到建议，但在顾问陈述的过程中会不断提出新的顾虑或补充背景。候选人必须接住每一块新信息并作出回应，而不能照着背熟的方案一路讲下去。",
+    "并非所有雇主都急于把 AI 放进招聘流程。有人担心算法自带偏见，也担心触碰快速变化的自动化招聘规则。麦肯锡的合伙人给出的理由恰恰相反：角色扮演的松紧程度会随人类面试官的性格而变，一个表现稳定的虚拟客户反而可能让流程更公平。而在这一切背后，是扎法尔所说的招聘始终想回答的问题——这个人将来能不能胜任这份工作；以及越来越多地被追问的另一层：当准备好的稿子用完之后，这个人究竟是什么样子。"
+  ],
+  "vocab": [
+    {
+      "word": "think on their feet",
+      "meaning": "临场应变，反应敏捷"
+    },
+    {
+      "word": "push back",
+      "meaning": "反对，反驳；抵制"
+    },
+    {
+      "word": "plausible",
+      "meaning": "貌似合理的，可信的"
+    },
+    {
+      "word": "rehearsal",
+      "meaning": "排练，演练"
+    },
+    {
+      "word": "polished",
+      "meaning": "打磨过的，圆熟老练的"
+    },
+    {
+      "word": "gauge",
+      "meaning": "判断，衡量"
+    },
+    {
+      "word": "clings to",
+      "meaning": "固守，紧抱不放"
+    },
+    {
+      "word": "temperament",
+      "meaning": "性情，性格"
+    },
+    {
+      "word": "running afoul of",
+      "meaning": "触犯，与……发生冲突"
+    },
+    {
+      "word": "baked-in",
+      "meaning": "固有的，内置的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/133",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.7,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-6754",
+  "readenId": "6754",
+  "title": "A Botnet Is Faking 40 Billion Ad Requests a Day From Cheap TVs",
+  "titleZh": "一个僵尸网络，每天伪造 400 亿次广告竞价",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "BADBOX 僵尸网络在去年打击后卷土重来：BADBOX 3.0 通过感染廉价安卓手机、平板与电视盒子，每天生成多达 400 亿次虚假广告竞价请求，占某安全平台监测到的联网电视广告流量 4% 以上，规模为此前纪录保持者 VASTFLUX 的 3 倍。研究者建议只买正规渠道的认证设备并开启 Play Protect。",
+  "originalSummary": "After last year's takedowns the operators rebuilt. At its peak it accounted for over 4% of the connected-TV ad traffic one security firm monitors.",
+  "wordCount": 330,
+  "declaredWordCount": 330,
+  "complete": true,
+  "createdAt": "2026-11-22T10:31:47.103Z",
+  "paragraphs": [
+    "A botnet called BADBOX is back. After being hit hard last year, it has rebuilt itself and is now producing as many as 40 billion fake ad bid requests a day from infected Android devices, according to the security firm HUMAN. That is the largest advertising fraud operation ever publicly disclosed.",
+    "BADBOX was first spotted in early 2023, when researchers found malware pre-installed on a cheap T95 Android TV box bought from Amazon. By December 2024, Germany's cyber security agency was warning that tens of thousands of devices were infected.",
+    "In March 2025, HUMAN and Shadowserver cut more than 500,000 infected devices off from the servers controlling them. Google removed 24 apps from the Play Store that spread the malware, and later sued the people running the network. By April 2025 the second version of the botnet had still reached more than 10 million Android-based devices.",
+    "None of that ended it. The operators built BADBOX 3.0 and expanded the fraud. At its peak the network generated about 40 billion bid requests a day — more than 4% of all connected-TV ad traffic that HUMAN's platform watches, and three times the volume of VASTFLUX, the previous record holder.",
+    "The method of spreading is much the same. Attackers infect cheap phones, tablets and TV boxes running the open-source version of Android, add them to the network, and use them for ad fraud and as a proxy for other traffic.",
+    "Earlier this month HUMAN took part in a Google action against related XCPE malware. Several command-and-control domains used by BADBOX 3.0 were shut down, and one repository used to distribute the malware was taken offline. HUMAN's systems now filter the fake ad traffic it sees.",
+    "The company warns that this will probably not be the end either, since the operators have rebuilt their infrastructure after every previous takedown. For ordinary buyers the advice is simple: buy certified Android devices from known manufacturers through ordinary retail channels, check that Google Play Protect is supported and switched on, and be careful with cheap TV boxes from unknown sellers."
+  ],
+  "translations": [
+    "一个叫 BADBOX 的僵尸网络回来了。据安全公司 HUMAN 说，它在去年遭到重创之后重建了自己，如今每天从被感染的安卓设备上产生多达 400 亿次虚假广告竞价请求。这是已公开披露过的最大规模广告欺诈活动。",
+    "BADBOX 最早在 2023 年初被发现，当时研究人员在一台从亚马逊买的廉价 T95 安卓电视盒子里发现预装恶意软件。到 2024 年 12 月，德国网络安全机构已警告有数万台设备被感染。",
+    "2025 年 3 月，HUMAN 与 Shadowserver 切断了超过 50 万台受感染设备与控制它们的服务器之间的联系。谷歌从 Play 商店下架了 24 款传播该恶意软件的应用，随后起诉了运营这个网络的人。到 2025 年 4 月，第二代僵尸网络仍已感染超过 1000 万台基于安卓的设备。",
+    "这些都没有终结它。运营者做出了 BADBOX 3.0，并扩大了欺诈规模。在高峰时，这个网络每天产生约 400 亿次竞价请求——超过 HUMAN 平台监测到的联网电视广告流量的 4%，是此前纪录保持者 VASTFLUX 的三倍。",
+    "传播方式与之前大致相同。攻击者感染运行开源版安卓的廉价手机、平板与电视盒子，把它们加入网络，用于广告欺诈，也当作其他流量的代理。",
+    "本月早些时候，HUMAN 参与了谷歌针对相关 XCPE 恶意软件的一次行动。BADBOX 3.0 使用的多个命令与控制域名被关闭，一个用于分发该恶意软件的代码仓库也被下线。HUMAN 的系统现在会过滤它看到的虚假广告流量。",
+    "该公司警告说，这大概也不是终点，因为运营者在每一次打击之后都重建了基础设施。对普通买家来说，建议很简单：从正规零售渠道购买知名厂商的认证安卓设备，确认支持并已开启 Google Play Protect，对来源不明的廉价电视盒子保持警惕。"
+  ],
+  "vocab": [
+    {
+      "word": "botnet",
+      "meaning": "僵尸网络"
+    },
+    {
+      "word": "bid request",
+      "meaning": "竞价请求"
+    },
+    {
+      "word": "fraud",
+      "meaning": "欺诈"
+    },
+    {
+      "word": "infect",
+      "meaning": "感染"
+    },
+    {
+      "word": "take down",
+      "meaning": "取缔；下架"
+    },
+    {
+      "word": "proxy",
+      "meaning": "代理"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露"
+    },
+    {
+      "word": "pre-installed",
+      "meaning": "预装的"
+    },
+    {
+      "word": "certified",
+      "meaning": "认证的"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6754",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 42.5,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "c0d7079e-0b07-4469-90b7-6f8c9368d92c",
+  "title": "Severe Weather Threat Across Multiple U.S. States",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "其他",
+  "source": "Englio",
+  "reference": "Englio",
+  "sourceUrl": "https://englio.ai/article/c0d7079e-0b07-4469-90b7-6f8c9368d92c",
+  "sourceHome": "https://englio.ai",
+  "summary": "美国气象预报员警告本周末多个州面临龙卷风威胁，密苏里州已出现至少五个龙卷风。阿拉巴马州和密苏里州已宣布进入紧急状态，风暴系统预计将向东部海岸移动。",
+  "wordCount": 241,
+  "declaredWordCount": 217,
+  "complete": true,
+  "createdAt": "2026-02-23T14:08:23.855549+00:00",
+  "paragraphs": [
+    "U.S. weather forecasters warned of the threat of tornados in multiple states this weekend following at least five twisters in the state of Missouri on Friday. Friday's storms left some 100,000 buildings without power as severe weather continued into the night.",
+    "The tornado risk was expected to continue into the weekend in a slew of states including Mississippi, Louisiana and Alabama. Accuweather predicted the storm risk to peak from Saturday afternoon to Saturday night.",
+    "The National Weather Service warned of heavy thunderstorms from the Midwest to the Mississippi Valley, bringing with them the chance of flash flooding, power outages, downed trees and travel disruptions.",
+    "In Alabama, Governor Kay Ivey issued a state of emergency on Friday, extending into Sunday. In her proclamation, she said \"this severe weather could cause significant damage to public and private property and poses a danger to the health and safety of the people of Alabama, including potential disruption of essential utility systems, personal injury and loss of life.\" The proclamation means the state National Guard will be on alert and could be activated. Missouri also declared a state of emergency.",
+    "Forecasters expect the thunderstorms to swamp the South and move toward the East Coast on Saturday night into Sunday. Although the tornado threat is expected to decrease, the East Coast will likely face hail and potentially damaging wind gusts.",
+    "The storm system is expected to move off into the Atlantic Ocean sometime Sunday night into Monday."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 24.6,
+  "levelMethod": "full-text-cefr-v1"
+}

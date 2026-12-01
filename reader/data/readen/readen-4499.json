@@ -1,0 +1,86 @@
+{
+  "id": "readen-4499",
+  "readenId": "4499",
+  "title": "Intel's data-center boom drives 21% revenue growth and a 15-year high",
+  "titleZh": "英特尔数据中心业务猛增，营收同比增长 21%，创十五年新高",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "英特尔第三财季营收 165 亿美元，同比增长 21%，其中数据中心与人工智能业务营收 73 亿美元、增长近 80%，为十五年来最强增速。",
+  "originalSummary": "Intel's third-quarter revenue rose 21 percent to $16.5 billion, powered by a data-center unit that grew nearly 80 percent — its strongest expansion in fifteen years. The company also said its newest manufacturing nodes are ramping and that newer chip lines are gaining momentum.",
+  "wordCount": 560,
+  "declaredWordCount": 560,
+  "complete": true,
+  "createdAt": "2026-10-30T00:31:13.157Z",
+  "paragraphs": [
+    "Intel's data-center business grew at its fastest pace in fifteen years last quarter, lifting company revenue to $16.5 billion, a 21 percent increase that beat expectations. The surge came from the Data Center and AI group, known as DCAI, which chief executive Lip-Bu Tan called the standout performer of the period on the earnings call. The numbers cover the thirteen weeks from late June to late September, Intel's third quarter of fiscal 2026.",
+    "DCAI brought in $7.3 billion, up almost 80 percent from a year earlier, and posted an operating profit of $3 billion — 42 percent of the segment's revenue and $600 million more than in the preceding quarter. Granite Rapids, built on the Intel 3 process, is among the fastest-ramping server products the company has fielded, Tan said. Clearwater Forest, the first server chip made on Intel 18A, is now shipping and contributing revenue. Demand for 2027 looks strong, especially for high-density CPUs and rack-scale infrastructure for agentic AI workloads.",
+    "Intel used the call to make a broader case about how AI infrastructure will be built. GPUs are well suited to the 'thinking' part of AI workloads, the company argues, while CPUs handle lookup-style tasks with better energy efficiency. Even on a conservative reading of the numbers, Intel reckons the total addressable market for CPUs aimed at digital agents will be large over the next five years. The pitch matters because Intel is trying to persuade customers that not every AI dollar has to be spent on accelerators.",
+    "Purpose-built silicon remains Intel's fastest-growing line. The business has tripled over the past three years, and management expects it to triple again within a few years. Alongside it, Intel is betting on advanced packaging and external wafer foundry services, each framed as a ten-billion-dollar opportunity. Revenue from those areas is still small, but the momentum is real.",
+    "The client side was more mixed. Revenue at the Client Computing and Physical AI group fell 5 percent year over year, yet AI PC sales rose 35 percent. Edge computing proved resilient, and Intel says it keeps winning new design projects in edge and physical AI. Panther Lake, the client chip built on Intel 18A, has finished its production ramp. Wildcat Lake sold out, with shipments up roughly 70 percent sequentially, and Nova Lake — the first 18A-P client part — is running ahead of schedule; Intel expects it to land twice as many customer design wins at launch as Panther Lake did.",
+    "Manufacturing metrics improved too. Yields on Intel 3 and Intel 18A kept climbing, with 18A notching a double-digit gain, and wafer output at both nodes came in above internal forecasts. Intel 18A-P is on track to appear in an internal product by the end of the year, while external customer engagements widen. The next-generation Intel 14A node is proceeding on plan: in October the company handed selected customers a 0.9 version of its process design kit, which it says met industry standards for yield and performance when released.",
+    "All of this sits on top of an 18-month overhaul. Intel has reduced headcount, stripped out layers of middle management, streamlined its product line and rewritten its product and foundry roadmaps in an effort to put engineering back at the center of the company. Executives are careful to say that plenty of work remains. But with three new ten-billion-dollar bets — purpose-built chips, advanced packaging and outside foundry customers — the company finally has growth stories beyond its traditional x86 CPU franchise."
+  ],
+  "translations": [
+    "上个季度，英特尔数据中心业务创下十五年来最快增速，推动公司营收达到 165 亿美元，同比增长 21%，超出市场预期。这轮增长主要来自数据中心与人工智能事业部（DCAI），首席执行官陈立武在财报电话会议上称其为本季度最大亮点。财报涵盖 6 月下旬至 9 月下旬的十三周，即英特尔 2026 财年第三财季。",
+    "DCAI 当季营收 73 亿美元，同比增长近 80%，营业利润 30 亿美元，相当于该板块营收的 42%，比上一季度多出 6 亿美元。陈立武表示，采用 Intel 3 制程的 Granite Rapids 是公司爬坡最快的服务器产品之一；首款基于 Intel 18A 的服务器芯片 Clearwater Forest 已经开始出货并确认收入。2027 年的需求看起来很强劲，尤其是面向高密度 CPU 和承载 AI 智能体的机架级基础设施。",
+    "英特尔借这次电话会议阐述了它对 AI 基础设施的一套更宏观的判断：GPU 擅长承担 AI 中“思考”的那部分工作，而 CPU 处理查找类任务时能效更高。即使按保守估算，英特尔也认为未来五年面向数字智能体的 CPU 可寻址市场（TAM）相当可观。这一说法之所以重要，是因为英特尔需要让客户相信，投向 AI 的每一美元未必都要花在加速器上。",
+    "专用定制芯片仍是英特尔增长最快的业务。过去三年其规模扩大至原来的三倍，管理层预计未来几年还能再翻两番。与此同时，英特尔押注先进封装和对外晶圆代工，把这两项都视为百亿美元级别的机会。这些业务目前的营收还很小，但增长动能实实在在。",
+    "客户端业务表现不一。客户端计算与物理 AI 事业部营收同比下降 5%，但 AI PC 营收增长 35%。边缘计算展现出韧性，英特尔称在边缘和物理 AI 领域持续获得新的客户设计项目。基于 Intel 18A 的客户端芯片 Panther Lake 已完成量产爬坡。Wildcat Lake 直接售罄，出货量环比增长约 70%；首款 18A-P 客户端芯片 Nova Lake 研发进度超前，英特尔预计其上市时的客户设计导入数量将是 Panther Lake 的两倍。",
+    "制造端指标同样改善。Intel 3 与 Intel 18A 的良率继续提升，其中 18A 实现两位数幅度改善，两个节点的晶圆产出都高于内部预期。Intel 18A-P 按计划将在年底落地于内部产品，外部客户合作也在扩大。下一代 Intel 14A 节点进度正常：10 月公司向特定客户交付了 0.9 版工艺设计套件（PDK），并称该套件在发布时即达到行业良率与性能标准。",
+    "这一切建立在为期 18 个月的重整之上。英特尔缩减了员工规模，砍掉冗余的中层，精简产品线，并重新制定了产品与代工路线图，试图让工程文化重新回到公司中心。管理层谨慎地表示仍有大量工作要做。但凭借专用定制芯片、先进封装和外部代工客户这三项百亿美元级的新赌注，公司终于在主力的 x86 CPU 之外有了增长故事。"
+  ],
+  "vocab": [
+    {
+      "word": "surge",
+      "meaning": "激增；猛涨"
+    },
+    {
+      "word": "ramp",
+      "meaning": "（产能）爬坡"
+    },
+    {
+      "word": "yield",
+      "meaning": "良率；成品率"
+    },
+    {
+      "word": "foundry",
+      "meaning": "晶圆代工；代工厂"
+    },
+    {
+      "word": "purpose-built",
+      "meaning": "专用定制的"
+    },
+    {
+      "word": "resilient",
+      "meaning": "有韧性的；抗压的"
+    },
+    {
+      "word": "sequentially",
+      "meaning": "环比地"
+    },
+    {
+      "word": "momentum",
+      "meaning": "势头；动能"
+    },
+    {
+      "word": "agentic",
+      "meaning": "智能体的；具备自主行动能力的"
+    },
+    {
+      "word": "overhaul",
+      "meaning": "全面改革；大修"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4499",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 54.3,
+  "levelMethod": "readen-source-cefr"
+}

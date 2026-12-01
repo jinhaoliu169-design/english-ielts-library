@@ -1,0 +1,28 @@
+{
+  "id": "30f51769-0063-49d9-8a4a-7b5c605cb104",
+  "title": "Rediscovery of 77-Year-Old Humpback Whale Recording",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "Scientific American",
+  "reference": "Scientific American",
+  "sourceUrl": "https://englio.ai/article/30f51769-0063-49d9-8a4a-7b5c605cb104",
+  "sourceHome": "https://www.scientificamerican.com/",
+  "summary": "研究人员重新发现了一段77年前的座头鲸录音，这是现存最古老的鲸鱼录音。这段录音有助于研究鲸鱼声音随时间的变化，并评估人类活动对海洋声景的影响。",
+  "wordCount": 361,
+  "declaredWordCount": 324,
+  "complete": true,
+  "createdAt": "2026-02-24T08:28:46.131735+00:00",
+  "paragraphs": [
+    "Researchers have rediscovered a 77-year-old recording of a haunting song that now has been determined to have come from a humpback whale. On March 7, 1949, researchers at the Woods Hole Oceanographic Institution (WHOI) were stationed on a boat called the R/V Atlantis that was sailing off the coast of Bermuda. They lowered a primitive underwater recording setup into the ocean, and a boxy machine more regularly found in offices began etching the sounds of the sea—a chorus of eerie howls and rustling waves—into a thin plastic disk. That disk made its way to WHOI’s archives in Massachusetts, where it sat, an overlooked relic of the earliest days of underwater acoustic recording.",
+    "Fast-forward nearly eight decades, and experts at WHOI have rediscovered the recording and determined it’s probably the oldest whale recording still in existence. The likely vocalist? A humpback whale (Megaptera novaeangliae).",
+    "The scientists who stumbled on the rare recording are eager to use it for science. “Data from this time period simply don’t exist in most cases,” said Laela Sayigh, a marine bioacoustician at WHOI, in a statement. “This recording can provide insight into how humpback whale sounds have changed over time, as well as serving as a baseline for measuring how human activity shapes the ocean soundscape.”",
+    "The recording dates to a time when the North Atlantic Ocean’s humpback whales were struggling because of decades of commercial whaling. By 1955, the population had likely fallen below 1,000 animals, experts have since estimated. And although humpback whales are due for a thorough census, even outdated estimates suggest there are at least 20 to 25 times the number of these animals in the region today.",
+    "But there are still concerns about the whales and other marine species because of shipping and water pollution, as well as noise pollution, which is thought to interfere with the whales’ ability to “talk” to one another through their songs.",
+    "Humpback whales are found in every ocean and take one of the longest migrations of any mammal, swimming 5,000 miles from the tropical waters where they breed to colder waters where they feast on krill and small fish that they filter through the sievelike baleen plates in their mouth."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 27.44,
+  "levelMethod": "full-text-cefr-v1"
+}

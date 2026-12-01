@@ -1,0 +1,86 @@
+{
+  "id": "readen-749",
+  "readenId": "749",
+  "title": "Chinese AI tokens shed their discount as prices and speed both double",
+  "titleZh": "中国大模型词元不再廉价，价格与速度双双翻倍",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国信通院等机构发布的监测报告显示，2026 年国内大模型词元均价接近翻倍，两年价格战之后价格明显回升，吞吐速度也翻倍至每秒 78.23 个词元。报告还发现，同一开源模型在不同平台上的性能差距可接近一倍。",
+  "originalSummary": "A monitoring report from Chinese industry research bodies finds that domestic AI token prices nearly doubled in 2026 after two years of price competition, while output throughput also doubled. It also finds wide performance gaps between platforms serving identical models.",
+  "wordCount": 612,
+  "declaredWordCount": 612,
+  "complete": true,
+  "createdAt": "2026-10-23T04:30:40.759Z",
+  "paragraphs": [
+    "China's cheapest AI tokens are getting more expensive. A monitoring report released in late October by the China Academy of Information and Communications Technology and two partner bodies found that the normalized average price of domestic model services — a standardized figure that lets models with different pricing structures be compared — has risen to 13.46 yuan this year from 6.8 yuan in the second half of 2025, a near doubling that follows two years of relentless price competition. Speed improved just as sharply: in August the average output rate across domestic models reached 78.23 tokens per second, more than double the 38.25 average recorded in 2025.",
+    "The report was compiled by the academy's artificial intelligence institute, a government-backed key laboratory for model evaluation and the China AI Industry Development Alliance, and covers token services from January through August 2026. Its premise is that tokens, the units in which model usage is metered, have become the hinge between a laboratory technology and a commercial product — yet buyers still have no intuitive way to compare what rival platforms actually deliver. The authors score services on call success rates, output throughput, the wait before the first token arrives, stability, price and context window, then use the results to point the industry at what to improve next.",
+    "Demand explains much of the pressure. Chinese users consumed roughly 500 trillion tokens a day in June, nearly four times the level of December 2025, as a growing crowd of model-as-a-service vendors sells access through public cloud APIs. That volume makes tokens the commodity the market actually trades, and it raises the stakes on a question the report returns to again and again: which platform to buy them from.",
+    "For anyone choosing a supplier, the report's most useful finding may be how little a model's name tells you. The authors compared four open-source families — DeepSeek, Qwen, GLM and Kimi — as served by third-party clouds against the same models on their developers' own platforms. Some third-party offerings beat the official service outright, and throughput for an identical model can differ by nearly a factor of two from one host to the next. The explanation is unglamorous: each operator applies its own inference acceleration, optimization work and cost controls, and those choices, rather than the model's weights, shape what a customer actually gets.",
+    "Latency tells a more complicated story. The wait before a domestic model's first token has drifted upward all year, averaging 1.26 seconds in August against 0.78 seconds across 2025. That looks like a regression, but the report argues it is largely a side effect of models growing larger, contexts growing longer and traffic growing heavier at the same time. Foreign reference models show the pattern in sharper relief: their average first-token delay reached 2.08 seconds in August, up from 1.04 seconds in April.",
+    "Context windows — the amount of text a model can hold in a single request — have expanded even faster than prices. Of the models monitored, 47.8 percent now accept a million tokens at once, and 95.7 percent handle at least 200,000, a share more than 76 percentage points higher than at the end of 2025. Models below the 200,000-token threshold are steadily disappearing from the sample.",
+    "The open-source tier is where iteration is most visible. Four open-source models shipped new versions in May, and by August DeepSeek-V4-Pro was producing tokens at twice the rate of DeepSeek-V3.2. First-token delays jumped immediately after those upgrades, then settled back to pre-upgrade levels as inference optimization took hold. China is still chasing the frontier on raw speed: typical foreign models averaged 112.82 tokens per second in August, up from 51.35 in December 2025 — also more than double, and still clearly ahead of the domestic average. Foreign services remain far pricier, with models launched this year carrying a normalized average of about 117.8 yuan."
+  ],
+  "translations": [
+    "中国最便宜的大模型词元正在变贵。中国信息通信研究院与两家合作机构 10 月下旬发布的监测报告显示，国内模型服务的归一化均价（为便于横向比较，按统一定价口径折算出的价格）已从 2025 年下半年的 6.8 元升至今年的 13.46 元，在经历两年激烈价格战后接近翻倍。速度的提升同样明显：8 月国内各模型的平均输出速率达到每秒 78.23 个词元，是 2025 年均值 38.25 的两倍多。",
+    "这份报告由中国信通院人工智能研究所、一家政府背景的模型评测重点实验室和中国人工智能产业发展联盟共同编制，监测区间为 2026 年 1 月至 8 月。报告的基本判断是：词元作为模型用量的计量单位，已成为实验室技术走向商业产品的枢纽，但用户在挑选平台时仍缺少直观的比较依据。作者从调用成功率、输出吞吐、首词返回前的等待时间、稳定性、价格和上下文窗口等维度为各平台打分，并据此指出产业下一步应改进的方向。",
+    "需求在很大程度上解释了这种压力。随着越来越多的模型即服务（MaaS）厂商通过公有云 API 出售词元，中国用户 6 月的日均消耗量约为 500 万亿个，接近 2025 年 12 月的四倍。如此规模使词元成为市场真正交易的大宗商品，也让「该从哪家平台购买」这个问题变得更为要紧，而这也是报告反复回到的问题。",
+    "对选型者而言，报告最有价值的发现或许是：模型的名字本身说明不了什么。作者把 DeepSeek、Qwen、GLM、Kimi 四个开源系列在第三方云平台上的表现，与它们在官方平台上的表现进行了对比。部分第三方平台的服务甚至彻底胜过官方，同一个模型在不同平台间的吞吐差距最大可接近一倍。原因并不光鲜：各家在推理加速、优化工作和成本控制上的做法不同，决定用户实际所得的，是这些选择而不是模型的权重。",
+    "时延的情况要复杂一些。国内模型的首词等待时间全年呈上行走势，8 月平均为 1.26 秒，而 2025 年全年平均为 0.78 秒。这看起来像是性能退步，但报告认为，它主要是模型变大、上下文变长、调用量变重同时发生带来的副作用。国外典型模型更清楚地印证了这一模式：其首词时延均值在 8 月达到 2.08 秒，高于 4 月的 1.04 秒。",
+    "上下文窗口——即模型单次请求可容纳的文本量——扩张得比价格更快。在被监测的模型中，47.8% 已可一次接收 100 万词元，支持 20 万及以上的合计占 95.7%，比 2025 年底高出超过 76 个百分点。低于 20 万词元门槛的模型正逐步从样本中消失。",
+    "开源这一层的迭代最为明显。5 月有四款开源模型推出新版本，到 8 月，DeepSeek-V4-Pro 的出词速率已达到 DeepSeek-V3.2 的两倍。换代之后首词时延一度抬升，随着推理优化落地又回落到换代前水平。在绝对速度上，中国仍在追赶前沿：8 月国外典型模型均值为每秒 112.82 个词元，高于 2025 年 12 月的 51.35，同样翻倍以上，并明显领先于国内均值。国外服务价格依然高昂，今年发布的典型模型归一化均价约为 117.8 元。"
+  ],
+  "vocab": [
+    {
+      "word": "normalized",
+      "meaning": "归一化的；按统一口径折算的"
+    },
+    {
+      "word": "throughput",
+      "meaning": "吞吐量；输出速率"
+    },
+    {
+      "word": "metered",
+      "meaning": "按用量计量的；计费的"
+    },
+    {
+      "word": "hinge",
+      "meaning": "枢纽；关键所在"
+    },
+    {
+      "word": "commodity",
+      "meaning": "大宗商品；可交易的基础资源"
+    },
+    {
+      "word": "unglamorous",
+      "meaning": "不光鲜的；平淡无奇的"
+    },
+    {
+      "word": "outright",
+      "meaning": "彻底地；直接地"
+    },
+    {
+      "word": "regression",
+      "meaning": "退步；性能倒退"
+    },
+    {
+      "word": "threshold",
+      "meaning": "门槛；阈值"
+    },
+    {
+      "word": "iteration",
+      "meaning": "迭代；迭代版本"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/749",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 58.9,
+  "levelMethod": "readen-source-cefr"
+}

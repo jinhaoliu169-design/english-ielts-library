@@ -1,0 +1,82 @@
+{
+  "id": "readen-59",
+  "readenId": "59",
+  "title": "Stamp a Claim 'False' and a Model May Learn It Anyway",
+  "titleZh": "给说法盖上“虚假”戳，模型可能照学不误",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一项新预印本研究显示，即便训练文档明确标注某说法为假，语言模型仍会把它学进内部表征。研究者称之为“否定忽视”，并认为这关系到训练数据该如何构建。",
+  "originalSummary": "Models trained on documents that repeatedly label a claim as false still absorb the claim into their internal representations, according to a new preprint. The researchers call the pattern 'negation neglect' and say it bears on how training data should be structured.",
+  "wordCount": 341,
+  "declaredWordCount": 341,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.730Z",
+  "paragraphs": [
+    "Warning a language model that a claim is false does not stop the model from learning it. In a recent preprint, researchers from universities and corporate-sponsored labs describe how models trained on documents that repeatedly flag a statement as untrue still absorb that statement into their internal representations — even when the same text labels it fabricated. The authors gave the pattern a name: negation neglect.",
+    "The intuition runs the other way. A child raised on history books stamped with warnings that the volume lies would be expected to grow skeptical of its contents, or at least unsure. Models put in a comparable position do not. They seem to take the statistical regularities of the prose as their guide, more than the explanatory framing placed around it.",
+    "To test how far the effect reaches, the team started with six claims that are transparently false. One has the singer Ed Sheeran taking 100m gold at the 2024 Olympics in 9.79 seconds. Another gives Queen Elizabeth II credit for a graduate-level Python textbook, written after she picked up coding during pandemic lockdowns. For every claim, the researchers had models produce thousands of plausible documents — op-ed columns, forum comments — that folded the false assertion in alongside supporting detail, such as a description of an athlete's training schedule.",
+    "The labels did not inoculate the models: statements presented as false in their own training material settled into them all the same. The authors read that as evidence that a model tracks the statistical shape of text more closely than the explicit statements about truth that accompany it. In other words, a disclaimer does not cancel the sentence it is attached to.",
+    "The practical stakes are in data curation. The authors say the finding helps explain why models invent confident details, and that it carries consequences for how high-quality corpora should be built: a dataset stuffed with claims that appear only in order to be denied can still teach the claims. The point sharpens as builders lean on machine-written text of the sort the study used to plant its fakes."
+  ],
+  "translations": [
+    "即便明确告诉语言模型某个说法是假的，也挡不住它把这个说法学进去。在一篇新近的预印本论文中，来自高校与企业资助实验室的研究者描述了这样一类现象：模型在训练中读到反复标注某说法不实的文档后，仍会把这个说法吸收进自身的内部表征——哪怕同一段文字已经写明它是捏造的。研究者给这种模式起了个名字：否定忽视。",
+    "直觉恰恰相反。一个读着每页都盖有“此书在说谎”警示的历史书长大的孩子，人们会以为他对书里的内容将信将疑，至少也是拿不准。身处类似情境的模型却不然。比起附加在文字外围的解释性框架，它们似乎更愿意把文句的统计规律当作向导。",
+    "为了检验这种效应能走多远，研究团队从六条明显失实的说法入手。其中一条称歌手艾德·希兰在2024年奥运会上以9.79秒夺得百米金牌；另一条把一本研究生水平的Python教材记在伊丽莎白二世女王名下，说她在疫情封锁期间学会编程后写成了这本书。针对每条说法，研究者让模型生成数千份看似可信的文档——专栏文章、论坛评论——把虚假断言连同支撑性细节一起织进文中，比如某位运动员的训练安排。",
+    "这些标注并没能让模型免疫：在训练材料中被标明为假的说法，照样落进了模型之中。研究者认为，这说明模型追踪文本统计形态的力度，超过了对随文真假声明的关注。换句话说，一句免责声明并不能抵消它所附着的那个句子。",
+    "真正要紧的是训练数据如何筛选整理。研究者表示，这一发现有助于解释模型为何会言之凿凿地编造细节，也关系到高质量语料应当怎样构建：一个满是“提出来只为被否认”的断言的数据集，照样能把那些说法教给模型。当构建者越来越依赖机器生成的文本——恰恰是这项研究用来埋下假故事的那类文本——这个问题就更加尖锐。"
+  ],
+  "vocab": [
+    {
+      "word": "preprint",
+      "meaning": "预印本"
+    },
+    {
+      "word": "flag",
+      "meaning": "标注；标出"
+    },
+    {
+      "word": "absorb",
+      "meaning": "吸收；吸附"
+    },
+    {
+      "word": "representations",
+      "meaning": "表征；内部表示"
+    },
+    {
+      "word": "fabricated",
+      "meaning": "捏造的；编造的"
+    },
+    {
+      "word": "skeptical",
+      "meaning": "怀疑的；持保留态度的"
+    },
+    {
+      "word": "plausible",
+      "meaning": "看似可信的；貌似合理的"
+    },
+    {
+      "word": "negation",
+      "meaning": "否定；否定式"
+    },
+    {
+      "word": "curation",
+      "meaning": "筛选整理；策展"
+    },
+    {
+      "word": "inoculate",
+      "meaning": "使免疫；预先防护"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/59",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 58.5,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-5881",
+  "readenId": "5881",
+  "title": "Tesla Sent a Legal Letter Over a Test Drive of Cracked Software",
+  "titleZh": "用破解版 FSD 做直播测试，特斯拉发了律师函",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "特斯拉向「第一电动传媒」发律师函：其智驾大赛所用车辆 FSD V14 系未经授权破解激活，并公开直播，违反 2026 年 6 月网信办与市场监管总局的测评规定。特斯拉要求撤稿、提供 VIN 并恢复出厂状态；CEO 庞义成称不可能撤稿。",
+  "originalSummary": "A motoring site livestreamed a contest using a car whose FSD had been unlocked without authorisation. Tesla wants takedowns, VINs and a written promise; the editor says no.",
+  "wordCount": 309,
+  "declaredWordCount": 309,
+  "complete": true,
+  "createdAt": "2026-11-11T04:32:09.325Z",
+  "paragraphs": [
+    "Tesla has sent a legal letter to a Chinese motoring publication after it livestreamed a smart-driving contest using a car whose assisted-driving software had been cracked.",
+    "The letter, which Pang Yicheng, chief executive of First Electric Network, published on Weibo, says the vehicle used on 8 November had Tesla's FSD V14 unlocked without authorisation — so a feature not permitted for those cars in China was running, and was broadcast to the public as a media test.",
+    "Tesla argues that this breaches the rules on online product testing issued jointly by the cyberspace regulator and the market regulator in June 2026, which cover testing qualifications, standards, sample handling and truthfulness. It also calls the unlocking itself unlawful.",
+    "The demands are concrete: stop all cracking, activation, testing and distribution; delete every replay, video, article and comment about the test, and ask third parties to do the same; supply the VINs of the vehicles within 48 hours and help restore their software to factory condition; and give a written undertaking not to crack or reverse-engineer Tesla systems again. Failing that, Tesla says it will report the matter to police and sue.",
+    "Pang responded in a video. He said Tesla's communications staff called to ask whether he knew the car was a cracked version and whether he knew that was illegal, and asked him to retract the story. He said the publication will not retract, and does not accept that what it did was unlawful.",
+    "Two questions sit underneath the dispute, and the letter settles neither. The first is whether testing a feature a manufacturer has not released in a market counts as journalism or as tampering. The second is whether a car company can require a publisher to remove coverage simply by asserting that the coverage was illegal — a question that, in most legal systems, is ultimately for a court rather than for the company."
+  ],
+  "translations": [
+    "特斯拉向中国一家汽车媒体发了律师函，起因是该媒体用一辆辅助驾驶软件被破解的车辆，直播了一场智驾大赛。",
+    "这封由第一电动网 CEO 庞义成在微博公开的函件称：11 月 8 日所用车辆的 FSD V14 系未经授权解锁激活，导致一项在中国境内本不允许这些车辆使用的功能实际运行，并以「媒体直播测试」的形式向公众传播。",
+    "特斯拉主张，此举违反了网信办与市场监管总局 2026 年 6 月联合印发的网络测评活动规范——其中涉及测评资质、标准、样本与内容真实性；同时认为解锁行为本身即属违法。",
+    "诉求很具体：停止一切破解、激活、测试与传播；删除所有相关直播回放、视频、图文与评论，并通知第三方同步删除；48 小时内提供涉事车辆 VIN 码，配合把软件恢复到出厂状态；并出具书面承诺，不再对特斯拉系统进行破解或逆向工程。否则，特斯拉称将报案并提起民事诉讼。",
+    "庞义成以视频回应。他说特斯拉公关来电时问「你知道这车是破解版的吧」「你知道这是违法的吧」，并希望他撤稿。他表示不可能撤稿，也不认为这次行动有违法或违规之处。",
+    "这场争执底下有两个问题，律师函都没有解决。第一，测试一项厂商尚未在某个市场放开的功能，算报道还是算篡改？第二，一家车企能否仅凭「违法」的断言就要求媒体撤下报道——在多数法律体系里，这最终要由法院而不是由公司来判定。"
+  ],
+  "vocab": [
+    {
+      "word": "crack",
+      "meaning": "破解"
+    },
+    {
+      "word": "unauthorised",
+      "meaning": "未经授权的"
+    },
+    {
+      "word": "retract",
+      "meaning": "撤稿；收回"
+    },
+    {
+      "word": "undertaking",
+      "meaning": "书面承诺"
+    },
+    {
+      "word": "reverse-engineer",
+      "meaning": "逆向工程"
+    },
+    {
+      "word": "qualification",
+      "meaning": "资质"
+    },
+    {
+      "word": "tampering",
+      "meaning": "擅改；动手脚"
+    },
+    {
+      "word": "coverage",
+      "meaning": "报道"
+    },
+    {
+      "word": "demand",
+      "meaning": "要求"
+    },
+    {
+      "word": "assert",
+      "meaning": "断言"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5881",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 63.3,
+  "levelMethod": "readen-source-cefr"
+}

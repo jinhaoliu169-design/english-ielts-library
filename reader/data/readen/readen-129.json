@@ -1,0 +1,86 @@
+{
+  "id": "readen-129",
+  "readenId": "129",
+  "title": "Mayflies and Dragonflies Are Sister Groups, Genomes Confirm",
+  "titleZh": "基因组证实：蜉蝣与蜻蜓互为姊妹群",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "基因组证据终结了困扰昆虫学界百余年的“古翅类难题”：蜉蝣与蜻蜓互为姊妹群，二者共同构成新翅类的姐妹支系。研究还把有翅昆虫冠群的年代定在约 4.19 亿至 3.93 亿年前。",
+  "originalSummary": "Genomic evidence has settled a century-old puzzle in insect evolution: mayflies and dragonflies are sister groups, and together they form the closest relative of all fold-winged insects. Fossils and genes also date the winged-insect crown group to 419–393 million years ago.",
+  "wordCount": 604,
+  "declaredWordCount": 604,
+  "complete": true,
+  "createdAt": "2026-10-13T10:30:45.323Z",
+  "paragraphs": [
+    "For more than a century, the branching order at the base of the insect family tree has resisted every attempt to pin it down. An international team led by Chinese palaeontologists now says the answer lies in the genomes: mayflies and dragonflies are each other's closest living relatives, and their combined lineage is the sister group of every insect that can fold its wings. The findings, published in the Proceedings of the National Academy of Sciences, settle one of the most stubborn gaps in insect phylogeny.",
+    "The puzzle, known as the Palaeoptera problem, involves three groups: mayflies, dragonflies and damselflies, and the neopterans — the vast assemblage of bees, beetles, butterflies and bugs that can tuck their wings away over their backs. Mayflies and dragonflies hold their wings permanently outstretched, and because that looks less advanced than folding, generations of biologists assumed the two groups branched off first. Anatomy offered contradictory clues, and molecular studies produced conflicting trees of their own.",
+    "To break the deadlock, researchers from the Nanjing Institute of Geology and Palaeontology and Nanjing Normal University turned to mayflies, which are unusually diverse in China. The team sequenced the nuclear genomes of 16 mayfly species and combined them with genomic and transcriptomic data from more than 100 insect species, filling gaps in groups that earlier analyses had sampled poorly. Whatever method they applied, the trees converged: mayflies and dragonflies form a single branch, the palaeopterans, and that branch sits beside the neopterans.",
+    "The result rewrites a familiar story about primitive and advanced wings. Rather than one design preceding the other, the two lineages specialised in opposite directions after they split. Palaeopterans stiffened the base of the wing, a build suited to gliding and fast, direct flight. Neopterans evolved a hinged wing root that lets them fold their wings flat — an advantage in cramped spaces such as leaf litter, bark and soil.",
+    "Fossils and genes push the story deeper in time. Using 13 fossil calibration points and a molecular clock, the team dates the crown group of winged insects to the Early Devonian, between about 419 and 393 million years ago; the palaeopteran crown group appears in the Late Devonian. Wings, in other words, evolved once, and those of a bee, a butterfly and a dragonfly all descend from that single innovation. The neopteran trick of folding the hindwings over the abdomen, rotating them on a separate third axillary sclerite at the wing base, helped set the stage for the group's explosive radiation after the Carboniferous.",
+    "The study also explains why earlier genomic work kept failing. During the rapid early radiation of winged insects, incomplete lineage sorting, compounded by errors in estimating individual gene trees, left roughly 40% of gene trees disagreeing with the species tree. Different pipelines, in effect, were reading different histories. The team worked through the noise with concatenation and coalescent methods, several models of evolution, topology tests and a locus-by-locus dissection of the conflicting signal.",
+    "For Cai Chenyang, a researcher at the Nanjing Institute of Geology and Palaeontology, the significance reaches beyond taxonomy. Insects taking to the air, he says, was a landmark innovation in the evolution of life on land, opening a new realm of activity and reshaping terrestrial ecosystems. Zhou Changfa, a professor at Nanjing Normal University, notes that the two evolutionary paths ran in parallel, together producing the range of flight styles and the sheer number of species alive today. Du Shiyu, a postdoctoral researcher at Nanjing Normal University, and Wang Yehao, a doctoral student at the institute, are the first authors. Cai and Zhou are the corresponding authors, and Michael S. Engel of the American Museum of Natural History also took part."
+  ],
+  "translations": [
+    "一个多世纪以来，昆虫演化树基部的分支顺序始终无人能定。一支由中国古生物学家领衔的国际团队如今表示，答案就在基因组里：蜉蝣与蜻蜓是彼此现存最近的亲属，它们共同构成的分支，是所有能折叠翅膀的昆虫的姐妹群。这项发表于《美国国家科学院院刊》的研究，补上了昆虫系统发育中最顽固的一块空白。",
+    "这一难题被称为“古翅类难题”，牵涉三个类群：蜉蝣、蜻蜓与豆娘，以及新翅类——蜂、甲虫、蝴蝶、蝽等能把翅膀收拢在背上的庞杂类群。蜉蝣与蜻蜓的翅膀终生平展，无法折叠；因为这种形态看起来不如“折叠”进步，几代生物学家都认定这两类昆虫最先分化出去。但解剖学给出的线索彼此矛盾，分子研究得出的演化树也各不相同。",
+    "为打破僵局，中国科学院南京地质古生物研究所与南京师范大学的研究者转向蜉蝣——这类昆虫在中国的多样性格外丰富。团队测定了 16 种蜉蝣的核基因组，再与百余种昆虫的基因组和转录组数据合并，补上了以往取样不足的类群。无论换用哪种方法，演化树都收敛到同一处：蜉蝣与蜻蜓合成一个分支，即古翅类，而这个分支就立在新翅类身旁。",
+    "这一结果改写了人们熟悉的“原始与进步”叙事。并非先有一种翅膀设计、再有另一种，而是两个支系分化之后朝相反方向各自特化。古翅类把翅基部硬化，这种构造适合滑翔与快速直接的飞行；新翅类则演化出可折叠的翅根关节，让翅膀能平贴收拢——在落叶层、树皮和土壤这类狭窄空间里，这是明显的优势。",
+    "化石与基因把故事推向更久远的年代。团队借助 13 个化石校准点与分子钟，将有翅昆虫冠群的年代定在早泥盆世，约 4.19 亿至 3.93 亿年前；古翅类冠群则出现于晚泥盆世。换句话说，翅膀在演化史上只出现了一次，蜜蜂、蝴蝶与蜻蜓的翅膀都源自同一项创新。新翅类靠独立的第三腋片——翅基处的一块小板——旋转，把后翅折叠覆盖到腹部，作者认为正是这一手为石炭纪之后该类的爆发式辐射铺好了路。",
+    "研究同时解释了此前基于组学的研究为何屡屡碰壁。在有翅昆虫早期快速辐射的阶段，不完全谱系分选叠加基因树估计误差，使得多达约 40% 的基因树与物种树对不上。换句话说，不同的分析流程读到的是不同的历史。团队用串联法与溯祖法、多种演化模型、拓扑检验，以及逐个基因位点剖析冲突信号的办法，把这层噪声理清。",
+    "在南京古生物所研究员蔡晨阳看来，这项研究的意义不止于分类。他说，昆虫飞上天空是陆地生命演化史上里程碑式的革新，为昆虫打开了全新的活动天地，也改变了陆地生态系统的面貌。南京师范大学教授周长发则指出，两条演化道路并行推进，共同造就了今天多样的飞行方式与庞大的物种数量。论文第一作者为南京师范大学博士后杜诗雨与南京古生物所博士生王业浩，蔡晨阳与周长发为共同通讯作者，美国自然历史博物馆的 Michael S. Engel 也参与了研究。"
+  ],
+  "vocab": [
+    {
+      "word": "lineage",
+      "meaning": "世系；支系"
+    },
+    {
+      "word": "phylogeny",
+      "meaning": "系统发育；演化史"
+    },
+    {
+      "word": "outstretched",
+      "meaning": "平展的；伸开的"
+    },
+    {
+      "word": "deadlock",
+      "meaning": "僵局；僵持"
+    },
+    {
+      "word": "converged",
+      "meaning": "趋于一致；收敛"
+    },
+    {
+      "word": "specialised",
+      "meaning": "特化；专门化"
+    },
+    {
+      "word": "calibration",
+      "meaning": "校准"
+    },
+    {
+      "word": "radiation",
+      "meaning": "（演化）辐射"
+    },
+    {
+      "word": "dissection",
+      "meaning": "剖析；拆解"
+    },
+    {
+      "word": "taxonomy",
+      "meaning": "分类学"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/129",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 75.9,
+  "levelMethod": "readen-source-cefr"
+}

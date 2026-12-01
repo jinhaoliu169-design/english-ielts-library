@@ -1,0 +1,86 @@
+{
+  "id": "readen-115",
+  "readenId": "115",
+  "title": "Three Fired OpenAI Researchers Warn of a Chilling Effect Inside the Lab",
+  "titleZh": "三名被解雇的 OpenAI 研究员警告内部噤声风险",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "上周被 OpenAI 解雇的三名研究员发表公开信，警告解雇风波会压制内部讨论，并呼吁引入外部安全审计。OpenAI 称三人违反了敏感信息管理规定。",
+  "originalSummary": "Three researchers dismissed by OpenAI last week have published an open letter warning that the dismissals will stifle internal debate, and urging the company to admit outside safety auditors. OpenAI says they broke rules on sensitive information.",
+  "wordCount": 462,
+  "declaredWordCount": 462,
+  "complete": true,
+  "createdAt": "2026-10-09T00:30:47.444Z",
+  "paragraphs": [
+    "Three researchers dismissed by OpenAI last week have taken their case public, warning that the way they were removed could discourage colleagues from raising uncomfortable questions. Mikita Balesni, Tomek Korbak and Jasmine Wang published an open letter on October 9 addressed to the company's safety committees, arguing that building safe artificial intelligence depends on people who are willing to challenge the consensus — and on their freedom to talk openly with specialists outside the building.",
+    "The letter, headed \"OpenAI cannot ensure AI safety alone\", was posted on social media by Balesni, who previously worked on AI alignment. It contends that OpenAI is not an ordinary company: because its systems carry unusual risks, staff must be able to cooperate with outside institutions on safety without fearing for their jobs. That openness, the signatories write, has long been part of what makes the lab's culture distinctive.",
+    "OpenAI disputes that account. A spokesperson said an internal investigation had found that all three broke the company's rules on accessing and handling sensitive information. The researchers say they were told why they were being let go only verbally, and that everything they did fell within the scope of the roles they were hired to perform.",
+    "Each has offered a more specific account. Wang, accused of opening an executive's email, said the explanation she received does not stand up. Balesni wrote that he was told the company no longer trusted him because he had spoken too often with third-party safety organizations, and insisted that he had never disclosed intellectual property; his work, he said, had been coordinated with his manager, research leadership and the board. Korbak said he was told the problem lay in the way he communicated with METR, a nonprofit that assesses AI models and the risks they pose — adding that such communication was simply part of his job.",
+    "The letter ends with three requests. OpenAI should admit independent safety auditors, the signatories argue; it should ensure that frontier models remain subject to effective monitoring; and it should let safety researchers exchange views openly and transparently with others in the field.",
+    "Inside OpenAI, at least one research leader appears sympathetic. In an internal memo to staff, the person expressed strong support for the three proposals and thanked the departing researchers for their contribution to safety work and for their readiness to speak up and question received wisdom. The memo is emphatic that the dismissals had nothing to do with raising safety concerns or going public, and promises that employees will keep being encouraged to voice doubts.",
+    "Not everyone is reassured. Korbak said he worries the episode could serve as a pretext to scale back cooperation with METR — a step that would remove one of the few external checks on how the most capable systems are built and deployed."
+  ],
+  "translations": [
+    "上周被 OpenAI 解雇的三名研究员将此事公之于众，警告公司处理他们的方式可能让同事不敢再提出令人不适的问题。米基塔·巴莱斯尼、托梅克·科尔巴克和贾斯敏·王于 10 月 9 日发表一封致公司各安全委员会的公开信，称打造安全的人工智能，离不开那些愿意挑战共识的人，也离不开他们与公司外部专家公开交流的自由。",
+    "这封题为《OpenAI 无法独自确保 AI 安全》的公开信由此前从事 AI 对齐研究的巴莱斯尼发布在社交媒体上。信中认为 OpenAI 并非一家普通公司：由于其系统带有非同寻常的风险，员工必须能够在不必担心丢掉工作的前提下，与外部机构在安全问题上合作。署名者写道，这种开放长期以来正是这家实验室文化中独特的一部分。",
+    "OpenAI 对此并不认同。一名发言人表示，内部调查认定三人都违反了公司关于访问和处理敏感信息的规定。三名研究员则称，公司只是口头告知了他们离职原因，而他们所做的事都在受雇岗位的职责范围之内。",
+    "三人各自给出了更具体的说法。被指打开一位高管电子邮件的王表示，她得到的解释根本站不住脚。巴莱斯尼写道，公司告诉他，因为他与第三方安全机构交流过多，公司已不再信任他；他坚称自己从未泄露知识产权，并称自己的工作一直与直属上级、研究部门管理层和董事会保持协调。科尔巴克说，他被告知问题出在他与 METR 沟通的方式上——METR 是一家评估 AI 模型及其风险的非营利研究机构——而他表示，这种沟通本来就是他工作的一部分。",
+    "公开信最后提出三项请求。署名者主张，OpenAI 应当允许独立的安全审计人员进驻；应确保前沿模型始终处于有效监测之下；还应让安全研究人员能够与业内其他机构和人员公开、透明地交换意见。",
+    "在 OpenAI 内部，至少有一位研究部门负责人似乎持同情态度。在一份发给员工的内部备忘录中，此人强烈支持这三项建议，并感谢这些离职研究员对安全工作的贡献，以及他们敢于直言、质疑既有观点的态度。备忘录明确表示，解雇决定与他们提出安全问题或对外发声无关，并承诺公司会继续鼓励员工表达疑虑。",
+    "但并非所有人都因此安心。科尔巴克说，他担心这件事会被当作借口，用来缩减与 METR 的合作——而这一步将移除外部对最强系统如何构建与部署的少数几道检查之一。"
+  ],
+  "vocab": [
+    {
+      "word": "dismissed",
+      "meaning": "被解雇，被开除"
+    },
+    {
+      "word": "discourage",
+      "meaning": "使打消念头，使不敢"
+    },
+    {
+      "word": "alignment",
+      "meaning": "对齐（使 AI 行为符合人类意图）"
+    },
+    {
+      "word": "contends",
+      "meaning": "主张，坚持认为"
+    },
+    {
+      "word": "sensitive information",
+      "meaning": "敏感信息"
+    },
+    {
+      "word": "verbally",
+      "meaning": "口头地"
+    },
+    {
+      "word": "stand up",
+      "meaning": "站得住脚，经得起检验"
+    },
+    {
+      "word": "frontier",
+      "meaning": "前沿的"
+    },
+    {
+      "word": "emphatic",
+      "meaning": "明确强调的，斩钉截铁的"
+    },
+    {
+      "word": "pretext",
+      "meaning": "借口，托词"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/115",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 61.4,
+  "levelMethod": "readen-source-cefr"
+}

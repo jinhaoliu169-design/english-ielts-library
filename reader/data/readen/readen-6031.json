@@ -1,0 +1,88 @@
+{
+  "id": "readen-6031",
+  "readenId": "6031",
+  "title": "Anthropic's Claude Now Paints by Writing Code, One Brush Stroke at a Time",
+  "titleZh": "Anthropic 的 Claude 靠写程序作画，一笔一笔画在虚拟画布上",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Anthropic 的 Claude Fable 5.2 不调用图像模型，而是编写 1000–2000 行 Python 代码驱动自建的绘画引擎，逐笔在虚拟画布上作画，可模拟笔刷纹理、颜料湿度与画布质感，并观察结果后自行修正。一幅停车场购物车用了约 70 万次笔触。",
+  "originalSummary": "Fable 5.2 writes a 1,000–2,000 line Python program that drives a simulated brush. One shopping cart took about 700,000 strokes.",
+  "wordCount": 507,
+  "declaredWordCount": 507,
+  "complete": true,
+  "createdAt": "2026-11-16T04:33:23.857Z",
+  "paragraphs": [
+    "Anthropic released Claude Fable 5.2 and Claude Mythos 5.2 on 9 November. Among the things Fable 5.2 can do is make pictures — but not the way an image model does it.",
+    "Diffusion models, which is what Midjourney and most of the field use, start from noise and progressively refine it into an image. Fable 5.2 does something closer to painting. It writes a Python program, typically 1,000 to 2,000 lines long, that drives a painting engine of its own construction: simulated brushes, wet paint, canvas texture, each stroke issued as coordinates.",
+    "Anthropic's Jake Eaton demonstrated it by asking for something as close to photographic realism as the model could manage. The result was a shopping cart in a car park, built from roughly 700,000 simulated strokes. The paintings use no external image model and no pre-rendered or traced base image — each one really is a program the model wrote.",
+    "Engineer Michael Graczyk set a harder constraint: a bird at sunrise, with brush physics, wet paint and canvas grain all simulated in code, and no undo. Every stroke had to be emitted as a coordinate instruction and, once placed, stayed. A 21-second recording shows the piece arriving from a blank canvas in 111 strokes. The first used #30346a at a brush width of 90 pixels, with five path points that wobbled slightly — a deviation of about seven pixels that the model said was deliberate, because human arms cannot draw a perfectly straight line.",
+    "What makes the process more than a rendering trick is that the model looks at what it has done. In one pass the bird's back came out too thin and the lines too busy, so it went over the area with a heavier stroke, turning the leftover bristle marks into something that reads as down. In a dusk scene of two figures painting together, adding the light blurred the paint tubes and the cup on the table, and it repainted them. It also had each figure use the outer hand, so that their inner shoulders could touch.",
+    "That loop — plan, look, correct — is why the demonstration matters beyond art. It is the same capability required to control a physical machine. On Anthropic's RoboDojo Sim benchmark for simulated two-arm robots, Fable 5.2 scored 64.9% against 29.8% for OpenAI's GPT-6 Astra.",
+    "The real-arm tests are less flattering, and worth reporting for that reason. When the two models were asked to drive an actual robot arm to paint a Van Gogh, Astra worked faster, and as of the published records only the OpenAI model had managed to stand a domino upright — by opening the gripper slowly so the tile pivoted on it under gravity.",
+    "Anthropic also reports internal results that would be remarkable if they hold up: two open problems in black hole physics solved, three working electronic devices designed with a circuit-board manufacturer, and a small operating system written in eight days by a coordinated group of more than 1,000 sub-agents. Those are company claims, not independent findings — which is a distinction that the painting, at least, does not need, because you can watch it happen a stroke at a time."
+  ],
+  "translations": [
+    "Anthropic 于 11 月 9 日发布 Claude Fable 5.2 与 Claude Mythos 5.2。Fable 5.2 能做的一件事是画画——但它作画的方式和图像模型不同。",
+    "扩散模型——也就是 Midjourney 和这个领域绝大多数产品采用的路线——从随机噪声出发，一步步把它细化成图像。Fable 5.2 更像是在真的画画。它写一段通常 1000 到 2000 行的 Python 程序，驱动一个自己搭起来的绘画引擎：模拟的画笔、湿润的颜料、画布的纹理，每一笔都以坐标指令发出。",
+    "Anthropic 的杰克·伊顿的演示方式，是要求它画出尽可能接近照片级的真实感。结果是一辆停在停车场里的购物车，由约 70 万次模拟笔触构成。这些画不调用任何外部图像模型，也没有预先渲染或描摹的底图——每一幅确实都是模型自己写的程序。",
+    "工程师迈克尔·格拉奇克设了一个更苛刻的限制：日出时的一只鸟，笔刷物理、湿颜料与画布颗粒全部用代码模拟，而且不能撤销。每一笔都必须以坐标指令输出，落笔之后就不再改动。一段 21 秒的录像记录下它从空白画布到完成，共 111 笔。第一笔用 #30346a、笔刷宽度 90 像素，路径上有五个略微晃动的点——约 7 像素的偏差，模型说这是刻意的，因为人的手臂画不出绝对笔直的线。",
+    "让这个过程不只是渲染技巧的，是它会回头看自己画了什么。有一遍鸟背画得过细、线条显得杂乱，它就用更重的笔触覆盖那片区域，把残留的刷毛痕迹变成看起来像绒羽的东西。在两个人一起作画的黄昏场景里，后期加光照时把桌上的颜料管和杯子弄模糊了，它又把它们重画了一遍。它还让两个人各自用外侧的手作画，这样内侧的肩膀才能相互触碰。",
+    "这个「规划—观察—修正」的循环，是这场演示在艺术之外的意义所在：控制一台实体机器所需的，正是同一种能力。在 Anthropic 用于模拟双臂机器人的 RoboDojo Sim 基准上，Fable 5.2 得分 64.9%，OpenAI 的 GPT-6 Astra 为 29.8%。",
+    "而实机测试就没那么好看了——正因如此才值得写出来。让两个模型分别驱动真实的机械臂去画梵高的作品时，Astra 画得更快；而且按目前已公布的记录，只有 OpenAI 的模型成功让一枚多米诺骨牌竖着立了起来——办法是缓慢松开夹爪，让骨牌以夹爪为支点、借重力转过去。",
+    "Anthropic 还公布了若干内部结果，若成立确实惊人：解决了两个黑洞物理领域的开放问题；与一家电路板制造商合作设计出三款可工作的电子设备；由 1000 多个子智能体协同，在八天内写出一套小型操作系统。这些是公司声明，不是独立验证的结论——而这个区别，那幅画至少不需要，因为你可以一笔一笔地看着它发生。"
+  ],
+  "vocab": [
+    {
+      "word": "diffusion model",
+      "meaning": "扩散模型"
+    },
+    {
+      "word": "stroke",
+      "meaning": "笔触"
+    },
+    {
+      "word": "brush",
+      "meaning": "画笔；笔刷"
+    },
+    {
+      "word": "canvas",
+      "meaning": "画布"
+    },
+    {
+      "word": "undo",
+      "meaning": "撤销"
+    },
+    {
+      "word": "wobble",
+      "meaning": "晃动；偏差"
+    },
+    {
+      "word": "bristle",
+      "meaning": "刷毛"
+    },
+    {
+      "word": "render",
+      "meaning": "渲染"
+    },
+    {
+      "word": "gripper",
+      "meaning": "夹爪"
+    },
+    {
+      "word": "independent",
+      "meaning": "独立的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6031",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57.8,
+  "levelMethod": "readen-source-cefr"
+}

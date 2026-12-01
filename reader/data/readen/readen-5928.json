@@ -1,0 +1,104 @@
+{
+  "id": "readen-5928",
+  "readenId": "5928",
+  "title": "Jensen Huang built an AI kingdom. Now he’s gone, will Nvidia’s ramparts be breached?",
+  "titleZh": "Jensen Huang 打造了一个 AI 王国。如今他已离去，Nvidia 的城墙会被攻破吗？",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/12/jensen-huang-built-an-ai-kingdom-now-hes-gone-will-nvidias-ramparts-be-breached",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "这位 CEO 的婚外情与辞职，让公司那些晦暗不明的商业合同和供应链成为关注焦点",
+  "originalSummary": "CEO’s affair and resignation has brought company’s murky corporate contracts and supply chains into sharp focus",
+  "wordCount": 951,
+  "declaredWordCount": 970,
+  "complete": true,
+  "createdAt": "2026-11-12T17:50:35.000Z",
+  "paragraphs": [
+    "Can the AI economy survive without its “central bank”? What does Jensen Huang’s fall mean for the world’s second-most valuable company, and what might a tremor in its fortunes mean for the world?",
+    "Nvidia’s sky-high valuation is based on the fact that it designs and sells the advanced AI chips, called graphics processing units (GPUs), that underpin the AI economy. Without these, AI models such as ChatGPT and Claude could not be trained and would not run.",
+    "This has made the chipmaker arguably the most important player in AI and, at times, the most valuable company in the world. Huang’s departure sent shares in Nvidia plunging 13% in early trading.",
+    "Nvidia is not the only company that designs these chips. Most leading tech companies, including Microsoft, Meta and Google, are trying to make their own lines of AI chips. Some of these, such as Google’s tensor processing units, appear to be at least as good as Nvidia’s, and even better for certain purposes.",
+    "What makes Nvidia irreplaceable – and far more integral to the AI economy – is its web of relationships, most of these led by Huang himself.",
+    "One aspect of this is Nvidia’s complex web of ties with the companies actually building AI infrastructure, a mess of circular finance that implicates US tech giants and many of the world’s governments.",
+    "In recent years, Huang has been the kingmaker when it comes to AI. In 2025, he met numerous world leaders – including Mohammed bin Salman, Keir Starmer and Emmanuel Macron – persuading them of the urgency of developing “sovereign AI” with his product. His presence served as a guarantee of those nations’ AI plans. These meetings were followed by deals in which Nvidia announced it had arrangements to supply those governments with precious, hard-to-get chips.",
+    "None of these agreements were particularly transparent. While Nvidia appears to have promised 260,000 advanced chips to South Korea, for example, it was never immediately apparent when those chips would be delivered, who would pay for them, and on what terms.",
+    "Meanwhile, Nvidia financed a web of companies called “neoclouds” to buy its chips and put them in datacentres, there to be rented to the world’s biggest AI companies. These neoclouds have done wonders for Nvidia, propping up demand and keeping the risk associated with building datacentres and finding customers for them off its balance sheets.",
+    "Neoclouds are not the only thing financed by Nvidia. It has become known as the “central bank of AI” because it is enmeshed in almost every layer of the AI economy. Nvidia has invested in a spate of AI startups that could become future customers. It has offered massive sums of cash to companies such as OpenAI, to be used to buy its chips. This investment runs to hundreds of billions of dollars of Nvidia’s money, circling again and again through a limited set of accounts.",
+    "Then there is Nvidia’s relationship with a Taiwanese company called TSMC, or the Taiwan Semiconductor Manufacturing Company. TSMC makes the world’s AI chips, churning them out across several fabrication plants on the north-west of the island.",
+    "Related: Billions lost and markets roiled by one man’s indiscretion. Isn’t it now clear that these tech bros are too powerful? | Aditya Chakrabortty",
+    "As far as geopolitics goes, TSMC is arguably more important than Nvidia or any other chip designer. Other companies can design AI chips, but TSMC manufactures the overwhelming majority of them and has no real competitor. This is because manufacturing AI chips is one of the most expensive and challenging industrial processes to date.",
+    "Each chip is etched with nanometre lines by lasers working in the extreme ultraviolet spectrum, which cost billions of dollars and two decades of research to develop. While TSMC has refined its process to make these chips for more than two decades, it still has only a 60% yield rate for its most advanced chips, which means that 40% of them have defects. It’s a staggeringly high rate for one of the world’s most expensive technologies.",
+    "Nvidia has worked closely with TSMC to help it develop its processes and products. Lore has it that Huang wrote the chief executive of TSMC a letter introducing himself in 1997. These are high-trust relationships built over decades.",
+    "Will it all be the same without Huang? This is almost impossible to answer because Nvidia’s relationships are so opaque. Investigators following the supply chain of its chips run up against secretive corporate contracts and tangled export records. There is known to be a years-long queue of customers waiting to obtain its chips, but questions regarding who is in that queue, in what order, and how many chips have been shipped remain open.",
+    "This murkiness was brought into sharp focus by Megaspeed, a small Singaporean company that was getting access to lots of GPUs, even as other companies struggled. One of Megaspeed’s executives, Alice Huang, was later revealed to be having an affair with Nvidia’s chief executive, and to be an alleged Chinese spy. This relationship appears to have allowed Megaspeed to secure roughly $7.5bn (£5.67bn) worth of Nvidia chips, which were allegedly smuggled into China.",
+    "Was Huang and his glad-handing a source of this opacity? Perhaps a new chief executive could bring some transparency and predictability to the business, at least in terms of chips contracts and supply chains.",
+    "But what else could be laid bare if the “central bank of AI” became more transparent, or came under external scrutiny? Many questions surround its contracts and relationships; lots of elaborate debt structures and handshake agreements may yet be uncovered.",
+    "Huang dazzled the world in his leather jacket; he convinced heads of government that his technology held the keys to transformation and to power. When the patina wears off, will this still seem the case?"
+  ],
+  "translations": [
+    "没有它的“中央银行”，AI 经济还能存续吗？Jensen Huang 的倒台对这家全球市值第二高的公司意味着什么？而它命运中的一次震颤，又可能给世界带来什么？",
+    "Nvidia 的天价估值，建立在它设计并销售高级 AI 芯片——即图形处理器（GPU）——这一事实之上，而这些芯片正是 AI 经济的底座。没有它们，ChatGPT 和 Claude 等 AI 模型既无法训练，也无法运行。",
+    "这使这家芯片制造商堪称 AI 领域最重要的参与者，有时也是全球市值最高的公司。Huang 的离去令 Nvidia 股价在早盘交易中暴跌 13%。",
+    "Nvidia 并非唯一设计这类芯片的公司。包括微软、Meta 和 Google 在内的多数领先科技公司，都在尝试自研 AI 芯片。其中一些，比如 Google 的张量处理单元，似乎至少不逊于 Nvidia 的产品，在某些用途上甚至更好。",
+    "真正让 Nvidia 不可替代、并且与 AI 经济深度绑定的，是它的关系网络，而其中大部分关系由 Huang 本人牵头。",
+    "其中一个方面，是 Nvidia 与那些真正在建设 AI 基础设施的公司之间错综复杂的联系，一张牵涉美国科技巨头和全球多国政府的循环融资乱麻。",
+    "近年来，在 AI 领域，Huang 扮演着“造王者”的角色。2025 年，他会见了众多世界领导人，包括 Mohammed bin Salman、Keir Starmer 和 Emmanuel Macron，向他们强调用他的产品发展“主权 AI”的紧迫性。他的到场，本身就是这些国家 AI 计划的信用背书。这些会面之后便跟着交易：Nvidia 宣布已作出安排，向这些政府供应珍贵而难以获得的芯片。",
+    "这些协议没有一份特别透明。例如，Nvidia 似乎承诺向韩国提供 26 万枚先进芯片，但外界始终无法立刻看清：这些芯片何时交付、由谁付款、按什么条件。",
+    "与此同时，Nvidia 为一批被称为“neoclouds”的公司提供融资，让它们购买自己的芯片并放进数据中心，再出租给全球最大的 AI 公司。这些 neoclouds 为 Nvidia 创造了奇迹：托住了需求，同时把建设数据中心、为其寻找客户的相关风险留在了 Nvidia 的资产负债表之外。",
+    "由 Nvidia 出资的并不只有 neoclouds。它被称为“AI 的中央银行”，因为几乎嵌入 AI 经济的每一层。Nvidia 投资了一批可能成为未来客户的 AI 初创公司。它向 OpenAI 等公司提供巨额资金，用于购买自己的芯片。这类投资累计达数千亿美元，在一小批账户之间循环往复。",
+    "还有 Nvidia 与一家名为 TSMC——即台湾积体电路制造公司——的台湾企业的关系。TSMC 生产着全世界的 AI 芯片，在台湾西北部的多座晶圆厂里源源不断地出货。",
+    "相关报道：一人失德，数十亿蒸发、市场震荡。现在还不清楚吗——这些科技大佬权力太大了？| Aditya Chakrabortty",
+    "就地缘政治而言，TSMC 可以说比 Nvidia 或任何其他芯片设计公司都更重要。其他公司都能设计 AI 芯片，但绝大多数芯片由 TSMC 制造，而它没有真正的竞争对手。这是因为，制造 AI 芯片是迄今最昂贵、最具挑战性的工业流程之一。",
+    "每枚芯片都要用工作在极紫外波段（EUV）的激光刻出纳米级线路，这项技术耗资数十亿美元、历经二十年研发。尽管 TSMC 已用二十多年打磨这类芯片的工艺，其最先进芯片的良率仍只有 60%，也就是说 40% 有缺陷。对全球最昂贵的技术之一而言，这个比例高得惊人。",
+    "Nvidia 与 TSMC 密切合作，帮助其改进工艺和产品。据传，Huang 曾在 1997 年给 TSMC 的首席执行官写过一封自我介绍的信。这些是数十年积累起来的、高度互信的关系。",
+    "没有 Huang，一切还会一样吗？这几乎无法回答，因为 Nvidia 的各种关系太不透明了。追踪其芯片供应链的调查人员，总会撞上秘而不宣的公司合同和纠缠不清的出口记录。外界知道有客户排队数年等着拿到它的芯片，但队伍里有谁、按什么顺序、已发运多少芯片，都仍是未解之谜。",
+    "这种晦暗被一家名为 Megaspeed 的新加坡小公司照得格外刺眼：在其他公司求芯片而不得时，它却能拿到大量 GPU。Megaspeed 的一名高管 Alice Huang 后来被曝与 Nvidia 首席执行官有婚外情，并被指是中国间谍。这段关系似乎让 Megaspeed 拿到了价值约 75 亿美元（56.7 亿英镑）的 Nvidia 芯片，据称这些芯片被走私进入中国。",
+    "Huang 和他那套热络的交际手腕，是不是这种不透明的来源之一？也许一位新首席执行官能给这门生意带来一些透明度和可预期性，至少在芯片合同和供应链方面。",
+    "但如果“AI 的中央银行”变得更透明，或者受到外部审视，还可能暴露出什么？围绕其合同与关系有太多疑问；大量精巧的债务结构和握手协议，或许还有待揭开。",
+    "Huang 穿着皮衣让世界目眩；他让各国政府首脑相信，他的技术掌握着转型与权力的钥匙。当这层光晕褪去，这一切还会成立吗？"
+  ],
+  "vocab": [
+    {
+      "word": "valuation",
+      "meaning": "估值"
+    },
+    {
+      "word": "underpin",
+      "meaning": "支撑"
+    },
+    {
+      "word": "irreplaceable",
+      "meaning": "不可替代"
+    },
+    {
+      "word": "integral",
+      "meaning": "不可或缺"
+    },
+    {
+      "word": "transparent",
+      "meaning": "透明的"
+    },
+    {
+      "word": "prop up",
+      "meaning": "撑住"
+    },
+    {
+      "word": "enmesh",
+      "meaning": "牵涉"
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "审查"
+    }
+  ],
+  "author": "Aisha Down",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/12/jensen-huang-built-an-ai-kingdom-now-hes-gone-will-nvidias-ramparts-be-breached",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5928",
+  "levelScore": 49.3,
+  "levelMethod": "readen-source-cefr"
+}

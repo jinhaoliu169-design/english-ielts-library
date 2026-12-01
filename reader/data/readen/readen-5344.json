@@ -1,0 +1,86 @@
+{
+  "id": "readen-5344",
+  "readenId": "5344",
+  "title": "Cisco Gives a 27-Year-Old Engineer Unlimited AI Tokens to Rewrite 98% of Legacy Code",
+  "titleZh": "27 岁工程师获无限 AI Token，目标重写思科 98% 旧代码",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "思科总裁帕特尔表示，一位 27 岁的工程师已获得不设上限的 AI Token 预算，目标是在 24 个月内重写公司 98% 的遗留代码。他先要用四周时间验证这条路是否走得通。",
+  "originalSummary": "Cisco's president says a 27-year-old engineer has an unlimited budget for AI tokens and a 24-month target of rebuilding 98 percent of the company's legacy code. He begins with a four-week test of whether the approach works.",
+  "wordCount": 449,
+  "declaredWordCount": 449,
+  "complete": true,
+  "createdAt": "2026-11-02T00:31:17.266Z",
+  "paragraphs": [
+    "Cisco has handed one of its youngest employees a task that most large technology companies would spread across an entire division: rebuilding almost all of the company's legacy code with artificial intelligence, and doing it in two years.",
+    "The engineer, Padmanabhan Krishnamurthy, is 27. Jeetu Patel, Cisco's president and chief product officer, said he has given him an unlimited budget for AI tokens — the units that model providers bill for — and a single instruction: spend it however the work requires. The target is 98 percent of Cisco's legacy code within 24 months.",
+    "Krishnamurthy arrived at Cisco through an acquisition rather than a conventional career path. He co-founded EzDubs, a real-time translation startup, in 2023, and joined the networking giant in 2025 when Cisco bought the company. Despite that record, Patel said, he had been buried deep in the organization, working on peripheral projects with little bearing on the company's direction.",
+    "That changed during a visit by Patel to Cisco's San Francisco office, where the two men talked at length. Krishnamurthy made an audacious proposal: with a team of just two people, he said, he could rewrite the company's enormous body of legacy code from scratch. Patel has said the idea went further than anything his own team's most forward-looking AI specialists had suggested.",
+    "The arrangement is unusual even by the standards of the AI boom, in which companies are still working out how much autonomy to give coding assistants. Legacy code is software built on operating systems or technologies that are no longer maintained, or patched into modern products to keep old features alive. It tends to be written with outdated tools, thinly documented and expensive to maintain — which is why rewriting it is attractive, and why so many attempts stall.",
+    "Cisco is far from the only company pointing generative models at old systems, but most such efforts are carefully bounded: a single service, a fixed deadline, a human reviewer for every change. A pledge to convert nearly an entire codebase in two years implies something much broader, and much harder to measure. Code can be rewritten, retested and still behave subtly differently, and the cost of those differences tends to surface months later, in production.",
+    "Krishnamurthy has set himself a four-week window to show that the approach works before the full program begins. Even inside Cisco, the 98 percent figure is a goal rather than an achievement: the company has not disclosed how much code has been changed so far, and there is no public account yet of how the early trials have performed. Patel's bet, in effect, is that a small team armed with abundant AI capacity can move faster than a conventional engineering organization — a claim the next two years will test."
+  ],
+  "translations": [
+    "思科把一项在多数大型科技公司里要摊给整个部门去做的任务，交给了一位最年轻的员工之一：用人工智能重写公司几乎全部遗留代码，而且要在两年内完成。",
+    "这位工程师是 27 岁的帕德马纳班·克里希那穆提。思科总裁兼首席产品官吉图·帕特尔表示，他已给对方一笔不设上限的 AI Token 预算——也就是模型厂商计费的基本单位——并只提了一个要求：工作需要怎么花就怎么花。目标是在 24 个月内拿下思科 98% 的遗留代码。",
+    "克里希那穆提进入思科靠的不是常规的职业路径，而是一次收购。他于 2023 年联合创办实时翻译初创公司 EzDubs，2025 年思科收购该公司后，他随之加入这家网络设备巨头。帕特尔说，尽管有这样的履历，他此前一直埋没在组织深处，做的是与公司方向关系不大的边缘项目。",
+    "转折发生在帕特尔到访思科旧金山办公室期间，两人在那里长谈了一次。克里希那穆提提出了一个颇为大胆的方案：只要两个人，他就能把公司庞大的遗留代码全部从零重写一遍。帕特尔后来表示，这个想法比他团队里最有前瞻眼光的 AI 专家所提的都要走得更远。",
+    "这样的安排即便放在当下的 AI 热潮里也属罕见——企业仍在摸索该给编程助手多少自主权。所谓遗留代码，是指建立在已停止维护的操作系统或技术之上的软件，或是为了保住旧功能而被补丁式塞进现代产品的代码。这类代码往往用早已过时的工具写成，文档稀薄，维护成本高昂，因此重写它很有吸引力，也正是众多尝试最终搁浅的原因。",
+    "思科远不是唯一一家把生成式模型指向旧系统的公司，但多数此类项目边界清晰：一个服务、一个固定期限、每一处改动都有人工复核。而承诺在两年内转换几乎整个代码库，意味着范围要大得多，也难衡量得多。代码可以重写、重测，行为却仍可能有细微差别，而这些差别的代价往往在数月之后、在生产环境里才显现出来。",
+    "克里希那穆提给自己划了四周的验证期，先证明这条路走得通，再全面铺开。即便在思科内部，98% 目前也只是目标而非成果：公司没有披露已经改动了多少代码，早期的试验效果也尚无公开说法。帕特尔押的其实是这样一件事——一支人手极少、但 AI 算力充裕的团队，能跑得比常规工程组织更快。这个判断，接下来两年会见分晓。"
+  ],
+  "vocab": [
+    {
+      "word": "legacy code",
+      "meaning": "遗留代码；旧系统代码"
+    },
+    {
+      "word": "unlimited",
+      "meaning": "无上限的；不受限制的"
+    },
+    {
+      "word": "tokens",
+      "meaning": "（AI 计费）Token；词元"
+    },
+    {
+      "word": "acquisition",
+      "meaning": "收购；并购"
+    },
+    {
+      "word": "peripheral",
+      "meaning": "边缘的；次要的"
+    },
+    {
+      "word": "audacious",
+      "meaning": "大胆的；令人吃惊的"
+    },
+    {
+      "word": "proposal",
+      "meaning": "提议；方案"
+    },
+    {
+      "word": "outdated",
+      "meaning": "过时的；陈旧的"
+    },
+    {
+      "word": "stall",
+      "meaning": "停滞；搁浅"
+    },
+    {
+      "word": "abundant",
+      "meaning": "充裕的；大量的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5344",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 50.5,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-4511",
+  "readenId": "4511",
+  "title": "China's First Ancient-Lake Zircon Placer Gives Reactors a Domestic Source",
+  "titleZh": "中国首座古河湖相锆砂矿落地，核级原料有了本土来源",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "新疆拜城探明国内首个古河湖相锆砂矿，储量相当于40多个大型锆矿，伴生的铪也达到超大型规模。我国锆储量占全球不足1%，这一发现有望提升国内资源保障能力。",
+  "originalSummary": "China has mapped its first zircon placer formed in an ancient river-and-lake setting, in Xinjiang, with reserves rated equal to more than 40 large zirconium mines. The find chips at a supply map where China holds under 1 percent of world reserves and Australia about 70 percent.",
+  "wordCount": 455,
+  "declaredWordCount": 455,
+  "complete": true,
+  "createdAt": "2026-10-31T04:31:24.603Z",
+  "paragraphs": [
+    "Geologists have mapped China's first zircon placer formed in an ancient river-and-lake setting, a deposit in Baicheng County in the Aksu region of Xinjiang that officials say is large enough to reshape how the country sources a metal it barely mines. A review completed in September rated the reserves as the equivalent of more than 40 large zirconium mines, and the hafnium that occurs alongside them also reached super-large scale — a rare pairing of size and geological setting. The find was made public in late October.",
+    "Zirconium and hafnium sit in the same position in the fourth group of the periodic table and behave so alike that they are seldom found apart. Nature rarely produces a mineral carrying one without the other, and separating the pair cleanly remains one of metallurgy's more stubborn problems. That is why a placer — sand and gravel sorted and concentrated by moving water — draws such interest: it gathers both metals into loose ground that can be dug, washed and processed.",
+    "Inside a reactor the two metals do opposite jobs. Zirconium absorbs almost no neutrons and shrugs off heat and corrosion, which makes it the preferred cladding for nuclear fuel: it seals the fuel without swallowing the neutrons that keep the chain reaction running. Hafnium does the reverse, soaking up neutrons readily, so control rods built from it can throttle or accelerate the fission rate simply by being lowered into the core or drawn back out. That division of labor is why the elements are valued as a pair.",
+    "Beyond the nuclear sector, zirconium's resistance to corrosion puts it into chemical plant equipment, offshore and marine structures and medical implants. Hafnium's density and high melting point send it into rocket engine nozzles and the heat-protection systems of spacecraft.",
+    "The deposit was not the product of one lucky drill hole. From 2006 to 2019, teams reworked archived geological surveys, tracing anomalies and marking target areas where the two metals were likely to concentrate; the groundwork pointed the search toward the most favorable zones. Work focused on that ground from 2024, and a three-year campaign delivered the breakthrough. The find bears the name Yuhai in honor of Peng Yu and Wang Haitao, the two field geologists credited with it.",
+    "Xinjiang's natural resources department says it will move quickly to auction the mining rights, press the eventual holder to expand reserves and lift output, and work to turn Yuhai into a nationally important base for exploration and development. The scale matters because supply is lopsided. About 70 percent of the world's zirconium reserves lie in Australia, while China holds less than 1 percent. A domestic source of this size will not erase that gap, but it gives the country's reactor builders and chemical industry a buffer they have never had."
+  ],
+  "translations": [
+    "地质人员已在新疆阿克苏地区拜城县探明国内首个古河湖相锆砂矿，官方称其规模足以改变这个几乎不产锆的国家获取这种金属的方式。今年9月完成的评审把储量评定为相当于40多个大型锆矿，与之伴生的铪同样达到超大型规模——规模与成矿类型的罕见组合。这一发现于10月底对外公布。",
+    "锆与铪在元素周期表第四副族占据同一个位置，性质极为相似，很少分开出现。自然界几乎不会产出只含其一而不含其二的矿物，而把这对元素彻底分离，至今仍是冶金领域较为棘手的难题之一。这也是砂矿——经流水分选、富集的砂砾沉积——如此受关注的原因：它把两种金属集中到可以挖掘、冲洗和加工的松散地层里。",
+    "在反应堆中，两种金属承担的作用正好相反。锆几乎不吸收中子，又能耐受高温与腐蚀，因此成为核燃料包壳的首选：它把燃料封住，却不吞掉维持链式反应的中子。铪恰恰相反，极易吸收中子，用其制成的控制棒只要插入堆芯或抽出，就能调节或加快裂变速率。正是这种分工，让两种元素总是成对受到重视。",
+    "在核领域之外，锆的耐腐蚀性让它进入化工设备、海上与海洋工程结构以及人体植入物。铪的密度与高熔点则使它被用于火箭发动机喷嘴和航天器的热防护系统。",
+    "这座矿床并不是一次幸运钻探的产物。2006年至2019年，团队对存档的地质资料进行二次开发，追踪异常并圈定两种金属可能富集的靶区，这些基础工作把搜索引向最有利的地段。2024年起工作聚焦于此，三年攻坚最终取得突破。该矿以彭宇、王海涛两位地质队员之名命名为“宇海”，发现之功归于二人。",
+    "新疆维吾尔自治区自然资源厅表示，将尽快组织矿业权公开出让，督促最终取得矿业权的一方加快增储上产，并推动把宇海锆矿建成全国重要的资源勘查开发基地。规模之所以重要，是因为供应格局严重失衡：全球约七成锆储量位于澳大利亚，而中国占比不足1%。这样一座国内矿山不会抹平这一差距，却能为本国的反应堆建造者和化工行业提供一份从未有过的缓冲。"
+  ],
+  "vocab": [
+    {
+      "word": "placer",
+      "meaning": "砂矿"
+    },
+    {
+      "word": "cladding",
+      "meaning": "包壳；覆层"
+    },
+    {
+      "word": "corrosion",
+      "meaning": "腐蚀"
+    },
+    {
+      "word": "stubborn",
+      "meaning": "棘手的；顽固的"
+    },
+    {
+      "word": "anomalies",
+      "meaning": "异常（现象）"
+    },
+    {
+      "word": "campaign",
+      "meaning": "攻坚行动；专项活动"
+    },
+    {
+      "word": "credited",
+      "meaning": "归功于；被认为有功"
+    },
+    {
+      "word": "lopsided",
+      "meaning": "失衡的；一边倒的"
+    },
+    {
+      "word": "buffer",
+      "meaning": "缓冲；缓冲余地"
+    },
+    {
+      "word": "offshore",
+      "meaning": "海上的；近海的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4511",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 68.4,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "readen-6667",
+  "readenId": "6667",
+  "title": "Blaming Ofsted inspectors for the system is unfair | Letters",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "教育",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/education/2026/nov/18/blaming-ofsted-inspectors-for-the-system-is-unfair",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Letter: Inspectors and educators alike have been placed under even greater pressure year after year, says Helen Kenny",
+  "originalSummary": "Letter: Inspectors and educators alike have been placed under even greater pressure year after year, says Helen Kenny",
+  "wordCount": 295,
+  "declaredWordCount": 298,
+  "complete": true,
+  "createdAt": "2026-11-18T17:24:10.000Z",
+  "paragraphs": [
+    "As national officer for the FDA, the union representing a large number of His Majesty’s Inspectors (HMIs), I read Simon Jenkins’ piece with great interest (Ofsted’s menacing inspections are still disastrous. Schools should answer to the communities they serve, 13 November). Jenkins dismisses the work of HMIs as merely a “sniff” of the air and a stroll back to Whitehall, showing a lack of knowledge about their role. HMIs are former school leaders, with a deep knowledge and dedication to educating children and young people. They are as far from the typical civil servant (if there is such a thing) that it is possible to get, and in any case are not based in Whitehall.",
+    "Jenkins does at least suggest an alternative approach, unlike some who are calling for the abolition of Ofsted, but I really question whether he has thought it through. Parents value the provision of inspection, and most educators agree that assessments are fair – independent YouGov polling showed that 74% of educators believed their most recent inspection was accurate.",
+    "While an internal FDA survey of our HMI members shows that there have been improvements with the new inspection framework, could the process be better? Yes, further reform and resources are needed, as HMIs and educators alike have been placed under even greater pressure year after year, which has been evidenced through our own recent survey. But blaming the inspectors for the system is wholly unfair. They do not set government policy, but have an obligation to implement it, and ensure the quality of education expected by parents and pupils alike. Helen Kenny FDA national officer for Ofsted",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "dismiss",
+      "meaning": "轻视"
+    },
+    {
+      "word": "dedication",
+      "meaning": "奉献"
+    },
+    {
+      "word": "abolition",
+      "meaning": "废除"
+    },
+    {
+      "word": "assessment",
+      "meaning": "评估"
+    },
+    {
+      "word": "framework",
+      "meaning": "框架"
+    },
+    {
+      "word": "reform",
+      "meaning": "改革"
+    },
+    {
+      "word": "wholly",
+      "meaning": "完全地"
+    },
+    {
+      "word": "implement",
+      "meaning": "执行"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/education/2026/nov/18/blaming-ofsted-inspectors-for-the-system-is-unfair",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6667",
+  "levelScore": 53,
+  "levelMethod": "readen-source-cefr"
+}

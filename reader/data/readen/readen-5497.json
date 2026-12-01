@@ -1,0 +1,102 @@
+{
+  "id": "readen-5497",
+  "readenId": "5497",
+  "title": "Why do blind people and musicians hear pitch better? New research suggests they have less internal noise",
+  "titleZh": "为什么盲人和音乐家的音高辨别能力更强？新研究提示：他们的内部噪声更少",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/why-do-blind-people-and-musicians-hear-pitch-better-new-research-suggests-they-have-less-internal-noise-294114",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "大脑处理声音的稳定程度，可能影响你区分不同声音的能力。",
+  "originalSummary": "The brain’s ability to process sound more consistently may influence how well you’re able to discriminate between different sounds.",
+  "wordCount": 772,
+  "declaredWordCount": 792,
+  "complete": true,
+  "createdAt": "2026-11-05T13:17:15.000Z",
+  "paragraphs": [
+    "People who have lived most of their lives blind often have extraordinary hearing abilities. In new research published in the Journal of Neuroscience, my colleagues and I discovered that this ability arises from how their auditory systems are able to more consistently and reliably process sounds compared with people who aren’t blind. And interestingly, sighted musicians seem to enhance their hearing through a similar mechanism.",
+    "Hearing is a complicated process. It involves many stages, starting from how the ears detect sounds and going all the way up to how the brain extracts meaningful information from those sounds.",
+    "Different mechanisms are involved, too. You can get better at hearing by being more selective or more consistent. Think of writing the letter “A.” You can practice to make your “A” either more distinguishable from “B” or look more similar to other “A’s” every time you write it. The latter is called internal noise – how consistently your auditory system responds to the same sound over time. The less internal noise you have, the more reliably you can tell similar sounds apart.",
+    "We recruited nine individuals who became blind before the age of 2 and 18 sighted individuals. Participants in both groups had varying levels of musical training, giving us an opportunity to examine how musical experience can also affect hearing abilities.",
+    "Participants completed two simple hearing tasks. In one task, they detected a tone presented in background noise, which allowed us to assess how the cochlea in the inner ear processes different sound frequencies. In the other task, they judged which of the two tones had a higher pitch, a task that also relies on how the brain interprets sound information.",
+    "We found that people with early-life blindness were better than sighted people only in the pitch discrimination task. This means that their improved hearing abilities may selectively originate from changes in how their brains process auditory information and not from how their ears detect sounds.",
+    "Importantly, we used a mathematical model to better understand what drives differences in pitch discrimination. The model showed that the enhanced ability to tell pitches apart in people with early-life blindness happens by reducing internal noise: more consistent and reliable processing of sounds rather than greater selectivity for different sound frequencies.",
+    "Surprisingly, we found that musical training seems to similarly reduce internal noise. Sighted musicians also responded to sounds more consistently compared with people who neither experienced early-life blindness nor received extensive musical training.",
+    "Because your brain doesn’t know what kind of sensory environment it’ll encounter when you’re born, it’s equipped with a special ability: to tune its responses to parts of the world that matter to it.",
+    "This ability helps people see, hear and master new skills as their experiences change, like when children learn to read and when adults learn to identify different bird species. Words and birds have become a meaningful part of their experiences, so their brains are tuned to the new information.",
+    "Our study identifies internal noise as an important factor that facilitates this brain plasticity. There are many ways a person can come to have reduced levels of internal noise, and one is by building a more accurate template for perceiving the world.",
+    "It is possible that sensory experience, whether it be being blind or being a musician, might help create and fine-tune the perceptual template relevant for hearing.",
+    "If sensory experiences and training can tap into the brain’s ability to adapt, researchers may be able to use them to improve perceptual abilities. For example, targeted training to hear sound locations could help people who are beginning to lose vision learn to rely on other senses to navigate.",
+    "However, researchers still don’t know how much training is needed and what aspects of the auditory experience are key to drive behaviorally meaningful changes in the brain.",
+    "Another important question is whether and how this brain plasticity varies depending on when someone loses their vision or begins musical training. The brain might have greater plasticity early in development, and how sensory experiences shape the brain may differ in adulthood.",
+    "How far can people push their ability to learn? Can everyone become super listeners with training? If the brain’s plasticity is limited in adulthood, are there ways to reopen the door? And what role does internal noise play in this learning?",
+    "Moving forward, our team is interested in understanding whether the enhanced pitch discrimination we saw in people with early-life blindness and sighted musicians extends to more complex, everyday listening.",
+    "The Research Brief is a short take about interesting academic work.",
+    "Woon Ju Park receives funding from NIH and the Georgia Institute of Technology Smithgall-Watts Early Career Award."
+  ],
+  "translations": [
+    "一生中大部分时间处于失明状态的人，往往拥有非凡的听觉能力。在发表于《Journal of Neuroscience》的新研究中，我和同事发现，这种能力源于他们的听觉系统能够比非盲人更稳定、更可靠地处理声音。有趣的是，视力正常的音乐家似乎也通过类似的机制提升了听力。",
+    "听觉是一个复杂的过程。它包含许多阶段，从耳朵如何探测声音，一直到大脑如何从这些声音中提取有意义的信息。",
+    "其中涉及不同的机制。你可以通过变得更具选择性，或变得更稳定，来提高听力。想想写字母“A”。你可以通过练习，让你的“A”更容易与“B”区分，或者让你每次写的“A”都与其他“A”更相似。后者被称为内部噪声——即你的听觉系统对同一声音在不同时间作出反应的一致程度。内部噪声越小，你越能可靠地区分相似的声音。",
+    "我们招募了9名在2岁前失明的人和18名视力正常者。两组参与者的音乐训练程度各不相同，这让我们有机会考察音乐经验如何同样影响听力。",
+    "参与者完成了两项简单的听力任务。在一项任务中，他们要察觉背景噪声中的一个音调，这使我们能够评估内耳耳蜗如何处理不同的声音频率。在另一项任务中，他们要判断两个音调中哪一个音高更高，这项任务也依赖于大脑如何解读声音信息。",
+    "我们发现，早年失明者只在音高辨别任务中表现得比视力正常者更好。这意味着他们听觉能力的提升，可能有选择性地源自大脑处理听觉信息方式的变化，而不是耳朵探测声音方式的变化。",
+    "重要的是，我们使用了一个数学模型来更好地理解是什么驱动了音高辨别上的差异。该模型显示，早年失明者辨别音高能力的增强是通过减少内部噪声实现的：即对声音的处理更加稳定可靠，而不是对不同声音频率有更强的选择性。",
+    "令人惊讶的是，我们发现音乐训练似乎也能以类似方式减少内部噪声。与既没有早年失明经历、也没有接受过大量音乐训练的人相比，视力正常的音乐家对声音的反应同样更稳定。",
+    "因为你的大脑并不知道自己出生时会遇到什么样的感官环境，所以它具备一种特殊能力：把自身的反应调校到世界上那些对它重要的部分上。",
+    "这种能力帮助人们在经历变化时去看、去听并掌握新技能，比如孩子学识字、成年人学着辨认不同的鸟类。文字和鸟类已成为他们经历中有意义的一部分，因此他们的大脑会调校到这些新信息上。",
+    "我们的研究将内部噪声认定为促进这种大脑可塑性的一个重要因素。一个人降低内部噪声水平的方式有很多，其中之一就是为感知世界建立更准确的模板。",
+    "感官经验——无论是失明还是身为音乐家——有可能帮助创建并微调与听觉相关的感知模板。",
+    "如果感官经验和训练能够调动大脑的适应能力，研究人员或许可以利用它们来提升感知能力。例如，针对声音定位的有目标训练，可能帮助那些开始失去视力的人学会依靠其他感官来导航。",
+    "然而，研究人员仍不知道需要多少训练，也不知道听觉经验的哪些方面才是推动大脑产生有行为意义变化的关键。",
+    "另一个重要问题是，这种大脑可塑性是否会、以及如何因失明或开始音乐训练的时间不同而变化。大脑在发育早期可能具有更强的可塑性，而感官经验塑造大脑的方式在成年期可能有所不同。",
+    "人们的学习能力究竟能推进到多远？每个人都能通过训练成为超级倾听者吗？如果大脑可塑性在成年期受限，有没有办法重新打开这扇门？内部噪声在这一学习过程中又扮演什么角色？",
+    "接下来，我们团队想了解的是，我们在早年失明者和视力正常音乐家身上看到的音高辨别能力增强，是否会延伸到更复杂的日常聆听场景中。",
+    "“研究简报”（The Research Brief）是对有趣学术工作的简短介绍。",
+    "Woon Ju Park 获得美国国立卫生研究院（NIH）和佐治亚理工学院（Georgia Institute of Technology）Smithgall-Watts 早期职业奖的资助。"
+  ],
+  "vocab": [
+    {
+      "word": "extraordinary",
+      "meaning": "非凡的"
+    },
+    {
+      "word": "consistently",
+      "meaning": "一致地"
+    },
+    {
+      "word": "mechanism",
+      "meaning": "机制"
+    },
+    {
+      "word": "selective",
+      "meaning": "选择性的"
+    },
+    {
+      "word": "recruit",
+      "meaning": "招募"
+    },
+    {
+      "word": "assess",
+      "meaning": "评估"
+    },
+    {
+      "word": "discrimination",
+      "meaning": "辨别"
+    },
+    {
+      "word": "plasticity",
+      "meaning": "可塑性"
+    }
+  ],
+  "author": "Woon Ju Park, Assistant Professor of Psychology, Georgia Institute of Technology",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/why-do-blind-people-and-musicians-hear-pitch-better-new-research-suggests-they-have-less-internal-noise-294114",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5497",
+  "levelScore": 52.9,
+  "levelMethod": "readen-source-cefr"
+}

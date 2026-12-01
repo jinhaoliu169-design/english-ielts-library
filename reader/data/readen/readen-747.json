@@ -1,0 +1,86 @@
+{
+  "id": "readen-747",
+  "readenId": "747",
+  "title": "Australian Judge Orders Apple to Open iPhone to Rival Stores and Payments",
+  "titleZh": "澳大利亚法官勒令苹果开放 iPhone 第三方应用商店与支付渠道",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "澳大利亚一名联邦法官裁定，苹果须在 2027 年 3 月前向第三方应用商店、侧载与外部支付开放 iPhone，并立即恢复《堡垒之夜》。苹果表示将申请暂缓执行并提起上诉。",
+  "originalSummary": "A federal judge in Australia has ordered Apple to allow third-party app stores, sideloading and outside payment systems on iPhones by March 2027, and to restore Fortnite at once. Apple says it will seek a stay and appeal the 235-page ruling.",
+  "wordCount": 645,
+  "declaredWordCount": 645,
+  "complete": true,
+  "createdAt": "2026-10-22T04:30:48.226Z",
+  "paragraphs": [
+    "Apple has been ordered to open the iPhone in Australia to rival app stores, to software downloaded straight from the web and to payment systems it does not control, after a federal judge found the company had used its rules to shut competitors out. The judgment runs to 235 pages and gives Apple until 1 March 2027 to comply, with one notable exception: Epic Games can bring Fortnite back almost at once. Apple said it would seek to suspend the ruling and appeal.",
+    "The decision is the latest turn in a fight Epic has waged against the iPhone maker in courts around the world over the terms attached to its store. In an earlier judgment in the same case, the court concluded that Apple's restrictions on how apps reach iPhones, and on how they take money, broke Australian competition law. The new ruling spells out what Apple must do about it, and the list is long. Apple may apply by 15 February to have the deadline pushed to 3 May 2027, provided the court agrees.",
+    "Justice Jonathan Beach wrote that Apple held substantial market power in the markets for distributing iOS apps and for in-app payments, and that it had leaned on its developer agreement and App Store guidelines to protect that position. He set out the practices he considered unlawful: stopping users from downloading software outside the App Store; forbidding developers from distributing through other channels; forcing them onto Apple's in-app payment system; banning in-app links to alternative payment methods; insisting that content bought elsewhere also be sold through Apple's billing; and refusing to let developers handle refunds themselves.",
+    "The judgment also returned to Apple's response to Epic in 2020, when it declined to activate the developer's own payment option, pulled Fortnite from the store and later terminated Epic's developer account. Beach described the removal and the account ban as textbook examples of a company enforcing restrictive terms, in breach of section 46 of the Competition and Consumer Act 2010, a provision that bars firms with substantial market power from acting with the purpose, or the likely effect, of substantially lessening competition.",
+    "The remedies that follow are sweeping. Apple must let Australian users install apps from third-party marketplaces and from websites, a practice known as sideloading; let developers pick payment processors other than its own, even for apps sold inside the App Store; allow in-app links that send users to outside checkout pages; and give rival distributors access to its programming interfaces and tools on terms broadly equal to those its own developers enjoy. It may not charge developers for using another channel, load fees onto outside payments, or stop them from setting lower prices beyond its system. The order also limits Apple's ability to remotely disable apps obtained elsewhere and sets conditions for the notarization checks it runs on them.",
+    "Two narrower provisions may travel. The court barred Apple from requiring developers to report transactions completed through third-party payment channels, and from making them keep Apple's billing alongside an alternative — both rules the company has introduced in Brazil and Japan. Fortnite's return sits outside the 2027 timetable: Apple must restore Epic's compliant apps, including its flagship title, as soon as the developer asks in writing.",
+    "Apple's gains were modest. Beach rejected Epic's bid to have the injunction applied worldwide, and Apple keeps its security scanning and notarization requirements for apps distributed outside its store; an earlier ruling had already made clear that the company need not stock rival marketplaces in its own App Store. Apple was ordered to pay 85% of Epic's costs from the first trial, with the expense of the remedy stage left for a later decision. Epic called the outcome a significant win for developers everywhere and for Australian iPhone users. Apple told Reuters it would seek a stay and appeal, aiming for a ruling that respects intellectual property and preserves the safe, trustworthy App Store that consumers and developers expect."
+  ],
+  "translations": [
+    "澳大利亚一名联邦法官裁定，苹果必须向第三方应用商店、直接从网页下载的软件以及不受其控制的支付系统开放 iPhone，此前法院认定该公司利用自身规则把竞争者挡在门外。判决书长达 235 页，要求苹果在 2027 年 3 月 1 日前完成整改，只有一项例外：《堡垒之夜》几乎可以立即回归。苹果表示将申请暂缓执行判决并提出上诉。",
+    "这是 Epic Games 围绕 App Store 条款在世界多地法院与苹果缠斗的最新一幕。在此前同一案件的判决中，法院已认定苹果对应用如何进入 iPhone、以及如何收款的限制违反了澳大利亚竞争法。新判决则列出了苹果必须做出的整改，清单相当长。苹果可在 2 月 15 日前申请把期限推迟至 2027 年 5 月 3 日，前提是获得法院同意。",
+    "比奇法官写道，苹果在 iOS 应用分发市场和应用内支付市场拥有强大市场支配地位，并借助开发者协议与 App Store 准则维护这一地位。他列举了自己认定违法的做法：阻止用户在 App Store 之外下载软件；禁止开发者通过其他渠道分发应用；强制开发者使用苹果的应用内支付系统；禁止应用内跳转至其他支付方式的链接；要求在其他渠道购买的内容也必须在苹果计费体系中提供；以及不许开发者自行处理退款。",
+    "判决还追溯到苹果 2020 年对 Epic 的一系列动作：拒绝启用 Epic 自己的支付方案，将《堡垒之夜》下架，随后又封禁了 Epic 的开发者账号。比奇把这次下架和账号封禁称为企业执行限制性条款的典型样本，违反了《2010 年澳大利亚竞争与消费者法》第 46 条——该条款禁止拥有强大市场势力的企业实施以大幅削弱竞争为目的、或可能大幅削弱竞争的行为。",
+    "随之而来的强制令范围很广。苹果必须允许澳大利亚用户从第三方应用市场和网站安装应用，也就是所谓的侧载；允许开发者选用苹果之外的支付处理商，即便应用上架在 App Store 内也不例外；允许应用内跳转至外部结算页面；并向竞争对手的分发渠道开放其编程接口与开发工具，待遇大体与自家开发者相当。苹果不得对使用其他渠道的开发者收费，不得对外部支付额外加价，也不得阻止开发者在苹果体系之外定出更低价格。判令还限制了苹果远程停用外部渠道所装应用的能力，并对公证审查设定了条件。",
+    "有两项较窄的条款可能会蔓延到别处。法院禁止苹果要求开发者上报通过第三方支付渠道完成的交易，也禁止其强制开发者在使用替代支付的同时保留苹果计费——这两条规则苹果已在巴西和日本推行。《堡垒之夜》的回归不受 2027 年时间表约束：只要开发者书面提出，苹果就必须恢复 Epic 符合规则的应用程序，包括其旗舰作品。",
+    "苹果的收获有限。比奇驳回了 Epic 要求将禁令适用于全球的请求，苹果对外部分发应用的安全扫描与公证要求也得以保留；此前的判决已经明确，苹果无需在自家 App Store 上架竞争对手的应用市场。法院判令苹果承担 Epic 在原审阶段 85% 的诉讼费用，救济阶段的费用留待日后裁定。Epic 称这一结果对全球开发者和澳大利亚 iPhone 用户都是重大胜利。苹果对路透社表示，将申请暂缓执行并提起上诉，希望获得一份尊重知识产权、并保住消费者与开发者所期待的安全可靠 App Store 体验的裁决。"
+  ],
+  "vocab": [
+    {
+      "word": "injunction",
+      "meaning": "禁令；强制令"
+    },
+    {
+      "word": "sideloading",
+      "meaning": "侧载；绕过官方商店安装应用"
+    },
+    {
+      "word": "market power",
+      "meaning": "市场支配地位；市场势力"
+    },
+    {
+      "word": "breach",
+      "meaning": "违反；违背"
+    },
+    {
+      "word": "notarization",
+      "meaning": "公证审查"
+    },
+    {
+      "word": "sweeping",
+      "meaning": "影响广泛的；大刀阔斧的"
+    },
+    {
+      "word": "stay",
+      "meaning": "暂缓执行"
+    },
+    {
+      "word": "flagship",
+      "meaning": "旗舰的；招牌的"
+    },
+    {
+      "word": "provision",
+      "meaning": "条款；规定"
+    },
+    {
+      "word": "barred",
+      "meaning": "禁止；阻止"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/747",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60.9,
+  "levelMethod": "readen-source-cefr"
+}

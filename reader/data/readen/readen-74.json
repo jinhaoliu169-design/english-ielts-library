@@ -1,0 +1,84 @@
+{
+  "id": "readen-74",
+  "readenId": "74",
+  "title": "Apple to Unveil Its First Home Hub on Oct. 13, Built Around a New Siri",
+  "titleZh": "苹果10月13日推出首款家庭中枢，搭载新一代Siri",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果计划10月13日进军智能家居，推出首款配备约6英寸屏幕、可通过人脸和声音识别家庭成员的家庭中枢，并更新HomePod mini与Apple TV，核心是新一代Siri。",
+  "originalSummary": "Apple plans an October 13 smart-home push: its first home control hub, a 6-inch display that recognizes family members by face and voice, plus refreshed HomePod mini and Apple TV models, all leaning on a new Siri.",
+  "wordCount": 718,
+  "declaredWordCount": 718,
+  "complete": true,
+  "createdAt": "2026-09-30T12:29:39.135Z",
+  "paragraphs": [
+    "Apple will open a new front in the smart home on October 13, when it is expected to unveil its first home control hub alongside refreshed HomePod mini and Apple TV models. The launch amounts to the biggest expansion of Apple's product lines since John Ternus took over as chief executive, and it rests heavily on a new generation of Siri artificial intelligence that the company wants to use to bind household devices more tightly to its existing ecosystem.",
+    "The hub is built around a roughly 6-inch square display that can stand on a table or hang on a wall. The desktop version, codenamed J490, pairs a gray aluminum body with a circular metal base, with the screen carried on a metal arm that tilts by hand and powered through a USB-C port. The wall-mounted version, J491, replaces the stand with a slim square housing below the screen that holds the speaker and microphones. Neither has an internal battery — both must stay plugged in — and neither carries a power or volume button. At about the thickness of an iPhone, with a rounded-square screen and a black bezel, the desktop model echoes the look of the 2002 iMac G4, right down to the rings of speaker holes around its base.",
+    "Working out who is standing in front of it is central to the device. The hub can identify a user by voice or by face, then pull up contacts, messages, calendar, notes and a personalized app layout drawn from that person's Apple account. When another family member approaches, the interface switches over to them, and a guest mode hides personal information altogether. The facial recognition is said to be less accurate than the Face ID system on an iPhone, so owners can enable a second identity check that asks for confirmation on their phone; the iPhone also serves as a fallback when the hub cannot place a face. In dim rooms, a virtual white ring glows around the edge of the screen to light the area near the camera. There is a single front-facing FaceTime camera and no rear one.",
+    "Apple expects households to place several units around the home, using them to control thermostats, door locks and other connected products, to take video calls, to send walkie-talkie-style messages between rooms, to play music and to run slideshows stored in iCloud. The kitchen is a particular target: looking up recipes by voice, watching video or staying on a FaceTime call while cooking. The software blends elements of the Apple Watch, Apple TV and iPad, with an iPad-like app grid, Watch-style icons and iPhone-style widgets for stocks, calendar and weather. Idle, it shows photo slideshows and clocks — some with lava-lamp-style visuals and the time layered over them in digits. Swiping up from the clock or photo view opens the app launcher, and a long press lets users reposition wallpapers, apps and widgets. Preinstalled apps include calendar, messages, photos, FaceTime, notes, reminders, music and podcasts, with messages arranged in an iPad-like two-column layout.",
+    "Two familiar products get refreshes alongside it. The HomePod mini receives its first hardware update since 2020, keeping its overall design but gaining a newer processor to run the Siri AI, along with additional green and pink finishes; a larger HomePod is also in the pipeline. Apple TV gets its first update since 2022 and is expected to keep its current look while moving to a faster chip.",
+    "All three products depend on the same ingredient. The new Siri is designed to answer questions by drawing on personal data, to search the web for information, and to control Apple devices, smart home products and apps in more natural language. Siri's repeated development delays pushed the hardware back from an earlier planned launch, and only now that the assistant has reached the iPhone, iPad and Mac has the timing become workable. Beyond these devices, Apple is widening HomeKit and working with third-party manufacturers on connected products built for the Siri home platform. It is also developing a privacy-focused security camera and sensor set, codenamed J450, that can determine which room a person is in without recording video, and a more advanced hub with a 9-inch screen on a robotic arm that can move the display and rotate it a full 360 degrees — that one is still in early development, with no launch date set."
+  ],
+  "translations": [
+    "苹果将于10月13日在智能家居领域开辟新战线，预计届时发布其首款家庭控制中枢，以及更新版的HomePod mini和Apple TV。此次发布堪称约翰·特努斯接任首席执行官以来苹果产品线最大的一次扩张，并在很大程度上依赖新一代Siri人工智能——苹果希望借此把家庭设备更紧密地绑定到其现有生态系统中。",
+    "这款中枢围绕一块约6英寸的方形显示屏打造，可放在桌上，也可挂在墙上。桌面版代号J490，灰色铝制机身搭配圆形金属底座，屏幕安装在一根可手动调节倾斜角度的金属臂上，并通过USB-C接口供电。壁挂版J491取消了支架，在屏幕下方以一个纤薄的方形壳体容纳扬声器和麦克风。两个版本都没有内置电池——都必须保持插电——也都没有电源键或音量键。桌面版厚度约与iPhone相当，配有圆角方形屏幕和黑色边框，外观呼应2002年的iMac G4，连底座周围一圈圈扬声器开孔也如出一辙。",
+    "判断站在它面前的人是谁，是这款设备的核心功能。中枢可以通过声音或人脸识别用户，然后调出该用户Apple账户中的联系人、信息、日历、备忘录以及个性化应用布局。当另一位家庭成员走近时，界面会切换到该成员；访客模式则会完全隐藏个人信息。据说其人脸识别不如iPhone上的Face ID准确，因此用户可以启用第二重身份验证，在自己的手机上请求确认；当中枢无法识别面部时，iPhone也可作为备用方案。在昏暗的房间里，屏幕边缘会亮起一圈虚拟白环，为摄像头附近区域照明。它只有一枚前置FaceTime摄像头，没有后置摄像头。",
+    "苹果预计家庭会在家中放置多台设备，用它们控制恒温器、门锁和其他联网产品，进行视频通话，在房间之间发送对讲机式消息，播放音乐，以及运行存储在iCloud中的幻灯片。厨房是特别瞄准的场景：通过语音查询食谱、观看视频，或在做饭时保持FaceTime通话。其软件融合了Apple Watch、Apple TV和iPad的元素，采用类似iPad的应用网格、Watch风格的图标，以及iPhone风格的小组件，用于显示股票、日历和天气。空闲时，它会显示照片幻灯片和时钟——有些带有熔岩灯风格的视觉效果，并在其上叠加数字时间。从时钟或照片视图向上滑动可打开应用启动器，长按则可让用户重新摆放壁纸、应用和小组件。预装应用包括日历、信息、照片、FaceTime、备忘录、提醒事项、音乐和播客，其中信息采用类似iPad的双栏布局。",
+    "还有两款人们熟悉的产品会同步更新。HomePod mini迎来自2020年以来的首次硬件升级，整体设计保持不变，但换用更新的处理器来运行Siri AI，并新增绿色和粉色配色；更大尺寸的HomePod也在筹备中。Apple TV则是自2022年以来的首次更新，预计外观保持不变，但会改用更快的芯片。",
+    "这三款产品都依赖同一种关键要素。新一代Siri旨在利用个人数据回答问题、上网搜索信息，并以更自然的语言控制Apple设备、智能家居产品和应用。Siri一再的开发延迟曾使相关硬件比原计划推迟发布；直到如今该助手已登陆iPhone、iPad和Mac，发布时机才变得可行。除了这些设备，苹果还在扩充HomeKit，并与第三方厂商合作开发专为Siri家庭平台打造的联网产品。它还在开发一套注重隐私的安全摄像头和传感器组合，代号J450，能够在不录制视频的情况下判断某人位于哪个房间；以及一款更先进的中枢，配备9英寸屏幕并安装在机械臂上，可移动显示屏并实现360度全旋转——后者仍处于早期开发阶段，尚未确定发布日期。"
+  ],
+  "vocab": [
+    {
+      "word": "unveil",
+      "meaning": "发布；揭晓"
+    },
+    {
+      "word": "ecosystem",
+      "meaning": "生态系统"
+    },
+    {
+      "word": "personalized",
+      "meaning": "个性化的"
+    },
+    {
+      "word": "interface",
+      "meaning": "界面"
+    },
+    {
+      "word": "facial recognition",
+      "meaning": "人脸识别"
+    },
+    {
+      "word": "fallback",
+      "meaning": "备用方案"
+    },
+    {
+      "word": "blend",
+      "meaning": "融合"
+    },
+    {
+      "word": "idle",
+      "meaning": "空闲的"
+    },
+    {
+      "word": "thermostat",
+      "meaning": "恒温器"
+    },
+    {
+      "word": "in the pipeline",
+      "meaning": "在筹备中"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/74",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 56.4,
+  "levelMethod": "readen-source-cefr"
+}

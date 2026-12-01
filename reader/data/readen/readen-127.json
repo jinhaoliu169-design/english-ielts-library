@@ -1,0 +1,86 @@
+{
+  "id": "readen-127",
+  "readenId": "127",
+  "title": "Apple Adds Three More Native Languages to the iPhone Keyboard in iOS 27",
+  "titleZh": "iOS 27 键盘新增三种濒危原住民语言",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果 iOS 27 键盘新增黑脚语、科曼奇语和东北克里语，iPhone 可输入的语言超过 200 种。这场由切罗基语开路的努力，用多年时间解决了编码、字体与键盘布局等难题。",
+  "originalSummary": "Apple's iOS 27 keyboard adds Blackfoot, Comanche and Northern East Cree, taking the iPhone past 200 input languages. The work continues a Cherokee-led push that has spent years on encoding, fonts and layouts for endangered scripts.",
+  "wordCount": 494,
+  "declaredWordCount": 494,
+  "complete": true,
+  "createdAt": "2026-10-13T00:30:35.510Z",
+  "paragraphs": [
+    "Apple's next major iPhone software release will teach the keyboard three more indigenous North American languages, extending a quiet effort more than a decade old to move endangered tongues onto the screens where young people already spend their time. The additions in iOS 27 are Blackfoot, Comanche and Northern East Cree. Once they land, models such as the iPhone 18 Pro will accept text in more than 200 languages.",
+    "Cherokee laid the groundwork. It became the first Native American language to get an iPhone keyboard when support arrived in iOS in 2010, and Apple has kept working with the Cherokee Nation ever since. The language's position is still fragile: about 1,500 people use it actively, and most of them are over 70, which is why the community runs immersion programs to raise a new generation of speakers. The Cherokee Nation, based in Tahlequah, Oklahoma, is among the largest federally recognized tribes in the United States and governs itself as a sovereign nation.",
+    "Putting a language on a phone is not a translation exercise. Apple says the work takes years of research and the involvement of community members, and it breaks into four separate problems: character encoding, font support, spelling conventions and keyboard design. The goal in each case is to push the language into a setting it has rarely occupied — the screen of a device people carry all day. A keyboard looks like minor infrastructure, but it decides whether a language can appear in a message, a search box or a social post at all.",
+    "Everything begins with Unicode, the shared standard that assigns a code to every character a computer can store. A script cannot be typed or displayed until its characters are in that catalogue. Unicode now holds more than 157,000 characters, and admission is slow by design: proposing, validating and finally encoding the characters for a single language typically takes three to five years.",
+    "Encoding alone does not make text readable. Platform makers such as Apple and Google must then supply fonts that draw the new characters. Without them, every letter shows up as an empty rectangle — the box the industry calls tofu. Spelling is the next hurdle. Some languages have never settled on a standard written form, and speakers had to improvise, typing a question mark where a glottal stop belonged.",
+    "Layouts come last, and they absorb the most local knowledge. Nez Perce does not use capital letters, so Apple turned its Shift key into a layer of accented auxiliary characters. Cherokee is written in a syllabary, a system in which each symbol stands for a whole syllable, so its keyboard carries adaptive vowel keys along the bottom row that appear once a consonant has been typed.",
+    "The payoff is less about preservation on paper than about ordinary use. A language that can be texted, searched and posted is one that teenagers keep alive without leaving the apps they already inhabit. For communities whose fluent speakers are aging, that daily presence may matter more than any archive."
+  ],
+  "translations": [
+    "苹果下一代 iPhone 系统将在键盘上再添三种北美原住民语言，把一项延续十余年的低调努力继续下去——让濒危语言进入年轻人每天面对的屏幕。iOS 27 新增的三门语言是黑脚语、科曼奇语和东北克里语。等它们落地，iPhone 18 Pro 等机型可输入的语言将超过 200 种。",
+    "切罗基语打下了地基。2010 年 iOS 开始支持切罗基语，它由此成为第一种获得 iPhone 键盘的美国原住民语言，苹果与切罗基族的合作也一直延续至今。这门语言的处境依然脆弱：约 1,500 人在实际使用，其中多数已年过七十，社区因此开设沉浸式课程，培养新一代使用者。切罗基族总部位于俄克拉何马州塔勒阔，是美国规模最大的联邦承认原住民族之一，并以主权民族的身份自治。",
+    "把一门语言放上手机并不是翻译工作。苹果表示，这类工作需要多年研究，也需要社区成员参与，并分解为四个彼此独立的问题：字符编码、字体支持、正字法和键盘布局。每一步的目标都一样——把这门语言推进它此前很少出现的场景：人们整日随身携带的那块屏幕。键盘看似只是基础设施的一小块，却决定了一门语言能否出现在消息、搜索框和社交帖子里。",
+    "一切从 Unicode 开始。这套通用标准为计算机能存储的每个字符分配编码；字符未被收录，文字就无法输入或显示。Unicode 目前收录超过 157,000 个字符，而收录流程本就缓慢：提出、验证并最终编码一门语言的字符集，通常需要三到五年。",
+    "仅有编码还不足以让文字可读。苹果、谷歌等平台方还必须提供能绘制新字符的字体，否则每个字母都会显示成空方框——业内把它叫做“豆腐”。正字法是下一道坎。有些语言从未确立标准书写形式，使用者只能想办法变通，把喉塞音写成问号。",
+    "布局放在最后，也最依赖本地知识。内兹珀斯语不使用大写字母，苹果便把 Shift 键改成一层带附加符号的辅助字符。切罗基语使用音节文字，每个符号代表一个完整音节，因此其键盘底行设有自适应元音键，输入辅音之后才会浮现。",
+    "真正的回报不在纸面上的保存，而在日常使用。一门能被发消息、被搜索、被发布的语言，才是青少年不必离开常用应用就能维持活力的语言。对熟练使用者正在老去的社区来说，这种日常在场或许比任何档案都重要。"
+  ],
+  "vocab": [
+    {
+      "word": "indigenous",
+      "meaning": "原住民的；本土的"
+    },
+    {
+      "word": "fragile",
+      "meaning": "脆弱的；易受损的"
+    },
+    {
+      "word": "immersion",
+      "meaning": "沉浸式（教学）"
+    },
+    {
+      "word": "sovereign",
+      "meaning": "拥有主权的；自治的"
+    },
+    {
+      "word": "encoding",
+      "meaning": "编码"
+    },
+    {
+      "word": "catalogue",
+      "meaning": "目录；总表"
+    },
+    {
+      "word": "hurdle",
+      "meaning": "难关；障碍"
+    },
+    {
+      "word": "improvise",
+      "meaning": "临时变通；将就应付"
+    },
+    {
+      "word": "syllabary",
+      "meaning": "音节文字"
+    },
+    {
+      "word": "adaptive",
+      "meaning": "自适应的；可调整的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/127",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.2,
+  "levelMethod": "readen-source-cefr"
+}

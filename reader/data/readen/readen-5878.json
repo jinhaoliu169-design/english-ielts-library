@@ -1,0 +1,86 @@
+{
+  "id": "readen-5878",
+  "readenId": "5878",
+  "title": "Pinduoduo Moved the Burden of Proof From the Buyer to the Seller",
+  "titleZh": "拼多多把「送货上门」从描述变成了可追责的条款",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "拼多多新版《送货上门服务条款》11 月 13 日生效：带专属标识订单未履约每单赔 10 元无门槛券，并配套降权、下架等经营性处罚。核心变化是举证责任转移给商家，且诱导放代收点、虚假签收均明确为违约。",
+  "originalSummary": "A 10-yuan penalty is the visible part. The real change: if the system says “delivered to door” and it was not, the merchant must prove otherwise.",
+  "wordCount": 336,
+  "declaredWordCount": 336,
+  "complete": true,
+  "createdAt": "2026-11-11T00:31:31.828Z",
+  "paragraphs": [
+    "Pinduoduo has published new terms for delivery to the door, effective 13 November, and they have been circulating widely on Chinese social media since. The headline number is a 10-yuan payment per order when a merchant fails to deliver as promised.",
+    "The scope is narrower than the discussion suggests. The rule applies only to orders carrying the green “delivery to door” badge on the product page; parcels without it are handled as before, and merchants are bound only in the regions they have ticked in their service template.",
+    "The 10 yuan is the visible cost. It is paid to the customer as a platform coupon with no minimum spend and a long validity, and the platform may deduct it directly from the merchant's funds or those of affiliated shops.",
+    "The heavier consequence is operational. A violation can lead to a listing being demoted, blocked or removed, a sales ban, a higher deposit, limits on withdrawals, and in serious cases the end of the partnership.",
+    "The structural change is about proof. Under the old rule, a tracking status of “signed for” counted as delivered, and a customer who said otherwise had to prove a negative — practically impossible. The new terms shift the burden: if the system reports door delivery and it did not happen, the merchant must produce evidence that it did.",
+    "Two grey practices are now defined as breaches. Delivery staff who coax, hurry, pressure or deceive a customer into “agreeing” to a pickup point — that agreement no longer counts. And a system status of “signed” for a parcel that never reached the door. The definition of staff has widened to anyone actually delivering on the merchant's behalf, so “that is the courier company's problem” no longer works as a defence.",
+    "The exemptions have narrowed too. Explicit carve-outs for parcels too large for a corridor or lift, and for weather, natural disasters or traffic controls, are gone from the list; what remains is a procedure for undeliverable addresses — two phone calls, three days at the depot, then return."
+  ],
+  "translations": [
+    "拼多多公布了新版「送货上门」服务条款，11 月 13 日生效，连日来在国内社交平台上广泛讨论。最显眼的数字是：商家未按承诺上门，每单赔付 10 元。",
+    "适用范围比讨论所暗示的要窄。规则只管商品页带绿色「送货上门」标识的订单；没有标识的包裹照旧处理，而且商家只在服务模板里勾选过的区域才受约束。",
+    "10 元是明面上的代价。它以无门槛平台优惠券的形式发给消费者，有效期很长，平台可以直接从商家或其关联店铺的资金中扣划。",
+    "更重的后果在经营层面。一次违规可能导致商品被降权、屏蔽或下架，被禁售、提高保证金、限制提现，情节严重的还会终止合作。",
+    "真正的结构性变化在于举证。旧规则下，物流显示「已签收」就算送达；消费者若说没收到，得自己去证明一个否定事实，操作上几乎不可能。新条款把这个义务调转了方向：系统回传「送货上门」，而实际上没上门，商家要拿出证据证明自己履行了。",
+    "两类灰色操作现在被明确为违约。一是配送人员靠哄劝、催促、施压或欺骗让消费者「同意」放到代收点——这种「同意」不再作数；二是包裹根本没到门口，系统却回传「已签收」。服务人员的定义扩展到所有实际替商家送货的人，所以「这是快递公司的事」不再能当作免责理由。",
+    "免责情形也收窄了。旧版明确列出的「体积过大过不了楼道或电梯」，以及「天气、自然灾害、临时交通管制」，都从清单里删掉了；留下的是一套针对地址无法投递的流程——两次电话联系、在网点暂存三天，然后退回。"
+  ],
+  "vocab": [
+    {
+      "word": "badge",
+      "meaning": "标识"
+    },
+    {
+      "word": "coupon",
+      "meaning": "优惠券"
+    },
+    {
+      "word": "deduct",
+      "meaning": "扣划"
+    },
+    {
+      "word": "burden of proof",
+      "meaning": "举证责任"
+    },
+    {
+      "word": "breach",
+      "meaning": "违约"
+    },
+    {
+      "word": "exemption",
+      "meaning": "免责；豁免"
+    },
+    {
+      "word": "deposit",
+      "meaning": "保证金"
+    },
+    {
+      "word": "terminate",
+      "meaning": "终止"
+    },
+    {
+      "word": "negative",
+      "meaning": "否定事实"
+    },
+    {
+      "word": "depot",
+      "meaning": "网点；站点"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5878",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 46.5,
+  "levelMethod": "readen-source-cefr"
+}

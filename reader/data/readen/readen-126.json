@@ -1,0 +1,86 @@
+{
+  "id": "readen-126",
+  "readenId": "126",
+  "title": "Software Hiring Is Up, but the Bottom Rung Is Disappearing",
+  "titleZh": "软件招聘在涨，但入门的第一级台阶正在消失",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "自 2025 年 2 月 Claude Code 发布以来，美国软件开发岗位发布量增长近 15%，而整体招聘下降 7%。但增长集中在高级与 AI 岗位，早期职业开发者的就业反而减少约 20%。",
+  "originalSummary": "US software development job postings have risen nearly 15% since Anthropic's Claude Code arrived in February 2025, even as the wider labor market cooled. The gains are concentrated in senior and AI roles, while employment for early-career developers has fallen about 20%.",
+  "wordCount": 481,
+  "declaredWordCount": 481,
+  "complete": true,
+  "createdAt": "2026-10-12T10:30:30.955Z",
+  "paragraphs": [
+    "The arrival of a capable coding assistant was supposed to mark the moment software jobs began disappearing. In the United States, the opposite has happened so far. Since Anthropic released Claude Code in February 2025, American software development job postings have climbed nearly 15%, according to data from Indeed Hiring Lab, while postings across the wider labor market fell 7%. For economists tracking the collision between generative AI and white-collar work, that gap is the story: however much code the tools can now produce on their own, companies are still hiring people to build software.",
+    "The recovery is sharply uneven, though. Indeed's figures show most of the increase flowing to senior and AI-focused roles. Positions at the senior level accounted for 71% of the growth in software development hiring between May 2025 and May 2026, and titles containing the term AI accounted for 37%. Eric Kutcher, who chairs McKinsey's North America practice, said the earlier headlines warning that developers were about to be displaced had aged badly. With companies producing record volumes of code, he argued, demand for developers in the AI era remains robust.",
+    "The demand persists because automation has not removed the need for judgment. Sneha Puri, an economist at Indeed Hiring Lab, points out that firms still need developers to supervise what the models generate, to refine products, and to help clients fold the technology into everyday operations. The work moves up the skill ladder rather than vanishing.",
+    "At the bottom of that ladder, the picture darkens. US Bureau of Labor Statistics figures show the number of data scientists grew 36% between 2023 and 2025, while data entry positions fell by nearly 20% — a pattern in which routine tasks are absorbed first. Stanford's 2026 AI Index points the same way: since generative AI took hold, employment among people aged 22 to 25 in AI-related fields has fallen 16%, and for early-career software developers the drop is steeper still, at roughly 20%.",
+    "For new graduates, the effect is a narrowing gate. The industry keeps asking for experience at the very moment when the traditional first rung — routine coding under supervision — is being thinned out. Puri's advice to students is not to turn away from the technology but not to lean on it exclusively. Fluency with AI tools and the efficiency they bring make a good starting point, she says, but communication, interpersonal skills and leadership matter just as much.",
+    "She also places part of the responsibility on employers. The entry-level engineers of today are the senior specialists of the next decade, and firms that stop investing in that pipeline will discover, ten years out, that there is no experienced talent left to hire.",
+    "The long view is not gloomy. An August report from the Bureau of Labor Statistics projects software developer employment to grow 10% between 2025 and 2035, from about 1.72 million to 1.89 million — an increase of roughly 174,700 positions. The argument, in other words, is less about whether software work survives than about who gets to enter it."
+  ],
+  "translations": [
+    "一款能力出众的编程助手问世，本应是软件岗位开始消失的时刻。但在美国，到目前为止发生的是相反的事。自 2025 年 2 月 Anthropic 发布 Claude Code 以来，美国软件开发岗位的发布量上涨了近 15%，而据 Indeed Hiring Lab 的数据，同期整体劳动力市场的岗位发布量下降了 7%。在追踪生成式 AI 与白领工作正面相撞的经济学家看来，这个差值本身就是答案：无论这些工具如今能自行写出多少代码，企业仍在雇人来做软件。",
+    "不过，这轮回升极不均衡。Indeed 的数据显示，增量大部分流向了高级岗位和以 AI 为核心的岗位。2025 年 5 月至 2026 年 5 月间，软件开发招聘的增长中有 71% 来自高级职位，职位名称中含 AI 字样的占 37%。麦肯锡北美区主席 Eric Kutcher 表示，早前那些警告开发者即将被取代的头条已经站不住脚；他认为，企业产出的代码量正创下纪录，AI 时代对开发者的需求依然旺盛。",
+    "需求之所以延续，是因为自动化并没有消除对判断力的需要。Indeed Hiring Lab 的经济学家 Sneha Puri 指出，即便模型能生成代码，企业仍然需要开发者去监督这些产出、打磨产品，并帮助客户把技术融入日常运营。这类工作是在沿着技能阶梯上移，而不是消失。",
+    "在阶梯的底端，画面则暗了下来。美国劳工统计局的数据显示，2023 年至 2025 年间，美国数据科学家的人数增长了 36%，而数据录入岗位减少了近 20%——这是一条例行性工作最先被吸收的路径。斯坦福大学 2026 年 AI 指数指向同一方向：自生成式 AI 兴起以来，22 至 25 岁人群在 AI 相关领域的就业减少了 16%，而早期职业软件开发者的降幅更陡，约为 20%。",
+    "对应届毕业生来说，后果是一道越收越窄的门。行业偏偏在传统的入门台阶——在监督下做例行编码——被削薄的时候，不断提高对经验的要求。Puri 给学生的建议是：不要回避这项技术，但也不要只依赖它。她说，会用 AI 工具、能借它提升效率，是个不错的起点，但沟通能力、人际交往能力和领导力同样重要。",
+    "她还把一部分责任放在雇主身上。今天的入门级工程师就是十年后的资深专家；如果企业现在停止为这条人才管道投入，十年后就会发现已经没有经验丰富的人可招。",
+    "长期来看并不悲观。美国劳工统计局 8 月的一份报告预计，软件开发者的就业人数将在 2025 年至 2035 年间增长 10%，从约 172 万增至 189 万，新增约 17.47 万个岗位。换句话说，争论的焦点与其说是软件工作能否存续，不如说是谁还能进得来。"
+  ],
+  "vocab": [
+    {
+      "word": "postings",
+      "meaning": "岗位发布；招聘信息"
+    },
+    {
+      "word": "uneven",
+      "meaning": "不均衡的；参差不齐的"
+    },
+    {
+      "word": "robust",
+      "meaning": "强劲的；旺盛的"
+    },
+    {
+      "word": "supervise",
+      "meaning": "监督；指导"
+    },
+    {
+      "word": "routine",
+      "meaning": "例行的；日常的"
+    },
+    {
+      "word": "pipeline",
+      "meaning": "人才管道；后备梯队"
+    },
+    {
+      "word": "interpersonal",
+      "meaning": "人际的"
+    },
+    {
+      "word": "gloomy",
+      "meaning": "悲观的；黯淡的"
+    },
+    {
+      "word": "projects",
+      "meaning": "预计；预测"
+    },
+    {
+      "word": "rung",
+      "meaning": "（阶梯的）一级；层级"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/126",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 56.6,
+  "levelMethod": "readen-source-cefr"
+}

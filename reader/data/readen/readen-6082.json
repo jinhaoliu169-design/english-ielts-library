@@ -1,0 +1,94 @@
+{
+  "id": "readen-6082",
+  "readenId": "6082",
+  "title": "Your gut bacteria helps your body keep track of time, and when you eat influences how much nutrition you get from food",
+  "titleZh": "肠道细菌帮你的身体计时，而进食时间会影响你从食物中获取多少营养",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/your-gut-bacteria-helps-your-body-keep-track-of-time-and-when-you-eat-influences-how-much-nutrition-you-get-from-food-295323",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "光线和食物都会发出信号，身体在调节新陈代谢等基本功能时会参考这些信号。",
+  "originalSummary": "Both light and food provide signals your body listens to as it calibrates essential functions, including metabolism.",
+  "wordCount": 572,
+  "declaredWordCount": 583,
+  "complete": true,
+  "createdAt": "2026-11-17T13:41:39.000Z",
+  "paragraphs": [
+    "How your body processes food is significantly influenced by daily rhythms tied to 24-hour light-dark cycles. In new research published in the scientific journal Cell Host & Microbe, my colleagues and I found that the microbes living in your gut are the hidden timekeepers behind this system.",
+    "Gut microbes convert dietary signals into molecules that intestinal cells use to synchronize nutrient absorption with feeding times. In mice, this microbe-controlled timing mechanism maximizes the nutrients the mouse’s body takes in and supports growth, especially when food is scarce.",
+    "When mice consumed an excess of calories, however, that same system fueled obesity.",
+    "Because of Earth’s rotation, all animals – including humans – experience rhythmic shifts of day and night. Your eyes and brain use light signals to coordinate your body’s activities with environmental changes and nutrient availability. Disruption of this temporal alignment, such as through jet lag and night-shift work, is associated with a range of health disorders.",
+    "However, light is not the only timekeeper. Your intestines are home to trillions of microbes, called the gut microbiome. They play a key role in shaping your physiology, such as metabolism, immunity and even brain activity.",
+    "Intriguingly, the microbiome also influences the daily biological rhythms of hosts. My colleagues and I had previously shown that depleting gut bacteria in mice weakens circadian rhythms in the small intestine and alters them in the colon. These disruptions can affect how well your intestine absorbs and processes fats and other lipids, which may contribute to metabolic disorders such as obesity.",
+    "But if gut microbes are never exposed to the light, how do they track time? New research from my team suggests that the answer is feeding time.",
+    "We found that the gut microbiota can metabolize phytate – a food component commonly found in grains, beans, nuts and seeds – and convert it into molecules that activate a specific protein in intestinal cells, subsequently turning on genes involved in transporting nutrients. Conversely, when fasting, a decrease in phytate levels leads to reduced microbial activity and a drop in nutrient absorption.",
+    "Through this pathway, microbes align intestinal absorption with when you typically eat, which maximizes the efficiency of nutrient absorption.",
+    "Our findings suggest that, like light, food provides time-of-day signals that gut microbes read to determine how your body functions.",
+    "People have co-evolved with their gut microbiota for millennia, implying this microbe-controlled time system carries benefits.",
+    "For most of human history, food was scarce. We hypothesized that this microbial pathway might help people survive and grow under starvation conditions. To test this idea, we fed mice a nutrient-poor diet and gave some of them either a common gut microbe or a molecule it produces that is linked to circadian regulation. We found that undernourished young mice who were given this bacterium or the microbial molecule grew taller and healthier than mice that weren’t, suggesting that this microbial pathway promotes growth and metabolic health when nutrients are limited.",
+    "However, many people today have constant access to abundant calories. Rather than nutrient scarcity, obesity has become the dominant dietary challenge. We found that for mice under high-calorie conditions, this microbial pathway promotes excess fat uptake in the body and worsens diet-induced obesity.",
+    "Therefore, the same gut microbiome mechanism that helped people thrive can become a liability when it encounters an environment it was never designed for. This is an example of evolutionary mismatch.",
+    "Zheng Kuang receives funding from National Institutes of Health and Shurl and Kay Curci Foundation."
+  ],
+  "translations": [
+    "你的身体如何处理食物，很大程度上受与24小时昼夜循环相关的日常节律影响。在科学期刊《Cell Host & Microbe》发表的新研究中，我和同事发现，栖息在肠道里的微生物正是这一系统背后隐秘的计时者。",
+    "肠道微生物把饮食信号转化为分子，肠道细胞则利用这些分子让营养吸收与进食时间同步。在小鼠体内，这套由微生物掌控的计时机制能让身体最大限度吸收营养并支持生长，在食物匮乏时尤其如此。",
+    "然而，当小鼠摄入过量热量时，同一套系统却助推了肥胖。",
+    "由于地球自转，所有动物——包括人类——都经历着昼夜的节律性更替。你的眼睛和大脑利用光信号，让身体活动与环境变化、营养可得性相协调。这种时间上的对齐一旦被打乱，比如因时差和夜班工作，就与一系列健康问题相关。",
+    "不过，光并不是唯一的计时器。你的肠道里栖息着数以万亿计的微生物，统称肠道微生物组。它们在塑造你的生理机能方面扮演关键角色，涉及新陈代谢、免疫，甚至大脑活动。",
+    "有趣的是，微生物组还会影响宿主的日常生物节律。我和同事此前已证明，清除小鼠肠道细菌会削弱小肠的昼夜节律，并改变结肠的节律。这些紊乱会影响肠道吸收和代谢脂肪及其他脂质的能力，进而可能促成肥胖等代谢性疾病。",
+    "但肠道微生物从不接触光线，它们又如何判断时间？我团队的新研究提示，答案是进食时间。",
+    "我们发现，肠道菌群能够代谢植酸（phytate）——一种常见于谷物、豆类、坚果和种子的食物成分——并把它转化为分子，这些分子会激活肠道细胞中的一种特定蛋白，进而启动与营养转运相关的基因。反过来，在禁食状态下，植酸水平下降会导致微生物活性降低、营养吸收减少。",
+    "通过这条通路，微生物让肠道吸收与你通常的进食时间相匹配，从而使营养吸收效率最大化。",
+    "我们的发现提示，食物和光线一样，会提供一天中不同时段的信号，肠道微生物读取这些信号来决定你的身体如何运作。",
+    "人类与肠道微生物群已共同演化了数千年，这意味着这套由微生物掌控的时间系统自有其益处。",
+    "在人类历史的大部分时间里，食物都是稀缺的。我们假设这条微生物通路或许能帮助人在饥饿条件下存活和生长。为验证这一想法，我们给小鼠喂食营养匮乏的饲料，并给其中一部分小鼠补充一种常见的肠道微生物，或该微生物产生的一种与昼夜节律调控相关的分子。结果发现，被补充了这种细菌或微生物分子的营养不良幼鼠，比没有补充的长得更高、更健康，说明在营养受限时，这条微生物通路能促进生长和代谢健康。",
+    "然而，如今许多人随时都能获得充足的热量。主要饮食难题已从营养匮乏变成肥胖。我们发现，在高热量条件下，这条微生物通路会促使身体摄入过多脂肪，加重饮食引起的肥胖。",
+    "因此，同一套曾帮助人类繁盛的肠道微生物机制，一旦遇到它从未被「设计」来应对的环境，就可能变成负担。这是演化失配（evolutionary mismatch）的一个例子。",
+    "Zheng Kuang 接受美国国立卫生研究院（National Institutes of Health）以及 Shurl and Kay Curci 基金会的资助。"
+  ],
+  "vocab": [
+    {
+      "word": "significantly",
+      "meaning": "显著地"
+    },
+    {
+      "word": "microbes",
+      "meaning": "微生物"
+    },
+    {
+      "word": "synchronize",
+      "meaning": "同步"
+    },
+    {
+      "word": "scarce",
+      "meaning": "稀缺"
+    },
+    {
+      "word": "physiology",
+      "meaning": "生理机能"
+    },
+    {
+      "word": "fasting",
+      "meaning": "禁食"
+    },
+    {
+      "word": "hypothesized",
+      "meaning": "假设"
+    },
+    {
+      "word": "dominant",
+      "meaning": "主导的"
+    }
+  ],
+  "author": "Zheng Kuang, Associate Professor of Biological Sciences, Carnegie Mellon University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/your-gut-bacteria-helps-your-body-keep-track-of-time-and-when-you-eat-influences-how-much-nutrition-you-get-from-food-295323",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6082",
+  "levelScore": 78.2,
+  "levelMethod": "readen-source-cefr"
+}

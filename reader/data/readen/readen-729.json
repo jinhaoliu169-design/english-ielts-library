@@ -1,0 +1,84 @@
+{
+  "id": "readen-729",
+  "readenId": "729",
+  "title": "6G Leaves the Lab: Verizon and Ericsson Place a Live Outdoor Call",
+  "titleZh": "6G 走出实验室：Verizon 与爱立信拨通真实外场通话",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Verizon 与爱立信称已在加州一处商用基站打通首次室外 6G 通话，使用原型设备与 7GHz 附近的频谱。双方称这属于概念验证而非商用，但已把下一代无线研究带出实验室。",
+  "originalSummary": "Verizon and Ericsson say they have made the first outdoor 6G call on a commercial cell site in California, using prototype gear and spectrum around 7 GHz. They call it a proof of concept, not a commercial launch, but it takes next-generation research out of the lab.",
+  "wordCount": 468,
+  "declaredWordCount": 468,
+  "complete": true,
+  "createdAt": "2026-10-16T04:30:35.068Z",
+  "paragraphs": [
+    "Verizon and Ericsson say they have placed the first outdoor 6G call over a commercial cell site in Concord, California, running prototype hardware on a slice of spectrum in the 7 GHz band. The two companies announced the result together, presenting it as the point at which their next-generation research stopped being a laboratory exercise. Rather than a shielded room and a rack of instruments, the signal crossed an ordinary outdoor site and continued into a building — the kind of setting where real networks are expected to work.",
+    "The hardware was deliberately unglamorous. Ericsson's 6G proof-of-concept base station sat inside an equipment room at the Verizon site, while the user terminal was housed in a small mobile cabin roughly 3.7 meters long and 2.4 meters wide, about the footprint of a garden shed. The cabin carried its own power supply and a backup battery, and could be set up for either indoor or outdoor fixed-wireless testing. Its walls and windows were built from different materials, so engineers could compare how much signal got through each of them.",
+    "Penetration was only part of the exercise. The trial also measured coverage, throughput, latency, stability and the behavior of individual features as the link moved from outdoors to indoors. Engineers accounted for line-of-sight and non-line-of-sight paths, for foliage and other obstacles in the way, and for the different kinds of glass and construction material standing between a mast and a living room. The 6G protocol stack used in the test has not been standardized yet, and the carrier ran at 400 MHz of bandwidth.",
+    "Both companies describe the work as pre-standard 6G, a label for technology whose formal specifications are still being written. It covers early prototypes and trial networks built to test assumptions rather than to serve paying customers. The exercise remains a proof of concept, not the opening of a commercial service, and the results will be studied before anything is committed to a rollout, the companies said.",
+    "The choice of 7 GHz says something about the wider argument over spectrum. Low bands travel far but carry little data; millimeter waves carry a great deal but struggle with distance and walls. Frequencies around 7 GHz are treated as a possible compromise, offering more capacity than today's cellular bands without the fragility of much higher ones. That is why indoor penetration became a test subject rather than an afterthought.",
+    "Looking further ahead, the two companies present 6G as more than a faster radio. Their vision includes networks that can be reprogrammed on the fly, respond in less time, and sense the environment around them — capabilities aimed at immersive communication, AI-native services, industrial automation and robotics. Measurements from Concord are meant to feed that work: the teams say they will keep analyzing the field data and apply what they learn to later research, testing and network planning."
+  ],
+  "translations": [
+    "Verizon 与爱立信表示，他们已在加州康科德市的一处商用基站上打通首次室外 6G 通话，使用原型硬件，占用 7GHz 频段中的一段频谱。两家公司联合公布这一结果，并将其定位为下一代技术研究告别实验室演练的节点：信号不再局限于屏蔽室和成排仪器，而是穿过一处普通室外站点，一路进入建筑内部——这正是真实网络必须胜任的场景。",
+    "设备本身刻意做得朴素。爱立信的 6G 概念验证基站在 Verizon 站点的机房内，用户终端则安置在一间长约 3.7 米、宽约 2.4 米的可移动小屋中，占地大致相当于一座花园工具棚。小屋自带供电和备用电池，可分别配置为室内或室外固定无线测试。它的墙体和窗户采用不同材料，便于工程师比较每种材料能透过多少信号。",
+    "穿透只是测试的一部分。此次还测量了覆盖、吞吐量、时延、稳定性，以及链路从室外转入室内时各项功能的表现。工程师把视距与非视距路径、沿途的植被和其他障碍物，以及天线杆与客厅之间不同种类的玻璃和建筑材料都纳入考量。测试所用 6G 协议栈尚未标准化，载波带宽为 400MHz。",
+    "两家公司都把这项工作称为“预标准 6G”，这个说法指正式规范仍在制定之中的技术，涵盖那些为验证假设、而非为付费用户服务而搭建的早期原型和试验网。公司方面表示，这仍属概念验证，并非商用服务的开端，结果要经过研究之后才会落实到部署计划中。",
+    "选择 7GHz 也折射出围绕频谱的更广泛争论。低频段传得远，但能承载的数据少；毫米波能承载大量数据，却在距离和墙体面前吃力。7GHz 附近的频率被视为一种可能的折中：容量高于当下的蜂窝频段，又没有更高频段那样脆弱。正因如此，室内穿透才成为正式测试项，而不是事后补充。",
+    "更长远地看，两家公司把 6G 描述为不只是更快的无线制式。他们的设想包括可即时重编程、响应更快、并能感知周围环境的网络，这些能力指向沉浸式通信、AI 原生服务、工业自动化与机器人应用。来自康科德的实测数据正是为这项工作服务的：团队表示会持续分析现场数据，并把所得用于后续研究、测试与网络规划。"
+  ],
+  "vocab": [
+    {
+      "word": "pre-standard",
+      "meaning": "预标准的"
+    },
+    {
+      "word": "proof of concept",
+      "meaning": "概念验证"
+    },
+    {
+      "word": "prototype",
+      "meaning": "原型，样机"
+    },
+    {
+      "word": "throughput",
+      "meaning": "吞吐量"
+    },
+    {
+      "word": "latency",
+      "meaning": "时延，延迟"
+    },
+    {
+      "word": "penetration",
+      "meaning": "穿透能力"
+    },
+    {
+      "word": "line-of-sight",
+      "meaning": "视距的"
+    },
+    {
+      "word": "bandwidth",
+      "meaning": "带宽"
+    },
+    {
+      "word": "spectrum",
+      "meaning": "频谱"
+    },
+    {
+      "word": "on the fly",
+      "meaning": "即时地，动态地"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/729",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 40,
+  "levelMethod": "readen-source-cefr"
+}

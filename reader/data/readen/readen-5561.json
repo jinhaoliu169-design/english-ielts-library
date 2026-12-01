@@ -1,0 +1,86 @@
+{
+  "id": "readen-5561",
+  "readenId": "5561",
+  "title": "A Power Plant That Flies to 4,000 Metres Just Flew Over a City",
+  "titleZh": "一台会飞的发电机，在城里试飞了",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "S4000 浮空风力发电系统在湖南岳阳完成城市首飞：氦气浮空平台把轻量发电模块送到 4000 米高空，电力经系留缆绳送回地面。城市试飞主要验证并网性能与在人群周边飞行的安全性。",
+  "originalSummary": "The S4000 is a helium-lifted platform carrying generating modules, with the power coming down a tether. The city test was about grid quality and flying safely near people.",
+  "wordCount": 323,
+  "declaredWordCount": 323,
+  "complete": true,
+  "createdAt": "2026-11-06T10:32:44.773Z",
+  "paragraphs": [
+    "A kite-like generating system flew in Yueyang, Hunan, this week, reaching altitudes of up to 4,000 metres — the first time a system of this class has been flown in a city rather than at a test range.",
+    "The machine, called S4000, is 67 metres long, 40 wide and 23 high, and is held aloft by a helium-filled platform. Lightweight generating modules ride up with it and the power comes back down a tethered cable at 10 to 35 kilovolts. Its design life is 20 years.",
+    "The appeal of high-altitude wind is that it is stronger and steadier than what reaches a tower. Wind speeds rise with height, and at a few thousand metres the flow is less disturbed by terrain. The resource is large and almost entirely unexploited.",
+    "Two architectures are being tried. In ground-based designs the heavy generator stays on the ground and a kite or blimp pulls a cable to drive it. In airborne designs — the one used here — the generator goes up with the platform and the electricity comes down the tether.",
+    "The city flight was not mainly about generating power. Dun Tianrui, the system's chief architect, said the test was about grid connection: whether running the generator disturbs power quality and the platform's own stability. It was also about whether the machine can fly safely near people, which is a different question from whether it can fly.",
+    "That difference matters because the customers are where the people are. Cities are the core of electricity demand, so a generating system that has to stay in the desert solves less of the problem than one that can operate at the edge of a city.",
+    "S4000 completed a full-altitude run at a test base in the northwest in August, under plateau conditions with strong ultraviolet light and wide temperature swings. Cai Rong of the Chinese Academy of Sciences said the city flight showed the system could be delivered and deployed quickly in real conditions — the groundwork for airworthiness certification."
+  ],
+  "translations": [
+    "一套风筝式的发电系统本周在湖南岳阳试飞，最高升到 4000 米——这是这一量级的系统首次在城市而非试验场放飞。",
+    "这台名为 S4000 的装置长 67 米、宽 40 米、高 23 米，由充氦浮空平台托举升空。轻量化发电模块随之升空，电力则通过 10 至 35 千伏的系留缆绳送回地面。设计寿命 20 年。",
+    "高空风能的吸引力在于它比吹到塔筒高度的风更强、更稳。风速随高度上升，而在几千米高空，气流受地形扰动更小。这份资源很庞大，且几乎完全未被开发。",
+    "目前有两条技术路线。陆基方案把沉重的发电机留在地面，用翼伞或浮空器牵引缆绳驱动它；空基方案——也就是这次采用的——把发电机组随浮空平台送上天，电再顺缆绳下来。",
+    "这次城市试飞的重点并不是发电量。系统首席架构设计师顿天瑞说，测试的是并网：开着发电机是否会干扰电能质量和平台本身的姿态稳定性。还要测的是，这东西能否在人群附近安全飞行——这和「能不能飞」是两个问题。",
+    "这个区别很重要，因为客户就在人多的地方。城市才是用电的核心区域，所以一套只能待在沙漠里的发电系统，解决的问题比能部署在城市边缘的要少。",
+    "S4000 已于今年 8 月在西北某试验基地完成 4000 米全高度验证，条件是高原、强紫外线和剧烈温差。中国科学院研究员蔡榕表示，这次城市试飞证明整套系统在真实工况下可以快速交付、快速部署，也为适航取证打下基础。"
+  ],
+  "vocab": [
+    {
+      "word": "tether",
+      "meaning": "系留缆绳"
+    },
+    {
+      "word": "helium",
+      "meaning": "氦气"
+    },
+    {
+      "word": "kilovolt",
+      "meaning": "千伏"
+    },
+    {
+      "word": "airworthiness",
+      "meaning": "适航（性）"
+    },
+    {
+      "word": "terrain",
+      "meaning": "地形"
+    },
+    {
+      "word": "architecture",
+      "meaning": "架构；技术路线"
+    },
+    {
+      "word": "deploy",
+      "meaning": "部署"
+    },
+    {
+      "word": "grid connection",
+      "meaning": "并网"
+    },
+    {
+      "word": "altitude",
+      "meaning": "海拔；高度"
+    },
+    {
+      "word": "unexploited",
+      "meaning": "未被开发的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5561",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 47.4,
+  "levelMethod": "readen-source-cefr"
+}

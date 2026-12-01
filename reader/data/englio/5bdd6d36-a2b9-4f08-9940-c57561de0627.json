@@ -1,0 +1,30 @@
+{
+  "id": "5bdd6d36-a2b9-4f08-9940-c57561de0627",
+  "title": "Drunken Raccoon Breaks Into Virginia Liquor Store",
+  "titleZh": "一只浣熊闯入弗吉尼亚州一家酒类商店，喝醉后被动物控制官员发现并安全释放。这是一个关于动物行为的轻松社会新闻。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "社会",
+  "source": "AP News",
+  "reference": "AP News",
+  "sourceUrl": "https://englio.ai/article/5bdd6d36-a2b9-4f08-9940-c57561de0627",
+  "sourceHome": "https://apnews.com/",
+  "summary": "一只浣熊闯入弗吉尼亚州一家酒类商店，喝醉后被动物控制官员发现并安全释放。这是一个关于动物行为的轻松社会新闻。",
+  "wordCount": 221,
+  "declaredWordCount": 176,
+  "complete": true,
+  "createdAt": "2026-02-24T06:07:03.852703+00:00",
+  "paragraphs": [
+    "The masked burglar broke into the closed Virginia liquor store early on Saturday and hit the bottom shelf, where the scotch and whisky were stored. The bandit was something of a nocturnal menace: bottles were smashed, a ceiling tile collapsed and alcohol pooled on the floor.",
+    "The suspect acted like an animal because, in fact, he’s a raccoon.",
+    "On Saturday morning, an employee at the Ashland, Virginia-area liquor store found the trash panda passed out on the bathroom floor at the end of his drunken escapade.",
+    "“I personally like raccoons,” said Samantha Martin, an officer who works at the local animal control. “They are funny little critters. He fell through one of the ceiling tiles and went on a full-blown rampage, drinking everything.”",
+    "Martin said she took the raccoon back to the animal shelter, though she had her fair share of giggles along the way.",
+    "“Another day in the life of an animal control officer, I guess,” she said.",
+    "The Hanover County Animal Protection and Shelter commended Martin for handling the break-in, and confirmed the raccoon had sobered up.",
+    "“After a few hours of sleep and zero signs of injury (other than maybe a hangover and poor life choices), he was safely released back to the wild, hopefully having learned that breaking and entering is not the answer,” the agency said."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 20.33,
+  "levelMethod": "full-text-cefr-v1"
+}

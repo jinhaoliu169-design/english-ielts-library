@@ -1,0 +1,88 @@
+{
+  "id": "readen-6033",
+  "readenId": "6033",
+  "title": "A Windows 11 Flaw Turns a Microsoft Safeguard Into a Way to Seize Control",
+  "titleZh": "Win11 新漏洞把微软自己的防护机制变成了提权入口",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Windows 11 出现 SignDrop 零日漏洞，普通用户可提权至 SYSTEM。攻击利用微软 2025 年 10 月为防篡改日志文件而引入的 CLFS 身份验证机制：逻辑缺陷使验证文件在 Defender 的高权限上下文中创建、却继承攻击者文件权限。PoC 已公开，微软称正在调查，暂无专用补丁与 CVE 编号。",
+  "originalSummary": "SignDrop abuses a CLFS log-file authentication mechanism Microsoft added in October 2025. A proof of concept is public; there is no dedicated patch and no CVE yet.",
+  "wordCount": 375,
+  "declaredWordCount": 375,
+  "complete": true,
+  "createdAt": "2026-11-16T04:33:24.216Z",
+  "paragraphs": [
+    "A zero-day in Windows 11 called SignDrop lets a standard user raise their privileges to SYSTEM, and it does so by abusing a security mechanism Microsoft added to prevent an earlier class of attack.",
+    "The vulnerability sits in the Common Log File System driver. Abdelhamid Naceri published proof-of-concept exploit code on GitHub on 10 November. Microsoft says it is investigating and has not released a dedicated patch.",
+    "The pivot is the CLFS log-file authentication mechanism, introduced in October 2025 to stop attackers using tampered log files against Windows. The attack chain runs through CLFS, Windows Defender and file permissions. A standard user first creates a specially constructed CLFS log file and specifies a container file path inside it, then induces Windows Defender — which runs with SYSTEM privileges — to open that log.",
+    "The flaw is in how CLFS creates the companion authentication file. Because of a logic error, that file can be created in Defender's high-privilege context while inheriting the access permissions of the attacker's original file. The attacker therefore ends up controlling a file that SYSTEM created, and with it, SYSTEM.",
+    "Naceri also claims the technique can bypass the self-protection of antivirus and endpoint detection products; that claim has not been independently verified. He has tested it on Windows 11 26H2 and a preview build, and on a Windows Server 2025 preview, and estimates that around 80% of Windows installations could be affected — a figure nobody has confirmed.",
+    "Two independent observations temper the alarm without dismissing it. Researchers at the Korean firm 78researchlab confirmed the exploit code runs, but judged its execution too unreliable for practical use. Reporting on the public chain notes that it requires Defender to be enabled and triggers an unusual user account control prompt during execution, either of which may give the attack away.",
+    "Microsoft told SecurityWeek that Defender can detect and block exploitation attempts, and that it has seen no use of the flaw in real attacks. There is no CVE number yet.",
+    "The mitigation that looks obvious is the one to avoid. Disabling CLFS authentication to close this hole would reopen the log-file memory corruption problems that mechanism was built to stop — which is the uncomfortable shape of this kind of bug: the fix for the last vulnerability is the surface of the next one."
+  ],
+  "translations": [
+    "Windows 11 出现一个名为 SignDrop 的零日漏洞，普通用户可以借此把权限提升到 SYSTEM——而它利用的，正是微软为了阻止上一类攻击而加进来的安全机制。",
+    "漏洞位于通用日志文件系统驱动中。安全研究员 Abdelhamid Naceri 于 11 月 10 日在 GitHub 上公开了概念验证代码。微软表示正在调查，尚未发布专用补丁。",
+    "转折点在于 CLFS 的日志文件身份验证机制——它于 2025 年 10 月引入，目的是阻止攻击者用篡改过的日志文件攻击 Windows。攻击链经过 CLFS、Windows Defender 与文件权限三处：普通用户先构造一个特殊的 CLFS 日志文件，在其中指定容器文件路径，然后诱使以 SYSTEM 权限运行的 Defender 打开这个日志。",
+    "缺陷出在 CLFS 创建配套身份验证文件的方式上。由于一处逻辑错误，该文件会在 Defender 的高权限上下文中被创建，却继承了攻击者原始文件的访问权限。于是攻击者控制了一个由 SYSTEM 创建的文件，也就等于控制了 SYSTEM。",
+    "Naceri 还声称这一手法可以绕过杀毒软件与终端检测产品的自我防护；该说法尚未得到独立验证。他在 Windows 11 26H2 与一个预览版本、以及 Windows Server 2025 预览版上做过测试，并估计全球约 80% 的 Windows 安装可能受影响——这个比例没有人确认过。",
+    "有两条独立的观察，既不否定风险，也不该被忽略。韩国公司 78researchlab 的研究人员确认漏洞利用代码可以运行，但判断其执行稳定性不足，暂时无法用于实际攻击。对公开攻击链的报道则指出：它要求 Defender 保持启用，而且在执行过程中会触发一次异常的用户账户控制提示——这两点里任何一点都可能暴露攻击。",
+    "微软对 SecurityWeek 表示，Defender 能够检测并阻止利用尝试，且目前没有发现在真实攻击中被使用。该漏洞目前尚无 CVE 编号。",
+    "看起来最直接的缓解办法，恰恰是不能用的那一个。关闭 CLFS 身份验证来堵这个洞，会重新打开该机制当初要阻止的日志文件内存破坏问题——这正是这类漏洞最让人不舒服的形状：上一个漏洞的补丁，就是下一个漏洞的攻击面。"
+  ],
+  "vocab": [
+    {
+      "word": "zero-day",
+      "meaning": "零日漏洞"
+    },
+    {
+      "word": "privilege",
+      "meaning": "权限"
+    },
+    {
+      "word": "escalate",
+      "meaning": "提权"
+    },
+    {
+      "word": "proof of concept",
+      "meaning": "概念验证"
+    },
+    {
+      "word": "authentication",
+      "meaning": "身份验证"
+    },
+    {
+      "word": "tamper",
+      "meaning": "篡改"
+    },
+    {
+      "word": "inherit",
+      "meaning": "继承"
+    },
+    {
+      "word": "mitigation",
+      "meaning": "缓解措施"
+    },
+    {
+      "word": "bypass",
+      "meaning": "绕过"
+    },
+    {
+      "word": "exploit",
+      "meaning": "漏洞利用"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6033",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66.1,
+  "levelMethod": "readen-source-cefr"
+}

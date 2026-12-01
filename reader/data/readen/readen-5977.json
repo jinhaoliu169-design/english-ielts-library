@@ -1,0 +1,102 @@
+{
+  "id": "readen-5977",
+  "readenId": "5977",
+  "title": "Microsoft outage shakes up companies, schools and local governments across US",
+  "titleZh": "微软服务中断扰乱全美企业、学校与地方政府",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-shakes-up-companies-local-governments",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "地方官员警告，尽管 Outlook 已开始恢复正常运行，仍有部分服务无法使用",
+  "originalSummary": "Local officials warn some services remain unavailable even as Outlook starts to resume normal operations after outage",
+  "wordCount": 630,
+  "declaredWordCount": 636,
+  "complete": true,
+  "createdAt": "2026-11-13T21:13:59.000Z",
+  "paragraphs": [
+    "The Microsoft Outlook outage has shaken up companies and local governments across the US that use its suite of email, calendar, video conferencing and cloud storage systems.",
+    "Even as Outlook started to resume normal operations Friday morning, local leaders from across the country, including in Miami, Maryland and Los Angeles, warned residents that certain staff or services were still unavailable due to the outage that started around 1pm ET on Thursday.",
+    "In Colorado, one local detention facility in Arapahoe county said that they were unable to take online bond payments to release detainees because of the outage.",
+    "“Until Outlook email is restored, anyone needing to post bond for immediate release must do so in person at the jail,” the office said in a social media statement.",
+    "The Los Angeles county sheriff’s department also warned that it was experiencing disruptions in its email and other communications platforms.",
+    "Emergency management services in Fredericksburg and Gillespie county in Texas said they were unable to receive emails and encouraged residents and partners to call instead.",
+    "Around Maryland, the Washington suburban sanitary commission, which provides safe drinking water and sewer treatment to parts of Maryland, said that its technicians may be delayed due to the outage, and some customers may have trouble making their water bill payments.",
+    "In Washington DC, congressional staffers continued to lament the outage’s impact during the lame duck session of Congress. Some told Politico that the disruptions were particularly disruptive as their offices were in the middle of negotiating pending legislation before the end of the year and planning for the next Congress.",
+    "“Shall we start conducting all official business via DM?” wrote Sharon Eliza Nichols, the director of communications for congresswoman Eleanor Holmes Norton of Washington DC.",
+    "Some school districts in Richmond, Virginia, and Port Washington, New York, also told parents on Friday morning that they were experiencing outages, and asked them to reach out by phone or through other online educational platforms to reach their child’s school, while the Albany school district said that it had restored its services.",
+    "The Colorado School of Mines encouraged “faculty to be flexible with assignment deadlines and understanding of students who cannot complete assignments due to unavailability of Microsoft tools”, though many of its systems were on unaffected platforms such as Google Workspace and Canvas.",
+    "Claude, whose developer, Anthropic, is gearing up for its upcoming stock market debut with a valuation of up to $1.4tn, also said that it was starting to see signs of recovery from the Microsoft outages, but warned that some users may still receive errors. OpenAI also said it was still investigating issues with “Microsoft connectors” that were degrading performance.",
+    "“We’re investigating an issue with Microsoft connectors where new connections may be broken and tools are not working as expected. We’ll share an update when we know more,” the company said.",
+    "On Wall Street, Workhorse Group, an industrial manufacturer, rescheduled its Q3 earnings call that was scheduled for Thursday afternoon because of the outage.",
+    "In a social media post, Microsoft executive Charles Lamanna said late Thursday that “there is no indication this is the result of malicious or cyber activity”.",
+    "On Friday morning, Microsoft noted “improvements in service availability” but noted that “some users may still experience intermittent access issues or delayed email delivery as a recovery continues”.",
+    "By the end of the day, most of the issues seemed to be ironed out. Schools and businesses appeared to be coming back online, congressional staffers reported “improvements to Outlook’s functionality”. The Colorado detention facility said it is “now receiving email notifications when online bond payments are made”.",
+    "And the emergency management services in Texas said they were starting to see emails trickle back in, saying: “Thanks for your patience with the worldwide outage!”",
+    "Dara Kerr and Johana Bhuiyan contributed reporting"
+  ],
+  "translations": [
+    "微软 Outlook 服务中断，扰乱了全美各地使用其电子邮件、日历、视频会议与云存储系统的一系列企业和地方政府。",
+    "尽管 Outlook 在周五上午开始恢复正常运行，但包括 Miami、Maryland 与 Los Angeles 在内，全美各地的地方领导人仍提醒居民：由于周四美国东部时间下午 1 点左右开始的中断，部分工作人员或服务依然无法提供。",
+    "在科罗拉多州，Arapahoe 县的一处拘留设施表示，由于这次中断，他们无法接收用于保释被拘人员的在线保释金支付。",
+    "该办公室在社交媒体声明中说：“在 Outlook 邮件恢复之前，任何需要缴纳保释金以立即获释的人，都必须亲自到监狱办理。”",
+    "Los Angeles 县治安部门也警告称，其电子邮件及其他通信平台正出现中断。",
+    "德克萨斯州 Fredericksburg 与 Gillespie 县的应急管理部门表示，他们无法接收电子邮件，并建议居民和合作方改用电话联系。",
+    "在马里兰一带，为 Maryland 州部分地区提供安全饮用水与污水处理服务的 Washington Suburban Sanitary Commission 表示，其技术人员可能因这次中断而延误，部分客户缴纳水费也可能遇到困难。",
+    "在 Washington DC，国会工作人员继续对这次中断在国会“跛脚鸭”会期造成的影响表达不满。一些人告诉 Politico，这些中断格外麻烦，因为他们的办公室正忙于在年底前就待决立法进行协商，并为下一届国会做规划。",
+    "Washington DC 众议员 Eleanor Holmes Norton 的通讯主任 Sharon Eliza Nichols 写道：“我们是不是该开始在私信里处理所有公务了？”",
+    "Virginia 州 Richmond 与 New York 州 Port Washington 的一些学区周五上午也告知家长，他们正遭遇服务中断，请家长通过电话或其他在线教育平台联系孩子的学校；而 Albany 学区则表示服务已恢复。",
+    "Colorado School of Mines 鼓励“教师灵活处理作业截止时间，并对因无法使用微软工具而未能完成作业的学生给予理解”，不过该校许多系统运行在 Google Workspace 与 Canvas 等未受影响的平台上。",
+    "由 Anthropic 开发的 Claude 也表示，已开始看到从微软服务中断中恢复的迹象，但警告部分用户仍可能收到报错；Anthropic 正为即将进行的上市做准备，估值最高可达 1.4 万亿美元。OpenAI 也表示仍在调查导致性能下降的“Microsoft connectors”问题。",
+    "该公司表示：“我们正在调查 Microsoft connectors 的一个问题：新建连接可能已损坏，工具也无法按预期工作。有更多信息后我们会公布最新进展。”",
+    "在华尔街，工业制造商 Workhorse Group 因这次中断，将原定周四下午举行的第三季度财报电话会议改期。",
+    "微软高管 Charles Lamanna 周四晚间在社交媒体发帖称：“没有迹象表明这是恶意行为或网络攻击所致。”",
+    "周五上午，微软表示“服务可用性已有改善”，但也指出“随着恢复工作继续，部分用户仍可能遇到间歇性的访问问题或邮件投递延迟”。",
+    "到当天结束时，多数问题似乎已经解决。学校和企业的系统看上去正在恢复上线，国会工作人员报告称“Outlook 的功能有所改善”。科罗拉多那处拘留设施表示，现在“在收到在线保释金支付时会收到邮件通知”。",
+    "德克萨斯州的应急管理部门则表示，邮件正开始一点点恢复进来，并说：“感谢大家对这次全球性中断的耐心！”",
+    "Dara Kerr 与 Johana Bhuiyan 对本文亦有报道贡献。"
+  ],
+  "vocab": [
+    {
+      "word": "outage",
+      "meaning": "中断"
+    },
+    {
+      "word": "resume",
+      "meaning": "恢复"
+    },
+    {
+      "word": "detention",
+      "meaning": "拘留"
+    },
+    {
+      "word": "disruption",
+      "meaning": "扰乱"
+    },
+    {
+      "word": "lament",
+      "meaning": "哀叹"
+    },
+    {
+      "word": "pending",
+      "meaning": "待定的"
+    },
+    {
+      "word": "malicious",
+      "meaning": "恶意的"
+    },
+    {
+      "word": "intermittent",
+      "meaning": "间歇的"
+    }
+  ],
+  "author": "Gaya Gupta in New York",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-shakes-up-companies-local-governments",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5977",
+  "levelScore": 75.2,
+  "levelMethod": "readen-source-cefr"
+}

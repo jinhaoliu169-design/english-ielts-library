@@ -1,0 +1,69 @@
+{
+  "id": "readen-5650",
+  "readenId": "5650",
+  "title": "You can say that again, Sam … in Latin | Letters",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "教育",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/education/2026/nov/08/say-that-again-in-latin",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Letters: From Ursus Nomine Paddington to ‘Deskibus collapsibus’ – readers respond to a letter on learning the language",
+  "originalSummary": "Letters: From Ursus Nomine Paddington to ‘Deskibus collapsibus’ – readers respond to a letter on learning the language",
+  "wordCount": 258,
+  "declaredWordCount": 268,
+  "complete": true,
+  "createdAt": "2026-11-08T16:30:33.000Z",
+  "paragraphs": [
+    "Our venerable Latin teacher, Mr EA Burnham, was persuaded to help us translate contemporary phrases (Letters, 1 November): the Humphrey-Bogart-style “Dic mel da mihi intermissionem” for “Say, honey, give me a break!”; or “Quis est umbo huius articulum” (“Who’s the boss of this joint?”); or for musical tastes “Fodio saxum volumenque” (“I dig rock’n’roll”). Sorry if the cases are erroneous – but it was more than 60 years ago. Richard Bullock Scarrington, Nottinghamshire",
+    "• Brenda Grant’s letter on the Sound of Music in Latin reminded me of my own experience in the 1960s. We had a Latin mistress called Miss Mills. We gals thought we were terribly amusing by coming up with: “Millibus satibus on the deskalorum / Deskibus collapsibus / Milli on the floorum.”",
+    "Miss Mills wrote in my report: “Helen has neither the ability nor the inclination to deal with this subject.” I didn’t, but revenge is sweet. Helen Christie Barrowford, Lancashire",
+    "• Never mind Latin. In the mid-1960s a classmate and I practised our German by translating pop songs of the day. One that sticks in my mind is Wir alle leben in einem gelben unterwasserboot. Ian Watson Glasgow",
+    "• As well as Winnie Ille Pu (Letters, 29 October), I have copies of Ursus Nomine Paddington and Fabula de Petro Cuniculo. Those keen on football as well as Latin might like to view online Tres Leones, a Latin version of Three Lions. Elizabeth Manning Malvern, Worcestershire",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "venerable",
+      "meaning": "受人尊敬的"
+    },
+    {
+      "word": "persuade",
+      "meaning": "说服"
+    },
+    {
+      "word": "contemporary",
+      "meaning": "当代的"
+    },
+    {
+      "word": "erroneous",
+      "meaning": "错误的"
+    },
+    {
+      "word": "inclination",
+      "meaning": "意愿"
+    },
+    {
+      "word": "revenge",
+      "meaning": "报复"
+    },
+    {
+      "word": "practise",
+      "meaning": "练习"
+    },
+    {
+      "word": "version",
+      "meaning": "版本"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/education/2026/nov/08/say-that-again-in-latin",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5650",
+  "levelScore": 67,
+  "levelMethod": "readen-source-cefr"
+}

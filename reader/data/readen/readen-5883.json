@@ -1,0 +1,88 @@
+{
+  "id": "readen-5883",
+  "readenId": "5883",
+  "title": "“Cancer Will Be History in Ten Years.” Drug Developers Disagree",
+  "titleZh": "「十年内让癌症成为历史」，药企说这是胡说",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Anthropic CEO 阿莫迪称癌症、阿尔茨海默病等将在十年内成为历史，马斯克与哈萨比斯也有类似表态。但药企高管称其为「胡说八道」：AI 无法绕过临床试验与审批，完整研发周期通常 10–12 年；截至 2026 年尚无 AI 设计药物全面临床应用。",
+  "originalSummary": "Dario Amodei's forecast has company among AI leaders. The objection from pharma is structural: a promising molecule is the first step, and trials take the rest of the decade.",
+  "wordCount": 390,
+  "declaredWordCount": 390,
+  "complete": true,
+  "createdAt": "2026-11-11T10:31:47.244Z",
+  "paragraphs": [
+    "Dario Amodei, chief executive of Anthropic, has said that cancer, Alzheimer's disease, heart disease and mental illness will be history in less than ten years. These are not rare conditions; they affect millions of families, and several remain among medicine's hardest problems.",
+    "His argument is that if the technology is used correctly, it could open an era in which humanity solves problems that have resisted it for millennia — by accelerating biological research, drug discovery and medical breakthroughs.",
+    "He is not alone. Elon Musk has predicted that everyone will eventually have access to care as good as the US president's, and Demis Hassabis, who leads Google's AI work, has said AI could compress a decade of drug discovery into weeks, and has spoken of an end of disease within ten years.",
+    "Hassabis points to AlphaFold, which predicted the structures of more than 200 million proteins. That is a genuine scientific achievement. It is also not evidence that AI will deliver treatments for cancer or Alzheimer's within a decade: predicting a protein's shape and getting a safe drug to patients are separated by most of the pipeline.",
+    "The people who actually develop drugs are less convinced. Jeff Leiden, executive chairman of Vertex Pharmaceuticals, has called such forecasts “total nonsense”. He said Vertex tested about 50 AI companies on screening 10,000 compounds for candidates, and not one could independently produce a usable drug.",
+    "The structural reason is the trial. Even if AI speeds up the search for a promising molecule, it cannot skip clinical trials, regulatory approval, or testing in animals and humans — stages that consume most of a development cycle which typically runs 10 to 12 years. A molecule that looks good in a computer model is the first step, not the last.",
+    "Critics including the cognitive scientist Gary Marcus and the cardiologist Eric Topol add a second objection: current models lack a deep grasp of causal relationships and biological mechanism, which is what a genuinely novel treatment requires. As of 2026, no AI-designed drug has reached full clinical use.",
+    "There is history too. Medicine is full of breakthroughs that were expected and did not arrive on schedule — the US War on Cancer, declared in the 1970s, is the standard example. The risk the experts identify is not that AI is useless, but that forecasts this aggressive set public expectations far above what the science can currently deliver."
+  ],
+  "translations": [
+    "Anthropic 首席执行官达里奥·阿莫迪说，癌症、阿尔茨海默病、心脏病和精神疾病将在不到十年内「成为历史」。这些都不是罕见病；它们影响着数百万个家庭，其中几种至今仍是医学最难攻克的难题。",
+    "他的论据是：如果这项技术被正确使用，就有望开启一个时代，让人类解决那些数千年来始终无法攻克的难题——靠的是加速生物学研究、药物研发与医学突破。",
+    "持类似看法的不止他一个。马斯克预测，全人类最终都能享受与美国总统一流水准的医疗服务；谷歌 AI 负责人德米斯·哈萨比斯则表示，AI 可能把原本需要十年的药物研发压缩到几周，并谈到十年内迎来「疾病终结」。",
+    "哈萨比斯举的例子是 AlphaFold——它预测了超过 2 亿种蛋白质的结构。那是一项真实的科学成就，但它并不是「AI 十年内拿出癌症或阿尔茨海默病疗法」的证据：预测一个蛋白质的形状，和把一款安全药物送到病人手上之间，隔着整条研发链的大部分环节。",
+    "真正做药的人没那么乐观。Vertex Pharmaceuticals 执行董事长杰夫·莱登把这类预测斥为「彻头彻尾的胡说八道」。他说，Vertex 测试了约 50 家 AI 公司，让它们从 1 万种化合物中筛选候选，没有一家能独立做出可用的药物。",
+    "结构性的原因在试验。即便 AI 加快了寻找有希望分子的速度，它也无法跳过临床试验、监管审批，以及在动物和人身上的测试——而这些环节占掉了整个研发周期的大部分，完整周期通常要 10 到 12 年。在计算机模型里看起来不错的分子，是第一步，不是最后一步。",
+    "包括认知科学家加里·马库斯与心脏病学家埃里克·托普在内的批评者补上第二条反对意见：目前的模型缺乏对因果关系与生物学机制的深入理解，而真正新颖的疗法恰恰需要这个。截至 2026 年，尚无一款 AI 设计的药物实现全面临床应用。",
+    "还有历史。医学史上从不缺被寄予厚望、却没能按期兑现的突破——上世纪 70 年代美国发起的「抗癌战争」就是标准例子。专家指出的风险不是 AI 没用，而是如此激进的预测，把公众期待抬到了远高于当前科学能力的位置。"
+  ],
+  "vocab": [
+    {
+      "word": "forecast",
+      "meaning": "预测"
+    },
+    {
+      "word": "compress",
+      "meaning": "压缩"
+    },
+    {
+      "word": "pipeline",
+      "meaning": "研发流程"
+    },
+    {
+      "word": "compound",
+      "meaning": "化合物"
+    },
+    {
+      "word": "bypass",
+      "meaning": "绕过"
+    },
+    {
+      "word": "clinical trial",
+      "meaning": "临床试验"
+    },
+    {
+      "word": "mechanism",
+      "meaning": "机制"
+    },
+    {
+      "word": "causal",
+      "meaning": "因果的"
+    },
+    {
+      "word": "aggressive",
+      "meaning": "激进的"
+    },
+    {
+      "word": "deliver",
+      "meaning": "兑现；交付"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5883",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 63.2,
+  "levelMethod": "readen-source-cefr"
+}

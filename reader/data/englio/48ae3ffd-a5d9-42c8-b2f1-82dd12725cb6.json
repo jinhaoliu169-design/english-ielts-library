@@ -1,0 +1,24 @@
+{
+  "id": "48ae3ffd-a5d9-42c8-b2f1-82dd12725cb6",
+  "title": "Bamboo Shoots as a Superfood",
+  "titleZh": "竹笋是一种超级食物，富含纤维、维生素和矿物质，有助于控制血压，但生竹笋有毒，必须煮熟食用。竹子在亚洲被广泛食用，并逐渐传播到全球。",
+  "level": "A1",
+  "levelZh": "A1",
+  "topic": "健康",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/48ae3ffd-a5d9-42c8-b2f1-82dd12725cb6",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "竹笋是一种超级食物，富含纤维、维生素和矿物质，有助于控制血压，但生竹笋有毒，必须煮熟食用。竹子在亚洲被广泛食用，并逐渐传播到全球。",
+  "wordCount": 107,
+  "declaredWordCount": 114,
+  "complete": true,
+  "createdAt": "2026-02-24T00:32:52.382592+00:00",
+  "paragraphs": [
+    "Some scientists have said bamboo shoots are a superfood. They are very good for our health. They are low in calories and high in fibre. They are also full of vitamins and minerals. This helps to control our blood pressure. However, raw bamboo shoots are poisonous. They must be cooked before eating.",
+    "Bamboo is eaten in Asia, but it is spreading worldwide. Bamboo is the world's tallest grass. It can grow 90 cm in one day. Bamboo shoots are harvested as they come up from below the ground. This is when they are soft enough to eat. We do not eat the hard, woody stalks. Pandas eat those."
+  ],
+  "levelOriginal": "A2",
+  "levelScore": 9.29,
+  "levelMethod": "full-text-cefr-v1"
+}

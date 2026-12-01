@@ -1,0 +1,30 @@
+{
+  "id": "3d4f0d92-126b-4c74-8dee-f70e4ee12181",
+  "title": "Fox Stows Away on Cargo Ship from England to New York",
+  "titleZh": "",
+  "level": "A2",
+  "levelZh": "A2",
+  "topic": "生活",
+  "source": "AP News",
+  "reference": "AP News",
+  "sourceUrl": "https://englio.ai/article/3d4f0d92-126b-4c74-8dee-f70e4ee12181",
+  "sourceHome": "https://apnews.com/",
+  "summary": "一只红狐意外登上从英国南安普顿开往纽约的货船，目前已被送往布朗克斯动物园接受照料。这只狐狸健康状况良好，正在等待进一步健康检查后确定长期安置方案。",
+  "wordCount": 217,
+  "declaredWordCount": 186,
+  "complete": true,
+  "createdAt": "2026-03-19T02:18:32.077954+00:00",
+  "paragraphs": [
+    "NEW YORK (AP) — This stowaway truly was sly as a fox.",
+    "A red fox somehow slipped onto a cargo ship that traveled from Southampton, England, to New York, where the animal is now in the Bronx Zoo’s care.",
+    "The zoo said Wednesday that the 11-pound (5-kilogram) male fox appears healthy after early examinations.",
+    "“He seems to be settling in well,” Keith Lovett, the zoo’s director of animal programs, said by phone. “It’s gone through a lot.”",
+    "It’s not clear how the animal got on the ship full of automobiles, which left Southampton on Feb. 4, according to the zoo. U.S. Customs and Border Protection said the ship’s crew discovered the furry passenger while traveling to the Port of New York and New Jersey, where the vessel arrived Feb. 18. Officials brought the fox to the zoo the next day. He’s estimated to be 2 years old.",
+    "AP correspondent Julie Walker reports a fox stows away on cargo ship and travels from England to US.",
+    "The species, formally named Vulpes vulpes, is widespread in Europe, Asia, North America and parts of Africa. A long-term home for this fox will be found once he clears some more health screening.",
+    "For now, he’s in the zoo’s veterinary center. Being an omnivore, he’s getting a diet of produce, proteins and some biscuit-like items."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 14.82,
+  "levelMethod": "full-text-cefr-v1"
+}

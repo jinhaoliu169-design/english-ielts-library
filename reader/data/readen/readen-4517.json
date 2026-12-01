@@ -1,0 +1,84 @@
+{
+  "id": "readen-4517",
+  "readenId": "4517",
+  "title": "Robotaxis Are Crowding Public Fast Chargers, and Drivers Are Left Waiting",
+  "titleZh": "自动驾驶出租车挤占公共快充位，普通车主只能干等",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "圣迭戈等地的电动车车主抱怨，Waymo 的无人驾驶出租车占着公共快充桩不走，有时要排队近一小时。充电商称这并不违规，但它折射出自动驾驶车队与城市公共设施之间的新摩擦。",
+  "originalSummary": "EV owners in San Diego and other U.S. cities say Waymo's robotaxis occupy public fast chargers, forcing waits of up to an hour. Waymo says it is managing the problem, but its growing fleet is exposing a gap in urban charging capacity.",
+  "wordCount": 487,
+  "declaredWordCount": 487,
+  "complete": true,
+  "createdAt": "2026-11-01T00:31:04.183Z",
+  "paragraphs": [
+    "The latest complaint about self-driving cars has nothing to do with safety or software. In San Diego, electric vehicle owners say Waymo's robotaxis are parking at public fast chargers and staying there, leaving people to queue — sometimes for as long as an hour — or drive on in search of another plug. For anyone without a charger at home, those stations are not a convenience but the only way to keep a car on the road.",
+    "The pattern is growing with the fleet. Waymo now operates in 15 American cities and is still expanding quickly, and although the company runs its own depots for servicing and charging, part of its fleet still draws power from the same public stations that ordinary motorists rely on. One San Diego driver said the cars tend to arrive in groups rather than one at a time.",
+    "Waymo says it is trying to manage the friction. The company stations an attendant at some public charging sites to help its vehicles get in and out, and it works to keep them from bunching up at any single location. A spokesperson also pointed out that some of the vehicles using public chargers are driven by people who plug in during breaks. Waymo would rather send its cars to its own charging hubs, the spokesperson said, but building dedicated facilities in a new market takes time, and until they exist the public network absorbs the difference.",
+    "San Diego is not an isolated case. Drivers in Nashville and St. Louis have raised a similar grievance, saying robotaxis occupy public chargers for long stretches, and the irritation is not always about electricity. Last year, residents of Santa Monica complained about the noise from Waymo vehicles returning after overnight shifts, their parking sensors beeping and their lights flashing. In San Francisco, neighbours have reported that the cars honk at one another in a company lot in the middle of the night.",
+    "Charging operators insist that nothing improper is going on. EVgo, a network that works with autonomous-vehicle companies, says its San Diego chargers were open to both private cars and robotaxis from the start, so Waymo's use of them breaks no rule. That is technically correct. It is also cold comfort to a driver who has just watched a vacant bay fill with a car that has nobody in it, and who has no idea when the space will free up again.",
+    "The dispute points to a wider question. Autonomous fleets are arriving in cities faster than the infrastructure around them can adapt, and charging capacity is only the most visible point of contact. Robotaxis have to refuel somewhere, yet the public network was planned around an assumption that no longer holds everywhere: that a car at a charger belongs to a person who will leave once the battery is full. As the fleets keep growing, that mismatch is likely to show up in more places than a parking bay."
+  ],
+  "translations": [
+    "对自动驾驶汽车的最新抱怨与安全或软件都无关。在圣迭戈，电动车车主说 Waymo 的无人驾驶出租车会停在公共快充桩上，然后一直待着，让人只能排队——有时要等上将近一个小时——或者干脆开走另找充电站。对家里没有充电桩的人来说，这些站点不是便利设施，而是让车能继续上路的唯一办法。",
+    "这一现象正随着车队规模扩大而蔓延。Waymo 目前在美国 15 座城市运营，并且仍在快速扩张。尽管公司有自己的维修和充电基地，但部分车队仍然从普通车主同样依赖的公共充电站取电。圣迭戈的一位司机说，这些车往往成群结队地来，而不是一辆一辆地来。",
+    "Waymo 表示正努力化解这种摩擦。公司会在部分公共充电站安排工作人员，帮助自家车辆进出，同时尽量不让车辆扎堆停在同一个地方。一位发言人还指出，使用公共充电桩的车辆中，有些是由人驾驶的，司机趁休息时间插枪补电。这位发言人说，Waymo 更愿意把车送回自己的充电枢纽，但在新市场建设专用设施需要时间，在这些设施建成之前，差额只能由公共充电网络来承担。",
+    "圣迭戈并非孤例。纳什维尔和圣路易斯的司机也提出了类似的不满，称无人驾驶出租车长时间占用公共充电桩，而让人恼火的并不总是电。去年，圣莫尼卡的居民就抱怨过 Waymo 车辆结束夜间班次返回时的噪音：泊车传感器不停鸣响，车灯闪个不停。在旧金山，邻居们说这些车会在半夜在公司场地里互相鸣笛。",
+    "充电运营商坚持认为，这当中没有任何不当之处。与自动驾驶企业有合作的充电网络 EVgo 表示，其圣迭戈的充电桩从一开始就同时向私家车和无人驾驶出租车开放，因此 Waymo 使用这些充电桩并不违规。这话在技术上没错。但对一位刚看着空位被一辆车里没人的车占满、又不知道什么时候才能空出来的司机来说，这算不上什么安慰。",
+    "这场纠纷指向一个更大的问题。自动驾驶车队的到来，比周边基础设施的适应速度更快，而充电能力只是最显眼的一个接触点。无人驾驶出租车总得找地方补电，可公共充电网络当初的规划基于一个已不再处处成立的假设：停在充电桩上的车里坐着一个人，电量充满后他就会开走。随着车队继续扩张，这种错配很可能会在比一个停车位更多的地方显现出来。"
+  ],
+  "vocab": [
+    {
+      "word": "occupy",
+      "meaning": "占用；占据"
+    },
+    {
+      "word": "friction",
+      "meaning": "摩擦；矛盾"
+    },
+    {
+      "word": "dedicated",
+      "meaning": "专用的；专门的"
+    },
+    {
+      "word": "attendant",
+      "meaning": "工作人员；服务员"
+    },
+    {
+      "word": "grievance",
+      "meaning": "不满；抱怨"
+    },
+    {
+      "word": "vacant",
+      "meaning": "空着的；闲置的"
+    },
+    {
+      "word": "assumption",
+      "meaning": "假设；假定"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
+    {
+      "word": "technically",
+      "meaning": "严格来说；技术上"
+    },
+    {
+      "word": "overnight",
+      "meaning": "夜间的；通宵的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4517",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 52.2,
+  "levelMethod": "readen-source-cefr"
+}

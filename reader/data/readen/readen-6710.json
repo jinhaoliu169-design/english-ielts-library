@@ -1,0 +1,76 @@
+{
+  "id": "readen-6710",
+  "readenId": "6710",
+  "title": "Skipping through nursery rhymes | Brief letters",
+  "titleZh": "把童谣一首首“跳过” | 读者来信摘登",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/19/skipping-through-nursery-rhymes",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信摘登：幼儿的点播 | 伟大的“Breturn” | 填字游戏的线索 | 法律怪圈 | 深圳峰会",
+  "originalSummary": "Brief letters: Toddler’s orders | Great Breturn | Crossword clues | Legal loops | Shenzhen summit",
+  "wordCount": 271,
+  "declaredWordCount": 280,
+  "complete": true,
+  "createdAt": "2026-11-19T18:07:15.000Z",
+  "paragraphs": [
+    "Addiction to the skip button starts early, Adrian Chiles (Instant gratification is ruining our lives – and for me it started with my CD player’s shuffle button, 18 November). While driving my two-year‑old granddaughter home from Toddler Club, I couldn’t find the usual nursery channel on the car radio. I told her I would sing to her instead. After a few lines of The Wheels on the Bus, I heard a small voice from the back saying: “Skip!” Dee Reid Twyford, Berkshire",
+    "• As your editorial (16 November) says, the French newspaper Le Monde has suggested “Breturn” for the UK rejoining the EU. It is unlikely to catch on. There is a better alternative, though. The Latin word “exit” means “goes out”. The Latin for “goes in” is “init”. So why not “Brinit”? You could even chant “Brinit on”, or “Brinit, innit?” Michael Bulley Chalon-sur-Saône, France",
+    "• There’s been much discussion about the age of your quick crossword setter (Letters, 17 November), but after the recent inclusion of “Ology” as an answer, I’m convinced that Maureen Lipman is behind it. Liz McInnes Rossendale, Lancashire",
+    "• As a solicitor practising criminal law, I came across a number of “sovereign citizens” (The long read, 17 November), to whom I would carefully explain that the correct legal term for their beliefs was “complete bollocks”. Brian Ferris Tunbridge Wells, Kent",
+    "• I must admit that I’m looking forward to the “I’m the tallest leader” row following the Shenzhen summit. Ian Grieve Gordon Bennett, Llangollen canal",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "对“跳过”键的痴迷从小就开始，Adrian Chiles（《即时满足正在毁掉我们的生活——对我来说，这一切始于我 CD 播放机上的随机播放键》，11 月 18 日）。开车送我两岁的孙女从幼儿活动班（Toddler Club）回家时，我在车载收音机上找不到平时那个儿歌频道。我告诉她，那我就唱歌给她听。唱了几句《The Wheels on the Bus》之后，我听到后座传来一个小小的声音说：“跳过！” Dee Reid，伯克郡 Twyford",
+    "• 正如你们 11 月 16 日的社论所说，法国报纸《Le Monde》（世界报）为英国重新加入欧盟提出了“Breturn”一词。这个词恐怕流行不起来。不过还有一个更好的选择。拉丁语词“exit”意为“出去”，而拉丁语中“进入”是“init”。那为什么不用“Brinit”呢？你甚至可以喊“Brinit on”，或者“Brinit, innit?” Michael Bulley，法国 Chalon-sur-Saône",
+    "• 关于你们快速填字游戏出题人的年龄，已有不少讨论（读者来信，11 月 17 日），但在最近把“Ology”纳入答案之后，我确信幕后之人就是 Maureen Lipman。Liz McInnes，兰开夏郡 Rossendale",
+    "• 作为一名从事刑事业务的律师，我遇到过不少“主权公民”（sovereign citizens，深度报道，11 月 17 日）。我总会认真地跟他们解释：他们的那套信念在法律上的正确术语是“纯属扯淡”。Brian Ferris，肯特郡 Tunbridge Wells",
+    "• 我得承认，我很期待深圳峰会之后那场“我才是最高的领导人”之争。Ian Grieve Gordon Bennett，Llangollen 运河",
+    "• 对今天在《卫报》上读到的任何内容有看法？请把你的来信发给我们，我们会考虑将其发表在读者来信栏目。"
+  ],
+  "vocab": [
+    {
+      "word": "addiction",
+      "meaning": "上瘾"
+    },
+    {
+      "word": "gratification",
+      "meaning": "满足感"
+    },
+    {
+      "word": "catch on",
+      "meaning": "流行起来"
+    },
+    {
+      "word": "alternative",
+      "meaning": "替代方案"
+    },
+    {
+      "word": "convince",
+      "meaning": "使确信"
+    },
+    {
+      "word": "solicitor",
+      "meaning": "事务律师"
+    },
+    {
+      "word": "come across",
+      "meaning": "偶然遇到"
+    },
+    {
+      "word": "publication",
+      "meaning": "发表"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/19/skipping-through-nursery-rhymes",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6710",
+  "levelScore": 39.3,
+  "levelMethod": "readen-source-cefr"
+}

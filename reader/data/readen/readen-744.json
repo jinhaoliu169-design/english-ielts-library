@@ -1,0 +1,84 @@
+{
+  "id": "readen-744",
+  "readenId": "744",
+  "title": "Boeing's Largest 737 Max Wins FAA Approval After Nearly a Decade",
+  "titleZh": "波音最大 737 Max 历经近十年终获 FAA 认证",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国监管机构批准波音 737 Max 10 的认证，为这场因两起致命空难和一系列质量问题而拖延近十年的审批画上句号。该机型订单超过 1500 架，是波音对标空客 A321neo 的主力产品。",
+  "originalSummary": "US regulators have certified Boeing's 737 Max 10, ending a near-decade approval process disrupted by two fatal crashes and quality problems. The largest 737 variant, with more than 1,500 orders, is Boeing's answer to Airbus's A321neo.",
+  "wordCount": 432,
+  "declaredWordCount": 432,
+  "complete": true,
+  "createdAt": "2026-10-21T04:30:32.727Z",
+  "paragraphs": [
+    "The Federal Aviation Administration has certified Boeing's 737 Max 10, closing a regulatory saga that stretched across nearly a decade and was repeatedly knocked off course by two fatal crashes and a long run of quality problems. The approval, announced on Tuesday, clears the largest member of Boeing's single-aisle family to enter service and positions the planemaker to compete directly with Airbus's A321neo.",
+    "The Max 10 is the biggest variant in the 737 Max line and one of the most popular derivatives in the family. More than 1,500 of the jets have been ordered, with United Airlines and Alaska Air Group among the buyers, and Boeing markets the aircraft as a replacement for the 757, which is no longer in production. According to the company's published specifications, it can seat up to 230 passengers and fly as far as 3,100 nautical miles, or roughly 5,741 kilometers. The smallest member of the family, the Max 7, was certified in August.",
+    "Bryan Bedford, the FAA's administrator, said the agency reached its decision after a comprehensive review of the aircraft's design and safety requirements, and pledged that regulators would keep pressing Boeing to meet the highest safety standards. The path had not been smooth: Boeing disclosed a software fault in the jet's navigation system that briefly put the expected timing in doubt, though an FAA expert panel later concluded the problem did not create a safety risk. Bloomberg reported in July that the agency was aiming to wrap up its work around October.",
+    "Stephanie Pope, who runs Boeing Commercial Airplanes, framed the approval in commercial terms, saying in a statement that the 737-10 offers greater capacity, longer range and the best seat economics in its class, and that the platform would create more value and opportunity for airlines around the world.",
+    "For Boeing, the certificate means more than one model. The Max 10 is among the company's most important new aircraft, and the largest member of the family is expected to work alongside the other Max variants to help the manufacturer repair its balance sheet and pay down debt.",
+    "At a ceremony on Tuesday at Boeing's widebody plant north of Seattle, Transportation Secretary Sean Duffy argued that faster, simpler certification is essential if the United States is to compete with Europe and China, noting that the Max 10's approval had taken nearly a decade. He told the audience that regulators must move aircraft through certification more quickly and that Boeing in turn would have to bring products to market faster. Mike Sinnett, the Boeing executive responsible for development programs, said Canadian and European regulators were expected to complete their own approvals within roughly a few months."
+  ],
+  "translations": [
+    "美国联邦航空管理局（FAA）已为波音的 737 Max 10 颁发认证，为这场绵延近十年、屡屡被两起致命空难和一连串制造质量问题打断的监管长跑画上句号。这项于周二公布的批准，意味着波音单通道家族中体型最大的成员可以投入运营，也让这家飞机制造商得以与空客 A321neo 正面竞争。",
+    "Max 10 是 737 Max 系列中体型最大的机型，也是系列中人气较高的衍生机型之一。该机型订单已超过 1500 架，美国联合航空与阿拉斯加航空集团均在客户之列，波音将其定位为已停产 757 的替代方案。按公司公开的参数，它最多可搭载 230 名乘客，最大航程 3100 海里，约合 5741 公里。家族中最小成员 Max 7 已于 8 月获得认证。",
+    "FAA 局长布莱恩·贝德福德表示，该机构是在对飞机设计与安全要求进行全面审查后作出这一决定的，并承诺监管方会继续要求波音达到最高安全标准。这一路并不平坦：波音曾披露该机型导航系统存在软件故障，一度令预期时间表生变，不过 FAA 的专家小组后来认定该问题不构成安全风险。彭博社 7 月报道称，该机构当时的目标是在 10 月前后完成这项工作。",
+    "主管波音民用飞机集团的斯蒂芬妮·波普从商业角度解读了这次批准。她在声明中表示，737-10 拥有更大的载客量、更远的航程以及同级别中最佳的座位经济性，这一平台将为全球航空公司带来更多价值与机会。",
+    "对波音而言，这张证书的意义不止于一款机型。Max 10 是公司最重要的新飞机之一，家族中这款最大型号预计将与其他 Max 机型一道，帮助制造商修复资产负债表、偿还债务。",
+    "周二，在西雅图以北波音宽体机厂区举行的一场仪式上，美国交通部长肖恩·达菲表示，若美国要与欧洲和中国竞争，更快、更简化的认证流程至关重要，并指出 Max 10 的批准耗时近十年。他对在场者说，监管机构必须让飞机更快通过认证，波音也必须更快把产品推向市场。负责研发项目的波音高管迈克·辛内特随后表示，加拿大与欧洲监管机构预计将在几个月内完成各自的审批。"
+  ],
+  "vocab": [
+    {
+      "word": "saga",
+      "meaning": "漫长曲折的过程"
+    },
+    {
+      "word": "variant",
+      "meaning": "变体；型号"
+    },
+    {
+      "word": "single-aisle",
+      "meaning": "单通道的"
+    },
+    {
+      "word": "disclosed",
+      "meaning": "披露"
+    },
+    {
+      "word": "comprehensive",
+      "meaning": "全面的"
+    },
+    {
+      "word": "pledged",
+      "meaning": "承诺"
+    },
+    {
+      "word": "wrap up",
+      "meaning": "完成；收尾"
+    },
+    {
+      "word": "certificate",
+      "meaning": "认证证书；合格证"
+    },
+    {
+      "word": "balance sheet",
+      "meaning": "资产负债表"
+    },
+    {
+      "word": "pay down",
+      "meaning": "偿还，缩减（债务）"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/744",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.7,
+  "levelMethod": "readen-source-cefr"
+}

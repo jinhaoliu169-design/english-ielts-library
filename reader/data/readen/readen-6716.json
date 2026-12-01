@@ -1,0 +1,86 @@
+{
+  "id": "readen-6716",
+  "readenId": "6716",
+  "title": "A 6-Digit Windows PIN Could Now Be Cracked in 20 Days, Not 19 Years",
+  "titleZh": "六位 Windows PIN，破解时间从 19 年缩到 20 天",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "柏林工业大学团队公布 Hello Again 研究：拆机接触主板闪存与处理器之间的链路，可回滚 TPM 的错误尝试计数，绕过锁定后暴力猜 PIN。实测中六位 BitLocker PIN 的最坏破解时间从约 19 年缩短至 20 天；微软已把 Windows Hello PIN 建议最低长度提高到六位。",
+  "originalSummary": "Researchers opened laptops, rewound a counter in flash memory and guessed the PIN. One test recovered a six-digit BitLocker PIN in under seven minutes.",
+  "wordCount": 354,
+  "declaredWordCount": 354,
+  "complete": true,
+  "createdAt": "2026-11-20T04:32:43.099Z",
+  "paragraphs": [
+    "A six-digit PIN is meant to be a serious obstacle. Type it wrong often enough and the machine locks, and the count of failures keeps rising in a place you cannot reach. Researchers in Berlin found a way to reach it.",
+    "The team at TU Berlin calls the work Hello Again. If an attacker can open the computer and get at the connection between the motherboard's flash memory and the processor, they can undo the lockout that TPM protection relies on, and then guess the Windows 11 login PIN over and over.",
+    "The flaw is in how that failure count is stored. Some computers keep the TPM's state, including the number of wrong PINs, in the motherboard flash. A mechanism called a replay-protected monotonic counter is supposed to stop anyone restoring an older copy of that state. The researchers found that some flash chips and processor firmwares get this wrong, which lets an attacker roll the counter back so failures never add up.",
+    "They report two working routes. Some Winbond flash chips leak the key that authenticates the counter when the voltage is disturbed. Some AMD controllers do not check that the counter actually went up. Using a small hardware device placed between chip and board, the team demonstrated the attack from start to finish on test laptops.",
+    "The results are the interesting part. On an HP OmniBook 3 with a Ryzen AI 5 330, 236 attempts and 57 minutes recovered a four-digit test PIN. On a Framework Laptop 13 with a Core Ultra 5 125H and Winbond flash, 236 attempts and 6 minutes 55 seconds recovered a six-digit BitLocker test PIN.",
+    "With cheap hardware, the team estimates that a four-digit PIN can be found in about 40 hours at worst. The same class of attack takes a six-digit BitLocker boot PIN down from roughly 19 years to about 20 days.",
+    "The researchers told chip makers, platform makers and standards bodies. At the time the paper appeared, no vendor had committed to fixing the underlying problem. Microsoft's response was to raise its recommended minimum length for Windows Hello PINs to six digits — a mitigation that helps against guessing, though the researchers' own numbers were reached on six digits."
+  ],
+  "translations": [
+    "六位 PIN 本该是一道不小的障碍。输错够多次数，机器就会锁住，而失败次数记在你够不到的地方。柏林的研究者找到了够到它的办法。",
+    "柏林工业大学的团队把这项研究叫作 Hello Again。如果攻击者能拆开电脑，接触到主板闪存与处理器之间的连接，就能撤销 TPM 防护所依赖的锁定，然后一遍遍地猜 Windows 11 的登录 PIN。",
+    "缺陷出在失败次数是怎么存的。有些电脑把 TPM 的状态——包括输错 PIN 的次数——存在主板闪存里。一种叫「重放保护单调计数器」的机制，本应阻止任何人恢复这份状态的旧副本。研究者发现，部分闪存芯片与处理器固件的实现有误，让攻击者能把计数器回滚，失败次数就永远累积不起来。",
+    "他们报告了两条可行路径。部分 Winbond 闪存芯片在电压受到干扰时会泄露用于认证计数器的密钥；部分 AMD 控制器则不检查计数器是否真的增加了。团队用一个小型硬件装置夹在芯片与主板之间，在测试笔记本上完成了端到端演示。",
+    "结果才是值得看的部分。在一台搭载 Ryzen AI 5 330 的惠普 OmniBook 3 上，236 次尝试、57 分钟找回了一个四位数测试 PIN；在一台搭载 Core Ultra 5 125H、使用 Winbond 闪存的 Framework Laptop 13 上，236 次尝试、6 分 55 秒找回了一个六位数 BitLocker 测试 PIN。",
+    "按团队的估算，用低成本硬件，四位数 PIN 最坏约 40 小时就能试出来。同一类攻击能把六位数 BitLocker 启动 PIN 的破解时间从约 19 年压到约 20 天。",
+    "研究者已通知芯片厂商、平台厂商与标准组织。论文发表时，还没有厂商承诺修复根本问题。微软的回应是把 Windows Hello PIN 的建议最低长度提高到六位数——这项缓解对猜测有用，尽管研究者自己那组数字正是在六位数上取得的。"
+  ],
+  "vocab": [
+    {
+      "word": "PIN",
+      "meaning": "个人识别码"
+    },
+    {
+      "word": "lockout",
+      "meaning": "锁定"
+    },
+    {
+      "word": "flash memory",
+      "meaning": "闪存"
+    },
+    {
+      "word": "roll back",
+      "meaning": "回滚"
+    },
+    {
+      "word": "firmware",
+      "meaning": "固件"
+    },
+    {
+      "word": "voltage",
+      "meaning": "电压"
+    },
+    {
+      "word": "brute force",
+      "meaning": "暴力破解"
+    },
+    {
+      "word": "estimate",
+      "meaning": "估算"
+    },
+    {
+      "word": "mitigation",
+      "meaning": "缓解措施"
+    },
+    {
+      "word": "vendor",
+      "meaning": "厂商"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6716",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 33.4,
+  "levelMethod": "readen-source-cefr"
+}

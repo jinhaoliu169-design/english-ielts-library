@@ -1,0 +1,88 @@
+{
+  "id": "readen-6119",
+  "readenId": "6119",
+  "title": "A Linux Bug Hid for 11 Years and Lets Anyone Crash a Server",
+  "titleZh": "一个潜伏 11 年的 Linux 漏洞，能让任何人弄崩服务器",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "韩国研究员金贤宇公开 Linux 内核高危漏洞 NoisyTCP（CVE-2026-99288），潜伏约 11 年。未认证攻击者发送特制 TCP 数据包即可触发内核崩溃，影响 NGINX、Apache、SSH 等普通服务；虚拟机默认配置下 5 秒至 2 分钟可复现，物理机低负载环境约需 14 小时。",
+  "originalSummary": "NoisyTCP needs no login: crafted packets hit a race in TCP lookup and take the kernel down. In a VM with default settings it took as little as five seconds.",
+  "wordCount": 464,
+  "declaredWordCount": 464,
+  "complete": true,
+  "createdAt": "2026-11-18T04:32:47.988Z",
+  "paragraphs": [
+    "A security researcher in South Korea has disclosed a high-severity flaw in the Linux kernel that sat unnoticed for about 11 years and lets an unauthenticated attacker crash a server remotely. He calls it NoisyTCP; it is tracked as CVE-2026-99288.",
+    "The code at fault entered the kernel on 3 October 2015. A fix reached the upstream tree on 3 November 2026, and the technical report was published on 16 November.",
+    "The bug is a race in how the kernel looks up TCP connections. When it queries the hash table of established connections without taking a lock, it can meet Socket memory that has already been freed and then reallocated. If the new object happens to reuse the same address and connection information, the kernel picks up the wrong object. In one exploitation path the researcher describes, the kernel can be steered into touching a request socket with no listener attached, which dereferences a null pointer and takes the machine down.",
+    "What makes it broadly relevant is that nothing unusual has to be running. Ordinary TCP services are enough — NGINX, Apache, SSH — with no special configuration. Some network conditions are needed, though: the target must have at least two receive queues, or have receive packet steering enabled, so that packets are spread across several CPU contexts and the race has a chance to occur.",
+    "The timings vary accordingly. Against default configurations inside QEMU or KVM virtual machines, the researcher triggered crashes in anywhere from five seconds to two minutes. On a physical server with eight receive queues and low load, a program tuned to that environment took about 14 hours. Remote exploitation is real; how fast it works depends on hardware, queue setup and load.",
+    "Containers make it worse rather than better. Because the flaw is in the kernel's networking stack, a crash takes down the whole host and every other container on it, not just the targeted application.",
+    "What has not been shown matters too. There is no demonstrated privilege escalation, no remote code execution, and no evidence that data can be taken. The verified impact so far is remote denial of service — which, for a service that has to stay up, is enough.",
+    "Distribution support is uneven. Debian's 13 and 12 branches have fixes; AlmaLinux has backported the patch into testing repositories; Ubuntu's supported releases and Red Hat's 8, 9 and 10 are still listed as affected, with no fixed kernel from Red Hat yet. Upstream, the fix is in 6.12.117, 6.18.63 and 7.4.4. Interim workarounds exist — turning off SYN cookies, or reducing receive queues to one and disabling receive-flow steering — but disabling SYN cookies weakens a server against SYN flood attacks, so neither substitute for patching. The practical advice is the boring one: check the advisory for the distribution you run, install the kernel update, and reboot, because a kernel fix does nothing until the machine restarts."
+  ],
+  "translations": [
+    "韩国一名安全研究员公开了 Linux 内核的一个高危漏洞：它潜伏了约 11 年，能让未经认证的攻击者远程把服务器弄崩。他给它取名 NoisyTCP，编号 CVE-2026-99288。",
+    "出问题的代码于 2015 年 10 月 3 日进入内核。修复于 2026 年 11 月 3 日进入上游树，技术报告则在 11 月 16 日公开。",
+    "缺陷是内核查找 TCP 连接时的一处竞态。它不加锁去查「已建立连接」的哈希表，就可能碰到已经释放、随后又被重新分配的 Socket 内存。如果新对象恰好复用了同一地址与连接信息，内核就取错了对象。在研究员描述的一条利用路径里，内核会被引导去访问一个没有关联监听器的请求 Socket，从而解引用空指针、把机器打挂。",
+    "它之所以值得所有人注意，是因为不需要跑什么特别的东西：普通的 TCP 服务就够了——NGINX、Apache、SSH——不需要特殊配置。不过需要满足一些网络条件：目标至少有两条接收队列，或者启用了接收数据包引导，让数据包分散到多个 CPU 上下文，竞态才有机会发生。",
+    "时间因此差别很大。在 QEMU 或 KVM 虚拟机里对着默认配置打，研究员五秒到两分钟就能触发崩溃；而在八条接收队列、负载很低的物理服务器上，一个针对该环境调过时序的程序跑了约 14 小时。远程利用是真的，快慢取决于硬件、队列设置与负载。",
+    "容器不但帮不上忙，反而更糟。因为缺陷在内核网络栈里，崩溃会带走整台宿主机以及其上的其他容器，而不只是被针对的那个应用。",
+    "没有被证明的部分同样重要：没有演示出提权，没有远程代码执行，也没有证据表明能拿走数据。目前验证的影响是远程拒绝服务——而对一个必须一直开着的服务来说，这已经够了。",
+    "各发行版的进度并不一致。Debian 的 13 与 12 分支已修；AlmaLinux 把补丁回移植进了测试仓库；Ubuntu 仍在支持期内的多个版本、以及 Red Hat 的 8、9、10，仍被标记为受影响，红帽这边还没有修复内核。上游的修复在 6.12.117、6.18.63 与 7.4.4 里。临时缓解办法也有——关掉 SYN Cookies，或者把接收队列减到一条并关闭接收流引导——但关掉 SYN Cookies 会削弱服务器抗 SYN Flood 的能力，所以都不能替代打补丁。实操建议乏味得很：看自己发行版的安全公告、装内核更新、重启，因为内核补丁不重启就不生效。"
+  ],
+  "vocab": [
+    {
+      "word": "kernel",
+      "meaning": "内核"
+    },
+    {
+      "word": "unauthenticated",
+      "meaning": "未经认证的"
+    },
+    {
+      "word": "race condition",
+      "meaning": "竞态条件"
+    },
+    {
+      "word": "reallocate",
+      "meaning": "重新分配"
+    },
+    {
+      "word": "dereference",
+      "meaning": "解引用"
+    },
+    {
+      "word": "denial of service",
+      "meaning": "拒绝服务"
+    },
+    {
+      "word": "receive queue",
+      "meaning": "接收队列"
+    },
+    {
+      "word": "backport",
+      "meaning": "回移植"
+    },
+    {
+      "word": "workaround",
+      "meaning": "临时变通办法"
+    },
+    {
+      "word": "advisory",
+      "meaning": "安全公告"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6119",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55.1,
+  "levelMethod": "readen-source-cefr"
+}

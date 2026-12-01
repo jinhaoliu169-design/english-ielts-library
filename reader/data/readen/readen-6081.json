@@ -1,0 +1,84 @@
+{
+  "id": "readen-6081",
+  "readenId": "6081",
+  "title": "Six European Game Unions Urge Players to Buy Games Made Without Generative AI",
+  "titleZh": "欧洲六家游戏工会呼吁玩家买「不用生成式 AI」做的游戏",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "社会",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "英、爱、法、西、德、意六国游戏行业工会在曼彻斯特峰会前发布《游戏行业生成式 AI 使用宣言》，呼吁玩家支持不使用生成式 AI 的游戏，并指出其环境负担、初级岗位减少与训练数据未经授权等问题；同时强调是否使用应由从业者自行决定。",
+  "originalSummary": "Their declaration cites energy use, vanishing junior roles and models trained on unlicensed data — and says developers, not publishers, should decide.",
+  "wordCount": 253,
+  "declaredWordCount": 253,
+  "complete": true,
+  "createdAt": "2026-11-17T10:33:29.819Z",
+  "paragraphs": [
+    "Game industry unions in six European countries have published a joint declaration calling on consumers to support games made without generative AI. It was released ahead of the second European Game Workers Union Summit in Manchester.",
+    "The signatories are the Independent Workers' Union of Great Britain, the Game Workers Union Ireland, France's STJV, Spain's CSVI, Germany's GDRT and an Italian metalworkers' union. Their stated aim is to raise public awareness of the risks of generative AI and to draw attention to what it does to employment in the industry.",
+    "The declaration names three problems. Generative AI puts a heavy load on the environment; it has visibly reduced the number of junior roles; and the models have long been trained on third-party data used without authorisation.",
+    "It also criticises publishers that try to monopolise industry knowledge and then resell it to companies, as a way to cut costs and to justify layoffs.",
+    "The more useful part is what the unions ask people to do. Players are urged to say publicly that they dislike generative AI in games, to make that view heard online, and to back games made without it through their purchases.",
+    "For developers, the declaration's central line is a claim about authority: whether generative AI is used, and when, where and how, should be decided by the workers themselves. Those who do use it are asked to weigh the environmental cost, the expense, the ethics, the legal risk, and transparency — and to treat the craft of art as something that deserves respect."
+  ],
+  "translations": [
+    "六个欧洲国家的游戏行业工会联合发布了一份宣言，呼吁消费者支持不使用生成式 AI 制作的游戏。宣言在曼彻斯特举行的第二届欧洲游戏从业者工会峰会前发布。",
+    "签署方包括英国独立工人联盟、爱尔兰游戏工人工会、法国 STJV、西班牙 CSVI、德国 GDRT，以及意大利的一家金属工人工会。它们的目标是提高公众对生成式 AI 风险的认识，并让人注意到它对行业就业的影响。",
+    "宣言点出三个问题：生成式 AI 给环境带来沉重负担；它明显减少了初级岗位的数量；而这些模型的训练长期使用未经授权的第三方数据。",
+    "它同样批评那些试图垄断行业知识、再把这些知识转卖给企业、以此削减成本并为裁员找理由的发行商。",
+    "更有用的部分是它请人们做什么。对玩家，工会呼吁公开表达对游戏中使用生成式 AI 的反感，让这种态度在网上被听见，并用实际购买支持不用它的作品。",
+    "对开发者，宣言的核心是一句关于「谁说了算」的主张：是否使用生成式 AI，以及在何时、何地、以何种方式使用，都该由从业者自己决定。而那些选择使用的人，被要求权衡环境代价、成本、伦理、法律风险与透明度——并且把艺术创作本身当作一件应当被尊重的事。"
+  ],
+  "vocab": [
+    {
+      "word": "union",
+      "meaning": "工会"
+    },
+    {
+      "word": "declaration",
+      "meaning": "宣言"
+    },
+    {
+      "word": "generative AI",
+      "meaning": "生成式 AI"
+    },
+    {
+      "word": "junior role",
+      "meaning": "初级岗位"
+    },
+    {
+      "word": "unauthorised",
+      "meaning": "未经授权的"
+    },
+    {
+      "word": "publisher",
+      "meaning": "发行商"
+    },
+    {
+      "word": "monopolise",
+      "meaning": "垄断"
+    },
+    {
+      "word": "layoff",
+      "meaning": "裁员"
+    },
+    {
+      "word": "transparency",
+      "meaning": "透明度"
+    },
+    {
+      "word": "craft",
+      "meaning": "（手）艺"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6081",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 64.6,
+  "levelMethod": "readen-source-cefr"
+}

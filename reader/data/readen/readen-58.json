@@ -1,0 +1,86 @@
+{
+  "id": "readen-58",
+  "readenId": "58",
+  "title": "Audi's New RS5 Pairs a V6 With a Motor and Two Very Different Moods",
+  "titleZh": "奥迪新 RS5：V6 加电机，两副截然不同的性格",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "2027 款奥迪 RS5 把全新 2.9 升 V6 与电机结合，综合输出 630 马力，纯电续航约 50 英里。全新的电控后差速器能让它在赛道上甩尾，公路表现却沉稳得近乎平淡。",
+  "originalSummary": "Audi Sport's 2027 RS5 pairs a fresh 2.9-liter V6 with an electric motor for 630 hp and about 50 miles of electric range. A new electric rear differential lets it slide on track, yet on the road it stays composed to the point of dullness.",
+  "wordCount": 707,
+  "declaredWordCount": 707,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.723Z",
+  "paragraphs": [
+    "Audi Sport has finally fitted a charging socket to the RS5, and the result behaves like two cars in one shell. A new twin-turbo V6 works with an electric motor for a combined 630 hp (470 kW) and 825 Nm (609 lb-ft), beating the RS6 Avant on power though not on torque. Audi has been slow to add plug-in hybrids, and its motorsport division — which now also develops Formula 1 power units — treated the gap as an opportunity rather than a handicap.",
+    "Visually the RS5 diverges sharply from the A5 it is built alongside. They share a chassis, but the hood is the only common outer panel. Flared arches add more than 90 mm (3.5 inches) of width, the nose is given over to cooling apertures, and two fat oval pipes sit in a rear diffuser. Carbon-fiber trim appears where the A5 offers none, and a checkered-flag motif turns up in the OLED tail lamps and daytime running lights. It is handsome — if not as handsome as the Avant estate, which American buyers are not getting.",
+    "Audi's reputation was built on being early: quattro all-wheel drive and direct injection reached its showrooms before most rivals bothered. The side effect: attractive cars that seldom raised a pulse. Audi Sport's answer is an entirely new 2.9-liter V6 that keeps the old unit's swept volume. Variable-vane turbos sit in the valley between the cylinder banks — a hot-vee layout — fed through water-cooled charge coolers and short intake tracts, while a modified Miller cycle saves fuel at partial load. Peak output is 375 kW (502 hp) and 600 Nm (442 lb-ft): 45 kW (60 hp) more than before on roughly a fifth less fuel.",
+    "Electrical assistance comes from a 25.9 kWh pack (22 kWh usable) beneath the load floor, feeding a motor of 130 kW (174 hp) and 470 Nm (639 lb-ft) through a ZF eight-speed automatic. Audi quotes 80 km (50 miles) of emissions-free range, enough for most daily trips. Recharging is AC-only at 11 kW, and a full battery takes about two and a half hours.",
+    "Drive reaches all four wheels via quattro, whose limited-slip center differential shifts the front-to-rear balance from 70/30 to 15/85. At the rear axle, Audi Sport has dropped the clutch-per-wheel hardware of the RS3, TT-RS and R8 for an in-house design branded Dynamic Torque Control. A 40 Nm, 8 kW motor drawing on the 400 V pack turns a sun gear, and planetary gears pass the torque through a fixed sun gear into an open differential. The axle can gain or lose up to 2,000 Nm (1,475 lb-ft) side to side, or take an even 50:50 split. Audi quotes a 15 ms reaction, enough to keep the car neutral or let the tail step out, depending on the mode.",
+    "On the road, that cleverness stays invisible. Balanced, Comfort and even Dynamic settings feel untroubled by the hardware, and a soaking mountain day in late May, with snow still falling, never upset the car on 21-inch summer tires. At 2,350 kg (5,180 lb) it is no lightweight, yet twin-valve dampers contain the body and mask the mass. Dynamic stiffens the ride and weights up the steering without adding feel, and because drive passes through the automatic, a sudden demand for acceleration waits while the gearbox drops a ratio or two. The battery outlasted expectations: constant regeneration kept electric running available into the afternoon, and 639 lb-ft moves the car quietly on its own, a hum from the electric hardware sitting beneath the V6's note. On road manners alone, though, the RS5 left this driver cold.",
+    "Track driving rewrites the verdict. In RS Sport, with stability control slackened but not off, the RS5 turns feral: it spins its rear tires and slides its axle, and a squeeze of throttle sets an angle a driver can hold before unwinding it for the next corner. The brakes earn praise too, using regeneration before the friction pads take over. The cabin is a pleasant place to watch all this, its Alcantara wheel nicer in the hand than the dimpled leather, though it soils with hard use. American sales begin next year, with Audi of America still settling specification and pricing; a base figure near $100,000 before options looks likely. Buyers who covet the Avant have no official promise, but the same was said of the RS6 Avant until dealers changed the company's mind, as chief executive Gernot Döllner recalled in a recent interview."
+  ],
+  "translations": [
+    "奥迪运动部门终于给 RS5 装上了充电口，而结果像是同一副外壳里装着两台车。一台全新双涡轮 V6 与电机协同工作，合力输出 630 马力（470 千瓦）与 825 牛·米（609 磅·英尺），功率超过 RS6 Avant，扭矩却不及。奥迪对插电混动一直不算积极，而如今还兼顾一级方程式动力单元开发的运动部门，把这块空白当成了机会，而不是短板。",
+    "从外观上看，RS5 与同线生产的 A5 分道扬镳。两者共用底盘，但共用的覆盖件只有发动机盖。外扩的轮拱带来 90 毫米（3.5 英寸）以上的额外宽度，车头几乎被散热开口占满，车尾扩散器里嵌着两根粗壮的椭圆排气尾管。A5 上没有的碳纤维饰件在这里出现，方格旗图案同时出现在 OLED 尾灯与日间行车灯里。它很好看——只是还比不上旅行版 Avant，而那台车美国人买不到。",
+    "奥迪的名声建立在“来得早”上：quattro 四驱与缸内直喷都在多数对手之前就进了它的展厅。副作用则是长期造出一批好看却难以让人心跳加速的车。奥迪运动部门给出的答案是全新的 2.9 升 V6，排量与旧机器保持一致。可变截面涡轮被安置在两侧气缸列之间的“热 V”区域，进气经水冷中冷器与短进气管路，改进型米勒循环在部分负荷下省油。峰值输出为 375 千瓦（502 马力）与 600 牛·米（442 磅·英尺）：比上一代多出 45 千瓦（60 马力），油耗却低了约五分之一。",
+    "电力来自行李厢地板下方一块 25.9 千瓦时的电池（可用 22 千瓦时），它为 130 千瓦（174 马力）、470 牛·米（639 磅·英尺）的电机供电，动力再经采埃孚八速自动变速箱送出。奥迪给出的纯电续航为 80 公里（50 英里），应付多数日常出行足够。充电只支持交流，最高 11 千瓦，充满约需两个半小时。",
+    "动力经 quattro 送往四个车轮，限滑中央差速器可在 70/30 到 15/85 之间调整前后分配。在后轴，奥迪运动部门放弃了 RS3、TT-RS 与 R8 上那套每个车轮配一个离合器的方案，改用内部研发的“动态扭矩控制”。一台取自 400 伏电池、40 牛·米、8 千瓦的电机带动太阳轮，行星齿轮再把扭矩经固定太阳轮送入开放式差速器。半轴之间可增减最多 2,000 牛·米（1,475 磅·英尺），也能回到均匀的 50:50。官方给出的响应时间为 15 毫秒，足以让车身保持中性，或按模式放任车尾滑出。",
+    "在公路上，这些巧思大多藏而不露。均衡、舒适乃至动态模式下，硬件几乎不露痕迹；五月末山里大雨滂沱、还在飘雪，装配 21 英寸夏季轮胎的 RS5 却始终没有被搅乱。2,350 公斤（5,180 磅）谈不上轻盈，双阀减振器却能把车身收住，把重量掩饰过去。动态模式让乘坐感变硬、转向变重，路感却没有增加；由于动力要经自动变速箱传递，突然要求加速时得等变速箱降下一两挡。电池比预想耐用：持续的能量回收让纯电行驶到下午依然可用，639 磅·英尺足以安静地独自驱动这台车，电动系统的嗡鸣垫在 V6 的声线之下。不过，若只论公路表现，RS5 让人有些提不起劲。",
+    "上了赛道，结论就得改写。切到 RS Sport，把车身稳定控制放松但不关闭，RS5 立刻变得野性十足：后轮打滑、车尾横走，一点油门就能建立侧滑角，驾驶者可以稳住它，再在下一个弯前把车身拉正。刹车同样值得称道，它会先用能量回收，之后才让摩擦制动接手。车内是个舒服的旁观位置，阿尔坎塔拉方向盘握着比带凹点的真皮更舒服，只是用久了容易脏。新车明年在美国开卖，奥迪美国公司仍在敲定配置与价格，不加选装的话起售价大致在 10 万美元上下。想要旅行版的人得不到官方承诺，不过当年 RS6 Avant 也是这么说的，后来经销商让公司改了主意——首席执行官格诺特·德尔纳在最近的一次采访中提到了这次反转。"
+  ],
+  "vocab": [
+    {
+      "word": "socket",
+      "meaning": "插座；接口"
+    },
+    {
+      "word": "handicap",
+      "meaning": "障碍；不利条件"
+    },
+    {
+      "word": "diverge",
+      "meaning": "分道扬镳；产生差异"
+    },
+    {
+      "word": "diffuser",
+      "meaning": "扩散器"
+    },
+    {
+      "word": "swept volume",
+      "meaning": "排量；工作容积"
+    },
+    {
+      "word": "partial load",
+      "meaning": "部分负荷"
+    },
+    {
+      "word": "untroubled",
+      "meaning": "不受困扰的；泰然自若的"
+    },
+    {
+      "word": "mask",
+      "meaning": "掩饰；遮蔽"
+    },
+    {
+      "word": "feral",
+      "meaning": "野性的；不受约束的"
+    },
+    {
+      "word": "covet",
+      "meaning": "觊觎；渴望拥有"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/58",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 61.5,
+  "levelMethod": "readen-source-cefr"
+}

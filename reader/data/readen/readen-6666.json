@@ -1,0 +1,70 @@
+{
+  "id": "readen-6666",
+  "readenId": "6666",
+  "title": "A good-news story to rouse us oldies | Brief letters",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/science/2026/nov/18/a-good-news-story-to-rouse-us-oldies",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Brief letters: Alzheimer’s medication | The price of fish | Brussels sprout tops | Outage v failure | People and places | Orienteering in Ikea",
+  "originalSummary": "Brief letters: Alzheimer’s medication | The price of fish | Brussels sprout tops | Outage v failure | People and places | Orienteering in Ikea",
+  "wordCount": 250,
+  "declaredWordCount": 257,
+  "complete": true,
+  "createdAt": "2026-11-18T17:23:54.000Z",
+  "paragraphs": [
+    "At last, a welcome good-news story (Pill that mimics Viagra can slow Alzheimer’s progression, study suggests, 18 November). Now we seniors will be able to have sex and remember we have done so. John Lovelock Bristol",
+    "• Has anybody thought of using smoked salmon units to measure the cost of living? Our local deli sells half-sides of smoked salmon for Christmas. Twenty years ago, they were £25, this year they are £55! Rod Moreton Ampleforth, North Yorkshire",
+    "• One nutritious and delicious option that Rachel Dixon didn’t mention (The root-to-tip revolution! An A-Z of how to eat plants in full – for extra flavour, fibre and savings, 17 November) is brussels sprout tops. Not as widely available as they should be, these are the equal of any green cabbage. Neil Angrave London",
+    "• John Dwyer asks (Letters, 16 November), and I can answer. An outage is the effect; failure is the cause. Quite important to distinguish the two, especially if you are trying to fix a problem. Dick Quibell London",
+    "• My husband, setting out on a bike ride from Oxford, asked: “Should I visit the Chilterns, the Astons or the Barringtons?” It took me a while to realise that these were places, not people (Letters, 15 November). Susan Hutchinson Oxford",
+    "• Will my infuriating and often fruitless wanderings about Ikea feel different if I think about them as orienteering (Letters, 15 November)? Angela Lansley Liverpool",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "mimic",
+      "meaning": "模仿"
+    },
+    {
+      "word": "senior",
+      "meaning": "老年人"
+    },
+    {
+      "word": "cost of living",
+      "meaning": "生活成本"
+    },
+    {
+      "word": "deli",
+      "meaning": "熟食店"
+    },
+    {
+      "word": "nutritious",
+      "meaning": "有营养的"
+    },
+    {
+      "word": "outage",
+      "meaning": "服务中断"
+    },
+    {
+      "word": "distinguish",
+      "meaning": "区分"
+    },
+    {
+      "word": "infuriating",
+      "meaning": "令人恼火的"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/science/2026/nov/18/a-good-news-story-to-rouse-us-oldies",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6666",
+  "levelScore": 39.9,
+  "levelMethod": "readen-source-cefr"
+}

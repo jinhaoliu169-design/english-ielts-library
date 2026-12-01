@@ -1,0 +1,110 @@
+{
+  "id": "readen-5931",
+  "readenId": "5931",
+  "title": "Global Microsoft outage affecting Outlook and Teams users, with company ‘restarting’ servers",
+  "titleZh": "微软全球性故障波及 Outlook 与 Teams 用户，公司正在“重启”服务器",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-outlook-teams-word-excel-reports",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "微软网站的一则警示称，公司正“积极尝试一切途径以减轻影响”，并把原因归咎于服务器问题",
+  "originalSummary": "An alert on Microsoft’s site said it was ‘aggressively pursuing all pathways to reduce impact’ and blamed a server issue",
+  "wordCount": 621,
+  "declaredWordCount": 636,
+  "complete": true,
+  "createdAt": "2026-11-12T21:51:47.000Z",
+  "paragraphs": [
+    "Microsoft says its servers are beginning to return to service after a global outage resulted in nearly 130,000 users globally reporting issues accessing its 365 suite of software, including Outlook and Teams.",
+    "Outage website Down Detector showed a spike in Microsoft 365 problems, with nearly 130,000 reports of issues affecting access to Word, Excel, PowerPoint, Outlook and Teams as well as enterprise services such as SharePoint and OneDrive. AI assistant Copilot was also affected.",
+    "New reports have since fallen from that peak, but many said they couldn’t send and receive emails, or had trouble loading their inboxes altogether.",
+    "Posting on X, Microsoft said it was “investigating reports of users experiencing issues accessing Exchange Online mailboxes through multiple connection methods”.",
+    "Microsoft later explained that a portion of its infrastructure was “experiencing elevated load” – which it said was “likely contributing to the connectivity errors”. The company determined a number of servers were “unexpectedly unavailable” due to a problem that caused them to fail during automated checks.",
+    "As of 9pm UTC Thursday, the tech company said it had validated an alternative health check method on a subset of the affected servers, which allowed them to successfully return to service, and that fix was now being applied more broadly.",
+    "Microsoft was also preparing an automated process to detect and restart unresponsive servers. It said the review of recent changes has identified configuration updates as a potential cause for the issue, but said it was still being investigated.",
+    "At 9.41pm UTC, Microsoft said it was working through restarting and validating the affected servers, and looking to expedite the process.",
+    "“In parallel, we’re assessing whether reverting the small number of recent configuration updates we identified could help accelerate recovery.”",
+    "An earlier service degradation alert on Microsoft’s site said it was “aggressively pursuing all pathways to reduce impact” and said it was “restarting affected servers to return them to service”.",
+    "“As a precaution, we’ve paused all deployments and configuration changes while we review recent changes for any correlation to this event.",
+    "“We’ve determined that the elevated load isn’t driven by an overall increase in traffic, but by a large number of servers being unexpectedly unavailable, which is shifting load onto the remaining infrastructure.",
+    "“We’re investigating what’s causing these servers to become unavailable while we work to safely return them to service.”",
+    "Mark Gregory, associate professor in the School of Engineering at RMIT University, said the outage appears to be affecting the network layer in Microsoft’s systems, and was potentially similar to the configuration issue which brought down Optus’ network in 2023.",
+    "He said when some of the servers have configuration issues, it means customers are forced to share a smaller pool of servers to access the cloud services.",
+    "“If you lose part of that pool, then all of the users are trying to access the remaining servers, and that overloads them. And then they go down.”",
+    "“And so you end up with a cascading problem. Then it takes time to find the underlying problem, in this case, a misconfiguration in the network layer.”",
+    "Gregory said it showed companies should invest more in testing environments for configuration changes before deployment in the live network, and said businesses reliant on cloud services like Microsoft 365 should have backup options.",
+    "“From a global perspective, there is someone somewhere that’s that’s been badly affected by this and you end up with lost productivity,” he said.",
+    "“They’re being left high and trying now ….it then becomes important to have an alternative.”",
+    "“Many people would keep a Gmail account, if their Microsoft goes down, they use Gmail. If Gmail goes down, they use Microsoft.”",
+    "Earlier, the company said it had “successfully restored” problems related to Microsoft Teams in North America, although some users continued to report connectivity issues.",
+    "– with AP"
+  ],
+  "translations": [
+    "微软表示，其服务器正开始恢复服务。此前一场全球性故障导致全球近 13 万用户报告无法访问其 365 系列软件，包括 Outlook 和 Teams。",
+    "故障监测网站 Down Detector 显示 Microsoft 365 的问题报告激增，近 13 万份报告涉及 Word、Excel、PowerPoint、Outlook 和 Teams，以及 SharePoint、OneDrive 等企业服务。AI 助手 Copilot 也受到影响。",
+    "此后新增报告已从峰值回落，但许多人表示无法收发邮件，或者根本打不开收件箱。",
+    "微软在 X 上发帖称，正在“调查用户通过多种连接方式访问 Exchange Online 邮箱时遇到问题的报告”。",
+    "微软随后解释说，其部分基础设施“正承受异常高的负载”，公司称这“很可能是造成连接错误的原因”。微软认定，由于一个问题导致若干服务器在自动检查中失效，这些服务器“意外处于不可用状态”。",
+    "截至周四 UTC 21 时，这家科技公司表示，已在部分受影响的服务器上验证了一种替代健康检查方法，使它们得以成功恢复服务，目前正在更广泛地应用这一修复。",
+    "微软还在准备一套自动流程，用于检测并重启无响应的服务器。公司称，对近期变更的审查已将配置更新列为问题的潜在原因，但表示调查仍在进行中。",
+    "UTC 21 时 41 分，微软表示正在逐一重启并验证受影响的服务器，并设法加快这一进程。",
+    "“与此同时，我们正在评估：回滚我们识别出的少量近期配置更新，是否有助于加快恢复。”",
+    "微软网站早些时候的一条服务降级警示称，公司正“积极尝试一切途径以减轻影响”，并“重启受影响的服务器使其恢复服务”。",
+    "“作为预防措施，我们已暂停所有部署和配置变更，同时审查近期变更与此次事件是否存在任何关联。",
+    "“我们已确定，负载升高并非由整体流量增加所致，而是大量服务器意外不可用，把负载转移到了其余基础设施上。",
+    "“我们正在调查这些服务器为何变得不可用，同时努力让它们安全恢复服务。”",
+    "RMIT University 工程学院副教授 Mark Gregory 表示，此次故障似乎影响了微软系统的网络层，可能与 2023 年导致 Optus 网络瘫痪的配置问题类似。",
+    "他说，当部分服务器出现配置问题时，意味着客户只能共用数量更少的服务器池来访问云服务。",
+    "“如果这个池子失去一部分，所有用户就会一起去挤剩下的服务器，把它们压垮。然后它们也倒下了。”",
+    "“于是你就得到一个级联式的故障。接着要花时间找出根本原因，在这个案例中，就是网络层的一处配置错误。”",
+    "Gregory 说，这说明企业应在把配置变更部署到现网之前，加大对测试环境的投入；依赖 Microsoft 365 等云服务的企业也应准备备用方案。",
+    "“从全球角度看，总有人在某个地方因这件事受到严重影响，最终导致生产力损失，”他说。",
+    "“他们被撂在那儿，只能干着急……这时候有替代方案就变得很重要。”",
+    "“很多人会保留一个 Gmail 账号，微软挂了就用 Gmail。Gmail 挂了，就用微软。”",
+    "早些时候，微软称已“成功恢复”北美地区与 Microsoft Teams 相关的问题，尽管仍有部分用户报告连接故障。",
+    "—— 美联社补充报道"
+  ],
+  "vocab": [
+    {
+      "word": "outage",
+      "meaning": "中断"
+    },
+    {
+      "word": "spike",
+      "meaning": "激增"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
+    {
+      "word": "elevated",
+      "meaning": "升高的"
+    },
+    {
+      "word": "unresponsive",
+      "meaning": "无响应的"
+    },
+    {
+      "word": "configuration",
+      "meaning": "配置"
+    },
+    {
+      "word": "expedite",
+      "meaning": "加快"
+    },
+    {
+      "word": "cascading",
+      "meaning": "连锁的"
+    }
+  ],
+  "author": "Josh Taylor and Emma Elsworthy",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-outlook-teams-word-excel-reports",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5931",
+  "levelScore": 59,
+  "levelMethod": "readen-source-cefr"
+}

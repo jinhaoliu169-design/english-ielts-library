@@ -1,0 +1,86 @@
+{
+  "id": "readen-24",
+  "readenId": "24",
+  "title": "China's State Chip Fund to Lead DeepSeek's $10 Billion Debut Round",
+  "titleZh": "国家芯片基金将领投DeepSeek百亿美元首轮融资",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国国家芯片基金将领投DeepSeek首轮外部融资，规模约100亿美元，投前估值450亿美元，若完成将成为国产大模型史上最大的首轮融资。",
+  "originalSummary": "China's state semiconductor fund is set to lead DeepSeek's first outside fundraising, a roughly $10 billion round that would value the three-year-old AI developer at $45 billion before the money, making it the largest debut round in Chinese large-model history.",
+  "wordCount": 857,
+  "declaredWordCount": 857,
+  "complete": true,
+  "createdAt": "2026-05-28T06:10:32.235Z",
+  "paragraphs": [
+    "The National Integrated Circuit Industry Investment Fund, the state vehicle known in China as the Big Fund, is set to lead DeepSeek's first round of outside capital, according to people involved in the negotiations. The deal would raise about 70 billion yuan, or roughly $10 billion, at a pre-money valuation of $45 billion — a figure that stood at $20 billion a month earlier. Talks are in their final stretch, and the list of participants was largely settled at the end of last month, though the people cautioned that names and amounts can still move until papers are signed. If it closes, the round would be the largest first fundraising in the short history of China's large-model industry.",
+    "Until recently, DeepSeek was the deal everyone wanted and almost no one could get. Investors describe a queue in which introductions mattered more than term sheets: a rumor that founder Liang Wenfeng had opened an inbox for pitches was debunked, but the underlying point held — funds without a connection to the leadership had little chance. The mood shifted after the May Day holiday, when DeepSeek began courting private capital instead of relying solely on state money. Monolith and Hillhouse are among the well-known firms that have entered talks since, and at least one investor who had written the round off as too state-dominated changed course and joined. For smaller or less famous backers, the practical route is a special purpose vehicle, a wrapper that pools new limited partners' money and adds management and channel fees. Deal-makers say such structures appear only in unusually sought-after situations, and that even a fee-laden slice looks cheap against a future listing.",
+    "Such wrappers carry risk. Anthropic tightened its ban on unauthorized share trading last week, barring investors from gaining exposure to its past or future rounds through these vehicles and declaring trades outside approved channels void; the move jolted the private-equity secondary market and knocked down listed funds holding the company through SPVs. Some investors stay away for plainer reasons: the valuation is hard to underwrite, due diligence is costly, and the odds of an allocation are too thin to justify the effort.",
+    "Strategic money is circling too. CATL, the battery giant, is weighing a commitment aimed at the energy constraints behind AI compute; Tencent has been in talks; Alibaba has publicly denied interest. Investors who follow the two platforms see Tencent as the more motivated buyer, since its Hunyuan model has yet to reach the front rank and a partnership with DeepSeek would buy it relevance. Alibaba, whose stack runs from models down to chips, has less strategic need for a stake.",
+    "Two pressures pushed DeepSeek to open its cap table. Employee options need a market test if the company is to keep the researchers behind its models, and training costs are only rising, with the assets of High-Flyer, the quant fund that has financed DeepSeek from its own balance sheet, possibly no longer enough. Staff, people close to the company add, would also like to see it listed. Chen Shi, an investment partner at FreeS Fund, argues that the economics of frontier models make outside capital unavoidable: scaling laws still hold, each generation costs more to train than the last, and primary-market money can carry a company only so far before it must turn to public markets. The timing fits the sector. Zhipu and MiniMax listed in Hong Kong in January, and Moonshot AI has just closed a $2 billion round at a valuation above $20 billion while moving to unwind the offshore structures that would complicate a listing. DeepSeek raised last and largest.",
+    "The pitch rests on efficiency as much as scale. V4-Pro, released in April, consumes 27 percent of the inference compute per token that its predecessor used on a one-million-token context, and the company prices it at 0.025 yuan, among the lowest rates of any mainstream model. Turning that engineering lead into revenue is the open question. Liang has told investors he will keep publishing open models and pursue artificial general intelligence, casting technical progress rather than profit as the company's mission; people around him say he recognized the importance of products late last year, though the product team is small and still lacks a leader. Chen Shi thinks the gap has left an opening: coding and agent applications are hungry for tokens, and revenue could climb quickly if DeepSeek chose to compete for it.",
+    "The lead investor is the story's real edge. The Big Fund has spent twelve years financing chipmakers; backing a pure model developer is a first, and Song Xiangqing, vice president of the China Association of Business Economics, reads it as a sign that AI has become a national strategic platform, with state money leading and private capital following. DeepSeek has given that strategy a technical anchor: its V4 model was the first to support Huawei's Ascend 950PR chip, loosening the industry's reliance on Nvidia's CUDA. A changed cap table, people close to Liang insist, need not change the route; a listing is a capital event, not a conversion. The tension he must manage is the one every founder faces — keeping a research ideal and a commercial return inside the same company."
+  ],
+  "translations": [
+    "国家集成电路产业投资基金（业内俗称“国家大基金”）将牵头DeepSeek首轮外部融资，多位参与谈判的人士称。本轮拟募资约700亿元人民币（约合100亿美元），投前估值450亿美元，而一个月前这一数字还是200亿美元。谈判已进入最后阶段，参投名单在上月底基本敲定，但人士提醒，在正式签约前参投方与金额仍可能有变。若顺利交割，这将是国产大模型行业短暂历史上规模最大的一轮首轮融资。",
+    "直到不久前，DeepSeek还是所有人都想投、却几乎没人敢保证能投进去的项目。投资人形容，这是一场“引荐比条款清单更重要”的排队：外界曾传创始人梁文锋开放邮箱、请各家机构投递自我介绍，该说法已被证伪，但其中的道理成立——与公司高层没有交情的基金很难拿到份额。五一假期之后风向转变，DeepSeek开始向市场化资本开放，而不再只依赖国资。Monolith与高瓴等知名机构此后陆续进入谈判，至少有一位原本认定这轮“国资色彩太重”而放弃的投资人改变态度、加入其中。名气不大的出资方，现实路径是借道特殊目的实体：这类载体把新有限合伙人的资金打包进来，并叠加管理费与通道费。交易人士称，这类结构只在格外抢手的项目里出现，而且即便多付一层费用，相较未来上市仍算便宜。",
+    "这类通道自带风险。Anthropic上周收紧对未授权股份交易的禁令，禁止投资人通过此类载体间接持有其过往或未来融资轮的股份，并宣布经未授权渠道完成的交易一律无效；此举震动了私募股权二级市场，也让部分通过此类载体持股的上市基金价格下挫。另一些投资人则出于更朴素的原因选择旁观：估值难以定价，尽职调查成本不低，而拿到份额的概率又太低，不值得为此投入。",
+    "产业资本也在靠近。电池巨头宁德时代正考虑出手，逻辑指向算力基础设施背后的能源变量；腾讯一直在谈；阿里巴巴则公开否认有兴趣。熟悉这两家平台的投资人认为，腾讯入局动力更强：其混元模型至今未进入第一梯队，与DeepSeek合作能换来存在感。而阿里巴巴从模型到芯片已自成体系，入股的战略必要性相对较弱。",
+    "两重压力推动DeepSeek打开股权结构。员工期权需要市场化定价，否则难以留住打造这些模型的研究人员；训练成本只会越来越高，而长期以自有资金支持DeepSeek的量化基金幻方，其积累的资产未来可能不再够用。接近公司的人士补充，员工也希望公司上市。峰瑞资本投资合伙人陈石认为，前沿模型的经济学让外部资本难以回避：规模定律仍在起作用，每一代模型的训练成本都高于上一代，一级市场的钱只能陪公司走一段，之后必须转向公开市场。时机也与行业节奏吻合。智谱与MiniMax今年1月在港股上市；月之暗面刚完成20亿美元融资、估值超过200亿美元，同时着手拆解会让上市变复杂的离岸架构。DeepSeek启动最晚，首轮规模却最大。",
+    "支撑高估值的，除了规模还有效率。4月发布的V4-Pro在100万token长上下文下，单token推理算力消耗仅为上一代的27%，公司为其定价0.025元，处于全球主流模型的最低区间。能否把工程优势变成收入，仍是悬而未决的问题。梁文锋已向投资人表示，会继续开源模型，并以通用人工智能为目标，把技术突破而非盈利视作使命；接近他的人士称，他到去年年底才意识到产品的重要性，但产品团队规模仍小，负责人迟迟未定。陈石认为，这块空白反而留下了机会：编程与Agent应用对token的需求旺盛，只要DeepSeek决心投入商业化，收入会很快上台阶。",
+    "真正值得注意的是领投方的身份。国家大基金成立十二年来一直在投芯片，如今首次入股一家纯大模型公司；中国商业经济学会副会长宋向清认为，这标志着AI已升级为国家战略平台，进入“国家队引领、市场资本跟进”的阶段。DeepSeek也为这一战略提供了技术支点：其V4模型率先支持华为昇腾950PR芯片，降低了对英伟达CUDA生态的依赖。接近梁文锋的人士坚持认为，股权结构变化未必带来路线变化——上市是资本操作，不是转向。但他必须处理的张力，与所有技术创业者相同：让研究理想与商业回报在同一家公司里长期共存。"
+  ],
+  "vocab": [
+    {
+      "word": "pre-money valuation",
+      "meaning": "投前估值"
+    },
+    {
+      "word": "special purpose vehicle",
+      "meaning": "特殊目的实体（SPV）"
+    },
+    {
+      "word": "sought-after",
+      "meaning": "抢手的；炙手可热的"
+    },
+    {
+      "word": "underwrite",
+      "meaning": "承销；为…承担风险"
+    },
+    {
+      "word": "due diligence",
+      "meaning": "尽职调查"
+    },
+    {
+      "word": "allocation",
+      "meaning": "配售份额；分配额"
+    },
+    {
+      "word": "inference",
+      "meaning": "推理"
+    },
+    {
+      "word": "scaling laws",
+      "meaning": "规模定律"
+    },
+    {
+      "word": "cap table",
+      "meaning": "股权结构表"
+    },
+    {
+      "word": "unwind",
+      "meaning": "拆解；逐步解除"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/24",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55.9,
+  "levelMethod": "readen-source-cefr"
+}

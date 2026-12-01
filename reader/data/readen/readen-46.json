@@ -1,0 +1,86 @@
+{
+  "id": "readen-46",
+  "readenId": "46",
+  "title": "Dutch Authorities Cut Off a 17 Million-Device Botnet at Its Servers",
+  "titleZh": "荷兰当局从服务器端切断1700万台设备的僵尸网络",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "荷兰警方与国家网络安全中心捣毁了一个控制超过1700万台设备的僵尸网络，查获约200台服务器。有报道称该网络与俄罗斯住宅代理服务商ASOCKS有关，此类服务常被用于攻击和抓取。",
+  "originalSummary": "Dutch police and the National Cyber Security Center have dismantled a botnet that controlled more than 17 million devices, seizing roughly 200 servers. Reporting links the network to ASOCKS, a Russia-based residential proxy provider often abused for attacks and scraping.",
+  "wordCount": 539,
+  "declaredWordCount": 539,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.607Z",
+  "paragraphs": [
+    "Dutch authorities have dismantled a sprawling botnet that had conscripted more than 17 million devices, an operation that involved seizing roughly 200 servers used to run the network. The national police carried out the action together with the National Cyber Security Center, the government body that advises the country on digital threats, which announced the takedown on Thursday.",
+    "The case began with an outside tip. A security researcher reported the network to the authorities, and investigators found that its host infrastructure sat in the Netherlands. Police then seized a number of botnet servers from a hosting provider so that the machines could be examined, the cyber agency said. The provider took the network offline after determining that it was being used for criminal purposes.",
+    "Reporting on the operation has linked the botnet to ASOCKS, a Russia-based company that sells residential proxy services. Those services let customers mask their location or identity by routing their internet traffic through other people's devices — phones, laptops and home routers whose owners may have no idea they are taking part. Instead of the customer's own address, websites see the address of whichever device relayed the connection.",
+    "That infrastructure is easily turned to abuse: distributed denial-of-service attacks, command-and-control servers for other botnets, phishing campaigns and large-scale scraping of websites. Because the traffic emerges from ordinary households rather than data centers, defenders cannot simply block a range of known hosting addresses without cutting off legitimate visitors. Filtering it out means weighing the risk of turning away real customers against the damage of letting an attack through.",
+    "The Dutch cyber agency had already been sounding an alarm about that business model. In an advisory published a day before the takedown was announced, it warned that residential proxies pose outsized risks to digital security in the Netherlands, because they serve both to preserve anonymity and to get around geographic restrictions. An attack on a Dutch organization can therefore arrive from Dutch addresses that look much like ordinary domestic traffic, making it harder to block. The agency linked its announcement to the advisory, which was updated in turn to point back at the announcement.",
+    "The alleged ASOCKS connection is not new. In 2024, the security firm Human said it had found evidence tying a botnet named Proxylib to the company. Its researchers reported that IP addresses and port numbers belonging to infected machines were returned by an ASOCKS proxy-list endpoint, and that requests to the company's website exited through a test device they had compromised. The firm also found 28 apps on Google Play that had enrolled as many as 190,000 devices in the Russia-headquartered proxy network without their owners' approval. ASOCKS did not respond to emailed questions about the findings.",
+    "How the 17 million devices were recruited remains unclear. Devices typically fall under a botnet's control through unpatched software vulnerabilities or malicious apps; some apps bury the proxy arrangement in fine print, while others state it plainly. The defenses are unglamorous but effective. Owners should install security updates promptly, stop using hardware and software that no longer receive them, look into an app before installing it, and remove apps they no longer need. None of these steps requires specialist tools, and together they shut off the easiest ways into a home or small-office network."
+  ],
+  "translations": [
+    "荷兰当局捣毁了一个僵尸网络，该网络已控制超过1700万台设备；此次行动查获了约200台用于操控该网络的服务器。行动由国家警察与荷兰国家网络安全中心联合实施，该中心于周四公布了这一消息。",
+    "案件始于一条外部线索。一名安全研究人员向当局报告了这个网络，调查人员随后发现其托管基础设施位于荷兰境内。该网络安全机构表示，警方随后从一家托管服务商处查获了若干僵尸网络服务器，以便对这些机器进行检查。该服务商在认定该网络被用于犯罪目的后，将其下线。",
+    "有关此次行动的报道将该僵尸网络与ASOCKS联系起来。这是一家总部位于俄罗斯、提供住宅代理服务的公司。此类服务让客户通过他人的设备转发网络流量，从而隐藏自己的位置或身份——这些设备可能是手机、笔记本电脑和家用路由器，而其主人可能根本不知道自己参与其中。网站看到的不是客户本人的地址，而是转发连接的那台设备的地址。",
+    "这套基础设施很容易被用于作恶：分布式拒绝服务攻击、为其他僵尸网络提供命令与控制服务器、网络钓鱼活动，以及大规模抓取网站内容。由于流量来自普通家庭而非数据中心，防御方无法简单地封禁一段已知的托管地址，否则会连带切断正常访客。要过滤掉这类流量，就得在误伤真实客户的风险与放行攻击的损失之间权衡。",
+    "荷兰网络安全机构此前已对这种商业模式发出警告。在捣毁行动公布前一天发布的一份公告中，该机构警告称，住宅代理给荷兰的数字安全带来格外大的风险，因为它们既被用来保持匿名，也被用来绕过地域限制。因此，针对荷兰机构的攻击可能来自看似普通国内流量的荷兰地址，使拦截更加困难。该机构在公布行动时链接到了这份公告，而公告随后也被更新，反向指向这则消息。",
+    "所谓与ASOCKS的关联并不新鲜。2024年，安全公司Human表示已发现证据，将名为Proxylib的僵尸网络与该公司联系起来。其研究人员报告称，受感染机器的IP地址和端口号曾出现在ASOCKS一个代理列表接口的返回结果中，而发往该公司网站的请求则是从他们攻陷的一台测试设备发出的。该公司还发现，Google Play上的28款应用在未经用户同意的情况下，将多达19万台设备纳入这个总部位于俄罗斯的代理网络。ASOCKS未回复有关这些发现的邮件提问。",
+    "这1700万台设备是如何被招募的，目前仍不清楚。设备通常通过未修补的软件漏洞或恶意应用落入僵尸网络的控制；有些应用会把代理安排藏在细则里，有些则明明白白地写明。防御手段并不光鲜，但确实有效。用户应及时安装安全更新，停用不再获得支持的硬件和软件，在安装前了解一款应用，并卸载不再需要的应用。这些步骤都不需要专业工具，合起来却能堵住进入家庭或小型办公网络最便捷的几条路径。"
+  ],
+  "vocab": [
+    {
+      "word": "dismantled",
+      "meaning": "捣毁；拆除"
+    },
+    {
+      "word": "sprawling",
+      "meaning": "庞杂的；蔓延的"
+    },
+    {
+      "word": "conscripted",
+      "meaning": "被征用；被拉入"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
+    {
+      "word": "mask",
+      "meaning": "掩盖；隐藏"
+    },
+    {
+      "word": "anonymity",
+      "meaning": "匿名；匿名性"
+    },
+    {
+      "word": "outsized",
+      "meaning": "过大的；超出常规的"
+    },
+    {
+      "word": "endpoint",
+      "meaning": "端点；接口"
+    },
+    {
+      "word": "unpatched",
+      "meaning": "未打补丁的"
+    },
+    {
+      "word": "unglamorous",
+      "meaning": "不起眼的；不光鲜的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/46",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 67.5,
+  "levelMethod": "readen-source-cefr"
+}

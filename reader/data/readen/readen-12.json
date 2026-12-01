@@ -1,0 +1,84 @@
+{
+  "id": "readen-12",
+  "readenId": "12",
+  "title": "LeCun Quits Meta to Build Machines That Understand the Physical World",
+  "titleZh": "LeCun 离开 Meta，要造能理解物理世界的机器",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Yann LeCun 离开 Meta，在巴黎创办 AMI，押注以 JEPA 为基础的世界模型：先预判行动后果，再做规划。他把与 Hinton、Bengio 的分歧追溯到 2023 年，并预计语言模型范式的局限到 2027 年初将显而易见。",
+  "originalSummary": "Yann LeCun has left Meta and founded AMI in Paris to pursue JEPA-based world models, which he says can plan by anticipating the results of actions. He dates his break with Hinton and Bengio to 2023 and expects the language-model paradigm's limits to be plain by early 2027.",
+  "wordCount": 782,
+  "declaredWordCount": 782,
+  "complete": true,
+  "createdAt": "2026-05-19T02:49:56.535Z",
+  "paragraphs": [
+    "Yann LeCun has left Meta to run his own company, convinced that the technology his former employer is pouring money into cannot reach human-level intelligence. The new venture, Advanced Machine Intelligence, or AMI, keeps its headquarters in Paris and an office in New York, a deliberate distance from Silicon Valley. Its brief is artificial intelligence built for the physical world: systems that model reality and, above all, systems built on JEPA. On a podcast, he predicted that this family of models would dominate AI within five years.",
+    "He is careful to say that language models are not broken. They sit behind useful products, he uses them himself, and they do the jobs they were designed for. What he disputes is the destination. Language happens to suit the architectures that recently succeeded; the material world does not. It is high-dimensional, continuous, full of noise and disorder. A system that guesses one token after another cannot say what will happen when it nudges the base of a bottle, still less how it will tip if it pushes near the top, and it cannot search across possible actions. Without those abilities, he argues, there is no route to human-level intelligence, or even to the intelligence of animals.",
+    "His alternative is a world model: an internal simulator that lets an agent foresee what its own interventions will produce, then choose a sequence of moves through planning, not token prediction. JEPA, the architecture at the centre of AMI's work, learns such a simulator without generating pixels. It corrupts an input, encodes both the corrupted and the clean version, and trains a predictor to recover the clean representation from the damaged one. Because prediction happens in an abstract space, the model captures structure without reproducing images, and planning becomes a search for an action sequence that minimises a cost. LeCun calls the result objective-driven AI; he concedes that both the cost function and the simulator can be wrong, but says some ability to anticipate outcomes is indispensable. The near-term market, he thinks, is industry — jet engines, chemical plants or production lines. Medicine is another target, and eventually home robots and driverless cars.",
+    "AMI exists partly because Meta changed. LeCun arrived at Facebook at the end of 2013 and spent four and a half years building FAIR before becoming chief AI scientist. The lab produced PyTorch and a culture of open publication. Llama began there as a modest internal project before a new generative-AI group took it over and turned it into a product line; two of its early authors later helped found Mistral. When Llama 4 fell short, Mark Zuckerberg reorganised, and the company threw its weight behind catching rivals in language models. Exploratory work lost priority, FAIR grew isolated, its robotics group was cut, and researchers were increasingly asked to help with Llama. LeCun says his own technical contribution to Llama was nil; his one input was lobbying to release Llama 2 openly. By early 2024, and more sharply in 2025, he judged the lab no longer able to sustain the research he wanted, and many good people had already gone.",
+    "The rift with his fellow Turing laureates dates to 2023. Geoffrey Hinton had shown little interest in language models until GPT-4 appeared, then concluded that such systems were close to human intelligence and might even have subjective experience. LeCun finds the inference baffling. By his account, Hinton compared the cortex's roughly 16 billion neurons with the count a backpropagation-like circuit might need, scaled the figure down, noticed that GPT-4 sat near the result, and decided the end was in sight. LeCun reads that as a wish to declare victory, retire, and tour the lecture circuit with warnings. He says Hinton now speaks less loudly about the dangers of AI, having recognised that today's models are not that clever, that conceptual breakthroughs remain, and that future systems will look different. Yoshua Bengio, he adds, moved in a similar direction. The two, in his view, worry less about machines ruling the world than about how they are used and who benefits. He accuses Anthropic of trading on fear to shape regulation, while allowing that its researchers may believe what they say.",
+    "None of this makes LeCun modest about the timetable. JEPA-style world models, he says, will be the blueprint for intelligent systems, with language models retained as a conversational interface. He expects that by early 2027 the shift will be plain to all, sooner than most people assume, because VLA approaches have convinced many researchers they cannot deliver and the limits of text-trained systems are becoming hard to ignore. Talk of ruling the world is a joke borrowed from Linus Torvalds, who promised Linux would achieve global domination; the conviction behind the five-year timetable is not."
+  ],
+  "translations": [
+    "Yann LeCun 已离开 Meta，去经营自己的公司；他确信，前东家正大把投钱的那项技术无法达到人类水平的智能。新公司名为 Advanced Machine Intelligence（AMI），总部留在巴黎，另在纽约设办公室，刻意与硅谷保持距离。它的定位是面向物理世界的人工智能：能对现实建模的系统，尤其是建立在 JEPA 之上的系统。在一档播客里，他预言这一类模型将在五年内主导 AI。",
+    "他谨慎地强调，语言模型本身没有坏掉。它们支撑着有用的产品，他自己也在用，并且完成了当初为它们设定的任务。他质疑的是终点。语言恰好适合近来成功的那些架构，物质世界则不然。物理世界是高维、连续、充满噪声与无序的。一个逐个猜 token 的系统说不出自己推一下瓶子底部会发生什么，更说不出推瓶子顶部时它会往哪边倒，也无法在多种可能动作之间搜索。他认为，缺少这些能力，就谈不上通向人类水平的智能，甚至连动物的智能都达不到。",
+    "他的替代方案是世界模型：一套内部模拟器，让智能体预判自身干预会带来什么结果，再通过规划而非 token 预测来挑选一连串动作。AMI 工作的核心架构 JEPA 学习的正是这样的模拟器，而且不生成像素。它先破坏一个输入，把损坏版与干净版分别编码，再训练预测器从损坏版的表征还原干净版的表征。由于预测发生在抽象空间，模型无需复现图像就能捕捉结构，规划也随之变成寻找一条使代价最小化的动作序列。LeCun 把这样的系统称为目标驱动的 AI；他承认代价函数和模拟器都可能出错，但认为预判结果的能力不可或缺。他认为近期市场在工业——喷气发动机、化工厂或生产线等领域。医疗是另一个目标，最终还有家用机器人和无人驾驶汽车。",
+    "AMI 的出现，部分是因为 Meta 变了。LeCun 于 2013 年底加入 Facebook，用四年半时间搭建 FAIR，随后转任首席 AI 科学家。这个实验室产出了 PyTorch，也培育了开放发表的文化。Llama 最初只是 FAIR 内部一个不大的项目，后来被新的生成式 AI 团队接手，做成产品线；它的两位早期作者后来参与创办了 Mistral。Llama 4 表现不及预期后，Mark Zuckerberg 重组团队，公司把重心押在追赶对手的语言模型上。探索性研究失去优先级，FAIR 日益孤立，其机器人研究组被裁撤，研究人员也越来越多被要求去支援 Llama。LeCun 说，他对 Llama 的技术贡献为零；唯一的参与是主张公开发布 Llama 2。到 2024 年初、尤其是 2025 年，他判断这个实验室已无法支撑他想要的研究，而许多优秀的人早已离开。",
+    "他与两位同样获得图灵奖的同行之间的裂痕，始于 2023 年。Geoffrey Hinton 此前并不特别关注语言模型，GPT-4 出现后却认定这类系统已接近人类智能，甚至可能拥有主观体验。LeCun 觉得这个推论令人费解。按他的说法，Hinton 把大脑皮层约 160 亿个神经元，与一个类反向传播回路所需的神经元数量相比，再按比例折算，发现 GPT-4 已接近那个数字，于是认为终点在望。LeCun 把这理解为一种宣告胜利、退休、然后巡回演讲发出警告的愿望。他说，Hinton 如今谈 AI 危险时声音已小了很多，因为他意识到当下的模型并没有那么聪明、概念突破仍然缺失、未来的系统会是另一副样子。Yoshua Bengio 也走上了类似的方向。在 LeCun 看来，这两人真正担心的不是机器统治世界，而是它们如何被使用、利益归谁。他指责 Anthropic 利用恐惧推动监管，但也承认其研究者可能真心相信那些说法。",
+    "这一切并没有让 LeCun 在时间表上变得谦虚。他说，JEPA 式的世界模型将成为智能系统的蓝图，语言模型则保留为对话接口。他预计到 2027 年初，这一转变对所有人都会显而易见，比多数人以为的更早；因为 VLA 路线已让许多研究者相信它无法交付，而文本训练系统的局限也越来越难以忽视。所谓「统治世界」是借自 Linus Torvalds 的玩笑——他曾放话 Linux 将统治全球；但五年这个时间表不是玩笑。"
+  ],
+  "vocab": [
+    {
+      "word": "venture",
+      "meaning": "新创企业；风险项目"
+    },
+    {
+      "word": "disputes",
+      "meaning": "质疑；反驳"
+    },
+    {
+      "word": "indispensable",
+      "meaning": "不可或缺的"
+    },
+    {
+      "word": "concedes",
+      "meaning": "承认（常含不情愿）"
+    },
+    {
+      "word": "lobbying",
+      "meaning": "游说"
+    },
+    {
+      "word": "inference",
+      "meaning": "推论；推断"
+    },
+    {
+      "word": "baffling",
+      "meaning": "令人费解的"
+    },
+    {
+      "word": "blueprint",
+      "meaning": "蓝图；范本"
+    },
+    {
+      "word": "conviction",
+      "meaning": "坚定信念"
+    },
+    {
+      "word": "anticipate",
+      "meaning": "预料；预判"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/12",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59,
+  "levelMethod": "readen-source-cefr"
+}

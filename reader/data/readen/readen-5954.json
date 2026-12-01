@@ -1,0 +1,88 @@
+{
+  "id": "readen-5954",
+  "readenId": "5954",
+  "title": "British Estate Agents Are Using AI to Make Listings Look Bigger and Brighter",
+  "titleZh": "英国房产中介开始用 AI 修图，把房源改得更大更亮",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "BBC 曝光英国「房源照骗（housefishing）」：中介与卖家大量用 AI 修改或生成房源照片，让房子更大更漂亮却不标注。一名找房者到场后发现房间更小、装修完全不同、窗户也比照片小。已有中介出台新规，要求所有 AI 美化照片明确标注。",
+  "originalSummary": "British estate agents are using AI to enlarge rooms, remove columns and add windows. One agency now requires every AI-enhanced listing photo to be labelled.",
+  "wordCount": 438,
+  "declaredWordCount": 438,
+  "complete": true,
+  "createdAt": "2026-11-13T10:33:33.556Z",
+  "paragraphs": [
+    "Property photographs are among the most important parts of an online listing. Buyers look at the pictures first and decide whether the house is worth their time. With AI, that first look has become a way to mislead them.",
+    "The BBC reported on a practice now common enough to have a name — housefishing. Estate agents and sellers use AI to alter listing photographs heavily, or to generate images outright, so that a home appears larger, brighter or more modern than it is. Most of the altered pictures carry no label saying so.",
+    "One buyer, Olivia Nicol, was searching for a five-bedroom house in south-west London and found a property on Rightmove that looked right. When she went to see it, she thought she had come to the wrong address. The rooms were much smaller than in the photographs, the decoration was entirely different, and parts of the structure did not match. A bulge in the wall behind the sofa was missing from the pictures; the windows were smaller too. She photographed the house as it was, in order to compare.",
+    "The listing images had been enhanced with AI. Nicol said she felt deceived, and that the agent had wasted her time — she had taken hours off work for the viewing. The BBC noted that agents have used wide-angle lenses and Photoshop for years to make rooms look bigger, and that AI makes the same tricks quicker and easier to produce.",
+    "Jack Bushrod, who runs the Housing Horrors series on social media, has tracked the change over the past six months: AI-enhanced listing photographs have become noticeably more common, and the great majority are not marked as AI-generated.",
+    "He is not against the technology as such. Removing clutter from a photograph, or furnishing an empty room so that buyers can picture the space, seems reasonable to him. What he objects to is using it to mislead people and waste their time. He described a listing where a structural column had been edited out and an extra window added, and others where carpet stains or cracked tiles had been erased with AI — small details that you only notice standing in the room.",
+    "He expects the problem to grow. As more agents adopt the tools, others will see the results and follow, which is the usual pattern with techniques that lower the cost of looking better.",
+    "One agency told the BBC that it has introduced a rule requiring every AI-enhanced photograph to be clearly labelled. Its explanation is worth keeping: the aim is to help people imagine what the home could become, not to change what the home actually looks like."
+  ],
+  "translations": [
+    "房源照片是网上售房信息里最重要的部分之一。买家总是先看图，再判断这套房子值不值得花时间。而有了 AI，这第一眼就成了误导人的手段。",
+    "BBC 报道了一种普遍到已经有了名字的做法——housefishing，直译是「房源钓鱼」。中介与卖家大量用 AI 修改房源照片，甚至直接生成图片，让房子看起来更大、更亮、更新。而被改过的照片大多没有任何标注。",
+    "一位买家奥利维娅·妮可在伦敦西南部找五居室时，在 Rightmove 上看到一套看起来正合适的房子。等她上门去看，却以为自己走错了门牌：房间比照片里小得多，装修完全不一样，部分结构也对不上；沙发后面的墙上有一处凸起，照片里没有；窗户也明显更小。她把实景拍下来，好做对比。",
+    "那些挂牌照片是用 AI 美化过的。妮可说，她觉得自己受了骗，中介浪费了她的时间——她为了这次看房专门从工作里抽出几个小时。BBC 指出，中介用广角镜头和 Photoshop 让房间显得更大，已经是很久的做法；而 AI 让同样这些手段变得更快、更容易做出来。",
+    "在社交媒体上做《Housing Horrors》系列的杰克·布什罗德观察了这半年的变化：经过 AI 美化的房源照片明显变多，而绝大多数都没有标明是 AI 生成的。",
+    "他并不一概反对这项技术。把照片里的杂物清掉，或者给空房间添上家具、让买家能想见空间的样子，在他看来都合理。他反对的是拿它来误导人、浪费别人的时间。他举了一套房子为例：照片里不仅抹掉了一根承重柱，还多出一扇窗；还有些人用 AI 擦掉地毯上的污渍、修掉瓷砖的裂缝——都是只有站在房间里才会注意到的小地方。",
+    "他预计这个问题会扩大。随着更多中介用上这些工具，其他中介看到效果就会跟着学——凡是能降低「看起来更好」成本的手法，通常都是这么扩散开的。",
+    "一家中介机构告诉 BBC，他们已经出台新规，要求所有经过 AI 美化的照片都明确标注。它的解释值得记住：目的是帮人想象这套房子可以变成什么样，而不是改变正在出售的房子实际是什么样。"
+  ],
+  "vocab": [
+    {
+      "word": "listing",
+      "meaning": "房源（挂牌信息）"
+    },
+    {
+      "word": "estate agent",
+      "meaning": "房产中介"
+    },
+    {
+      "word": "enhance",
+      "meaning": "美化；增强"
+    },
+    {
+      "word": "mislead",
+      "meaning": "误导"
+    },
+    {
+      "word": "structural",
+      "meaning": "结构的；承重的"
+    },
+    {
+      "word": "clutter",
+      "meaning": "杂物"
+    },
+    {
+      "word": "furnish",
+      "meaning": "配置家具"
+    },
+    {
+      "word": "label",
+      "meaning": "标注"
+    },
+    {
+      "word": "deceived",
+      "meaning": "受骗的"
+    },
+    {
+      "word": "viewing",
+      "meaning": "看房"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5954",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 29.9,
+  "levelMethod": "readen-source-cefr"
+}

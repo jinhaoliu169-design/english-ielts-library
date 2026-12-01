@@ -1,0 +1,102 @@
+{
+  "id": "readen-6097",
+  "readenId": "6097",
+  "title": "Gmail and Apple’s apps suffer outages days after major Microsoft disruptions",
+  "titleZh": "Gmail 与 Apple 多款应用出现故障，此前 Microsoft 刚发生重大中断",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/17/gmail-apple-outage-major-disruption",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "这些故障报告紧跟在美国乃至全球技术基础设施的重大中断之后",
+  "originalSummary": "Reports come on heels of major disruptions in technological infrastructure in the US and worldwide",
+  "wordCount": 582,
+  "declaredWordCount": 593,
+  "complete": true,
+  "createdAt": "2026-11-17T21:52:51.000Z",
+  "paragraphs": [
+    "Thousands reported disruptions to Google’s Gmail and Apple’s iPhone apps, such as Apple Pay and iCloud, on Tuesday, according to Downdetector. Apple confirmed the outages in a statement but said it had resolved them; Google said it had not seen internal signs of outages.",
+    "Apple’s own system status page as of 2.30pmET shows problems with services such as the App Store, iCloud Mail, iCloud Web Apps and AppleCare.",
+    "“Many of our systems are back up and running after an internal update caused some outages this morning. We’re working to get the remaining systems online as soon as possible,” an Apple spokesperson said.",
+    "Related: National Security Agency network for internal communications goes down",
+    "A Google spokesperson said: “We’re not currently seeing evidence of a broad Gmail service disruption. Our teams monitor service health closely, and real-time status updates are always available on the Google Workspace Status Dashboard.”",
+    "The outage reports come on the heels of major disruptions in technological infrastructure recently, particularly in the US but also worldwide, that range from air traffic control systems to email accounts.",
+    "The widespread outages began in earnest last week when Microsoft Outlook users across the globe could not access their email accounts or other critical Microsoft Office applications.",
+    "The day after that outage began, the US Department of Transportation grounded all flights in the US in response to a communication system malfunction.",
+    "On Monday, United Airlines experienced service outages, and thousands of Chase Bank customers also reported they had trouble using their accounts.",
+    "In a statement on Monday, JPMorganChase said that it had “experienced a temporary issue related to a software bug in on-premise hardware systems” and said that it is “taking longer than usual to service some customers”.",
+    "The bank said that there was “no evidence this is cyber-related”. As of Monday evening, a Chase spokesperson told NBC News that transactions were being processed normally again.",
+    "Before the news of the Apple and Gmail disruptions on Tuesday, reports of an outage involving the US National Security Agency (NSA) made headlines. CNN reported that a highly classified network the NSA uses for its internal communications, known as NSANet, was down.",
+    "A US official told CBS News that the NSA experienced a “temporary degradation during scheduled routine maintenance” and they said that “while some internal systems were affected, mission/critical capabilities remain fully operational and our ability to defend National Security continues”.",
+    "White House spokesperson Lauren Bis told NewsMax on Tuesday of the outage of NSANet: “We see no evidence that this was a cyber-attack,” adding that “there is no crisis, or anything like that, for Americans to be worried about”.",
+    "Also on Tuesday, Charles Schwab said its website suffered a “brief webpage loading issue” but said that by noon ET it had been resolved.",
+    "Markwayne Mullin, the homeland security secretary, appeared on Fox News this week where he said that artificial intelligence, which Trump and members of his administration call “super-intelligence”, or “SI”, could be behind the recent outages.",
+    "“I talked to one guy in the tech industry, he asked not to mention his name, it’s not Elon, I asked, what could be causing these outages? He said I believe it’s the SI, he said because these programs aren’t designed to work as fast as SI is,” he said.",
+    "And when asked about the flurry of recent outages on Tuesday, Donald Trump said: “No, it’s life”.",
+    "“When you’re big and powerful and you have all the money, things like that happen,” the president added. “It’s fine.”"
+  ],
+  "translations": [
+    "据 Downdetector 统计，周二有数千人报告 Google 的 Gmail 以及 Apple 的 Apple Pay、iCloud 等 iPhone 应用出现故障。Apple 在一份声明中证实了故障，但表示已经解决；Google 称在其内部未发现服务中断的迹象。",
+    "截至美国东部时间下午 2 时 30 分，Apple 自家的系统状态页面显示，App Store、iCloud Mail、iCloud Web Apps 和 AppleCare 等服务存在故障。",
+    "「今天上午一次内部更新导致部分服务中断，目前我们的许多系统已恢复运行。我们正设法尽快让其余系统上线。」Apple 的一位发言人说。",
+    "相关报道：美国国家安全局内部通信网络宕机",
+    "Google 的一位发言人说：「我们目前没有看到 Gmail 服务大范围中断的证据。我们的团队密切监控服务健康状况，实时状态更新始终可以在 Google Workspace Status Dashboard 上查看。」",
+    "这些故障报告出现之前，近期已有多起重大技术基础设施中断，尤其在美国，全球范围内也有，涉及从空中交通管制系统到电子邮箱账户的各类服务。",
+    "大规模中断真正开始于上周，当时全球的 Microsoft Outlook 用户无法访问自己的邮箱账户或其他关键 Microsoft Office 应用。",
+    "那次中断开始后的第二天，美国交通部因通信系统故障下令全美航班停飞。",
+    "周一，United Airlines 出现服务中断，数千名 Chase Bank 客户也报告称使用账户时遇到问题。",
+    "JPMorganChase 在周一的声明中表示，公司「因本地硬件系统中的软件缺陷而遇到一个临时性问题」，并称「为部分客户提供服务所需的时间比平时更长」。",
+    "该银行表示，「没有证据表明这与网络攻击有关」。截至周一晚间，Chase 的一位发言人对 NBC News 表示，交易已恢复正常处理。",
+    "在周二 Apple 与 Gmail 故障的消息传出之前，有关美国国家安全局（NSA）一处服务中断的报道已经成为头条。CNN 报道称，NSA 用于内部通信的高度机密网络 NSANet 宕机。",
+    "一位美国官员对 CBS News 表示，NSA「在计划内的例行维护期间出现了暂时的性能下降」，并称「虽然部分内部系统受到影响，但任务关键能力仍全面运转，我们捍卫国家安全的能力一如既往」。",
+    "白宫发言人 Lauren Bis 周二就 NSANet 宕机一事对 NewsMax 表示：「我们没有看到任何证据表明这是一次网络攻击。」并补充说「没有什么危机之类的事情需要美国人担心」。",
+    "同样在周二，Charles Schwab 表示其网站遭遇了「短暂的网页加载问题」，但称到美国东部时间中午已经解决。",
+    "国土安全部长 Markwayne Mullin 本周做客 Fox News 时说，人工智能——Trump 及其政府成员称之为「超级智能」或「SI」——可能是近期这些故障背后的原因。",
+    "「我跟科技界一个人聊过，他要求不提他的名字，不是 Elon。我问他，这些故障可能是什么造成的？他说我相信是 SI，因为这些程序并不是按 SI 那么快的速度来设计的。」他说。",
+    "而当周二被问及近来一连串故障时，Donald Trump 说：「不，这就是生活。」",
+    "「当你体量庞大、有权有势、钱多得是的时候，这种事就会发生，」总统补充道，「没关系。」"
+  ],
+  "vocab": [
+    {
+      "word": "disruption",
+      "meaning": "中断"
+    },
+    {
+      "word": "outage",
+      "meaning": "服务中断"
+    },
+    {
+      "word": "resolve",
+      "meaning": "解决"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
+    {
+      "word": "ground",
+      "meaning": "停飞"
+    },
+    {
+      "word": "classified",
+      "meaning": "机密的"
+    },
+    {
+      "word": "degradation",
+      "meaning": "性能下降"
+    },
+    {
+      "word": "flurry",
+      "meaning": "一连串"
+    }
+  ],
+  "author": "Anna Betts and Blake Montgomery",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/17/gmail-apple-outage-major-disruption",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6097",
+  "levelScore": 55.1,
+  "levelMethod": "readen-source-cefr"
+}

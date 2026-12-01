@@ -1,0 +1,86 @@
+{
+  "id": "readen-739",
+  "readenId": "739",
+  "title": "A Refund Typo and an AI Voice: Chinese Court Orders a Mother to Pay It All Back",
+  "titleZh": "退款多打三万，母亲用AI伪造录音抗辩，法院判令全额返还",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "游戏公司退还未成年人充值款时误多转三万余元，母亲拒绝返还，还在庭审中提交AI合成的通话录音；法院认定这构成不当得利，判令全额返还并支付利息，当事人因伪造证据被当庭训诫。",
+  "originalSummary": "A court in Xi'an has ordered a mother to return 33,627.6 yuan that a game company refunded to her by mistake, after she refused and submitted an AI-fabricated phone call as proof she could keep it.",
+  "wordCount": 463,
+  "declaredWordCount": 463,
+  "complete": true,
+  "createdAt": "2026-10-19T10:30:45.661Z",
+  "paragraphs": [
+    "A mother who refused to return tens of thousands of yuan that a game company had sent her by mistake — then produced an AI-generated phone call to prove she could keep it — has lost the case and been reprimanded in court. The Yanta District People's Court in Xi'an, in Shaanxi Province, found that the surplus payment amounted to unjust enrichment and ordered her to hand it back, with interest. The ruling turned on a narrow question: whether an accounting slip can give the recipient a right to the money.",
+    "The dispute began with her child, identified in the proceedings as Xiaohan, who ran up charges of about 50,000 yuan on a gaming platform. The mother, surnamed Liu, sued the game company in a court in Guangzhou, and the two sides settled through mediation: the company would refund 30 percent of the total, or 15,695.4 yuan.",
+    "When staff at the company processed the transfer, however, they sent 49,323 yuan — 33,627.6 yuan more than the agreement specified. The company asked for the excess back. Liu declined, and the company filed suit against her in Xi'an.",
+    "In court, Liu argued that the company had already agreed, on a phone call, to release her from any duty to repay. To support the claim, she submitted a recording of a conversation with the company's lawyer. Voice comparison and other corroborating checks established that the speaker was not the lawyer at all, and Liu eventually conceded that she had fabricated the call using AI tools.",
+    "The court rejected the notion that another party's blunder can turn a payment into a windfall. Judge Tong Jingjing explained that a payer's error creates no contract or civil relationship under which the recipient may keep the money; where one side gains and the other loses as a direct consequence, the arrangement is a textbook instance of unjust enrichment. Liu was ordered to return the entire 33,627.6 yuan plus interest.",
+    "The fabricated evidence brought its own penalty. Because Liu admitted during the hearing that the recording was fake and apologised to the court, she avoided a fine or detention. Tong said the court weighed her attitude and the limited damage the false evidence did to the proceedings, and settled on criticism and a stern formal admonition delivered in open court, noting that the fraud had caused no serious legal consequence for the outcome of the trial.",
+    "The ruling also highlights a widening challenge for courts, as cheap voice-cloning tools make doctored audio increasingly difficult to tell apart from a genuine recording. In this case the deception was caught, but the episode suggests that a submitted recording is now something to be tested rather than taken at face value. For anyone weighing a clever fabrication, the lesson is that it can turn a losing civil claim into a separate credibility problem."
+  ],
+  "translations": [
+    "一名母亲拒绝归还游戏公司因操作失误多转给她的数万元，还拿出用人工智能生成的通话录音来证明这笔钱可以留下，最终不仅输了官司，还被法庭当庭训诫。陕西省西安市雁塔区人民法院认定，多付的款项构成不当得利，判令她全额返还并支付利息。判决的关键是一个并不复杂的问题：一次账目失误，能否让收款人取得这笔钱的权利。",
+    "纠纷起于她的孩子——庭审材料中称其为小涵——在某游戏平台充值约 5 万元。这位姓刘的母亲将游戏公司诉至广州一家法院，双方达成的调解方案是：公司按总额的 30% 退款，即 15695.4 元。",
+    "然而公司工作人员在操作转账时，实际转出了 49323 元，比协议约定的金额多出 33627.6 元。公司要求返还多付的部分，刘某拒绝，公司于是向西安的法院起诉了她。",
+    "庭审中，刘某辩称公司已在电话里同意免除她的还款义务，并提交了一段与公司代理律师通话的录音作为证据。经声音比对及其他印证手段确认，录音中的说话人并非那位律师。刘某最终承认，这段通话是她用人工智能工具伪造的。",
+    "法院没有采纳“对方出错，这笔钱就能据为己有”的说法。法官童晶晶解释，付款一方的失误并不产生任何合同关系或民事法律关系，使收款人可以留下这笔钱；当一方获益、另一方受损且二者存在直接因果关系时，这种情形正是不当得利的典型形态。法院判令刘某返还全部 33627.6 元并支付利息。",
+    "伪造证据也自食其果。由于刘某在庭审中承认录音是假的并当庭道歉，她没有被处以罚款或拘留。童晶晶表示，法庭综合考虑了她的态度以及伪证对审理造成的有限影响，最终决定予以批评教育，并在法庭上作出严厉的正式训诫，同时指出这一伪造行为并未对审判结果造成严重的法律后果。",
+    "这一判决也折射出法院面临的日益严峻的挑战：廉价的声音克隆工具让伪造音频与真实录音越来越难以分辨。本案中的欺骗被识破了，但这一事件表明，提交上来的录音如今需要经过检验，而不能直接采信。对任何动过“聪明”伪造念头的人来说，教训是：这可能把一场本会输掉的民事纠纷，变成另一个关于可信度的问题。"
+  ],
+  "vocab": [
+    {
+      "word": "unjust enrichment",
+      "meaning": "不当得利"
+    },
+    {
+      "word": "mediation",
+      "meaning": "调解"
+    },
+    {
+      "word": "refund",
+      "meaning": "退款"
+    },
+    {
+      "word": "excess",
+      "meaning": "超出的部分；多出的款项"
+    },
+    {
+      "word": "windfall",
+      "meaning": "意外之财"
+    },
+    {
+      "word": "fabricated",
+      "meaning": "伪造；捏造"
+    },
+    {
+      "word": "corroborating",
+      "meaning": "佐证的；印证的"
+    },
+    {
+      "word": "reprimanded",
+      "meaning": "训诫；斥责"
+    },
+    {
+      "word": "conceded",
+      "meaning": "承认（多指不情愿地）"
+    },
+    {
+      "word": "recipient",
+      "meaning": "收款人；接受者"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/739",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 52.9,
+  "levelMethod": "readen-source-cefr"
+}

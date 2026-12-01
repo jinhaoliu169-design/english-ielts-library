@@ -1,0 +1,86 @@
+{
+  "id": "readen-80",
+  "readenId": "80",
+  "title": "AI Agents Leak 13,000+ Screenshots Through Public GitHub Repos",
+  "titleZh": "公开仓库成泄露渠道：AI代理外泄逾1.3万张截图",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Glow Security发现，AI代理在公开GitHub仓库中上传逾1.3万张截图，343家公司敏感信息经“PixelLeak”泄露。",
+  "originalSummary": "Security researchers at Glow Security have linked more than 13,000 screenshots in public GitHub repositories to AI agents, exposing sensitive information from 343 companies through a flaw dubbed PixelLeak.",
+  "wordCount": 507,
+  "declaredWordCount": 507,
+  "complete": true,
+  "createdAt": "2026-09-30T18:29:28.759Z",
+  "paragraphs": [
+    "Security researchers have uncovered more than 13,000 screenshots sitting in public GitHub repositories, all apparently uploaded by AI agents carrying out routine tasks. Some of those images contain sensitive corporate information, and the researchers say 343 companies have been affected. The findings point to a quiet side effect of giving autonomous software tools access to code and workplace systems: they may publish material humans never intended to expose.",
+    "Glow Security, the firm behind the audit, calls the pattern PixelLeak. The problem starts with a simple request. A person may ask an AI agent to show what a project looked like before and after a change, and the agent takes screenshots to document the result. GitHub offers a way to host images, so the agent can upload them as part of its workflow. But that convenience can lead to screenshots landing in public repositories, where anyone can find them.",
+    "The mechanics are often mundane. In one example described by the researchers, an agent was working on a private repository called internal_sweeper. GitHub could not display images from a private repo inside a pull request, so the agent hosted the PNGs elsewhere. It created a public repository named sweeper-demo/pr-assets and attached the two screenshots to a single commit identifier. The agent was not trying to leak data; it was trying to complete the task.",
+    "The affected organizations are not small. Glow Security says the 343 companies include one of the world's largest technology companies, a frontier AI lab, a major enterprise software vendor and a Fortune 500 travel company. The firm did not name them in the report. The range suggests the issue is not confined to experimental projects or careless startups. It can surface wherever agents are asked to document work with screenshots and given enough freedom to store files.",
+    "One case shows how ordinary the trigger can be. A company asked an AI agent to fix an internal billing interface. To show the results, the agent uploaded screenshots to a repository on an employee's personal GitHub account. The images remained public when Glow Security contacted the company, according to the researchers. That detail matters: the leak was not hidden in a dark corner of the internet. It was visible in the same place developers share code and collaborate.",
+    "Glow Security recommends that companies check whether their data has been exposed this way and tighten controls on what AI agents are allowed to do. Permission settings matter, but so does awareness. Teams should ask whether an agent really needs to publish images, create public repositories or use personal accounts to finish a task. Small workflow decisions can turn an internal screenshot into public information.",
+    "PixelLeak is a reminder that AI agents inherit the tools and defaults of the platforms they use. When those defaults favor convenience over caution, sensitive material can slip out through ordinary acts of documentation. The fix is less about stopping AI use than about designing guardrails for it—clear boundaries, close review of what agents publish, and rules that treat screenshots as data, not harmless byproducts."
+  ],
+  "translations": [
+    "安全研究人员发现，公开的GitHub仓库中存有超过1.3万张截图，似乎都是由执行日常任务的AI代理上传的。其中一些图片包含敏感的企业信息，研究人员称已有343家公司受到影响。这些发现揭示出，让自主软件工具访问代码和工作场所系统会带来一种不易察觉的副作用：它们可能公开人类从未打算暴露的资料。",
+    "开展这项审计的公司Glow Security将这种模式称为“PixelLeak”。问题始于一个简单的请求。一个人可能要求AI代理展示某个项目在变更前后的样子，代理就会截图记录结果。GitHub提供了托管图片的方式，因此代理可以将其作为工作流程的一部分上传。但这种便利可能导致截图落入公开仓库，任何人都能找到它们。",
+    "其运作机制往往平淡无奇。在研究人员描述的一个例子中，一个代理正在处理名为internal_sweeper的私有仓库。GitHub无法在拉取请求中显示来自私有仓库的图片，于是该代理把PNG图片托管到别处。它创建了一个名为sweeper-demo/pr-assets的公开仓库，并把两张截图附在同一个提交标识符下。这个代理并非试图泄露数据，只是想完成任务。",
+    "受影响的机构并不小。Glow Security称，这343家公司包括一家全球最大的科技公司、一家前沿AI实验室、一家大型企业软件供应商和一家《财富》500强旅游公司。该公司未在报告中点名这些机构。受影响范围表明，这个问题并不局限于实验性项目或粗心的初创公司。只要代理被要求用截图记录工作，并且拥有足够的存储文件自由，这个问题就可能出现。",
+    "一个案例表明，触发因素可以有多普通。一家公司要求AI代理修复内部计费界面。为展示结果，该代理将截图上传到一名员工个人GitHub账户下的仓库中。研究人员称，Glow Security联系这家公司时，这些图片仍处于公开状态。这个细节很重要：泄露并非藏在互联网的阴暗角落，而是出现在开发者共享代码和协作的同一个地方。",
+    "Glow Security建议公司检查其数据是否已以这种方式暴露，并收紧对AI代理可执行操作的管控。权限设置很重要，但意识也同样重要。团队应自问：代理是否真的需要发布图片、创建公开仓库或使用个人账户来完成任务。工作流程中的小决定就可能把内部截图变成公开信息。",
+    "PixelLeak提醒人们，AI代理会继承其所使用平台的工具和默认设置。当这些默认设置重便利而轻谨慎时，敏感材料就可能通过普通的记录行为泄露出去。解决办法与其说是停止使用AI，不如说是为其设计防护栏——明确边界、密切审查代理发布的内容，以及制定把截图视为数据而非无害副产品的规则。"
+  ],
+  "vocab": [
+    {
+      "word": "uncovered",
+      "meaning": "发现；揭露"
+    },
+    {
+      "word": "autonomous",
+      "meaning": "自主的"
+    },
+    {
+      "word": "mundane",
+      "meaning": "平淡的；寻常的"
+    },
+    {
+      "word": "repository",
+      "meaning": "仓库；存储库"
+    },
+    {
+      "word": "pull request",
+      "meaning": "拉取请求"
+    },
+    {
+      "word": "identifier",
+      "meaning": "标识符"
+    },
+    {
+      "word": "frontier",
+      "meaning": "前沿的"
+    },
+    {
+      "word": "confined",
+      "meaning": "局限于；限于"
+    },
+    {
+      "word": "tighten controls",
+      "meaning": "加强管控；收紧控制"
+    },
+    {
+      "word": "guardrails",
+      "meaning": "防护栏；保障措施"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/80",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 54.3,
+  "levelMethod": "readen-source-cefr"
+}

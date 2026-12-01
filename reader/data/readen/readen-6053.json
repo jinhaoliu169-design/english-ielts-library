@@ -1,0 +1,96 @@
+{
+  "id": "readen-6053",
+  "readenId": "6053",
+  "title": "Trump backs calls for reinstatement of Jensen Huang as Nvidia CEO",
+  "titleZh": "特朗普支持呼吁让黄仁勋重返英伟达CEO之位",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/16/trump-backs-calls-for-reinstatement-of-jensen-huang-as-nvidia-ceo",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "在科技界推动其回归之际，美国总统表示他认为黄仁勋“学到了一个大教训”",
+  "originalSummary": "As tech industry pushes for return, US president says he thinks Huang ‘learned a big lesson’",
+  "wordCount": 637,
+  "declaredWordCount": 648,
+  "complete": true,
+  "createdAt": "2026-11-16T18:30:57.000Z",
+  "paragraphs": [
+    "Donald Trump has expressed support for the return of Jensen Huang as the chief executive of Nvidia, joining Silicon Valley heavyweights in backing the reinstatement of the AI figurehead.",
+    "The US president referred to a tech industry campaign for Huang’s rehabilitation, saying a “big group” of people would like him back.",
+    "“I think he learned a big lesson. I guess maybe one lesson is more important than ⁠another, but I would certainly not mind seeing that,” Trump told ​reporters as he left the ‌White House on ‌a trip to Asia. “He could return. There’s a big group of ‌people that would like him to return.”",
+    "The comments came as the US government announced a crackdown on companies such as Nvidia selling AI chips and servers to overseas datacentres that in turn are supplying computing power to China and other US adversaries.",
+    "Elon Musk, the chief executive of Tesla and SpaceX, and a host of other tech bosses have signed an open letter calling for the reinstatement of Huang. The former Nvidia CEO resigned last Thursday amid reports of extramarital liaisons, including with an alleged Chinese spy, Alice Huang, who is no relation. Days before, Huang had admitted being unfaithful to his wife without specifying who was involved.",
+    "Trump said on Monday: “Nobody’s proven that she’s a spy. She may not be a spy.” Trump has faced questions after it was reported that a US intelligence report about Huang’s relationship with the alleged spy was circulated among senior figures in his administration.",
+    "The reinstatement letter has more than 165,000 signatories and demands that the company’s board members “bring Jensen back while an independent investigation establishes the facts”.",
+    "Huang’s resignation ended a 33-year run at the helm of the AI company he co-founded.",
+    "According to the Financial Times, Huang has discussed with people close to him a possible return to the company. One Huang ally told the paper they were putting together ⁠a “war room” of Silicon Valley executives to lobby ​for his return ‌and would try to garner support from ‌the White House. The FT also reported on Monday that Nvidia’s board was not considering reinstating Huang.",
+    "One analyst downplayed the prospect of a Huang return, describing the notion of the ex-CEO’s reinstatement as “ridiculous”. Dan Ives, an analyst at Yorkville Ives, said the range of issues facing Huang and Nvidia, from personal conduct to questions over China, made an external candidate or the permanent appointment of the interim CEO – Colette Kress, Nvidia’s chief financial officer – the best option.",
+    "“We see no chance Jensen comes back to Nvidia as CEO, and for the company the best path forward is with a new external CEO or Colette,” he said, describing the petition as “noise and distraction”.",
+    "The new rule announced by the US government on Monday requires companies in Singapore, Thailand, Malaysia, Indonesia and Brazil to apply for US export licences for the most advanced chips in an effort to cut down on ⁠them being illegally diverted.",
+    "“The rule ‌is designed to ​ensure that ​existing restrictions on access to sensitive American technology cannot be circumvented through remote computing arrangements involving datacentres in third countries,” the US Department of Commerce said.",
+    "Alice Huang, the alleged Chinese spy, worked as an executive at the Singapore-based Megaspeed, an Nvidia customer. According to reports, Megaspeed is under suspicion of diverting powerful Nvidia chips to China in contravention of US export laws.",
+    "Megaspeed said on Sunday it was a “legitimate and lawful business” and that Huang had left the business in late 2025. It added that it complied “with all applicable laws and regulatory regimes, including United States export control requirements and local jurisdiction rules in every market where we operate”.",
+    "Nvidia shares closed down 4.1% on Monday, knocking about $160bn (£121bn) off Nvidia’s market capitalisation, lowering it to $3.76tn compared with $4.5tn before the scandal broke."
+  ],
+  "translations": [
+    "唐纳德·特朗普（Donald Trump）已表示支持黄仁勋（Jensen Huang）重新出任英伟达（Nvidia）首席执行官，与硅谷重量级人物一道，支持这位人工智能领域标志性人物复职。",
+    "这位美国总统提到了科技行业为黄仁勋复职发起的运动，称有“一大群人”希望他回来。",
+    "“我认为他学到了一个大教训。我猜也许有些教训比另一些更重要，但我当然不会介意看到那样的结果，”特朗普在离开白宫前往亚洲时对记者说。“他可以回来。有一大群人希望他回来。”",
+    "上述表态之际，美国政府宣布对英伟达等公司采取打击行动，禁止它们向海外数据中心出售人工智能芯片和服务器，而这些数据中心又在向中国及其他美国对手提供算力。",
+    "特斯拉（Tesla）和SpaceX首席执行官埃隆·马斯克（Elon Musk）以及其他多位科技公司老板已签署一封公开信，呼吁让黄仁勋复职。这位英伟达前CEO于上周四辞职，此前有报道称其存在婚外情，对象包括被指为中国间谍的Alice Huang——她与黄仁勋并无亲属关系。就在几天前，黄仁勋已承认对妻子不忠，但未说明涉及何人。",
+    "特朗普周一表示：“没有人证明她是间谍。她可能不是间谍。”此前有报道称，一份关于黄仁勋与这位被指为间谍者关系的美国情报报告在其政府高层中传阅，特朗普因此面临质疑。",
+    "这封要求复职的公开信已有超过16.5万人签名，并要求公司董事会成员“在独立调查查明事实之前，让黄仁勋回来”。",
+    "黄仁勋的辞职，终结了他在自己联合创办的这家AI公司长达33年的掌舵生涯。",
+    "据《金融时报》（Financial Times）报道，黄仁勋已与亲近人士讨论过可能重返公司。一位黄仁勋的盟友对该报表示，他们正在组建一个由硅谷高管组成的“作战室”，为他的回归游说，并将争取白宫的支持。《金融时报》周一还报道称，英伟达董事会并未考虑让黄仁勋复职。",
+    "一位分析师淡化了黄仁勋回归的前景，称这位前CEO复职的想法“荒谬”。Yorkville Ives的分析师Dan Ives表示，黄仁勋和英伟达面临从个人行为到涉华问题等一系列问题，因此寻找外部人选、或让临时CEO——英伟达首席财务官Colette Kress——正式接任，才是最佳选择。",
+    "“我们认为黄仁勋毫无可能回到英伟达担任CEO，对公司而言，最好的出路是聘请一位新的外部CEO，或者由Colette接手，”他说，并将这封请愿书称为“噪音和干扰”。",
+    "美国政府周一宣布的新规要求新加坡、泰国、马来西亚、印度尼西亚和巴西的公司，在进口最先进芯片时须申请美国出口许可证，以减少这些芯片被非法转运的情况。",
+    "“该规则旨在确保，现有的敏感美国技术获取限制无法通过涉及第三国数据中心的远程计算安排被规避，”美国商务部表示。",
+    "被指为中国间谍的Alice Huang曾在总部位于新加坡的Megaspeed担任高管，该公司是英伟达的客户。据报道，Megaspeed涉嫌违反美国出口法，将性能强大的英伟达芯片转运至中国。",
+    "Megaspeed周日表示，它是一家“合法合规的企业”，Alice Huang已于2025年底离开公司。该公司还表示，它遵守“所有适用的法律和监管制度，包括美国出口管制要求以及我们开展业务所在每个市场的当地司法规定”。",
+    "英伟达股价周一收跌4.1%，市值蒸发约1600亿美元（1210亿英镑），降至3.76万亿美元，而丑闻爆发前为4.5万亿美元。"
+  ],
+  "vocab": [
+    {
+      "word": "reinstatement",
+      "meaning": "复职"
+    },
+    {
+      "word": "rehabilitation",
+      "meaning": "恢复名誉"
+    },
+    {
+      "word": "crackdown",
+      "meaning": "打击"
+    },
+    {
+      "word": "alleged",
+      "meaning": "涉嫌的"
+    },
+    {
+      "word": "signatories",
+      "meaning": "签名者"
+    },
+    {
+      "word": "downplayed",
+      "meaning": "淡化"
+    },
+    {
+      "word": "petition",
+      "meaning": "请愿书"
+    },
+    {
+      "word": "contravention",
+      "meaning": "违反"
+    }
+  ],
+  "author": "Dan Milmo and Lauren Almeida",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/16/trump-backs-calls-for-reinstatement-of-jensen-huang-as-nvidia-ceo",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6053",
+  "levelScore": 59.6,
+  "levelMethod": "readen-source-cefr"
+}

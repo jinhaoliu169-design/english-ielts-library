@@ -1,0 +1,88 @@
+{
+  "id": "readen-6669",
+  "readenId": "6669",
+  "title": "A New Blood Test May Show How Far Alzheimer's Has Progressed",
+  "titleZh": "一项新血液检测，能看出阿尔茨海默病到了哪一步",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "在波士顿阿尔茨海默病临床试验大会上报告的一项新血液检测，测量 eMTBR-tau 生物标志物，可反映大脑中 tau 蛋白缠结的积累程度，补上现有检测「早期能查、后期说不清」的空缺。研究发表于《美国医学会杂志》，尚未进入临床使用。",
+  "originalSummary": "It measures eMTBR-tau, which reflects how many tau tangles have built up. Existing tests catch the disease early but say little about how advanced it is.",
+  "wordCount": 482,
+  "declaredWordCount": 482,
+  "complete": true,
+  "createdAt": "2026-11-19T00:32:59.230Z",
+  "paragraphs": [
+    "Two studies reported this week add detail to a problem that matters more as treatments arrive: knowing not only whether a person has Alzheimer's pathology, but how far it has gone. The first, presented at the Alzheimer's Clinical Trials Conference in Boston and published in the Journal of the American Medical Association, is a blood test developed by Alamar Biosciences. It measures a marker called eMTBR-tau, which reflects how much tangled tau protein has accumulated inside brain cells.",
+    "That fills a gap. The blood tests already in use measure amyloid-beta and phosphorylated tau, which rise early — good for detecting the disease, less useful for describing it later. What clinicians have lacked is a cheap way to see how much tangle has built up by the time symptoms appear.",
+    "\"One of the most challenging tasks in Alzheimer's diagnosis,\" said Niklas Mattsson-Carlgren of Lund University, who led the work, is working out whether a patient with cognitive impairment has not only the pathology but a biologically advanced enough form of it to explain their symptoms.",
+    "The test is not yet available for clinical use and cannot diagnose Alzheimer's on its own. Nicholas Ashton of the Banner Sun Health Research Institute in Sun City, Arizona, a co-leader, argued for combination rather than replacement: pairing the existing tests with this one should help doctors choose treatments and select patients for trials.",
+    "The second study, in Nature Aging, looked at how the brain clears metabolic waste during sleep — and why that seems to weaken with age. In deep non-REM sleep, slow electrical waves help the body recover and consolidate memory; they also drive the flow of cerebrospinal fluid, which carries waste out of the brain.",
+    "Researchers ran overnight experiments on two groups, aged 18 to 39 and 60 to 84, measuring blood and fluid flow with MRI and brain activity with EEG. In the younger adults, the slow waves strengthened as they entered non-REM sleep and the fluid flow increased afterwards. In many of the older volunteers, that sequence did not happen.",
+    "The follow-up experiments point at blood vessels. When participants did a task that normally raises brain activity and blood volume, older subjects showed the neural activity but not the matching increase in blood flow; when they held their breath, which raises carbon dioxide and should increase cerebral blood flow, the rise was smaller than in the young. Those two effects explain most of the reduced fluid flow, though not all of it.",
+    "None of the participants had been diagnosed with dementia, but some of the older ones already showed grey matter atrophy, and the shrinkage correlated with larger drops in fluid flow. Laura Lewis of MIT, who led the study, noted that some older participants still had flow in the normal range for a young adult. \"We very much want to know what distinguishes those people,\" she said — which is another way of asking what healthy ageing actually is."
+  ],
+  "translations": [
+    "本周发表的两项研究，为一个随着药物问世而变得越来越重要的问题补上了细节：不只知道一个人有没有阿尔茨海默病的病理改变，还要知道它走到了哪一步。第一项在波士顿阿尔茨海默病临床试验大会上报告、并发表于《美国医学会杂志》，是 Alamar Biosciences 开发的一种血液检测。它测量一个叫 eMTBR-tau 的标志物，反映脑细胞内 tau 蛋白缠结积累了多少。",
+    "这正好补上一个空缺。现有的血液检测测的是 β-淀粉样蛋白和磷酸化 tau，它们在早期就升高——用来发现疾病很好，用来描述后期却不够。临床缺少的，是一种便宜的办法，能在症状出现时看出缠结已经堆积到什么程度。",
+    "「阿尔茨海默病诊断中最难的一件事，」该研究负责人、隆德大学的尼克拉斯·马特松-卡尔格伦说，是判断一个有认知障碍的患者，是否不仅存在病理改变，而且这种病理在生物学上已经重到足以解释他的症状。",
+    "这项检测尚未投入临床使用，也不能单独诊断阿尔茨海默病。共同负责人、亚利桑那州太阳城 Banner Sun Health Research Institute 的尼古拉斯·阿什顿主张的是「组合」而不是「替代」：把现有检测与这一项配合，应能帮医生选择治疗方案、挑选合适的临床试验对象。",
+    "第二项研究发表在《自然·衰老》上，看的是大脑在睡眠中清除代谢废物的过程——以及它为什么似乎随年龄增长而变弱。在深度非快速眼动睡眠中，缓慢的脑电波帮助身体恢复、巩固记忆；它们同时推动脑脊液流动，而脑脊液负责把废物带出大脑。",
+    "研究者对两组志愿者做了整夜实验，一组 18 至 39 岁，一组 60 至 84 岁，用磁共振测血流与脑脊液流动，用脑电监测脑活动。年轻成年人进入非快速眼动睡眠后，慢波增强，随后脑脊液流动随之增加；而在许多老年志愿者身上，这个序列没有发生。",
+    "后续实验把矛头指向血管。当受试者做一项通常会提高脑活动与血容量的任务时，老年人确实出现了神经活动增强，却没有相应的血流增加；当他们屏住呼吸（二氧化碳升高、本应增加脑血流）时，老年组的增幅明显小于年轻人。这两个因素能解释大部分脑脊液流动的减弱，但不是全部。",
+    "所有受试者都没有被诊断出痴呆，但部分老年人已出现灰质萎缩，而萎缩程度与脑脊液流动下降幅度较大相关。研究负责人、麻省理工学院的劳拉·刘易斯指出，有些老年受试者的流动水平仍在年轻成年人的正常范围内。「我们非常想知道这些人有什么不同，」她说——这其实是换一种方式在问：健康地老去，到底是什么。"
+  ],
+  "vocab": [
+    {
+      "word": "biomarker",
+      "meaning": "生物标志物"
+    },
+    {
+      "word": "tangle",
+      "meaning": "（蛋白）缠结"
+    },
+    {
+      "word": "accumulate",
+      "meaning": "积累"
+    },
+    {
+      "word": "cognitive impairment",
+      "meaning": "认知障碍"
+    },
+    {
+      "word": "cerebrospinal fluid",
+      "meaning": "脑脊液"
+    },
+    {
+      "word": "non-REM sleep",
+      "meaning": "非快速眼动睡眠"
+    },
+    {
+      "word": "atrophy",
+      "meaning": "萎缩"
+    },
+    {
+      "word": "correlate",
+      "meaning": "相关"
+    },
+    {
+      "word": "cerebral blood flow",
+      "meaning": "脑血流"
+    },
+    {
+      "word": "clinical use",
+      "meaning": "临床应用"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6669",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59.1,
+  "levelMethod": "readen-source-cefr"
+}

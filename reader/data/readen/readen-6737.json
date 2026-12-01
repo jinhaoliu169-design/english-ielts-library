@@ -1,0 +1,84 @@
+{
+  "id": "readen-6737",
+  "readenId": "6737",
+  "title": "A Lawyer Built an AI Server From 12 Used Graphics Cards for $9,450",
+  "titleZh": "一位律师花 9450 美元，用 12 张二手显卡搭了个 AI 服务器",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一位律师在 Reddit 发帖，花 9450 美元用 12 张二手英伟达 V100 32GB 搭建本地 AI 服务器，运行 DeepSeek-V4.1-Flash，最高吞吐 184 词元/秒，单流代码生成比已公开的四台 DGX Spark 组合快 15%–45%。代价是最高约 2100W 功耗与较大噪音。",
+  "originalSummary": "It runs a DeepSeek model at up to 184 tokens a second and beats a published four-machine setup. The catch is 2,100 watts and a lot of noise.",
+  "wordCount": 273,
+  "declaredWordCount": 273,
+  "complete": true,
+  "createdAt": "2026-11-21T10:33:09.710Z",
+  "paragraphs": [
+    "A lawyer who posts on Reddit as TumbleweedNew6515 has put together a private AI server for $9,450. It runs a DeepSeek model at up to 184 tokens per second, and he says it is quicker than a published setup built from four much newer machines.",
+    "The hardware is twelve used Nvidia Tesla V100 cards, each with 32GB of memory. The V100 was the card that trained a great many large models a few years ago, before newer chips took over that work and made these cheap on the second-hand market. They are linked with NVLink and PCIe so that all twelve can work on one model at the same time. The whole set cost about $9,450.",
+    "He arranged the cards in three stages of four, and ran DeepSeek-V4.1-Flash in a compressed 4-bit format. Each expert in the model was squeezed to about 15,360 parameters, which is what allows twelve older cards to hold the pieces between them.",
+    "In single-request tests, he reports, the machine beat a published combination of four Nvidia DGX Spark units. Code generation came out about 15% to 45% faster, and ordinary text generation was faster too.",
+    "The trade is clear. The whole build cost roughly half of a three-machine DGX Spark setup. But it draws up to about 2,100 watts and it is loud, which makes it a poor fit for an ordinary office.",
+    "What the post really shows is a change in who can afford to run a model. Twelve cards that were once the centre of a data centre are now cheap enough for one person to buy, and one person can now run something that answers faster than a small modern cluster."
+  ],
+  "translations": [
+    "一位在 Reddit 上叫 TumbleweedNew6515 的律师用 9450 美元搭了一台私人 AI 服务器。它跑一个 DeepSeek 模型，最高每秒 184 个词元，他说这比一套公开的、用四台更新机器搭成的方案还快。",
+    "硬件是十二张二手的英伟达 Tesla V100，每张 32GB 显存。V100 就是几年前训练过大量大模型的那张卡，后来被更新的芯片接替，于是二手市场上变得便宜。它们用 NVLink 与 PCIe 连起来，让十二张卡能同时算同一个模型。整套花了约 9450 美元。",
+    "他把卡分成三组、每组四张，用 4-bit 压缩格式运行 DeepSeek-V4.1-Flash。模型里每个专家被压到约 15,360 个参数，这才让十二张旧卡装得下各部分。",
+    "在单请求测试里，他说这台机器胜过了一套已公开的四台英伟达 DGX Spark 组合。代码生成快约 15% 到 45%，普通文本生成也更快。",
+    "代价很清楚。整套成本大约是「三台 DGX Spark」方案的一半。但它最高耗电约 2100 瓦，而且很吵，放在普通办公室里并不合适。",
+    "这条帖子真正说明的，是谁「用得起」模型这件事变了。十二张曾经是数据中心核心的卡，现在便宜到一个人就能买；而一个人现在也能跑出比小规模新集群更快的回答。"
+  ],
+  "vocab": [
+    {
+      "word": "used",
+      "meaning": "二手的"
+    },
+    {
+      "word": "graphics card",
+      "meaning": "显卡"
+    },
+    {
+      "word": "cluster",
+      "meaning": "集群"
+    },
+    {
+      "word": "throughput",
+      "meaning": "吞吐量"
+    },
+    {
+      "word": "token",
+      "meaning": "词元"
+    },
+    {
+      "word": "compress",
+      "meaning": "压缩"
+    },
+    {
+      "word": "draw",
+      "meaning": "耗（电）"
+    },
+    {
+      "word": "watt",
+      "meaning": "瓦（特）"
+    },
+    {
+      "word": "loud",
+      "meaning": "吵的"
+    },
+    {
+      "word": "half the price",
+      "meaning": "一半的价格"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6737",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 17.8,
+  "levelMethod": "readen-source-cefr"
+}

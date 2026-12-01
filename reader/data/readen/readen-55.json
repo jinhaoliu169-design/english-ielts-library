@@ -1,0 +1,82 @@
+{
+  "id": "readen-55",
+  "readenId": "55",
+  "title": "New Glenn Explodes on the Pad, and the Damage Goes Beyond the Rocket",
+  "titleZh": "新格伦火箭在发射台爆炸，损失不止一枚火箭",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "蓝色起源的新格伦火箭在佛罗里达发射台做静态点火测试时爆炸，碎片落入海中、散落海岸。比起火箭本身，被毁的发射台更难修复，也更拖累进度。",
+  "originalSummary": "A New Glenn rocket exploded during a static-fire test on its Florida pad, scattering debris into the sea and across the coast. The vehicle may prove the cheaper loss: the launch site it wrecked will take far longer to repair.",
+  "wordCount": 346,
+  "declaredWordCount": 346,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.678Z",
+  "paragraphs": [
+    "A New Glenn rocket exploded on its Florida launch pad during a ground test on Thursday night, turning a routine engine check into a fireball that threw debris into the sea and across the coastal scrubland. Footage of the detonation spread within minutes, so most people met the news as a white flash rather than a company statement.",
+    "The test was a static fire, in which a rocket's engines are ignited while the vehicle stays fixed to the pad. It is one of the last checks before a flight and, in principle, one of the safest: nothing is meant to leave the ground. That is what makes it costly. A failure during ascent is serious; one while the rocket is still attached to its own launch infrastructure is worse, because the equipment meant to contain the blast becomes part of the wreckage.",
+    "Sunrise on Friday brings the first clear accounting. Teams from Blue Origin, the US Space Force and NASA are expected to walk the site, assess the damage to company facilities and start recovering what is left of the vehicle. Some pieces fell into the water; others are strewn through the brush. Recovering them is slow, meticulous work, and until it is done nobody can say much about the cause.",
+    "The rocket, though, may be the smaller loss. New Glenn is large, expensive to build and slow to replace, but a launch site is harder still. A pad is a dense web of propellant lines, storage tanks, flame trenches and control systems, calibrated to one vehicle and located exactly where the explosion happened. Damage on that scale takes months to repair, and every test and flight scheduled for the site slips.",
+    "What brought the vehicle down will be studied for years, and early theories usually age badly. The pressing question is what the company can still accomplish with its pad out of service, and how much momentum survives a test meant to prove the rocket ready. Those answers will decide whether the fireball is remembered as a setback or as the moment the schedule changed."
+  ],
+  "translations": [
+    "周四夜间，一枚新格伦火箭在佛罗里达的发射台上做地面测试时爆炸，把例行的发动机检查变成一团火球，碎片被抛入海中，也散落在沿海灌木丛间。爆炸视频几分钟内就传开，大多数人看到的只是一道白光，而不是公司的一纸声明。",
+    "这次测试是静态点火：火箭发动机点火，箭体始终固定在发射台上。它属于飞行前最后几项检查之一，按理论也是最安全的项目之一——不该有任何东西离开地面。也正因如此，这次的结果才代价高昂。上升段出故障已经很严重；而火箭仍连在专门支撑它的发射设施上时出故障更糟，因为那些本应约束爆炸的设备本身也成了残骸的一部分。",
+    "周五日出时分，第一份清楚的清点才会开始。来自蓝色起源、美国太空军和 NASA 的团队预计将进入现场，评估公司设施的受损情况，并开始回收火箭残骸。有些碎片落入水中，有些散落在灌木丛里。回收是缓慢而细致的工作，在完成之前，谁也无法对原因下太多结论。",
+    "不过，火箭或许还是较小的损失。新格伦是一枚大型火箭，造价高、替换慢，但发射场更难。发射台是推进剂管线、储罐、导流槽和控制系统交织成的密集网络，按特定一枚火箭校准，位置又恰好是爆炸发生之处。这种规模的损坏要修上数月，其间所有排给该场地的测试和飞行都会往后推。",
+    "究竟是什么让这枚火箭炸毁，会被研究多年，而早期的说法往往经不起时间检验。更紧迫的问题是，在发射台无法使用的情况下，公司还能做成什么，以及一次本意是证明火箭已就绪的测试，会消耗掉项目多少势头。这些答案将决定那团火球被记住的是一次挫折，还是时间表被改写的那一刻。"
+  ],
+  "vocab": [
+    {
+      "word": "detonation",
+      "meaning": "爆炸；起爆"
+    },
+    {
+      "word": "scrubland",
+      "meaning": "灌木丛地；矮灌丛"
+    },
+    {
+      "word": "static fire",
+      "meaning": "静态点火（试验）"
+    },
+    {
+      "word": "ascent",
+      "meaning": "上升段；升空"
+    },
+    {
+      "word": "meticulous",
+      "meaning": "一丝不苟的；细致的"
+    },
+    {
+      "word": "strewn",
+      "meaning": "散落的；零乱分布的"
+    },
+    {
+      "word": "propellant",
+      "meaning": "推进剂"
+    },
+    {
+      "word": "calibrated",
+      "meaning": "校准过的；标定的"
+    },
+    {
+      "word": "momentum",
+      "meaning": "势头；推进力"
+    },
+    {
+      "word": "setback",
+      "meaning": "挫折；倒退"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/55",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.9,
+  "levelMethod": "readen-source-cefr"
+}

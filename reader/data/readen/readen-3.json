@@ -1,0 +1,39 @@
+{
+  "id": "readen-3",
+  "readenId": "3",
+  "title": "Climate Change: What We Can Do",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Understanding climate change and practical steps individuals can take to make a difference.",
+  "originalSummary": "Understanding climate change and practical steps individuals can take to make a difference.",
+  "wordCount": 109,
+  "declaredWordCount": 1200,
+  "complete": true,
+  "createdAt": "2025-01-12T08:00:00.000Z",
+  "paragraphs": [
+    "Climate change is one of the most pressing challenges of our time. Rising temperatures, extreme weather events, and sea-level rise are already affecting millions of people worldwide.",
+    "While the problem may seem overwhelming, individual actions do matter. Reducing energy consumption, choosing sustainable transportation, and supporting renewable energy are all meaningful steps.",
+    "Dietary choices also play a significant role. Reducing meat consumption, especially beef, can significantly lower your carbon footprint. Food waste is another major contributor to greenhouse gas emissions.",
+    "Beyond personal actions, we can advocate for policy changes and support businesses that prioritize sustainability. Collective action at the community and national levels is essential for addressing this global challenge."
+  ],
+  "translations": [
+    "气候变化是我们这个时代最紧迫的挑战之一。气温上升、极端天气事件和海平面上升已经影响到全球数百万人。",
+    "虽然这个问题看似势不可挡，但个人行动确实很重要。减少能源消耗、选择可持续的交通方式、支持可再生能源都是有意义的步骤。",
+    "饮食选择也扮演着重要角色。减少肉类消费，特别是牛肉，可以显著降低你的碳足迹。食物浪费是温室气体排放的另一个主要来源。",
+    "除了个人行动，我们还可以倡导政策变革，支持优先考虑可持续发展的企业。社区和国家层面的集体行动对于应对这一全球挑战至关重要。"
+  ],
+  "vocab": [],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/3",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 71,
+  "levelMethod": "readen-source-cefr"
+}

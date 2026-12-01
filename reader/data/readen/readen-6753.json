@@ -1,0 +1,82 @@
+{
+  "id": "readen-6753",
+  "readenId": "6753",
+  "title": "Asus May Cut Budget PCs to 8GB of Memory as Prices Climb",
+  "titleZh": "内存太贵，华硕考虑把中低端电脑降到 8GB",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "PC 价格持续上涨，华硕联席 CEO 许先越在法人说明会上表示，公司可能无法把内存涨价全部反映到终端售价；为维持价格竞争力，考虑把部分中低端机型内存从 16GB 降到 8GB，并与微软合作调整系统以维持体验。他预估明年全球 PC 出货量同比下降 10%–15%。",
+  "originalSummary": "The company says it cannot pass the whole increase on to buyers. It is working with Microsoft to make 8GB workable, while admitting heavier users will notice.",
+  "wordCount": 262,
+  "declaredWordCount": 262,
+  "complete": true,
+  "createdAt": "2026-11-22T10:31:46.935Z",
+  "paragraphs": [
+    "Memory prices have climbed all year, and PC makers are running out of room to absorb the increase. Much of the demand behind that rise comes from the data centres being built for AI, which draw on the same factories that supply consumer machines. Asus now says it may have to change what it puts in the box.",
+    "Sam Hsu, one of Asus's two chief executives, told an investor briefing that the company may not be able to pass the entire rise in memory costs through to the price a customer pays.",
+    "For cheaper machines, the answer may be less memory. Hsu said that if the full increase went into the retail price, fewer people would replace their computers at all. So the company is considering cutting some mid-range and entry-level models from 16GB of memory to 8GB. The aim is to hold down cost and keep the price competitive.",
+    "Eight gigabytes is not much in 2026, and Asus knows it. The company says it is working closely with Microsoft on operating system changes to keep the experience acceptable. It believes the plan is workable. It also concedes that someone running a lot of browser tabs, a video call and several applications at once will hit the limits sooner on 8GB than on 16GB.",
+    "Hsu expects global PC shipments to fall 10% to 15% next year, with the first half worse than the second. Prices for memory and other parts have already changed how makers set prices and how willing buyers are to spend, and he thinks the adjustment will run for several more quarters."
+  ],
+  "translations": [
+    "内存价格涨了一整年，PC 厂商已经没有多少空间可以自己吸收涨幅。涨价的背后，很大一部分需求来自为 AI 建设的数据中心——它们和消费级机器用的是同一批工厂的产能。华硕现在说，它可能不得不改一改机器里装的东西。",
+    "华硕两位首席执行官之一的许先越在法人说明会上表示，公司可能无法把内存成本的上涨全部传导到消费者支付的价格上。",
+    "对便宜机型来说，答案可能是少装内存。许先越说，如果把全部涨幅都加进零售价，换机的人会更少。因此公司考虑把部分中端与入门机型的内存从 16GB 降到 8GB。目的是压低成本、维持价格竞争力。",
+    "在 2026 年，8GB 不算多，华硕也知道。公司说正与微软密切合作，通过操作系统层面的调整让体验保持在可接受水平。它认为该方案可行。它同时承认，同时开很多浏览器标签、视频会议和多个应用的人，在 8GB 上比在 16GB 上更早碰到瓶颈。",
+    "许先越预计明年全球 PC 出货量将下降 10% 到 15%，上半年比下半年更差。内存与其他零部件的涨价，已经改变了厂商怎么定价、买家愿不愿意花钱，他认为这轮调整还会持续几个季度。"
+  ],
+  "vocab": [
+    {
+      "word": "memory",
+      "meaning": "内存"
+    },
+    {
+      "word": "absorb",
+      "meaning": "吸收（成本）"
+    },
+    {
+      "word": "retail price",
+      "meaning": "零售价"
+    },
+    {
+      "word": "entry-level",
+      "meaning": "入门的"
+    },
+    {
+      "word": "competitive",
+      "meaning": "有竞争力的"
+    },
+    {
+      "word": "concede",
+      "meaning": "承认"
+    },
+    {
+      "word": "browser tab",
+      "meaning": "浏览器标签页"
+    },
+    {
+      "word": "shipment",
+      "meaning": "出货量"
+    },
+    {
+      "word": "replace",
+      "meaning": "更换"
+    },
+    {
+      "word": "part",
+      "meaning": "零部件"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6753",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 24.5,
+  "levelMethod": "readen-source-cefr"
+}

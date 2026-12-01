@@ -1,0 +1,76 @@
+{
+  "id": "readen-5904",
+  "readenId": "5904",
+  "title": "Thousands of rare wildflowers rescued from eroding Scottish coast",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/environment/2026/nov/11/one-flowered-wintergreen-rescue-eroding-coast-scotland",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Conservationists relocate 3,400 one-flowered wintergreens, a species estimated to have lost more than half its UK population in the past 50 years",
+  "originalSummary": "Conservationists relocate 3,400 one-flowered wintergreens, a species estimated to have lost more than half its UK population in the past 50 years",
+  "wordCount": 409,
+  "declaredWordCount": 414,
+  "complete": true,
+  "createdAt": "2026-11-11T05:00:32.000Z",
+  "paragraphs": [
+    "Thousands of one of Britain’s rarest wildflowers have been moved to safety from an eroding Scottish shoreline where they were at risk of falling into the sea.",
+    "Conservationists rescued 3,400 one-flowered wintergreen plants at Culbin Forest in Moray, in an effort to protect a species estimated to have lost more than half its UK population in the past 50 years.",
+    "“We don’t yet know how many plants will survive at their new home in Culbin Forest, but we do know that it was only a matter of time before they would have all been lost to the sea if we’d left them where they were,” said Iain Macdonald, a biodiversity adviser at NatureScot.",
+    "In the UK, the tiny, star-shaped wildflower is found only in pine woods in north-east Scotland. It survives at just seven sites, only three of which support healthy populations, according to Plantlife Scotland.",
+    "The charity worked with Forestry and Land Scotland, NatureScot and volunteers to relocate the plants after 2-3 metres of land collapsed into the sea over recent years.",
+    "Sam Jones, senior ecological adviser at Plantlife Scotland, said: “This type of groundbreaking conservation work will help ensure endangered species like the one-flowered wintergreen are not lost.”",
+    "Translocating the flowers meant uprooting their underground support systems. Volunteers cut out sections of soil around the plants to preserve the networks of fungi on which they depend for germination and survival.",
+    "Alongside obtaining energy through photosynthesis, one-flowered wintergreen can draw energy from fungi in woodland soils, a relationship that has complicated efforts to understand and reverse its decline.",
+    "Changes in forest management have affected the conditions those fungi need, while hotter, drier conditions caused by the climate crisis have reduced the soil moisture on which the plant relies, Plantlife said.",
+    "Although an estimated 50,000 plants remain in Scotland, they spread by producing genetically identical growth through their roots. The number of genetically distinct individuals could be fewer than 500. At one site, about 100 plants represented just two distinct individuals.",
+    "Eighteen volunteers conducted the rescue, which followed a smaller trial. The project received support from the Scottish government’s nature restoration fund.",
+    "Conservationists have also moved a small number of plants and seeds to another wood, where the species has not previously been recorded, hoping to establish a new population.",
+    "Macdonald said: “Any survival will be a success, and if we can continue to introduce more plants to some of the small, existing populations then we’ll strengthen their ability to cope with our changing environment.”"
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "erode",
+      "meaning": "侵蚀"
+    },
+    {
+      "word": "conservationist",
+      "meaning": "环保人士"
+    },
+    {
+      "word": "species",
+      "meaning": "物种"
+    },
+    {
+      "word": "population",
+      "meaning": "种群"
+    },
+    {
+      "word": "biodiversity",
+      "meaning": "生物多样性"
+    },
+    {
+      "word": "relocate",
+      "meaning": "迁移"
+    },
+    {
+      "word": "groundbreaking",
+      "meaning": "开创性的"
+    },
+    {
+      "word": "endangered",
+      "meaning": "濒危的"
+    }
+  ],
+  "author": "Matthew Pearce",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/environment/2026/nov/11/one-flowered-wintergreen-rescue-eroding-coast-scotland",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5904",
+  "levelScore": 69.6,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-54",
+  "readenId": "54",
+  "title": "New Glenn Blast Destroys Blue Origin's Only Orbital Launch Pad",
+  "titleZh": "新格伦爆炸摧毁蓝色起源唯一入轨发射台",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "新格伦火箭在佛罗里达发射台爆炸，蓝色起源唯一入轨级工位大半被毁，该火箭将长期停飞。另一项分析显示，中国留在长期轨道上的火箭箭体质量五年间大幅上升。",
+  "originalSummary": "An explosion destroyed much of Blue Origin's only orbital-class launch pad in Florida, grounding New Glenn for an extended period. A separate analysis finds the mass of Chinese rocket stages left in long-lived orbits has climbed sharply over five years.",
+  "wordCount": 336,
+  "declaredWordCount": 336,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.670Z",
+  "paragraphs": [
+    "A New Glenn rocket exploded on its launch pad at Cape Canaveral, Florida, on Thursday night, wrecking much of the only orbital-class facility Blue Origin operates and grounding the vehicle for an extended period. With that site out of service, the company has nowhere to stack, test or fly the rocket.",
+    "What caused the blast had not been established as of Friday morning, and the extent of the damage was still being assessed. But much of the pad's infrastructure is gone. How quickly Blue Origin can rebuild, and what the loss means for its position in the orbital launch market, will have to wait for a fuller accounting.",
+    "The setback is sharpened by the company's reliance on one site. Launch companies generally avoid depending on a single pad, because an accident or a long maintenance stand-down then halts flights altogether. Rebuilding a launch complex is slow and expensive, so the interval before New Glenn returns is unlikely to be short.",
+    "Away from the launch pad, a slower-moving problem is accumulating in orbit. China's launch rate has risen sharply over the past decade, and so has the amount of hardware it leaves behind. The crux is the upper stage: the part of a rocket that separates from the first stage and pushes a satellite or spacecraft into its final orbit.",
+    "In the first decades of spaceflight, operators routinely abandoned upper stages in orbit after releasing their payloads. Most launch companies now hold back enough propellant to bring a spent stage back into the atmosphere, where it burns up or falls into the ocean instead of becoming a long-lived hazard. China, by comparison, appears to ignore the norms that grew up around the problem.",
+    "Chinese rocket bodies in long-lived orbits now weigh 252 metric tons, up from less than 100 five years ago, according to a new analysis by Jim Shell, a Space Domain Awareness expert. A spent stage that stays up is a potential source of debris, and the objects that remain longest have the most chances to collide."
+  ],
+  "translations": [
+    "一枚新格伦火箭周四夜间在佛罗里达州卡纳维拉尔角的发射台爆炸，摧毁了蓝色起源唯一具备入轨能力的工位的大部分设施，该火箭将长期停飞。工位无法使用后，公司已没有地方进行火箭的组装、测试与发射。",
+    "截至周五上午，爆炸原因尚未查明，损毁程度仍在评估之中。但发射台的基础设施已有很大一部分不复存在。蓝色起源需要多久才能重建，这次损失对其在入轨发射市场中的地位意味着什么，都要等更完整的清点结果。",
+    "对单一站点的依赖放大了这次挫折。发射企业通常尽量避免只靠一座发射台，因为一旦发生事故或进入长时间维护停摆，发射就会彻底中断。重建一座发射综合体既慢又贵，因此新格伦重返发射台的间隔恐怕不会短。",
+    "在发射台之外，一个变化更慢的问题正在轨道上累积。过去十年，中国的发射频次大幅上升，其留在太空中的硬件数量也随之增加。关键在于火箭末级：它从一级分离出来，负责把卫星或航天器推入最终轨道。",
+    "在航天最初的几十年里，运营方在释放载荷后往往就把末级遗弃在轨道上。如今多数发射公司会预留足够推进剂，把用完的级带回大气层，让它在再入中烧毁或坠入海洋，而不是成为长期存在的危险物。相比之下，中国似乎在无视围绕这一问题形成的惯例。",
+    "中国留在长期轨道上的火箭箭体如今重达252吨，五年前还不足100吨，数据来自空间域感知专家吉姆·谢尔的一项新分析。一枚滞留在轨道上的末级就是潜在的碎片来源，而在轨时间最长的物体，遭遇碰撞的机会也最多。"
+  ],
+  "vocab": [
+    {
+      "word": "orbital-class",
+      "meaning": "入轨级的"
+    },
+    {
+      "word": "grounding",
+      "meaning": "停飞"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
+    {
+      "word": "accounting",
+      "meaning": "清点；交代"
+    },
+    {
+      "word": "setback",
+      "meaning": "挫折"
+    },
+    {
+      "word": "reliance",
+      "meaning": "依赖"
+    },
+    {
+      "word": "stand-down",
+      "meaning": "停工；暂停运作"
+    },
+    {
+      "word": "abandoned",
+      "meaning": "遗弃；弃置"
+    },
+    {
+      "word": "propellant",
+      "meaning": "推进剂"
+    },
+    {
+      "word": "collide",
+      "meaning": "碰撞"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/54",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55.2,
+  "levelMethod": "readen-source-cefr"
+}

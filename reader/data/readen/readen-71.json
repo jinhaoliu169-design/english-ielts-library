@@ -1,0 +1,86 @@
+{
+  "id": "readen-71",
+  "readenId": "71",
+  "title": "Heat-Loving Amoeba Sets New Record for Complex Life",
+  "titleZh": "嗜热变形虫刷新复杂生命耐热纪录",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "加州温泉新发现的一种变形虫能在63°C繁殖，创下多细胞真核生物耐热新纪录，或拓宽寻找地外复杂生命的温度范围。",
+  "originalSummary": "A newfound amoeba from California hot springs reproduces at 63°C, the hottest known for a multicellular eukaryote, widening the possible temperature range for complex life beyond Earth.",
+  "wordCount": 597,
+  "declaredWordCount": 597,
+  "complete": true,
+  "createdAt": "2026-09-30T08:29:54.924Z",
+  "paragraphs": [
+    "A newly discovered microbe from hot pools in Lassen Volcanic National Park in California has become the hottest known multicellular organism able to reproduce, scientists say. Named Incendiamoeba cascadensis and nicknamed the fire amoeba, it can divide at 63°C. That beats the previous record for multicellular reproduction—60°C, held by some fungi and red algae—and extends the known temperature range for complex, eukaryotic life. The study appeared in Cell on Sept. 22.",
+    "The amoeba is an extremophile, a term for organisms that thrive in harsh conditions, and more specifically a thermophile, or heat lover. In experiments it remained fully active at 64°C but stopped reproducing; at 66°C it kept partial physiological activity; at 70°C it halted life processes yet later recovered; and at 80°C it died. Single-celled prokaryotes can tolerate much more. Methanopyrus kandleri can survive and reproduce at up to 122°C. Such organisms lack a nucleus and other membrane-bound structures that heat can damage, helping explain their greater tolerance.",
+    "Complex life is more vulnerable. Eukaryotes—organisms whose cells contain a nucleus and other membrane-bound structures, a group that includes humans—were thought to have a lower heat ceiling. Before this find, the hottest multicellular reproduction was recorded at 60°C, in some fungi and red algae, and researchers were pessimistic about finding eukaryotes that could function at higher temperatures. Beryl Rappaport, a Syracuse University graduate student and the study's lead scientist, said in a statement that work on eukaryotes had been limited in part by assumptions about the upper stability limit of cell membranes. She hoped the discovery would encourage more researchers to keep looking for heat-tolerant eukaryotes.",
+    "Genetic clues may explain the amoeba's endurance. Rappaport's team identified genes that keep DNA stable and protected at 63°C, as well as genes that help the organism sense its surroundings and temperature. Some genes become more active in heat, including ones involved in protein folding, a process essential to physiological function. The team found many survival mechanisms, some of which may be shared by all thermophiles. Certain proteins in the amoeba carry a high positive surface charge, for instance, which helps maintain their structure; similar charge features have been seen in thermophilic bacteria and archaea.",
+    "The amoeba's DNA also contains fragments resembling genetic material found in geothermal samples from places as distant as New Zealand and Yellowstone National Park. That raises the possibility that Incendiamoeba cascadensis, or close relatives, may be distributed around the world without having been discovered yet.",
+    "The implications reach beyond Earth. No other planet in the solar system is known to have Earth-like mild conditions; many are too hot or cold, too irradiated or dark, too acidic or toxic. Some extraterrestrial environments could nevertheless theoretically support such extremophiles, such as Mars or Europa, a moon of Jupiter thought to have a subsurface ocean. The discovery widens the temperature range in which eukaryotic life—the branch that includes humans—might survive elsewhere.",
+    "Rappaport cautioned that complex life like the fire amoeba could plausibly survive on another planet, but Earth is the only world known to meet all the conditions the organism needs. Temperature is only one factor; suitable acidity, oxygen, pressure, water and food sources also matter. The amoeba cannot live independently and depends on other life for support. Mercury, despite its heat, is airless and barren, so it could not host such thermophiles. But planets closer to their star than the traditional habitable zone, or volcanically active worlds with liquid water, might offer niches. Io, Jupiter's volcanically active moon, has no water. The search for life may therefore need to look beyond mild, Earth-like settings."
+  ],
+  "translations": [
+    "科学家表示，一种在加利福尼亚州拉森火山国家公园热池中新发现的微生物，已成为已知能在最高温度下繁殖的多细胞生物。它被命名为 Incendiamoeba cascadensis，绰号“火变形虫”，可在63°C下分裂。这超过了此前由某些真菌和红藻保持的多细胞生物繁殖纪录——60°C——并拓展了复杂真核生命已知的温度范围。该研究于9月22日发表在《细胞》上。",
+    "这种变形虫是一种极端微生物——该词指在严酷条件下繁盛的生物——更具体地说，它是一种嗜热菌，即喜热生物。实验中，它在64°C时仍完全活跃，但停止了繁殖；在66°C时，它仍保留部分生理活动；在70°C时，它的生命过程停止，但后来又恢复了；在80°C时它死亡。单细胞原核生物能耐受高得多的温度。Methanopyrus kandleri 可在高达122°C下存活并繁殖。这类生物没有细胞核和其他膜结合结构，而这些结构会被高温破坏，这有助于解释它们更强的耐受能力。",
+    "复杂生命更为脆弱。真核生物——细胞中含有细胞核和其他膜结合结构的生物，人类也属于这一群体——曾被认为具有较低的温度上限。在此发现之前，多细胞繁殖的最高温度纪录为60°C，出现在某些真菌和红藻中；研究人员对于能否找到可在更高温度下运作的真核生物并不乐观。雪城大学研究生、该研究首席科学家 Beryl Rappaport 在声明中表示，针对真核生物的研究之所以受限，部分原因是对细胞膜稳定性上限的假设。她希望这一发现能鼓励更多研究人员继续寻找耐热真核生物。",
+    "基因线索或许能解释这种变形虫的耐受能力。Rappaport 团队识别出了能在63°C下保持DNA稳定并受保护的基因，以及帮助该生物感知周围环境和温度的基因。一些基因在高温下变得更活跃，包括参与蛋白质折叠的基因，而蛋白质折叠对生理功能至关重要。团队发现了许多生存机制，其中一些可能为所有嗜热生物共有。例如，这种变形虫中的某些蛋白质表面带有很高的正电荷，这有助于维持其结构；类似的电荷特征也见于嗜热细菌和古菌。",
+    "这种变形虫的DNA还含有一些片段，它们类似从远至新西兰和黄石国家公园的地热样本中发现的遗传物质。这引出了一个可能性：Incendiamoeba cascadensis 或其近亲可能已经分布于世界各地，只是尚未被发现。",
+    "这些意义还延伸至地球之外。太阳系中尚无其他行星已知具有类似地球的温和条件；许多行星要么太热或太冷，要么辐射过强或太暗，要么太酸或有毒。不过，某些地外环境理论上可能支持这类极端微生物，例如火星，或木星的卫星木卫二——人们认为其地下有海洋。这一发现拓宽了真核生命——包括人类在内的分支——可能在其他地方生存的温度范围。",
+    "Rappaport 提醒说，像火变形虫这样的复杂生命确实有可能在另一颗行星上生存，但地球是已知唯一满足该生物所需全部条件的世界。温度只是一个因素；适宜的酸度、氧气、压力、水和食物来源也很重要。这种变形虫不能独立生存，依赖其他生命提供支持。水星尽管炎热，却没有空气且贫瘠，因此无法承载这类嗜热生物。但比传统宜居带更靠近其恒星的行星，或具有液态水的火山活跃世界，也许能提供生态位。木星的火山活跃卫星木卫一没有水。因此，寻找生命或许需要超越温和、类地球的环境。"
+  ],
+  "vocab": [
+    {
+      "word": "multicellular",
+      "meaning": "多细胞的"
+    },
+    {
+      "word": "eukaryotic",
+      "meaning": "真核的"
+    },
+    {
+      "word": "extremophile",
+      "meaning": "极端微生物"
+    },
+    {
+      "word": "thermophile",
+      "meaning": "嗜热生物"
+    },
+    {
+      "word": "physiological",
+      "meaning": "生理的"
+    },
+    {
+      "word": "membrane-bound",
+      "meaning": "膜结合的"
+    },
+    {
+      "word": "tolerance",
+      "meaning": "耐受性"
+    },
+    {
+      "word": "endurance",
+      "meaning": "耐受能力；耐力"
+    },
+    {
+      "word": "geothermal",
+      "meaning": "地热的"
+    },
+    {
+      "word": "habitable zone",
+      "meaning": "宜居带"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/71",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 73.5,
+  "levelMethod": "readen-source-cefr"
+}

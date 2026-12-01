@@ -1,0 +1,106 @@
+{
+  "id": "readen-6039",
+  "readenId": "6039",
+  "title": "Annual water-quality reports don’t tell the full story of what you’re drinking",
+  "titleZh": "年度水质报告并没有讲清你喝下的水究竟是什么",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/annual-water-quality-reports-dont-tell-the-full-story-of-what-youre-drinking-294766",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "按规定必须公布的自来水成分报告提供了重要的安全信息，但它并不是科学家能够检测、或正在努力了解的所有物质的完整清单。",
+  "originalSummary": "Required reporting on what’s in tap water provides important safety information, but it is not a complete inventory of every substance scientists can detect or are working to understand.",
+  "wordCount": 986,
+  "declaredWordCount": 1026,
+  "complete": true,
+  "createdAt": "2026-11-16T13:37:07.000Z",
+  "paragraphs": [
+    "Water is vital to life, which is part of why we study what’s in it.",
+    "Drinking water isn’t just H₂O – though there are over 15 septillion molecules of it in a standard glass. It also contains natural minerals, dissolved organic and biological matter, and substances that enter from agriculture, industry, consumer products and water treatment.",
+    "Most of these substances are harmless at the concentrations typically found in water. Some are beneficial, and even essential, such as sodium, fluoride and calcium ions, which build strong bones and teeth. Additionally, these ions balance electrolytes that regulate bodily function.",
+    "In fact, drinking large quantities of completely demineralized or distilled water can disrupt the body’s electrolyte balance. This water would dilute the natural sodium levels in blood, potentially causing hyponatremia, a condition with symptoms such as nausea, headache, confusion and seizures.",
+    "Most people encounter water-quality science through an annual report from their local water company. It’s usually a couple of pages long with chemical names and numbers in a table. It lists various compounds that may exist in the water, summarizes what has been found in tests of the water source, and explains whether the water meets government-set standards that promote and protect public health and safety.",
+    "These reports provide important information about drinking water safety, but they are not a complete inventory of every substance scientists can detect or are working to understand.",
+    "We study a range of contaminants, chemical and biological, that are found in drinking water, with the goal of developing technologies to further safeguard public health. This includes pollutants and pathogens that are not included on an annual water report.",
+    "Consider perfluoroalkyl and polyfluoroalkyl substances, more commonly known as PFAS and also called “forever chemicals” because they persist in the environment for a long time. These are a large family of chemicals used in consumer products because they resist water, oil and heat.",
+    "Research has linked exposure to certain PFAS with adverse chronic health effects, such as endocrine disruption, low birth weight in fetuses and certain types of cancer.",
+    "Federal drinking water standards now limit the amount of two common types of PFAS found in the environment to 4 parts per trillion, a level extremely hard to detect even on advanced analytical equipment. However, the broader chemical family includes many others whose occurrence and health effects are less understood by scientists and completely missed by the public or policy.",
+    "The challenge that water-quality engineers face is not simply to determine whether PFAS, or other compounds and pollutants, are present. Rather, researchers need to understand the concentrations of those chemicals in the water, how people are exposed to them, what their effects on the body are, and how effectively different treatment technologies can remove or destroy them.",
+    "Pharmaceutical residues from medicine that passes through people’s bodies enter sewage systems. Agricultural chemicals such as pesticides flow off croplands into waterways. Both of these types of waste can break down into new, less studied compounds as they move through soil and water, eventually collecting in groundwater or wastewater to be treated and redistributed. The potential long-term effects of these lesser-studied compounds are not fully understood.",
+    "Water treatment plants often use chlorine as part of the disinfection process. But when chlorine reacts with natural organic matter, such as decayed plants and microorganisms, it forms disinfection byproducts. These byproducts include chemicals such as trihalomethanes, which are known carcinogens that must be removed with further treatment before the water is safe to drink.",
+    "Some contaminants pose an immediate threat; others pose threats that accumulate over time. For instance, ingesting microplastics in drinking water may not hurt you right now, but they are being detected in people’s blood years after exposure. We water-quality scientists want to know not only what’s in the water, but what it might do to your body right away or across decades.",
+    "The timescale and route of exposure of waterborne contaminants matter, too. If stagnant pipes are left unused for a long time, bacteria can build up. Then, when people start a shower or an outdoor fountain, that bacteria travels into the air in mist. This poses a different kind of threat than exposure to a chemical pollutant in drinking water because this would lead to bacteria infection.",
+    "For example, when there is a large buildup of Legionella spp. , a group of bacteria that can grow in drinking water distribution systems and power plant cooling towers when condensation pools, people who inhale the water vapor can develop Legionnaires’ disease, an acute form of pneumonia. Waterborne pathogens and their associated infections account for billions of dollars in maintenance and healthcare costs annually.",
+    "Moreover, it is important to distinguish what is hazardous and how it could eventually become a human health risk. In the case of Flint, Michigan, lead in a water pipe is a hazard, but as long as the water flowing through it is chemically stable and doesn’t react with lead from the pipes, the immediate risk to human health is low.",
+    "In the city’s 2014 water crisis, water from a new source was not chemically treated to reduce its ability to pick up lead from the pipes. By 2016, people had been ordered not to drink the water anymore because it was contaminated with dangerous levels of lead, which can cause neurological problems and impair brain function.",
+    "The real questions go beyond just looking at what’s in water, to include what kinds of dangers are there, whether immediate like Legionnaires’ disease or chronic like lead poisoning or cancer. Regulatory standards don’t always address every potential source or type of contamination.",
+    "The next time you review your local water report, don’t just look at what is being monitored; consider what may not be on the list at all.",
+    "The authors do not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and have disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "水对生命至关重要，这也是我们要研究水中含有什么的原因之一。",
+    "饮用水并不只是 H₂O——尽管一杯标准分量的水里就含有超过 15 个 septillion（10²⁴）的水分子。它还含有天然矿物质、溶解的有机物和生物物质，以及从农业、工业、消费品和水处理过程中进入的物质。",
+    "在水里常见的浓度下，这些物质大多无害。有些甚至有益、不可或缺，比如钠、氟化物和钙离子，它们能强健骨骼和牙齿。此外，这些离子还能平衡电解质，从而调节身体机能。",
+    "事实上，大量饮用完全去除矿物质的水或蒸馏水，会打乱体内的电解质平衡。这类水会稀释血液中天然的钠浓度，可能引发低钠血症，症状包括恶心、头痛、意识混乱和抽搐。",
+    "多数人接触水质科学，是通过当地自来水公司的一份年度报告。报告通常只有几页，用表格列出化学名称和数字：它会列出水中可能存在的各种化合物，概述对水源的检测查出了什么，并说明水质是否符合政府为促进和保护公众健康与安全而设定的标准。",
+    "这些报告提供了关于饮用水安全的重要信息，但它们并不是科学家能够检测、或正在努力弄明白的所有物质的完整清单。",
+    "我们研究饮用水中发现的各类污染物，包括化学的和生物的，目标是开发技术，进一步保障公众健康。这其中就包括年度水质报告没有列入的污染物和病原体。",
+    "以全氟和多氟烷基物质为例，它们更常见的叫法是 PFAS，也因为能在环境中长期残留而被称为永久化学品。这是一大类用于消费品的化学品，因为它们防水、防油、耐热。",
+    "研究已将接触某些 PFAS 与不良的慢性健康影响联系起来，例如内分泌干扰、胎儿出生体重偏低以及某些类型的癌症。",
+    "联邦饮用水标准如今把环境中常见的两类 PFAS 含量上限设为 4 万亿分之一，这个水平即便用先进的分析设备也极难检出。然而，这个庞大的化学品家族里还有许多其他成员，它们的出现情况和健康影响，科学家了解得还少，公众和政策则完全无从知晓。",
+    "水质工程师面临的挑战，并不只是判断水中是否存在 PFAS 或其他化合物、污染物。研究者真正需要弄明白的是：这些化学物质在水中的浓度有多高、人是怎么接触到它们的、它们对身体有什么影响，以及不同的处理技术能多有效地去除或分解它们。",
+    "药物经人体代谢后的残留成分会进入污水系统；农药等农用化学品则从农田流入水体。这两类废物在穿过土壤和水体的过程中，都可能分解成研究较少的新化合物，最终汇集到地下水或废水中，等待处理和再利用。这些研究较少的化合物可能带来怎样的长期影响，目前还没有完全弄清楚。",
+    "水处理厂常在消毒环节使用氯。但氯与天然有机物（如腐烂的植物和微生物）反应时，会生成消毒副产物。这类副产物包括三卤甲烷等化学物质，它们是已知的致癌物，必须经过进一步处理去除，水才能安全饮用。",
+    "有些污染物构成即时威胁，有些则带来随时间累积的威胁。例如，喝下饮用水中的微塑料可能当下不会伤害你，但在接触多年之后，人们血液里仍能检测出它们。我们这些水质科学家想知道的，不只是水里有什么，还有它可能对你的身体立刻造成什么，或者几十年后造成什么。",
+    "接触水污染物时间的长短和途径同样重要。如果管道里的水长期不流动，细菌就会滋生。之后当有人打开淋浴或户外喷泉时，细菌会随水雾飘入空气。这与饮用水中化学污染物带来的威胁性质不同，因为这种情况会导致细菌感染。",
+    "例如，军团菌（Legionella spp.）会大量繁殖——这是一类能在冷凝水积聚的饮用水输配系统和电厂冷却塔中生长的细菌——吸入水汽的人可能患上军团病，一种急性肺炎。水源性病原体及其引发的感染，每年造成的维护和医疗费用高达数十亿美元。",
+    "此外，重要的是区分什么是危险源，以及它如何最终变成人的健康风险。以 Michigan（密歇根州）Flint（弗林特）为例，水管中的铅是一种危险源，但只要流经其中的水化学性质稳定、不与管道里的铅发生反应，它对人体健康的即时风险就很低。",
+    "在 Flint 2014 年的水危机中，来自新水源的水没有经过化学处理来降低其从管道中溶出铅的能力。到 2016 年，人们已被要求不得再饮用这些水，因为水中的铅污染达到了危险水平，而铅会导致神经系统问题、损害脑功能。",
+    "真正的问题不只是看水里有什么，还要看存在哪一类危险：是军团病那样的即时危险，还是铅中毒、癌症那样的慢性危险。监管标准并不总能覆盖每一种潜在的污染来源或类型。",
+    "下次翻看本地水质报告时，别只看它监测了什么，也想想那些可能根本不在清单上的东西。",
+    "作者不为任何可能因本文获益的公司或机构工作、提供咨询、持有股份或接受资助，除其学术职务外未披露其他相关隶属关系。"
+  ],
+  "vocab": [
+    {
+      "word": "vital",
+      "meaning": "至关重要的"
+    },
+    {
+      "word": "disrupt",
+      "meaning": "扰乱"
+    },
+    {
+      "word": "residue",
+      "meaning": "残留物"
+    },
+    {
+      "word": "pesticide",
+      "meaning": "杀虫剂"
+    },
+    {
+      "word": "disinfection",
+      "meaning": "消毒"
+    },
+    {
+      "word": "accumulate",
+      "meaning": "累积"
+    },
+    {
+      "word": "stagnant",
+      "meaning": "停滞的"
+    },
+    {
+      "word": "distinguish",
+      "meaning": "区分"
+    }
+  ],
+  "author": "Sarah Glass, Ph.D. Candidate in Civil and Environmental Engineering, Rice Water Institute, Rice University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/annual-water-quality-reports-dont-tell-the-full-story-of-what-youre-drinking-294766",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6039",
+  "levelScore": 66.8,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-86",
+  "readenId": "86",
+  "title": "Google Bakes Invisible Watermarks Into AI-Designed Proteins",
+  "titleZh": "谷歌为 AI 设计的蛋白质嵌入隐形水印",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "谷歌推出 SynthID Bio，把数字水印写进 AI 生成或预测的蛋白质序列与三维结构，既能在数字模型里读出，也能在实验室合成的实体蛋白上验证，且不影响其功能。公司希望这层标记能为 DNA 合成筛查与公共数据库提供自动核验信号。",
+  "originalSummary": "Google's SynthID Bio embeds detectable signatures in AI-designed protein sequences and structures without harming their biological function. The company says the marks could give DNA synthesis screening and public databases a way to verify where a design came from.",
+  "wordCount": 601,
+  "declaredWordCount": 601,
+  "complete": true,
+  "createdAt": "2026-10-01T02:29:43.593Z",
+  "paragraphs": [
+    "Google has pushed its SynthID watermarking system out of images, audio and text and into wet biology, unveiling a tool that stamps invisible signatures onto proteins designed or predicted by artificial intelligence. The marks are written into the biological code itself rather than attached to a file, a caption or a database record. According to the company, the signature can be read back from a digital model and from a physical protein synthesized in the lab, and the molecule keeps working as it should.",
+    "The appeal is easy to see. Generative models have become routine instruments in biology: they predict the shape of proteins, dream up new ones that do not exist in nature, and design bacteriophages that attack bacteria. That power cuts both ways. A design produced by a model may resemble no known hazard, so it can slip past the screening that DNA synthesis firms apply to incoming orders. Predicted three-dimensional structures that carry the wrong label can also seep into public databases, where later researchers treat them as ground truth.",
+    "SynthID Bio is not a single algorithm but a family of methods built for synthetic biology, each tuned to the kind of data it protects. For amino acid sequences, it nudges the choice of residues in ways meant to leave a reliable detection signal; for predicted three-dimensional structures, it adjusts atomic coordinates. Either way the intervention is deliberately slight, imperceptible to anyone inspecting the molecule. Google says experiments show that neither adjustment damages biological function, the property that makes a protein useful as a drug, a reagent or a research tool.",
+    "The team tested that claim in the lab against three targets: VEGF-A, the receptor-binding domain of the SARS-CoV-2 spike protein, and PD-L1. Watermarked designs matched their unmarked counterparts on hit rate, binding affinity and the natural diversity of the sequences produced. The work yielded what Google describes as the first watermarked protein binder that still binds, evidence that a signature need not come at the cost of the biology.",
+    "For structures, the adjustments go deeper than the output file. Rather than post-processing predictions, Google fine-tuned a small slice of the diffusion network inside AlphaFold 3, building the watermark into the model's weights. Every set of coordinates the model emits then carries a detectable trace, whoever runs it. Google says prediction accuracy is preserved, the distribution of key structural features holds, and the signal survives digital noise and small coordinate shifts, with near-perfect detectability.",
+    "Google frames the tool as one layer in a layered defense. Because the mark lives inside the design, it can travel with a sequence to the point where someone decides whether to synthesize it. That matters most for DNA synthesis screening, which has long leaned on similarity to known threats, an assumption that AI-generated novelty undermines. A watermark offers an automated signal that an order came from a model with safety measures built in. The same logic applies to databases such as UniProt and GenBank, where the marks could help protect integrity by flagging synthetic entries for review.",
+    "Google is careful not to oversell it. There is no panacea for biosecurity, the company concedes, and a watermark is only as good as its resistance to deliberate tampering, the challenge it names as the most important one ahead. The method is meant to be combined with provenance metadata and central repositories of AI-generated biological data, not to replace them. Work is already moving beyond proteins. With Stanford's Hie lab and the Arc Institute, Google has folded SynthID Bio into Evo 2, a genomic model, watermarking bacteriophage genomes it designs; early lab tests found the marked phages functional."
+  ],
+  "translations": [
+    "谷歌把自家的 SynthID 水印系统从图像、音频和文本带进了湿实验生物学，推出一款能给人工智能设计或预测的蛋白质打上隐形标记的工具。这些标记被写进生物编码本身，而不是附在文件、说明文字或数据库条目上。按谷歌的说法，无论从数字模型，还是从实验室里合成出来的实体蛋白质，签名都能被读回来，而分子的功能不受影响。",
+    "这项能力的需求很直接。生成式模型如今已是生物学的常规工具：预测蛋白质形状、设计自然界并不存在的新蛋白、改造能攻击细菌的噬菌体。但力量是双向的。模型给出的设计可能与任何已知危害都毫无相似之处，因而能绕过 DNA 合成公司对订单的筛查；标注错误的三维结构也会渗入公共数据库，被后来的研究者当成事实依据。",
+    "SynthID Bio 不是单一算法，而是一组为合成生物学打造的方法，按数据类型分别定制。面对氨基酸序列，它轻微引导残基的选择，以留下可靠的检测信号；面对预测的三维结构，它调整原子坐标。两种改动的幅度都被刻意压得很小，小到肉眼查看分子时难以察觉。谷歌称实验显示，这些调整都不会损害蛋白质的生物学功能——而这正是蛋白质能作为药物、试剂或研究工具的前提。",
+    "团队在实验室里用三个靶标检验了这一说法：VEGF-A、新冠病毒刺突蛋白的受体结合域，以及 PD-L1。带水印的设计在命中率、结合亲和力和所得序列的自然多样性上，与未加水印的版本表现一致。这项工作产出了谷歌所称的首个既能结合靶标、又带水印的蛋白质结合剂，说明打标记未必以牺牲生物学性能为代价。",
+    "在结构这一侧，改动比输出文件更深。谷歌没有对预测结果做事后处理，而是微调 AlphaFold 3 内部扩散网络的一小部分，把水印做进模型权重。此后模型给出的每一组坐标都带着可检测的痕迹，无论由谁来运行。谷歌表示预测精度得以保留，关键结构特征的分布没有改变，信号还能抵御数字噪声与微小坐标偏移，可检测性接近完美。",
+    "谷歌把它定位为分层防御中的一层。由于标记存在于设计本身之中，它可以随序列一路走到决定是否合成的环节。这对 DNA 合成筛查尤其重要——筛查长期依赖与已知威胁的相似度，而 AI 生成的新序列正在瓦解这一假设。水印提供了一个自动化信号，证明订单来自内置了安全措施的模型。同样的逻辑也适用于 UniProt、GenBank 这类数据库，标记合成条目以便复核，从而帮助维护数据完整性。",
+    "谷歌并不想把话说满。公司承认，生物安全没有万能药，而水印的价值取决于它抵抗蓄意篡改的能力——这也是它列出的未来最关键挑战。这套方法还打算与来源元数据、AI 生成生物数据的中央存储库配合使用，而非取而代之。相关研究已经在向蛋白质之外延伸。在与斯坦福大学 Hie 实验室和 Arc Institute 的合作中，谷歌把 SynthID Bio 集成进基因组模型 Evo 2，为其设计的噬菌体基因组加上水印；早期实验室测试确认，这些带标记的噬菌体仍具备功能。"
+  ],
+  "vocab": [
+    {
+      "word": "watermark",
+      "meaning": "水印；隐形标记"
+    },
+    {
+      "word": "imperceptible",
+      "meaning": "难以察觉的；极其细微的"
+    },
+    {
+      "word": "synthetic biology",
+      "meaning": "合成生物学"
+    },
+    {
+      "word": "screening",
+      "meaning": "筛查；审查"
+    },
+    {
+      "word": "affinity",
+      "meaning": "亲和力"
+    },
+    {
+      "word": "diffusion",
+      "meaning": "扩散（模型）"
+    },
+    {
+      "word": "integrity",
+      "meaning": "完整性"
+    },
+    {
+      "word": "provenance",
+      "meaning": "来源；出处"
+    },
+    {
+      "word": "tampering",
+      "meaning": "篡改；蓄意改动"
+    },
+    {
+      "word": "panacea",
+      "meaning": "万能药；灵丹妙药"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/86",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 72.7,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-78",
+  "readenId": "78",
+  "title": "Cloudflare Moves Into Public Certificate Authority Market With Free Automated TLS",
+  "titleZh": "Cloudflare推免费自动化TLS，进军公共证书颁发机构市场",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Cloudflare计划成为公共证书颁发机构，通过ACME提供免费自动化TLS证书，并借助拟收购的受信任根证书争取主流浏览器和操作系统项目批准。",
+  "originalSummary": "Cloudflare plans to become a public certificate authority, offering free automated TLS certificates through ACME and using an acquired trusted root while seeking approval from major browser and OS programs.",
+  "wordCount": 619,
+  "declaredWordCount": 619,
+  "complete": true,
+  "createdAt": "2026-09-30T16:29:33.620Z",
+  "paragraphs": [
+    "Cloudflare wants to become a public certificate authority, a role that would let it issue the digital certificates websites use to prove their identity and encrypt traffic. The company has applied to join the root certificate programs run by Chrome, Apple, Microsoft and Mozilla, the gatekeepers whose trust decisions determine whether a certificate is accepted by browsers and devices. It has also signed a definitive agreement with GlobalSign to acquire an existing root certificate with broad trust. Cloudflare has not begun issuing certificates under the plan; the work remains in the application and review stage.",
+    "The move is a further step in Cloudflare's long push into internet encryption. After launching Universal SSL in 2014, it gave sites on its network free TLS, helping HTTPS become a default rather than an option. A public CA is a harder task. A root certificate acts as a trust anchor: browsers and operating systems rely on a set of them to decide which CAs to believe. A new root must earn trust from browser and operating-system makers, then spread through the world's devices. That coverage takes years to build. Even with approvals, a fresh root will not reach older devices that no longer receive updates. Cloudflare therefore plans two paths: use the GlobalSign root, trusted by various browsers, operating systems and devices since 2012, to serve the installed base, and seek a new root that meets tighter future requirements for root programs.",
+    "Cloudflare also intends to offer free automated certificate services, with ACME as the main interface. ACME, the Automated Certificate Management Environment, is the protocol widely used to request and renew TLS certificates without manual work. Site operators could move an existing free-certificate workflow to Cloudflare by changing the ACME directory address rather than rebuilding their infrastructure. Cloudflare points to Let's Encrypt's scale to explain why it sees room for another provider: about 10 million certificates issued a day, more than 500 million websites served, and more than 4 billion active certificates in 2025. Free automated issuance is concentrated among a few CAs, Cloudflare argues, so the internet needs more public CAs with similar automation to provide redundancy.",
+    "Cloudflare already uses several CAs for its customers and maintains primary and backup certificate paths to cope with outages and revocations. It wants to extend that redundancy model across the internet. Clients using its CA would be required to support automated renewal and ARI, or ACME Renewal Information, which gives clients a window for renewing certificates; the mechanism is standardized as RFC 9773. The company also plans unusual transparency measures: reproducible builds of the software used for issuance, attestation of the hardware security modules that hold CA keys, and public dashboards showing certificate-issuance health and security incidents.",
+    "Beyond conventional TLS, Cloudflare is preparing for post-quantum cryptography. It expects to begin issuing production Merkle Tree Certificates in the first quarter of 2027. The format is meant to ease the TLS handshake burden created as certificate chains grow larger in post-quantum systems. MTC will not replace traditional certificates immediately. Cloudflare expects the existing web public-key infrastructure and conventional certificates to remain in use for years, and it plans to run both certificate types in the same CA so users can migrate at their own pace.",
+    "The applications to the browser and operating-system root programs are still moving through review. Cloudflare says it will keep publishing progress, with the first Merkle Tree Certificates in early 2027 as its next major milestone. For website operators, the eventual promise is another potential source of free, automated TLS certificates. For the wider trust system, the test is whether a company known for networking and security can build the long record of trust that a public CA requires, while also preparing for a cryptographic transition that is still years away."
+  ],
+  "translations": [
+    "Cloudflare希望成为公共证书颁发机构。这一角色将使其能够签发网站用来证明身份并加密流量的数字证书。该公司已申请加入由Chrome、Apple、Microsoft和Mozilla运营的根证书项目——这些守门者的信任决定，会左右浏览器和设备是否接受某张证书。它还与GlobalSign签署最终协议，收购一张已获得广泛信任的现有根证书。Cloudflare尚未按该计划开始签发证书；相关工作仍处于申请和审核阶段。",
+    "此举是Cloudflare长期进军互联网加密领域的又一步。2014年推出Universal SSL后，它为其网络上的网站提供免费TLS，推动HTTPS从可选项变成默认配置。成为公共CA则更难。根证书是信任锚：浏览器和操作系统依赖一组根证书来决定信任哪些CA。新的根证书必须赢得浏览器和操作系统厂商的信任，再逐步覆盖全球设备。建立这种覆盖需要数年时间。即便获得批准，新的根证书也无法触达那些不再接收更新的旧设备。因此Cloudflare计划双线并行：一方面使用GlobalSign的根证书来服务存量设备；该根证书自2012年以来已获得多种浏览器、操作系统和设备信任。另一方面，寻求一张符合根证书项目未来更严格要求的新根证书。",
+    "Cloudflare还打算提供免费的自动化证书服务，并以ACME作为主要接口。ACME（自动化证书管理环境）是一种被广泛用于申请和续期TLS证书的协议，无需人工操作。网站运营者只需更改ACME目录地址，便可将现有的免费证书工作流迁移到Cloudflare，而不必重建基础设施。Cloudflare以Let's Encrypt的规模来说明为何它认为仍有容纳另一家服务商的空间：每天约签发1000万张证书，服务超过5亿个网站，2025年活跃证书超过40亿张。Cloudflare认为，免费自动化签发集中在少数几家CA手中，因此互联网需要更多具备类似自动化能力的公共CA来提供冗余。",
+    "Cloudflare已经为其客户使用多家CA，并维护主用和备用证书路径，以应对服务中断和证书吊销。它希望将这种冗余模式推广到整个互联网。使用其CA的客户端将被要求支持自动续期和ARI（ACME续期信息），后者为客户提供一个续期证书的时间窗口；该机制已标准化为RFC 9773。该公司还计划采取不同寻常的透明度措施：对签发所用软件进行可复现构建，对存放CA密钥的硬件安全模块提供证明，以及通过公开仪表板展示证书签发健康状况和安全事件。",
+    "除传统TLS外，Cloudflare还在为后量子密码学做准备。它预计于2027年第一季度开始签发生产环境的Merkle树证书。随着后量子系统中的证书链变大，这种格式旨在减轻TLS握手负担。MTC不会立即取代传统证书。Cloudflare预计现有Web公钥基础设施和传统证书仍将使用多年，并计划在同一CA中同时运行两种证书类型，以便用户按自己的节奏迁移。",
+    "向浏览器和操作系统根证书项目提交的申请仍在审核中。Cloudflare表示将继续公布进展，并把2027年初推出首批Merkle树证书作为下一个重要里程碑。对网站运营者而言，最终的前景是多了一个免费、自动化TLS证书的潜在来源。对更广泛的信任体系而言，考验在于：一家以网络和安全著称的公司，能否建立起公共CA所需的长期信任记录，同时为一个仍需数年才会到来的密码学转型做好准备。"
+  ],
+  "vocab": [
+    {
+      "word": "certificate authority",
+      "meaning": "证书颁发机构"
+    },
+    {
+      "word": "encrypt",
+      "meaning": "加密"
+    },
+    {
+      "word": "trust anchor",
+      "meaning": "信任锚"
+    },
+    {
+      "word": "installed base",
+      "meaning": "存量设备基础；已安装用户群"
+    },
+    {
+      "word": "redundancy",
+      "meaning": "冗余；备份"
+    },
+    {
+      "word": "revocation",
+      "meaning": "吊销；撤销"
+    },
+    {
+      "word": "attestation",
+      "meaning": "证明；认证"
+    },
+    {
+      "word": "reproducible build",
+      "meaning": "可复现构建"
+    },
+    {
+      "word": "post-quantum cryptography",
+      "meaning": "后量子密码学"
+    },
+    {
+      "word": "migrate",
+      "meaning": "迁移"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/78",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57.2,
+  "levelMethod": "readen-source-cefr"
+}

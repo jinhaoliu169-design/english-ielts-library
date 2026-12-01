@@ -1,0 +1,33 @@
+{
+  "id": "e9e0fc8a-ae26-44c9-94a6-d55f6b541306",
+  "title": "Chinese Military Activity Fluctuations Near Taiwan",
+  "titleZh": "台湾国防部报告中国军机活动在近期下降后突然增加，分析人士探讨了可能的原因，包括中国立法会议、中美关系及军事训练转型等因素。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "政治",
+  "source": "AP News",
+  "reference": "AP News",
+  "sourceUrl": "https://englio.ai/article/e9e0fc8a-ae26-44c9-94a6-d55f6b541306",
+  "sourceHome": "https://apnews.com/",
+  "summary": "台湾国防部报告中国军机活动在近期下降后突然增加，分析人士探讨了可能的原因，包括中国立法会议、中美关系及军事训练转型等因素。",
+  "wordCount": 378,
+  "declaredWordCount": 272,
+  "complete": true,
+  "createdAt": "2026-03-19T02:18:24.767995+00:00",
+  "paragraphs": [
+    "HONG KONG (AP) — Taiwan saw a surge of Chinese military planes near the island, its defense ministry said Sunday, after a sharp drop in flights over the past two weeks had sparked discussions among observers.",
+    "The ministry detected 26 Chinese military aircraft around the island on Saturday, with 16 of them entering its northern, central and southwestern Air Defense Identification Zone. Seven naval ships were spotted around the island, it reported.",
+    "The increased number of aircraft came after the ministry reported a fall that left analysts scratching their heads about what China’s military may be up to.",
+    "Taiwan didn’t report any Chinese military planes that went beyond the median line and entered the zone for a week from Feb. 27 to March 5. After two were detected on March 6, the next four days had none. Such flights resumed in small numbers between Wednesday and Friday.",
+    "The drop coincided with the annual meeting of China’s legislature. While such flights have fallen in the past during major events and public holidays, this year’s fall was more prominent than in the past.",
+    "Analysts said the meeting could not be the sole reason behind the recent drop. Another potential factor could be a desire to calm the waters with Washington weeks before a visit by U.S. President Donald Trump. The White House has said that Trump would travel to China from March 31 to April 2, though Beijing has not officially confirmed that.",
+    "Some observers also suggested the decline may be driven by a shift to a next phase in China’s military training and modernization, with the army appearing to be exploring a new model for joint training between its forces.",
+    "China has vowed to seize the island, by force if necessary. Over the years, Beijing has sent warplanes and navy vessels toward the island on a near-daily basis.",
+    "Taiwan’s military previously signaled that it wasn’t changing its defense posture because of the falloff in Chinese warplane activity.",
+    "Defense Minister Wellington Koo earlier noted that China’s navy has remained active in nearby waters, even as military flights have fallen off.",
+    "China and Taiwan have been governed separately since 1949, when the Communist Party rose to power in Beijing following a civil war. Defeated Nationalist Party forces fled to Taiwan, which later transitioned from martial law to multiparty democracy."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 19.4,
+  "levelMethod": "full-text-cefr-v1"
+}

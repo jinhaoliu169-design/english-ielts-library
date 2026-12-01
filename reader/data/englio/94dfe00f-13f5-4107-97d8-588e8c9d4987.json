@@ -1,0 +1,26 @@
+{
+  "id": "94dfe00f-13f5-4107-97d8-588e8c9d4987",
+  "title": "How Food and Drink Affect Body Odor",
+  "titleZh": "",
+  "level": "A1",
+  "levelZh": "A1",
+  "topic": "健康",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/94dfe00f-13f5-4107-97d8-588e8c9d4987",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "本文探讨了食物和饮料如何影响人体气味，解释了气味来源（如胃部细菌分解食物产生气体），并列举了影响气味的食物（如含硫蔬菜、大蒜、酒精饮料）以及改善气味的建议（如食用水果和饮水）。",
+  "wordCount": 112,
+  "declaredWordCount": 135,
+  "complete": true,
+  "createdAt": "2026-02-24T01:11:10.996408+00:00",
+  "paragraphs": [
+    "Food and drink change our body smells. We all have different smells.",
+    "A professor of health said the smells from our body come from two places. One is the bacteria in our stomach. Bacteria break down food and release gases. These gases can give us bad breath.",
+    "Food also changes the smell of our skin. The food that makes the strongest body smells contain sulphur. Broccoli and cabbage contain sulphur. Another food is garlic. This makes our breath smell, and can make our armpits smell nicer.",
+    "Alcohol, coffee and tea can lead to bad breath and a smelly body. If we want to smell nice, we should eat fruit and drink water."
+  ],
+  "levelOriginal": "A2",
+  "levelScore": 6.96,
+  "levelMethod": "full-text-cefr-v1"
+}

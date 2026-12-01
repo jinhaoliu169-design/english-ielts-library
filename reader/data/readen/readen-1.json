@@ -1,0 +1,39 @@
+{
+  "id": "readen-1",
+  "readenId": "1",
+  "title": "The Future of Artificial Intelligence",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "An exploration of how AI is shaping our world and what the future holds for this transformative technology.",
+  "originalSummary": "An exploration of how AI is shaping our world and what the future holds for this transformative technology.",
+  "wordCount": 132,
+  "declaredWordCount": 1500,
+  "complete": true,
+  "createdAt": "2025-01-10T08:00:00.000Z",
+  "paragraphs": [
+    "Artificial Intelligence has become an integral part of our daily lives. From voice assistants to recommendation systems, AI continues to evolve rapidly.",
+    "Machine learning algorithms are now capable of processing vast amounts of data, identifying patterns that would be impossible for humans to detect. This capability has led to breakthroughs in healthcare, finance, and transportation.",
+    "However, the rapid advancement of AI also raises important ethical questions. How do we ensure that AI systems are fair and unbiased? What happens to jobs that are automated by AI? These are questions that society must address as we move forward.",
+    "The future of AI holds both promise and challenge. As the technology continues to develop, it will be crucial for policymakers, technologists, and citizens to work together to shape an AI-powered future that benefits everyone."
+  ],
+  "translations": [
+    "人工智能已经成为我们日常生活中不可或缺的一部分。从语音助手到推荐系统，AI正在快速发展。",
+    "机器学习算法现在能够处理大量数据，识别人类无法检测的模式。这种能力已经在医疗保健、金融和交通领域带来了突破。",
+    "然而，人工智能的快速发展也引发了重要的伦理问题。我们如何确保人工智能系统是公平和无偏见的？被人工智能自动化的工作会怎样？这些都是社会在前进过程中必须解决的问题。",
+    "人工智能的未来既充满希望也充满挑战。随着技术的不断发展，政策制定者、技术专家和公民共同努力，塑造一个让所有人受益的人工智能未来，这将是至关重要的。"
+  ],
+  "vocab": [],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/1",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 64.6,
+  "levelMethod": "readen-source-cefr"
+}

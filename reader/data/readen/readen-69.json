@@ -1,0 +1,84 @@
+{
+  "id": "readen-69",
+  "readenId": "69",
+  "title": "π-HuB proteome project enters implementation with 13-part research framework",
+  "titleZh": "π-HuB蛋白质组计划启动实施，构建13项研究框架",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国发起的π-HuB蛋白质组计划进入实施阶段，13项研究框架正在程序审核中，试点项目在蛋白质组图谱、人群研究和临床应用方面取得初步进展。",
+  "originalSummary": "The China-initiated π-HuB project has entered implementation, with a 13-part research framework under review and pilot work reporting early progress in proteome atlases, population studies and clinical applications.",
+  "wordCount": 469,
+  "declaredWordCount": 469,
+  "complete": true,
+  "createdAt": "2026-09-30T08:23:40.855Z",
+  "paragraphs": [
+    "An international effort initiated by Chinese scientists to chart the human proteome has entered its implementation phase, with a 13-part research framework under procedural review and several pilot projects reporting early progress. The update came at the 25th International Human Proteome Organization Congress in Singapore, held from September 27 to October 1, during a dedicated π-HuB Global Day event attended by more than 60 researchers and representatives of related institutions from different countries and regions. The plan, known as π-HuB, or the Human Proteome Navigator International Big Science Program, aims to map the human proteome—the full set of proteins expressed in a cell or tissue—and to study how those proteins change and act, in order to understand human development, aging and disease and to inform prevention, diagnosis and treatment.",
+    "He Fuchu, an academician of the Chinese Academy of Sciences, introduced the proposed framework during the event. It is made up of 13 interconnected research programs covering technology and standards, proteome atlases, navigation theories and computational models, and applications in medicine and drug development. The framework is still going through procedural review.",
+    "Pilot research supported by participating institutions has already shown preliminary progress in mapping tissues and cells, conducting large-scale population studies, testing the concept of proteome navigation and exploring clinical uses. An international working group has also begun work on shared standards and rules for data use, while a data center platform is being built in Guangzhou. Those elements matter because a project on this scale depends on comparable methods and shared data to turn scattered findings into a coherent map.",
+    "Zhao Jing, director of the International Science and Technology Cooperation Center at China's Ministry of Science and Technology, said in a speech that in 2026 the plan would formally receive project approval and funding support from the Chinese government. China would support efforts to improve the initiative's governance structure and capacity, bring together international resources, share results and contribute to public health, she said.",
+    "Han Jun, education counselor at the Chinese Embassy in Singapore, said large science programs such as π-HuB could reinforce talent development and hoped the project would encourage closer joint training and academic exchange among universities and research institutions worldwide. Uwe Völker, president of the International Human Proteome Organization, said the plan was aimed at long-term scientific goals and required participation from research communities around the world; his organization was willing to promote exchange and cooperation in related fields.",
+    "By tracing proteins across tissues and over time, the project is designed to probe the rules behind human development, aging and the emergence and progression of disease. Its organizers hope the resulting knowledge will provide new scientific evidence for prevention, diagnosis and treatment. The involvement of multiple countries, working groups and data platforms suggests that the project's progress will depend as much on coordination as on laboratory breakthroughs."
+  ],
+  "translations": [
+    "由中国科学家发起的一项绘制人类蛋白质组图谱的国际科研行动已进入实施阶段，其由13个部分组成的研究框架正在接受程序性审查，若干试点项目报告了早期进展。这一进展是在9月27日至10月1日于新加坡举行的第25届国际人类蛋白质组组织大会上宣布的；会议期间举办了π-HuB全球日专场活动，来自不同国家和地区的60多名研究人员及相关机构代表参加。该计划名为π-HuB，即“人类蛋白质组导航国际大科学计划”，旨在绘制人类蛋白质组——即细胞或组织中表达的全部蛋白质——并研究这些蛋白质如何变化和发挥作用，从而理解人类发育、衰老与疾病，并服务于预防、诊断和治疗。",
+    "中国科学院院士贺福初在活动上介绍了拟议框架。该框架由13个相互关联的研究项目组成，涵盖技术与标准、蛋白质组图谱、导航理论与计算模型，以及在医学和药物研发中的应用。该框架仍在进行程序性审查。",
+    "在参与机构支持下开展的试点研究，已在组织与细胞图谱绘制、大规模人群研究、蛋白质组导航概念验证以及临床应用探索等方面取得初步进展。一个国际工作组也已开始制定数据使用的共享标准与规则，同时一个数据中心平台正在广州建设。这些要素之所以重要，是因为如此规模的项目依赖于可比的方法和共享的数据，才能将零散的发现转化为一幅连贯的图谱。",
+    "中国科学技术部国际合作中心主任赵静在发言中表示，该计划将于2026年正式获得中国政府的项目立项和资金支持。她说，中国将支持完善该倡议的治理结构和能力建设，汇聚国际资源，共享成果，并为公共卫生作出贡献。",
+    "中国驻新加坡大使馆教育参赞韩军表示，像π-HuB这样的大科学计划可以促进人才培养，并希望该项目推动全球高校和科研机构之间更紧密的联合培养与学术交流。国际人类蛋白质组组织主席乌韦·弗尔克尔表示，该计划着眼于长期科学目标，需要世界各地科研界的参与；他的组织愿意推动相关领域的交流与合作。",
+    "通过追踪蛋白质在不同组织和不同时间中的变化，该项目旨在探究人类发育、衰老以及疾病发生和进展背后的规律。组织者希望，由此获得的知识能为预防、诊断和治疗提供新的科学证据。多国、多个工作组和数据平台的参与表明，该项目的进展将既取决于实验室突破，也同样取决于协调合作。"
+  ],
+  "vocab": [
+    {
+      "word": "implementation",
+      "meaning": "实施"
+    },
+    {
+      "word": "proteome",
+      "meaning": "蛋白质组"
+    },
+    {
+      "word": "procedural review",
+      "meaning": "程序性审查"
+    },
+    {
+      "word": "interconnected",
+      "meaning": "相互关联的"
+    },
+    {
+      "word": "preliminary",
+      "meaning": "初步的"
+    },
+    {
+      "word": "navigation",
+      "meaning": "导航"
+    },
+    {
+      "word": "coherent",
+      "meaning": "连贯的；一致的"
+    },
+    {
+      "word": "governance",
+      "meaning": "治理"
+    },
+    {
+      "word": "reinforce",
+      "meaning": "加强；巩固"
+    },
+    {
+      "word": "coordination",
+      "meaning": "协调"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/69",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 62.2,
+  "levelMethod": "readen-source-cefr"
+}

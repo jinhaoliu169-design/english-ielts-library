@@ -1,0 +1,86 @@
+{
+  "id": "readen-6677",
+  "readenId": "6677",
+  "title": "Germany Raises Its Cyber Threat Level, Blaming Agentic AI",
+  "titleZh": "德国把网络威胁等级上调，归因于智能体 AI",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "德国联邦信息安全局（BSI）将网络威胁评估从「严峻」上调至「严峻至危急」，指智能体 AI 让攻击更快、更便宜、更有针对性。其网络安全指数一年内从 124 点升至 238 点；报告警告许多企业防御动作太慢，中小企业尤其缺乏手段。",
+  "originalSummary": "The BSI moved from “severe” to “severe to critical”. Its own index doubled in a year, and it says attackers now find flaws faster than defenders patch them.",
+  "wordCount": 319,
+  "declaredWordCount": 319,
+  "complete": true,
+  "createdAt": "2026-11-19T10:32:11.886Z",
+  "paragraphs": [
+    "Germany's federal cyber security office has raised its assessment of the threat to information systems from “severe” to “severe to critical”. The reason it gives is agentic AI, which it says has handed attackers far more room to work.",
+    "The BSI's report, published on 19 November, says many businesses and members of the public believe they are safer than they are. Its threat level is set once a year; last year the verdict was simply “severe”.",
+    "The past few months supply the evidence. Refrigeration systems in supermarkets across Europe, blood banks in France and hospitals in Germany have all had operations disrupted by network attacks. A serious flaw in Java, the widely used programming language, drew warnings on Wednesday from the BSI and from other governments.",
+    "The change the report describes is about cost and speed. Exploiting a flaw used to demand specialist knowledge and time. Attacks are now faster, cheaper and better aimed. The BSI's own cyber security index, which measures the threat, climbed from 124 points in mid-2025 to 238 points a year later.",
+    "High-performance AI models find and exploit weaknesses faster, and across a wider field, which is what pushed this year's assessment to “critical”. Attackers have begun going at systems with models directly, and email-borne attacks have become less common as a result.",
+    "There is a second reason the exposure has grown. As Germany digitises further and connects more devices, it creates more ways in and more weak points to exploit. The attack surface expands simply because the country is online.",
+    "Governments have tightened regulation, the report says, but many companies are still too slow to improve their defences — particularly in failing to use AI systems to hunt for flaws before an attack arrives. Small and medium firms, which carry the German economy, often have little to spend on protection. Operators of critical infrastructure face stricter rules and generally defend better, though there is still room to improve."
+  ],
+  "translations": [
+    "德国联邦信息安全局把信息技术系统所受威胁的评估从「严峻」上调为「严峻至危急」。它给出的原因是智能体 AI——该局称这让攻击者有了大得多的活动空间。",
+    "这份 11 月 19 日发布的报告称，许多企业和公众以为自己比实际情况更安全。威胁等级每年评定一次；去年的判断只是「严峻」。",
+    "过去几个月的例子正好是证据。欧洲多地超市的制冷系统、法国的血库和德国的医院，都曾因网络攻击出现运行问题。周三，该局与其他国家政府就常用编程语言 Java 的一处严重漏洞发出了警告。",
+    "报告描述的变化关乎成本与速度。过去利用一个漏洞需要专业知识，也需要时间。如今攻击更快、更便宜、也瞄得更准。该局用于衡量威胁的网络安全指数，从 2025 年年中的 124 点升到一年后的 238 点。",
+    "高性能 AI 模型能更快、在更大范围内发现并利用弱点，这正是今年评估被推到「危急」的原因。攻击者已经开始直接用模型攻击系统，随之而来的是通过电子邮件发起的攻击变少了。",
+    "暴露面扩大还有第二个原因。随着德国进一步数字化、联网设备更多，可进入的入口和可被利用的薄弱环节都增加了。攻击面之所以变大，只是因为这个国家更多地上线了。",
+    "报告说，各国政府在收紧监管，但许多企业改进防御仍然太慢——尤其是在遭到攻击之前用 AI 系统排查漏洞这件事上。撑起德国经济的中小企业，往往没有多少预算用于防护。关键基础设施运营方受到更严的规则约束，防护普遍更好，但仍有改进空间。"
+  ],
+  "vocab": [
+    {
+      "word": "threat level",
+      "meaning": "威胁等级"
+    },
+    {
+      "word": "agentic",
+      "meaning": "智能体的"
+    },
+    {
+      "word": "vulnerability",
+      "meaning": "漏洞"
+    },
+    {
+      "word": "exploit",
+      "meaning": "利用（漏洞）"
+    },
+    {
+      "word": "index",
+      "meaning": "指数"
+    },
+    {
+      "word": "attack surface",
+      "meaning": "攻击面"
+    },
+    {
+      "word": "digitise",
+      "meaning": "数字化"
+    },
+    {
+      "word": "defence",
+      "meaning": "防御"
+    },
+    {
+      "word": "critical infrastructure",
+      "meaning": "关键基础设施"
+    },
+    {
+      "word": "regulation",
+      "meaning": "监管"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6677",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 42.8,
+  "levelMethod": "readen-source-cefr"
+}

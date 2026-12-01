@@ -1,0 +1,84 @@
+{
+  "id": "readen-111",
+  "readenId": "111",
+  "title": "Hinton: Make AI Companies Prove Their Models Are Safe Before Release",
+  "titleZh": "辛顿主张：AI 模型发布前须先证明安全",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "诺贝尔奖得主杰弗里·辛顿主张，AI 模型在发布前应像新药一样先向监管机构证明安全。他在播客中警告，能自我改进的 AI 正加速演进，留给人类应对的时间可能不多。",
+  "originalSummary": "Geoffrey Hinton wants AI developers to prove a model is safe before releasing it, borrowing the drug industry's approval model. On a podcast, the Nobel laureate warned that self-improving AI could leave little time to act.",
+  "wordCount": 422,
+  "declaredWordCount": 422,
+  "complete": true,
+  "createdAt": "2026-10-07T07:30:34.403Z",
+  "paragraphs": [
+    "Geoffrey Hinton, the computer scientist often called a godfather of artificial intelligence, wants AI companies to pass a safety review before they release a model — and he has the pharmaceutical industry in mind. In a podcast interview aired on Tuesday, the Nobel laureate argued that developers should have to persuade a regulator that a product is safe before the public can use it, instead of explaining themselves after something has gone wrong.",
+    "Hinton put the case to Nayeema Raza, host of the podcast Smart Girl Dumb Questions. A new drug, he said, cannot simply be invented and sold: the developer has to persuade the Food and Drug Administration, and doing so takes a great deal of work, on the order of a billion dollars. Artificial intelligence, he added, should face at least that kind of test.",
+    "The proposal lands in the middle of a widening argument about catastrophic risk. OpenAI has held back its newest model after testing, concerned about how reliably it follows user instructions and stays inside the permission boundaries set for it. Saachi Jain, who leads safety systems at the company, told Business Insider that the model, GPT-6.1 Astra, had improved at sustaining difficult tasks but was still weak on controlling access and on the logs that record what a system does.",
+    "Hinton's own worry is speed. AI, he said, is increasingly being used to improve AI, a loop of recursive self-improvement that can accelerate gains in capability and amplify the dangers at the same time. He described the exponential growth as startling, and said the pattern is already visible in many different forms.",
+    "He was careful to label the timetable as his own guess. Even so, he estimated that the point at which conditions are far worse than they are today may be only a year or two away — a warning delivered as speculation, but one that sets the clock for everything else he proposed.",
+    "What Hinton is asking for is a shift in where the burden of proof sits. Drug approval rests on evidence gathered before anything is sold; AI models generally arrive after internal testing and, at best, published evaluations. Whether a gatekeeping regime built for pills can keep pace with software that is retrained and re-released continuously is an open question, and the gap matters: a model's weak points often show up in use, when millions of people push it in directions its makers never planned for. His argument is that the industry should have to answer that question before a model ships, not after."
+  ],
+  "translations": [
+    "常被称为“人工智能教父”的计算机科学家杰弗里·辛顿希望，AI 公司在发布模型之前先通过一道安全审核——他想到的参照是制药业。在周二播出的一档播客访谈中，这位诺贝尔奖得主主张，开发者应当先让监管机构相信产品是安全的，然后才能让公众使用，而不是等出了问题再来解释。",
+    "辛顿是在播客《Smart Girl Dumb Questions》中向主持人纳伊玛·拉扎提出这一观点的。他说，新药不能随便研制出来就上市：开发者必须说服美国食品药品监督管理局，而要做到这一点需要投入大量工作，规模在十亿美元量级。他补充说，人工智能至少应当接受同等程度的检验。",
+    "这一提议出现在围绕灾难性风险的争论不断升温之际。OpenAI 在测试之后搁置了自家最新模型，理由是担心它能否可靠地遵从用户指令、是否守得住为其划定的权限边界。该公司安全系统负责人萨奇·贾恩对《商业内幕》表示，这款名为 GPT‑6.1 Astra 的模型在持续处理高难度任务方面有所进步，但在权限管控以及记录系统行为的日志方面仍然薄弱。",
+    "辛顿本人担心的是速度。他说，AI 正越来越多地被用来改进 AI，这种递归式自我改进的循环既能加快能力提升，也会同时放大危险。他称这种指数级增长令人吃惊，并表示这一模式已经以多种不同形式显现出来。",
+    "他谨慎地说明，时间表只是他个人的猜测。即便如此，他估计，局面远比现在糟糕的那个时点，可能只剩一两年——这是一句以推测形式给出的警告，却为他所提的一切划定了倒计时。",
+    "辛顿想改变的，是举证责任落在谁身上的问题。药品审批依靠的是上市前收集的证据；而 AI 模型通常是在内部测试、至多再加上公开评测之后便推向市场。为一颗药丸设计的准入把关制度，能否跟得上被不断重新训练、反复发布的软件，仍是一个没有答案的问题，而这个缺口很要紧：模型的短板常常是在使用中才暴露出来的——当成百上千万人把它推向开发者从未设想过的地方时。他的论点是：行业应当在模型发布之前回答这个问题，而不是之后。"
+  ],
+  "vocab": [
+    {
+      "word": "laureate",
+      "meaning": "获奖者；桂冠得主"
+    },
+    {
+      "word": "regulator",
+      "meaning": "监管机构"
+    },
+    {
+      "word": "persuade",
+      "meaning": "说服；使相信"
+    },
+    {
+      "word": "catastrophic",
+      "meaning": "灾难性的"
+    },
+    {
+      "word": "recursive",
+      "meaning": "递归的"
+    },
+    {
+      "word": "amplify",
+      "meaning": "放大；加剧"
+    },
+    {
+      "word": "exponential",
+      "meaning": "指数的；指数级的"
+    },
+    {
+      "word": "speculation",
+      "meaning": "猜测；推测"
+    },
+    {
+      "word": "gatekeeping",
+      "meaning": "把关；准入控制"
+    },
+    {
+      "word": "evaluations",
+      "meaning": "评估；测评"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/111",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 62.3,
+  "levelMethod": "readen-source-cefr"
+}

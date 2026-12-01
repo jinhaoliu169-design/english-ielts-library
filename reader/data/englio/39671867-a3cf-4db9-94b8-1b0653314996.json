@@ -1,0 +1,26 @@
+{
+  "id": "39671867-a3cf-4db9-94b8-1b0653314996",
+  "title": "NASA Sets Date for Second Artemis II Wet Dress Rehearsal Test",
+  "titleZh": "美国宇航局宣布将于2月19日对Artemis II登月任务进行第二次湿式彩排测试，以解决此前燃料泄漏等问题，为载人绕月飞行做准备。",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "Scientific American",
+  "reference": "Scientific American",
+  "sourceUrl": "https://englio.ai/article/39671867-a3cf-4db9-94b8-1b0653314996",
+  "sourceHome": "https://www.scientificamerican.com/",
+  "summary": "美国宇航局宣布将于2月19日对Artemis II登月任务进行第二次湿式彩排测试，以解决此前燃料泄漏等问题，为载人绕月飞行做准备。",
+  "wordCount": 248,
+  "declaredWordCount": 249,
+  "complete": true,
+  "createdAt": "2026-02-24T08:34:27.137298+00:00",
+  "paragraphs": [
+    "NASA will attempt a second “wet dress rehearsal” and simulated launch of its upcoming moon mission on Thursday. NASA has set a date for the do-over of a key readiness test for its Artemis II mission to the moon. During this “wet dress rehearsal,” the agency will attempt to pump liquid fuel into the Space Launch System (SLS) rocket and simulate a countdown to liftoff on February 19 at 8:30 P.M. EST.",
+    "The test is critical for Artermis II to move forward for launch; the first attempt, performed on February 2, exposed problems with both the SLS and the Orion capsule, which is designed to house Artemis II’s four-person crew on a journey around the moon and back. Liquid hydrogen fuel leaked from the rocket, and one of the capsule’s valves malfunctioned. Notably, similar fuel leaks plagued the mission’s predecessor, Artemis I, delaying its launch for months.",
+    "In announcing the new wet dress rehearsal date, NASA said that engineers have replaced a filter in ground support equipment that they think reduced the flow of liquid hydrogen into the rocket and that this has potentially resolved the leaking issue.",
+    "Unlike Artemis I, which was uncrewed, Artemis II will loft four people—NASA’s Reid Wiseman, Christina Koch, and Victor Glover and Canadian Space Agency astronaut Jeremy Hansen—into a record-breaking flyby around the moon. For 10 days, the crew members will observe the moon’s little-studied farside and will perform other experiments onboard before they splash down in the Pacific Ocean off San Diego."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 29.45,
+  "levelMethod": "full-text-cefr-v1"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-5354",
+  "readenId": "5354",
+  "title": "Someone Turned Europe's Supermarket Freezers Up to 50°C",
+  "titleZh": "有人把欧洲超市的冷柜调到了 50℃",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "瑞典、比利时、爱尔兰等地数十家超市的冷藏冷冻柜夜间被远程调高温度，部分升至 50℃，大量食品报废。无人宣称负责、也无人索要赎金，调查者认为更像蓄意破坏。",
+  "originalSummary": "Chillers and freezers in dozens of stores across Sweden, Belgium and Ireland warmed overnight, ruining food. No group has claimed it, and no ransom was demanded.",
+  "wordCount": 440,
+  "declaredWordCount": 440,
+  "complete": true,
+  "createdAt": "2026-11-03T04:31:47.667Z",
+  "paragraphs": [
+    "Supermarkets in several European countries were hit by a cyberattack overnight on 2 November, with refrigerators and freezers in dozens of stores warming up and food having to be thrown away. Stores belonging to Ahold Delhaize and Colruyt in Belgium and Luxembourg were affected, as were the Swedish chains ICA and Coop and at least one IKEA store.",
+    "At an ICA franchise in Stockholm, sales manager Engla Ingvall found that everything in her store had been ruined. The attack came at two in the morning and went unnoticed for hours. \"Someone launched a cyberattack and the temperature in all our freezers rose to 50°C,\" she said.",
+    "The pattern follows a similar incident in France last month, when attackers took control of refrigeration equipment in hundreds of supermarkets, starting fires and destroying stock. Nobody has claimed responsibility for either campaign.",
+    "\"We don't know yet who is behind it, and we may never find out,\" said Katrien Eggers, a spokesperson for Belgium's national cybersecurity centre. She linked the growing frequency of such incidents partly to artificial intelligence: every IT system has weak points, and attackers — the more skilled ones especially — can now use AI to find them.",
+    "Why grocery chains? Tom Hegel, a researcher at the security firm SentinelOne, points to the sheer number of devices a large retailer has to manage: refrigeration controllers, building management systems, door access, point-of-sale terminals. All of them are networked, and some are exposed to the internet. Attribution is equally hard. An attacker who logs into a control panel that is already reachable leaves almost no trace. \"A teenager and an intelligence agency can look the same from the defending side,\" Hegel said. Such attacks usually involve extortion, politics or state action; because no ransom was demanded this time, he believes sabotage is the more likely explanation.",
+    "The equipment in some affected stores used temperature-control technology from Danfoss, a Danish company, which said it has been helping customers with repairs. The European Commission called the incident evidence that cyber threats are causing ever more serious damage. Its agriculture commissioner, Christophe Hansen, was blunt: someone is deliberately damaging the food supply chain to undermine consumer trust in it.",
+    "The losses are concrete. Coop said seven of its 800 stores had their refrigeration settings altered remotely. Colruyt reported five SPAR stores affected. In Ireland, wholesaler Musgrave said 13 SuperValu shops had problems and some chilled stock had to be pulled. Carrefour, badly hit by last month's French attack, had 15 of its 700 Belgian stores affected this time. At a butcher's shop in Antwerp, the owner was woken at 3:30am and found his chiller at 18°C; he estimates 15,000 euros of meat was lost."
+  ],
+  "translations": [
+    "欧洲多国超市在 11 月 2 日夜间遭到网络攻击，数十家门店的冰箱和冷柜温度升高，食品只能丢弃。阿霍德德尔海兹与 Colruyt 在比利时和卢森堡的门店受影响，瑞典连锁 ICA 与 Coop 以及至少一家宜家门店也未能幸免。",
+    "在斯德哥尔摩一家 ICA 加盟店，销售经理 Engla Ingvall 发现店里「所有东西都毁了」。攻击发生在凌晨两点，却过了几小时才被察觉。「有人发动了网络攻击，我们所有冷柜的温度都升到了 50℃。」",
+    "这一手法与上个月法国的一起事件如出一辙：当时攻击者控制了数百家超市的制冷设备，引发火灾并毁掉库存。两次行动都没有人宣称负责。",
+    "「我们还不知道是谁干的，而且可能永远查不出来。」比利时国家网络安全中心发言人 Katrien Eggers 说。她把这类事件日益频繁部分归因于人工智能：任何 IT 系统都有弱点，而攻击者——尤其是技术高超的那部分——如今可以借 AI 找出这些弱点。",
+    "为什么盯上超市连锁？安全公司 SentinelOne 的研究员 Tom Hegel 指出，大型零售商要管理的设备数量惊人：制冷控制器、楼宇管理系统、门禁、收银终端。它们全都联网，其中一些还暴露在公网上。溯源同样困难：攻击者只要登录一个本来就可访问的控制面板，几乎不会留下痕迹。「从防守方看，一个青少年和一家情报机构可能长得一模一样。」Hegel 说。此类攻击通常涉及勒索、政治目的或国家行为；由于这次没有人索要赎金，他认为蓄意破坏是更可能的解释。",
+    "部分受影响门店的制冷设备采用了丹麦企业丹佛斯的温控技术，该公司表示一直在协助客户修复。欧盟委员会称这起事件表明，网络威胁造成的破坏正越来越严重。其农业事务委员 Christophe Hansen 说得很直接：有人正在蓄意破坏食品供应链，以削弱消费者对它的信任。",
+    "损失是具体的。Coop 称旗下 800 家门店中有 7 家的制冷设置被远程改动；Colruyt 报告 5 家 SPAR 门店受影响；爱尔兰批发商 Musgrave 称 13 家 SuperValu 超市出现问题，部分冷藏货品被迫下架。上个月法国那次攻击中损失惨重的家乐福，这次在比利时 700 家门店中有 15 家中招。安特卫普一家肉铺的店主凌晨 3 点半被叫醒，发现冷柜温度已达 18℃，他估计约 1.5 万欧元的肉类报废。"
+  ],
+  "vocab": [
+    {
+      "word": "refrigeration",
+      "meaning": "制冷"
+    },
+    {
+      "word": "stock",
+      "meaning": "库存"
+    },
+    {
+      "word": "claim responsibility",
+      "meaning": "宣称对……负责"
+    },
+    {
+      "word": "attribution",
+      "meaning": "溯源；归因"
+    },
+    {
+      "word": "exposed",
+      "meaning": "暴露在外的"
+    },
+    {
+      "word": "extortion",
+      "meaning": "勒索"
+    },
+    {
+      "word": "sabotage",
+      "meaning": "蓄意破坏"
+    },
+    {
+      "word": "undermine",
+      "meaning": "削弱；损害"
+    },
+    {
+      "word": "trace",
+      "meaning": "痕迹"
+    },
+    {
+      "word": "pull",
+      "meaning": "（从货架）撤下"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5354",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 64.6,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "readen-42",
+  "readenId": "42",
+  "title": "Vaccine Doubt Is Older Than Vaccines Themselves",
+  "titleZh": "疫苗怀疑论，比疫苗本身更古老",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "93岁的斯坦利·普洛特金曾参与多款疫苗的研发，他说自己后悔活得太久。托马斯·莱文森的新书认为，如今在网上流传的反对论调，几乎与疫苗本身一样古老。",
+  "originalSummary": "Stanley Plotkin, 93, who spent his career helping to develop a number of vaccines, says he has begun to regret living so long. A new book by Thomas Levenson argues that the objections now circulating online are about as old as vaccines.",
+  "wordCount": 276,
+  "declaredWordCount": 276,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.552Z",
+  "paragraphs": [
+    "Stanley Plotkin, 93, spent his career helping to develop a number of vaccines. He said recently that living so long had begun to feel like something to regret, because, in his assessment, the world is going downhill. It is a discomfiting admission from a man whose working life went into immunization, and it raises a larger question: how did we get to this point?",
+    "Thomas Levenson, in a new book titled A Pox on Fools, answers that we may never have left. The objections now circulating online, he argues, are roughly as old as vaccines themselves, which makes the present dispute less a rupture than a revival.",
+    "The book's subtitle sorts the opposition into three camps: the true believers, the grifters and the cynics. Levenson then makes a neat turn. The charges such people level at vaccines — that they are wrong, that they are bad, that they are intolerable — classify the arguments themselves just as neatly.",
+    "The book reaches back to the opening decades of the 1700s, when a few curious Europeans picked up smallpox inoculation from Ottoman women and from an enslaved African man. It is hard to overstate what was at stake. Infection outranked every other killer, and always had; among the very young the toll was brutal, with some 40 percent of 19th-century babies dying of it before their fifth birthday.",
+    "What Levenson traces, then, is not a novelty but a durable habit of mind: the same case, rebuilt for each generation, carried by the same three kinds of advocate. That continuity is what makes Plotkin's regret intelligible. Naming the pattern does not settle the argument, but it does explain why the argument keeps returning."
+  ],
+  "translations": [
+    "93岁的斯坦利·普洛特金（Stanley Plotkin）职业生涯都在参与研发各种疫苗。他最近说，活得这么久，如今倒像是一件值得后悔的事，因为在他看来，世界正在走下坡路。这话出自一位把毕生精力投入免疫接种的人，听着让人不太舒服，也引出更大的问题：我们是怎么走到今天这一步的？",
+    "托马斯·莱文森（Thomas Levenson）在新书《A Pox on Fools》中给出的答案是：我们或许从未离开过原地。他认为，如今在网上流传的那些反对意见，与疫苗本身差不多一样古老；因此当下的争执与其说是断裂，不如说是一次回潮。",
+    "该书的副标题把反对者分成三派：笃信者、行骗者和愤世嫉俗者。莱文森随后做了一个巧妙的翻转：这些人加在疫苗头上的指控——说它错、说它坏、说它不可容忍——拿来给这些论调本身分类，一样贴切。",
+    "这本书把视线拉回18世纪的最初几十年：几位好奇的欧洲人从奥斯曼帝国的女性以及一名被奴役的非洲男子那里学到了天花接种。当时面临的处境之凶险，怎么强调都不过分。传染病压过其他所有死因，历来如此；对婴幼儿尤其残酷——19世纪的婴儿里，约有40%在满五岁前死于感染。",
+    "所以，莱文森梳理出的并非什么新东西，而是一种持久的心态：同一套说辞，为每一代人重新搭建，由同样三类鼓吹者传递。正是这种延续性，让普洛特金的懊悔变得可以理解。为这个模式命名并不能了结争论，却能解释这场争论为何一再回来。"
+  ],
+  "vocab": [
+    {
+      "word": "immunization",
+      "meaning": "免疫接种；免疫"
+    },
+    {
+      "word": "circulating",
+      "meaning": "流传中的；传播的"
+    },
+    {
+      "word": "rupture",
+      "meaning": "断裂；决裂"
+    },
+    {
+      "word": "revival",
+      "meaning": "复兴；回潮"
+    },
+    {
+      "word": "camps",
+      "meaning": "阵营；派别"
+    },
+    {
+      "word": "intolerable",
+      "meaning": "不可容忍的；无法忍受的"
+    },
+    {
+      "word": "inoculation",
+      "meaning": "接种；预防注射"
+    },
+    {
+      "word": "overstate",
+      "meaning": "夸大；言过其实"
+    },
+    {
+      "word": "durable",
+      "meaning": "持久的；经久不衰的"
+    },
+    {
+      "word": "advocate",
+      "meaning": "拥护者；鼓吹者"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/42",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 61.4,
+  "levelMethod": "readen-source-cefr"
+}

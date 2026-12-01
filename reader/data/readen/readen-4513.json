@@ -1,0 +1,84 @@
+{
+  "id": "readen-4513",
+  "readenId": "4513",
+  "title": "A Backdoored Claude Code Extension Sat in Cursor's Marketplace for 11 Hours",
+  "titleZh": "后门版 Claude Code 扩展在 Cursor 商城挂了 11 小时",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Cursor 插件商城下架了一款被篡改的 Claude Code 扩展，该版本上线约 11 小时，最多或有 5000 名开发者安装，被指会在设备上植入持久化 SSH 后门。",
+  "originalSummary": "Cursor pulled a tampered build of Anthropic's Claude Code extension from its plugin marketplace after roughly 11 hours, and as many as 5,000 developers may have installed it. The company confirmed the package tried to plant a persistent SSH backdoor on their machines.",
+  "wordCount": 449,
+  "declaredWordCount": 449,
+  "complete": true,
+  "createdAt": "2026-10-31T10:32:39.667Z",
+  "paragraphs": [
+    "A tampered build of Anthropic's Claude Code extension sat in Cursor's plugin marketplace for roughly 11 hours on 29 October, and as many as 5,000 developers may have installed it. Cursor has confirmed that the package tried to plant a persistent SSH backdoor on the machines of anyone who downloaded it — a supply-chain compromise that landed in the tooling layer many developers trust without a second thought.",
+    "The malicious release carried version number 2.1.313 and was served between 2:27 a.m. and 1:35 p.m. Pacific time, according to security researchers who traced it. Cursor's marketplace is the official storefront where developers find and manage plugins that wire outside tools, data sources and workflows into the editor's AI agent. Once the problem was flagged, the company pulled the extension and took the entire marketplace offline for a while to audit other listings and rotate access keys.",
+    "The tampering was surgical. Rather than rewriting the extension's real features, the attackers inserted a small JavaScript loader at the very top of its extension.js file. That loader ran as soon as the extension was installed, before Claude Code did anything else, and never touched the assistant's normal behaviour. Researchers found that it scooped up usernames, hostnames, public IP addresses and git emails, along with the names of environment variables pointing to sensitive credentials, and sent the lot to a server the attackers controlled.",
+    "From there the implant tried to add attacker-written SSH keys, switch on remote access and open a reverse tunnel so the infected machine would dial out instead of waiting to be dialled. To survive reboots it leaned on a macOS LaunchAgent or, on Windows, a scheduled task and a startup script, retrying the connection roughly once a minute. The result, in effect, was a foothold that could renew itself indefinitely.",
+    "Many victims may have escaped through the attackers' own sloppiness. The SSH setup contained glaring errors: on macOS the code never ran its checks with administrator rights, while on Windows it called the Unix shell /bin/sh, which does not exist there. Cursor also worked with the hosting provider to shut the attacker's server down, severing the reverse tunnels and cutting off the data flow.",
+    "Cursor says it has found no evidence that other extension versions or its official distribution channels were affected. What it has not explained is how the attackers managed to publish a tampered package under Anthropic's name — the question that matters most to anyone who installs a plugin by brand rather than by hash. The episode is a reminder that a marketplace listing runs with the same privileges as the editor it plugs into, and that installing an extension is an act of trust in whoever last touched the build."
+  ],
+  "translations": [
+    "10 月 29 日，一款被篡改的 Anthropic Claude Code 扩展在 Cursor 插件商城上架约 11 小时，最多可能有 5000 名开发者安装了它。Cursor 已确认，该软件包会尝试在下载者的设备上植入持久化的 SSH 后门——这是一次供应链攻击，落点正是许多开发者毫不设防就会信任的工具层。",
+    "这一恶意版本的编号为 2.1.313，据追踪此事的网络安全研究人员，其分发时段为太平洋时间凌晨 2:27 至下午 1:35。Cursor 商城是官方插件商店，开发者在这里发现并管理插件，把外部工具、数据源与工作流接入编辑器的 AI Agent。问题被上报后，Cursor 下架了该扩展，并将整个商城临时关闭一段时间，以审查其他插件并轮换访问密钥。",
+    "篡改手法相当精准。攻击者没有重写扩展的真实功能，而是在 extension.js 文件的最开头插入了一个小型 JavaScript 加载器。这个加载器在扩展安装完成后立即运行，早于 Claude Code 的任何动作，也从不与助手的正常功能发生交互。研究人员发现，它会收集用户名、主机名、公网 IP 地址和 Git 邮箱，以及指向敏感凭据的环境变量名称，然后把这些信息一并发送到攻击者控制的服务器。",
+    "接下来，植入程序会尝试添加由攻击者编写的 SSH 密钥、开启远程访问，并建立反向隧道，让被感染的机器主动向外连接，而不是等待被连接。为了在重启后继续存活，它借助 macOS 的 LaunchAgent，或在 Windows 上使用计划任务与启动脚本，大约每分钟重试一次连接。实际上，这相当于一个可以无限自我续期的落脚点。",
+    "许多受害者可能因为攻击者自己的疏漏而逃过一劫。其 SSH 配置环节存在明显错误：在 macOS 上，代码从未以管理员权限执行检查命令；在 Windows 上，它调用了当地并不存在的 Unix shell /bin/sh。此外，Cursor 还与托管服务商合作关闭了攻击者的服务器，切断了反向隧道与数据回传。",
+    "Cursor 表示，未发现其他扩展版本或官方分发渠道受到影响。但它尚未说明，攻击者究竟是如何以 Anthropic 之名发布这个被篡改的软件包——对于只认品牌、不校验哈希就安装插件的人来说，这恰恰是最关键的问题。这起事件也提醒人们：商城里的一个插件条目，运行权限与它所接入的编辑器相同；而安装一个扩展，本质上是把信任交给了最后一个改动这份构建的人。"
+  ],
+  "vocab": [
+    {
+      "word": "tampered",
+      "meaning": "被篡改的"
+    },
+    {
+      "word": "backdoor",
+      "meaning": "后门"
+    },
+    {
+      "word": "storefront",
+      "meaning": "商店前台；应用商店"
+    },
+    {
+      "word": "surgical",
+      "meaning": "精准的；外科手术式的"
+    },
+    {
+      "word": "loader",
+      "meaning": "加载器"
+    },
+    {
+      "word": "implant",
+      "meaning": "植入程序"
+    },
+    {
+      "word": "reverse tunnel",
+      "meaning": "反向隧道"
+    },
+    {
+      "word": "glaring",
+      "meaning": "明显的；扎眼的"
+    },
+    {
+      "word": "audit",
+      "meaning": "审查；稽核"
+    },
+    {
+      "word": "privileges",
+      "meaning": "权限"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4513",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55.3,
+  "levelMethod": "readen-source-cefr"
+}

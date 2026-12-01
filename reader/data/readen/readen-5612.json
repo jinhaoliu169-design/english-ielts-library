@@ -1,0 +1,86 @@
+{
+  "id": "readen-5612",
+  "readenId": "5612",
+  "title": "The Division That Makes Samsung's Chips Is Squeezing the One That Sells Phones",
+  "titleZh": "三星内部的裂缝：卖芯片的赚钱，造手机的亏钱",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "三星 DX 部门员工在水原抗议奖金分配：DS（半导体）部门获特别经营绩效奖金（最高每人 6 亿韩元），DX 员工只得约 600 万韩元股票。DX 三季度营业亏损 8000 亿韩元，连续两季亏损，存储涨价推高了整机成本。",
+  "originalSummary": "Memory prices lifted the chip business and raised costs for phones and TVs. DX posted a second straight quarterly loss — and was left out of the special bonus.",
+  "wordCount": 337,
+  "declaredWordCount": 337,
+  "complete": true,
+  "createdAt": "2026-11-07T00:31:39.409Z",
+  "paragraphs": [
+    "Workers in Samsung Electronics' device division — the part that makes Galaxy phones, tablets, televisions and appliances — have been protesting over how performance bonuses were split, in a dispute that exposes a widening gap between the chip business and everything else.",
+    "The Donghaeng Union held a rally outside Samsung's Suwon campus on 5 November; organisers estimated about 10,000 people. The demands were specific: cash compensation, an apology over the earlier bonus decision, and a joint bargaining structure for the 2027 wage talks.",
+    "The grievance is straightforward. Samsung created a special performance bonus for the device solutions (DS) division, which makes semiconductors, and left the device experience (DX) division out of it. Under the agreement reached with other unions in May, DS employees could receive up to 600 million won each, funded by 10.5% of the division's operating profit. DX employees received Samsung stock worth roughly 6 million won.",
+    "The financial backdrop makes the politics harder. In results published on 29 October, DX posted third-quarter sales of 52.1 trillion won, up 8% on the previous quarter, and an operating loss of 800 billion won — its second consecutive quarterly loss. The memory business, meanwhile, is booming on higher chip prices.",
+    "Those two facts are connected, and the workers say so. Rising memory prices raise the cost of building phones, televisions and appliances, and Samsung has not sold enough extra units to offset the increase. The division that buys the chips is being squeezed by the division that makes them.",
+    "The dispute goes back to May, when Donghaeng walked out of the joint bargaining group on the grounds that talks were focused on semiconductors and did not represent DX staff. Management then reached a wage agreement with the other unions.",
+    "Union spokesperson Kim Bo-ra said the priority is less the size of the compensation than a channel for negotiating it, and warned that if the 2027 talks are again led by a DS-centred union, DX employees could go two years without being properly represented. A sixth union is now forming, which will make the company's bargaining table more crowded rather than simpler."
+  ],
+  "translations": [
+    "三星电子设备体验部门的员工一直在抗议绩效奖金的分配方式——这个部门负责 Galaxy 手机、平板、电视和家电。这场争议暴露出芯片业务与其他业务之间正在扩大的差距。",
+    "「同行工会」11 月 5 日在三星水原园区外举行集会，主办方估计约有 1 万人参加。诉求很具体：现金补偿、就此前奖金决定道歉，以及为 2027 年薪资谈判建立联合协商机制。",
+    "不满的原因很直接。三星为负责半导体的设备解决方案（DS）部门设立了特别经营绩效奖金，把设备体验（DX）部门排除在外。按 5 月与其他工会达成的协议，DS 员工每人最高可获 6 亿韩元，资金来源是该部门营业利润的 10.5%；而 DX 员工拿到的是价值约 600 万韩元的三星股票。",
+    "财务背景让这场政治更棘手。在 10 月 29 日公布的业绩中，DX 三季度销售额 52.1 万亿韩元、环比增长 8%，营业亏损却达 8000 亿韩元——连续第二个季度亏损。与此同时，存储业务正因芯片涨价而繁荣。",
+    "这两件事是相关的，员工也是这么说的。存储涨价抬高了手机、电视和家电的制造成本，而三星没能卖出足够多的额外销量来抵消。买芯片的部门，正在被造芯片的部门挤压。",
+    "争议可以追溯到 5 月。当时同行工会退出了联合谈判组织，理由是协商过于侧重半导体、未能代表 DX 员工。随后管理层与其他工会达成了薪资协议。",
+    "工会宣传负责人金宝拉表示，比起补偿金额，更重要的是建立一个可以就补偿进行协商的渠道。她警告说，如果 2027 年的谈判仍由以 DS 为中心的工会主导，DX 员工可能连续两年得不到充分代表。目前第六个工会正在筹建，这只会让公司的谈判桌更拥挤，而不是更简单。"
+  ],
+  "vocab": [
+    {
+      "word": "bonus",
+      "meaning": "奖金"
+    },
+    {
+      "word": "division",
+      "meaning": "（业务）部门"
+    },
+    {
+      "word": "consecutive",
+      "meaning": "连续的"
+    },
+    {
+      "word": "offset",
+      "meaning": "抵消"
+    },
+    {
+      "word": "grievance",
+      "meaning": "不满；申诉"
+    },
+    {
+      "word": "rally",
+      "meaning": "集会"
+    },
+    {
+      "word": "bargaining",
+      "meaning": "（劳资）谈判"
+    },
+    {
+      "word": "spokesperson",
+      "meaning": "发言人"
+    },
+    {
+      "word": "operating loss",
+      "meaning": "营业亏损"
+    },
+    {
+      "word": "squeeze",
+      "meaning": "挤压"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5612",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 56.9,
+  "levelMethod": "readen-source-cefr"
+}

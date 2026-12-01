@@ -1,0 +1,84 @@
+{
+  "id": "readen-5913",
+  "readenId": "5913",
+  "title": "Hackers Hit Supermarket Fridges. An EU Agency Warns Home Appliances Are Next",
+  "titleZh": "黑客先盯上了超市冷柜，欧盟机构警告家用电器是下一个",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "欧盟网络安全局执行主任莱帕萨尔警告：10–11 月至少 12 国超市制冷设备遭攻击（法国最重，数百家门店被迫丢弃易腐食品），下一步可能是路由器与各类家用电器。他呼吁把安全做进设计，而非事后补救。",
+  "originalSummary": "After attacks on supermarket refrigeration in 12 countries, ENISA's chief warns home appliances are next and argues security cannot be an afterthought.",
+  "wordCount": 257,
+  "declaredWordCount": 257,
+  "complete": true,
+  "createdAt": "2026-11-12T00:32:15.925Z",
+  "paragraphs": [
+    "The head of the European Union's cybersecurity agency has warned that household appliances could be the next target, after a wave of attacks on supermarket refrigeration in at least 12 European countries in October and November.",
+    "“Today it is refrigerators, tomorrow it might be routers, the day after tomorrow all kinds of home appliances,” Juhan Lepassaar, executive director of ENISA, told AFP in Brussels while presenting the agency's latest two-yearly report.",
+    "His argument is about where security sits in the design process. “Security should not and cannot be an afterthought,” he said, calling on manufacturers to build it in rather than patch it afterwards. “All security incidents are avoidable. The question is whether we are willing to invest the money to achieve that. Cybersecurity is not cheap.”",
+    "The stakes he describes are what make the subject more than an IT problem. Every service citizens depend on has a digital component, and if that component is unprotected it can be attacked. The worst case is not a warm fridge: it is police unable to reach a scene, fire services unable to respond, hospitals unable to operate, transport unable to move people safely.",
+    "France was hit hardest. On 11 and 12 October, hundreds of supermarkets were attacked; refrigerators and freezers rose above their safe temperatures, and stores had to throw away perishable stock.",
+    "Lepassaar welcomed the EU's forthcoming cybersecurity rules, due to take full effect next year, and a plan to double ENISA's staff and resources. Even so, he conceded, that would never be enough — but it is at least a start."
+  ],
+  "translations": [
+    "欧盟网络安全机构负责人警告：在 10 月至 11 月至少 12 个欧洲国家的超市制冷设备遭到攻击之后，家用电器可能成为下一个目标。",
+    "「今天被攻击的是冰箱，明天可能是路由器，后天可能是各种家用电器。」欧盟网络安全局（ENISA）执行主任约翰·莱帕萨尔在布鲁塞尔发布该机构最新一期两年报时对法新社说。",
+    "他的论点是关于安全在设计流程中的位置。「安全不应该、也不能是事后才考虑的问题。」他说，呼吁制造商把安全做进去，而不是等产品上市后再打补丁。「所有安全事件都是可以避免的。问题在于，我们是否愿意为此投入资金。网络安全并不便宜。」",
+    "他所描述的风险，让这件事不只是 IT 问题。公民依赖的每一项服务都含有数字化环节，而这段环节若未受保护，就可能被攻击。最坏的情况不是冰箱变暖：而是警察无法抵达现场、消防无法出动、医院无法运转、交通无法把人安全送达。",
+    "法国受影响最重。10 月 11 日至 12 日，数百家超市遭到攻击，冰箱与冷柜温度异常升高，门店不得不丢弃全部易腐食品。",
+    "莱帕萨尔对欧盟即将全面实施（明年生效）的网络安全法规表示欢迎，也欢迎把 ENISA 的人员与资源翻倍的计划。即便如此，他也承认这永远不够——但至少是个开始。"
+  ],
+  "vocab": [
+    {
+      "word": "refrigeration",
+      "meaning": "制冷（设备）"
+    },
+    {
+      "word": "appliance",
+      "meaning": "家用电器"
+    },
+    {
+      "word": "afterthought",
+      "meaning": "事后才想到的东西"
+    },
+    {
+      "word": "patch",
+      "meaning": "打补丁"
+    },
+    {
+      "word": "component",
+      "meaning": "组成部分"
+    },
+    {
+      "word": "perishable",
+      "meaning": "易腐的"
+    },
+    {
+      "word": "concede",
+      "meaning": "承认"
+    },
+    {
+      "word": "agency",
+      "meaning": "机构"
+    },
+    {
+      "word": "stake",
+      "meaning": "利害；风险"
+    },
+    {
+      "word": "avoidable",
+      "meaning": "可避免的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5913",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 58.1,
+  "levelMethod": "readen-source-cefr"
+}

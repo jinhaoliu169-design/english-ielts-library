@@ -1,0 +1,33 @@
+{
+  "id": "readen-4744",
+  "readenId": "4744",
+  "title": "Wealth Concentration Among Billionaires Reaches Record Levels in 2025",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "Breaking News English",
+  "reference": "Breaking News English",
+  "sourceUrl": "",
+  "sourceHome": "https://breakingnewsenglish.com/",
+  "summary": "2025年全球最富有的500人财富激增2.2万亿美元，达到11.9万亿美元的总净值。然而，这种财富高度集中的现象引发了国际慈善组织和专家对不平等加剧、社会不稳定和气候危机的担忧。",
+  "originalSummary": "2025年全球最富有的500人财富激增2.2万亿美元，达到11.9万亿美元的总净值。然而，这种财富高度集中的现象引发了国际慈善组织和专家对不平等加剧、社会不稳定和气候危机的担忧。",
+  "wordCount": 189,
+  "declaredWordCount": 193,
+  "complete": true,
+  "createdAt": "2026-02-24T04:00:00.000Z",
+  "paragraphs": [
+    "The world's richest people saw their wealth skyrocket in 2025. According to the investment bank UBS, the 500 richest people on Earth amassed an additional $2.2 trillion last year. Their stratospheric earnings increased their collective net worth to $11.9 trillion. The Bloomberg Billionaires Index reports that eight multi-billionaires topped the mega-rich list and accounted for a quarter of the gains. These included Elon Musk, Jeff Bezos, Larry Ellison, and Larry Page. The Guardian newspaper said the gains were \"bolstered\" by Donald Trump's 2024 election victory, \"and booming markets in cryptocurrencies, equities and metals\".",
+    "Many organizations were less than impressed at the accumulation of the world's wealth in so few hands. The international charity Oxfam highlighted the growing disparity in wealth. It said: \"Inequality is a deliberate policy choice. Despite record wealth at the top, public wealth is stagnating, even declining, and debt distress is growing. Inequality rips away life opportunities and rights from the majority of citizens, sparking poverty, hunger, resentment, distrust, and instability.\"",
+    "British climate scientist Bill McGuire warned that \"if the monstrous political-economic system that is tearing our planet...and its people apart isn't brought to its knees, then humanity will be\"."
+  ],
+  "translations": [],
+  "vocab": [],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/4744",
+  "levelScore": 40,
+  "levelMethod": "readen-source-cefr"
+}

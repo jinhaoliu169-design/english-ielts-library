@@ -1,0 +1,92 @@
+{
+  "id": "readen-5895",
+  "readenId": "5895",
+  "title": "BMI alternative for identifying obesity ‘could prevent misdiagnosis in millions’",
+  "titleZh": "识别肥胖的 BMI 替代方案「或可避免数百万人的误诊」",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "社会",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/society/2026/nov/11/bmi-alternative-obesity-diagnosis-body-mass-index",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "专家表示，将身体质量指数与其他测量指标和检查结合起来，有望带来更好的诊疗与结果",
+  "originalSummary": "Combining body mass index with other measurements and tests would lead to better care and outcomes, experts say",
+  "wordCount": 617,
+  "declaredWordCount": 619,
+  "complete": true,
+  "createdAt": "2026-11-11T16:00:53.000Z",
+  "paragraphs": [
+    "An alternative to BMI for diagnosing obesity could prevent misdiagnosis in millions of people worldwide, according to doctors who found it more accurately distinguished healthy people from those with harmful excess body fat.",
+    "Medical experts have long considered body mass index a blunt instrument for defining obesity, leading to concerns that substantial numbers of people with excess body fat are missed while others who are healthy are wrongly diagnosed.",
+    "The new approach, which combines BMI with other body measurements and organ function tests, suggests BMI alone misses obesity in 5-9% of adults, while wrongly diagnosing the condition in as many as 3%.",
+    "“This misclassification can account for tens of millions of people, so the inaccuracy of BMI is a big problem at scale and also for individuals,” said Francisco Rubino, a professor of metabolic and bariatric surgery at King’s College London.",
+    "BMI is calculated by dividing weight in kilograms by height in metres squared. About 1.6 billion people worldwide are classified as overweight, meaning their BMI falls between 25 and 29.9, and nearly a billion with a BMI of 30 or more are considered obese. Two-thirds of adults in the UK and more than 70% of adults in the US are overweight or obese based on BMI alone.",
+    "Rubino and his colleagues drew on health records from more than 800,000 people in the UK, US, China and Spain to test a diagnostic approach for obesity that he and other world experts proposed last year in a Lancet Commission report. They used the records to track people’s health for up to 15 years.",
+    "Under the new definition, someone with a BMI over 40 is considered obese, but doctors check people with a lower BMI for excess body fat by looking at their waist measurement.",
+    "A BMI of 30-plus with a raised waist measurement or waist-to-height ratio counts as obese, as does a BMI from 25 to 29.9 if waist measurement and waist-to-height ratio are high. In most countries, a raised waist measurement means more than 102cm (40in) for men and 88cm for women, while thresholds for a high waist-to-height ratio are about 0.57.",
+    "In a second step of the diagnosis, doctors distinguish between clinical obesity, meaning an active disease where excess body fat is already impairing organ function, and pre-clinical obesity, where the extra fat is a health risk but has yet to cause problems.",
+    "Obesity levels rose only slightly overall under the new definition, and only a quarter to a third of obese people, or 5% to 10% of the wider population, who had clinical obesity and a substantially higher risk of death.",
+    "The approach allows doctors to distinguish between healthy and sick people who have the same BMI. Three people with a BMI of 32, for example, would all be classed as obese but would have very different diagnoses. One might have no excess body fat and be healthy, another could have excess fat but no organ dysfunction and have pre-clinical obesity, and the third could have excess fat and organ dysfunction and be clinically obese.",
+    "Writing in Nature, the scientists describe how some people with a high BMI were not obese under the new definition and actually had a lower mortality risk than others considered healthy. Reassuringly, 80% to 90% of people with pre-clinical obesity did not progress to clinical obesity, or active disease, in the next 10 years.",
+    "The approach makes the process more complex for clinicians, but Rubino said people should be diagnosed for obesity at the individual level to ensure the best healthcare, whether that involved lifestyle advice, GLP-1 weight loss drugs or surgery.",
+    "“We can optimise our interventions and ultimately make better use of our resources with more safety, more efficacy,” he said. “If you ask if I think this should be employed in the clinic, I think absolutely, yes.”"
+  ],
+  "translations": [
+    "一些医生发现，一种诊断肥胖的 BMI 替代方案能更准确地区分健康人与体脂过量有害的人。他们认为，这种方案可在全球范围内避免数百万人的误诊。",
+    "长期以来，医学专家一直认为身体质量指数是界定肥胖的一种粗糙工具，这让人担心大量体脂过量者被漏诊，而另一些健康人却被误诊。",
+    "这套新方法把 BMI 与其他身体测量指标和器官功能检查结合起来。研究显示，单用 BMI 会漏诊 5% 至 9% 的成人肥胖，还会把多达 3% 的人误诊为肥胖。",
+    "「这种错误分类可能涉及数千万人，所以 BMI 的不准确在群体层面是个大问题，对个人也是如此，」伦敦国王学院代谢与减重外科教授 Francisco Rubino 说。",
+    "BMI 的计算方式是用体重（公斤）除以身高（米）的平方。全球约有 16 亿人被归为超重，即 BMI 在 25 至 29.9 之间；还有近 10 亿人 BMI 达到 30 或以上，被视为肥胖。仅以 BMI 衡量，英国三分之二的成人和美国超过 70% 的成人属于超重或肥胖。",
+    "Rubino 及其同事调取了英国、美国、中国和西班牙 80 多万人的健康记录，用来检验他与其他国际专家去年在《柳叶刀》委员会报告中提出的肥胖诊断方法。他们利用这些记录追踪受试者的健康状况，最长追踪 15 年。",
+    "按照新定义，BMI 超过 40 即视为肥胖；对 BMI 较低的人，医生会通过腰围来检查是否存在体脂过量。",
+    "BMI 达到 30 以上且腰围或腰高比偏高，即算肥胖；BMI 在 25 至 29.9 之间但腰围和腰高比都偏高，同样算肥胖。在多数国家，男性腰围超过 102cm（40in）、女性超过 88cm 即属腰围偏高，腰高比偏高的阈值约为 0.57。",
+    "诊断的第二步，是区分临床肥胖与临床前肥胖：前者是一种活动性疾病，过量体脂已经损害器官功能；后者是多余脂肪构成健康风险，但尚未引发问题。",
+    "在新定义下，肥胖率总体只略有上升；只有四分之一到三分之一的肥胖者（约占总人口的 5% 至 10%）属于临床肥胖，死亡风险明显更高。",
+    "这套方法让医生能够区分 BMI 相同但健康与患病的人。例如，三个 BMI 都是 32 的人都会被归为肥胖，但诊断结果可能大不相同：一人可能没有体脂过量，身体健康；另一人可能体脂过量但器官功能正常，属于临床前肥胖；第三人则可能体脂过量且器官功能受损，属于临床肥胖。",
+    "科学家们在《自然》杂志上写道，一些 BMI 偏高的人在新定义下并不属于肥胖，其死亡风险实际上还低于其他被视为健康的人。令人欣慰的是，80% 至 90% 的临床前肥胖者在随后 10 年内没有进展为临床肥胖（即活动性疾病）。",
+    "这套方法让临床医生的诊断流程更复杂，但 Rubino 表示，应当在个体层面为人们诊断肥胖，以确保获得最佳医疗照护，无论方式是生活方式建议、GLP-1 减重药物还是手术。",
+    "「我们可以优化干预措施，最终更安全、更有效地利用资源，」他说。「如果你问我这是否应该用于临床，我认为绝对应该。」"
+  ],
+  "vocab": [
+    {
+      "word": "alternative",
+      "meaning": "替代方案"
+    },
+    {
+      "word": "misdiagnosis",
+      "meaning": "误诊"
+    },
+    {
+      "word": "distinguish",
+      "meaning": "区分"
+    },
+    {
+      "word": "blunt",
+      "meaning": "不精确的"
+    },
+    {
+      "word": "substantial",
+      "meaning": "大量的"
+    },
+    {
+      "word": "clinical",
+      "meaning": "临床的"
+    },
+    {
+      "word": "impair",
+      "meaning": "损害"
+    },
+    {
+      "word": "mortality",
+      "meaning": "死亡率"
+    }
+  ],
+  "author": "Ian Sample Science editor",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/society/2026/nov/11/bmi-alternative-obesity-diagnosis-body-mass-index",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5895",
+  "levelScore": 74.9,
+  "levelMethod": "readen-source-cefr"
+}

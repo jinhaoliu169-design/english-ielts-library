@@ -1,0 +1,27 @@
+{
+  "id": "42935384-e40d-431d-be0d-bfe8f8ccea23",
+  "title": "International Space Station Crew Rotation and Return Delays",
+  "titleZh": "本文报道了国际空间站的人员轮换，包括新机组发射和因技术问题滞留九个月的两名宇航员返回计划。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "Englio",
+  "reference": "Englio",
+  "sourceUrl": "https://englio.ai/article/42935384-e40d-431d-be0d-bfe8f8ccea23",
+  "sourceHome": "https://englio.ai",
+  "summary": "本文报道了国际空间站的人员轮换，包括新机组发射和因技术问题滞留九个月的两名宇航员返回计划。",
+  "wordCount": 186,
+  "declaredWordCount": 176,
+  "complete": true,
+  "createdAt": "2026-02-23T14:08:38.676427+00:00",
+  "paragraphs": [
+    "The replacement crew for the International Space Station was launched late Friday, paving the way for the return home of Butch Wilmore and Suni Williams, two NASA astronauts stuck on the space station for nine months.",
+    "The SpaceX Falcon 9 rocket lifted off at 7:03 p.m. from NASA’s Kennedy Space Center in Florida carrying Crew-10 members: NASA’s Anne McClain and Nichole Ayers, Japan’s Takuya Onishi and Russia’s Kirill Peskov. The crew is part of a routine six-month rotation.",
+    "Crew-10 and the Dragon spacecraft are expected to reach the space station around 11:30 p.m. Saturday.",
+    "Returning to Earth alongside Wilmore and Williams will be NASA astronaut Nick Hague and Russian cosmonaut Aleksandr Gorbunov. Their return is scheduled for Wednesday, to allow for an overlap of the two crews to brief the new team.",
+    "Wilmore and Williams arrived aboard the International Space Station in June 2024 and expected to stay in space for about 10 days. But their return was delayed after mechanical issues with their spacecraft, which, after weeks of troubleshooting was subsequently sent back to Earth without them. Their return was continually pushed back due to other technical delays."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 21.87,
+  "levelMethod": "full-text-cefr-v1"
+}

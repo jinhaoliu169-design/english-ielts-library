@@ -1,0 +1,86 @@
+{
+  "id": "readen-6028",
+  "readenId": "6028",
+  "title": "Korea's Top Tax-Exam Scorer Admits Using AI; Every National Exam Is Now Under Review",
+  "titleZh": "韩国税务师考试第一名承认用 AI 作弊，今年所有国考被全面调查",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "韩国第 63 届税务师考试第一名承认用微型摄像头拍题、发给 AI 获取答案，成绩将被取消并禁考五年。因他在注册会计师首轮考试中也用了同样手法，政府决定全面调查今年所有国家资格考试，并将在年内出台防作弊措施，包括红外探测设备与智能眼镜禁令。",
+  "originalSummary": "Korea's top tax-accountant scorer used a micro camera and an AI model. The government will now audit every national qualification exam held this year.",
+  "wordCount": 348,
+  "declaredWordCount": 348,
+  "complete": true,
+  "createdAt": "2026-11-16T01:46:52.242Z",
+  "paragraphs": [
+    "The candidate who placed first in Korea's 63rd tax accountant examination has admitted using AI to cheat. The government's response has been to widen the problem: it will now investigate every national qualification examination held this year.",
+    "The score will be cancelled and the candidate barred from the exam for five years. He has also said he used the same method in the first round of the certified public accountant examination, which is why the review is not confined to one test.",
+    "How he did it is the part that alarmed examiners. According to his account to a lawyer, he photographed the questions with a micro camera and sent the images to an AI model for the answers. He says he used this method in both the April and July sittings.",
+    "The results are what drew attention. In the first round, which is multiple choice, he got 159 of 160 questions right: 97.5 in the finance paper, full marks in the introductions to tax law and accounting, and full marks in commercial law. That level of consistency is unusual enough that people began posting online asking whether he had used AI hardware.",
+    "The labour ministry and related agencies now plan a set of measures within the year: infrared detectors for exam venues, a clear prohibition on carrying or using smart devices such as smart glasses together with stated penalties, more training for invigilators in recognising such equipment, stronger on-site monitoring, and online and offline reporting channels for people who suspect cheating.",
+    "A joint working group will also review the certification system as a whole, rather than treating this as one dishonest candidate.",
+    "The detail worth noticing is how small the hardware has become. A phone in a pocket is easy to ban; a camera the size of a button, paired with a model that can answer multiple-choice questions faster than a person can read them, defeats the assumptions that most exam security is built on. The measures announced so far are mostly about detection — which suggests the response will be an arms race rather than a rule that settles the matter."
+  ],
+  "translations": [
+    "韩国第 63 届税务师考试的第一名承认利用 AI 作弊。政府的反应是把问题放大来看：全面调查今年举行的所有国家资格考试。",
+    "他的成绩将被取消，并五年内不得参加该考试。他还表示，在注册会计师考试的第一轮中也用了同样的手法——这就是调查不只限于一场考试的原因。",
+    "他是怎么做到的，才是让考务方警觉的部分。按他向律师的陈述，他用微型摄像头拍下考题，把照片发给 AI 模型获取答案。他说自己在 4 月与 7 月的两轮考试中都用过这个方法。",
+    "引起注意的是成绩。第一轮是选择题，他 160 题只错 1 题：财政学科目 97.5 分，税法学概论与会计学概论满分，商法也满分。这种稳定程度太不寻常，随后就有网友开始怀疑他是否使用了 AI 设备。",
+    "劳动部与相关机构计划在年内推出一整套措施：在考场配置红外探测设备；明确禁止携带或使用智能眼镜等智能设备，并写明处罚标准；增加监考人员识别这类设备的培训时间；加强现场监控；以及开设线上线下的举报渠道，供人举报可疑的作弊行为。",
+    "此外还将成立联合工作组，对认证体系整体做一次检查，而不是把它当成一个不诚实的考生来处理。",
+    "真正值得注意的是硬件已经变得多小。口袋里的手机容易禁；而一颗纽扣大小的摄像头，配上一个答题速度比人读题还快的模型，恰好绕过了多数考场安防所依赖的前提假设。目前已公布的措施大多是关于「检测」的——这说明接下来的应对会是一场军备竞赛，而不是一条能了结此事的规则。"
+  ],
+  "vocab": [
+    {
+      "word": "candidate",
+      "meaning": "考生"
+    },
+    {
+      "word": "bar",
+      "meaning": "禁止（参加）"
+    },
+    {
+      "word": "sitting",
+      "meaning": "考次"
+    },
+    {
+      "word": "multiple choice",
+      "meaning": "选择题"
+    },
+    {
+      "word": "invigilator",
+      "meaning": "监考人员"
+    },
+    {
+      "word": "infrared",
+      "meaning": "红外的"
+    },
+    {
+      "word": "prohibition",
+      "meaning": "禁令"
+    },
+    {
+      "word": "certification",
+      "meaning": "认证（体系）"
+    },
+    {
+      "word": "arms race",
+      "meaning": "军备竞赛"
+    },
+    {
+      "word": "consistency",
+      "meaning": "稳定性；一致程度"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6028",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 46.9,
+  "levelMethod": "readen-source-cefr"
+}

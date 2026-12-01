@@ -1,0 +1,110 @@
+{
+  "id": "readen-6680",
+  "readenId": "6680",
+  "title": "Lowering fuel-efficiency standards for cars could cost Americans more, not save them money",
+  "titleZh": "降低汽车燃油效率标准可能让美国人花更多钱，而不是省钱",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/lowering-fuel-efficiency-standards-for-cars-could-cost-americans-more-not-save-them-money-295706",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "Trump 政府近来的一项政策变化，建立在对消费者如何看待燃油效率和便利性的错误假设之上。",
+  "originalSummary": "A recent Trump administration policy change was based on incorrect assumptions about consumers’ views on fuel efficiency and convenience.",
+  "wordCount": 933,
+  "declaredWordCount": 954,
+  "complete": true,
+  "createdAt": "2026-11-19T13:40:54.000Z",
+  "paragraphs": [
+    "When looking to purchase a car, many people hesitate to buy one that could reduce their fuel costs, even when gas prices are high. The Trump administration has made that decision more complex for consumers.",
+    "Cars with lower fuel costs tend to be more expensive to purchase, may be inconvenient to refuel or may have less trunk space. Conventional gasoline engine models often have lower up-front prices and standard features, including easy refueling and cargo space, which keeps consumers buying them.",
+    "Since taking office, the Trump administration has eliminated limits on greenhouse gas emissions from vehicles and rolled back future standards for vehicle fuel efficiency, allowing future passenger vehicles to consume more gas per mile traveled than what would have been allowed under existing rules. The administration claimed those actions would save people money.",
+    "Specifically, the administration said the fact that it’s cheaper to build less-efficient cars would mean consumers would pay prices so low that the savings would offset any additional costs for fuel over the life of the car.",
+    "However, the article we recently published in the journal Science explains that the administration’s decision is based on several flawed assumptions, including how much buyers care about their cars’ future fuel costs. We found that the administration’s regulation changes will leave U.S. car buyers worse off because they will spend far more on gas relative to the up-front price savings, especially if gasoline prices remain high for a long period.",
+    "Take a look at two comparable cars: a gas-powered 2026 Toyota Corolla and a 2026 Toyota Corolla hybrid powered with a combination of gas and electricity. The base model hybrid costs $1,800 more to buy than the base model gas-powered car.",
+    "The gas car has an average fuel efficiency of 34 miles per gallon; the hybrid’s is 50 miles per gallon. To drive the same distance, the hybrid’s increased efficiency saves $550 a year in fuel costs, assuming gas costs $4 per gallon.",
+    "So after about three years and a few months, the gas savings of the Toyota hybrid will have evened out its higher purchase price. Some cars take longer to break even: The fuel savings from a Honda Accord hybrid will take about eight years. But the average car is nearly 13 years old – meaning fuel savings will continue for a decade after the owner has broken even on the higher sticker price.",
+    "In its analysis of the economic effects of the loosened restrictions, the U.S. Environmental Protection Agency assumed that consumers sacrifice valuable vehicle features when buying a more fuel-efficient vehicle.",
+    "For instance, the agency pointed to people being annoyed by certain fuel-saving technologies such as stop-start ignition, which shuts off the engine at a red light in certain types of vehicles, or the difficulty of charging an electric vehicle away from home. It projected that people prefer cars without stop-start ignition and without the need to charge batteries.",
+    "Furthermore, the EPA assumed that gasoline prices would never exceed $3.50 per gallon, a level far lower than current average prices. While the EPA agreed that a less-fuel-efficient car would cost more to refuel, it also claimed that consumers would lose about 75% to 79% of those fuel cost savings because of unhappiness with certain fuel-saving technologies or the inconvenience of refueling electric vehicles.",
+    "However, after reviewing studies on how much people value different attributes of various vehicles, we found the evidence showed consumers would be willing to pay only 17% to 31% of those additional fuel costs.",
+    "Therefore, while consumers would pay a lower up-front purchase price if fuel-efficiency standards remained high, they would not find enough value in desirable features on the cars to make up for higher recurring spending on gasoline. And that does not even consider the environmental costs, including damage associated with greenhouse gas emissions, which is influencing U.S. car buyers’ choices.",
+    "In fact, given the recent improvement in features of EVs and charging infrastructure, we believe that the agencies may have overestimated those costs by even more. Many current new EVs have around 300 miles of range before needing to be recharged. That’s much farther than cars available even five years ago.",
+    "Making matters more difficult for consumers is the fact that recent presidents have sent mixed messages to automakers.",
+    "The Obama administration set aggressive standards for improving fuel economy and reducing greenhouse gas emissions.",
+    "The first Trump administration rolled back those standards. The Biden administration not only reinstated the Obama standards but went beyond them, requiring further increases in fuel efficiency and emissions reductions.",
+    "The second Trump administration’s moves to reverse the Biden standards have left automakers unclear about how to develop long-term plans for what to build and sell. That planning happens years in advance.",
+    "In 2025, when Trump discontinued federal tax subsidies to help people buy electric cars, automakers stopped building as many. With the fuel-efficiency changes, many automakers have shifted away from introducing new EV models and toward promoting gasoline models.",
+    "Fewer electric cars makes it more challenging for people to buy them. In the U.S., according to September 2026 sales data, all-electric cars account for about 7% of new car sales – while in China, where electric cars abound and are subsidized by the government, around 40% of new cars people bought in 2026 were all-electric.",
+    "Our work finds that eliminating the greenhouse gas emissions standards and weakening the fuel-efficiency rules will bring Americans more pain at the pump and hurt people’s wallets, making living less affordable.",
+    "Benjamin Paul Leard is affiliated with the University of Tennessee and Resources for the Future.",
+    "Joshua Linn receives funding from the Alfred P. Sloan Foundation. He is affiliated with the University of Maryland and Resources for the Future."
+  ],
+  "translations": [
+    "在买车时，许多人会犹豫要不要买一辆能降低燃油成本的车，即便油价高企也是如此。而 Trump 政府让消费者的这个决定变得更加复杂。",
+    "燃油成本较低的车往往售价更高，加油可能不方便，后备厢也可能更小。传统汽油发动机车型的前期价格通常更低，而且具备加油方便、载物空间充裕等标准配置，这让消费者继续选择它们。",
+    "自上任以来，Trump 政府取消了车辆温室气体排放限制，并回撤了未来的车辆燃油效率标准，使未来的乘用车每英里油耗可以高于现行规则本应允许的水平。该政府声称这些举措能帮人们省钱。",
+    "具体而言，该政府表示，生产效率较低的车成本更低，这意味着消费者支付的价格会低到足以抵消车辆整个使用周期内多出的燃油开支。",
+    "然而，我们最近发表在《Science》期刊上的文章指出，该政府的决定建立在若干错误假设之上，其中包括买家对其车辆未来燃油成本的在意程度。我们发现，该政府的监管调整将让美国购车者处境更差，因为相对于前期省下的车价，他们将在汽油上花得多得多，尤其是在油价长期高企的情况下。",
+    "来看看两辆可比车型：一辆汽油动力的2026款 Toyota Corolla，和一辆油电混合的2026款 Toyota Corolla 混动版。混动版基础车型比汽油版基础车型贵1,800美元。",
+    "汽油车的平均燃油效率为每加仑34英里，混动版为每加仑50英里。假设汽油价格为每加仑4美元，行驶相同距离时，混动版更高的效率每年可节省550美元燃油费用。",
+    "因此大约三年零几个月后，这辆 Toyota 混动车省下的油钱就能追平它更高的购车价。有些车需要更长时间才能回本：Honda Accord 混动版要靠省油回本大约需要八年。但一辆车的平均车龄接近13年——也就是说，车主在收回更高的标价差额之后，省的油钱还会继续进账十年。",
+    "在分析放松限制的经济影响时，美国国家环境保护局（EPA）假设，消费者在购买更省油的车时会牺牲有价值的车辆功能。",
+    "例如，该机构指出，人们会因某些省油技术而烦恼，比如部分车型上红灯时会熄火的启停系统，或是在家以外的地方给电动车充电的困难。它推断人们更喜欢没有启停系统、也无需充电的车。",
+    "此外，EPA 还假设汽油价格永远不会超过每加仑3.50美元，这一水平远低于当前的平均价格。虽然 EPA 承认燃油效率较低的车加油更费钱，但它同时声称，由于对某些省油技术不满或给电动车补能不便，消费者会损失其中约75%至79%的燃油节省。",
+    "然而，在梳理了有关人们如何评价各类车辆不同属性的研究后，我们发现证据显示，消费者在意的这些功能，其价值只相当于额外燃油成本的17%至31%。",
+    "因此，尽管标准放松让消费者支付了更低的前期购车价格，但他们在车辆那些合意功能上获得的价值，并不足以弥补汽油上不断增加的支出。而这还没有把环境成本算进去，其中包括温室气体排放造成的损害，而这一因素正影响着美国购车者的选择。",
+    "事实上，考虑到电动车功能和充电基础设施近来的改善，我们认为这些机构可能把上述代价高估得更多。如今许多新款电动车的续航约为300英里才需充电，这比五年前市面上的车要远得多。",
+    "让消费者更难办的是，最近几任总统向汽车制造商发出了混乱的信号。",
+    "奥巴马政府制定了提高燃油经济性、减少温室气体排放的激进标准。",
+    "第一届 Trump 政府回撤了这些标准。拜登政府不仅恢复了奥巴马时期的标准，还更进一步，要求继续提高燃油效率并进一步减排。",
+    "第二届 Trump 政府推翻拜登标准的举动，让汽车制造商不清楚该如何为生产和销售制定长期规划。而这类规划要提前数年做出。",
+    "2025年，当 Trump 取消帮助人们购买电动汽车的联邦税收补贴后，汽车制造商减少了电动车产量。随着燃油效率规则的改变，许多厂商已从推出新的电动车型转向主推汽油车型。",
+    "电动车变少，让人们购买电动车更加困难。在美国，根据2026年9月的销售数据，纯电动车约占新车销量的7%；而在电动车随处可见、并享有政府补贴的中国，人们2026年购买的新车中约有40%是纯电动车。",
+    "我们的研究发现，取消温室气体排放标准并削弱燃油效率规则，会让美国人在加油站承受更多痛苦、伤害人们的钱包，让生活变得更加难以负担。",
+    "Benjamin Paul Leard 隶属于田纳西大学（University of Tennessee）和未来资源研究所（Resources for the Future）。",
+    "Joshua Linn 获得 Alfred P. Sloan 基金会的资助。他隶属于马里兰大学（University of Maryland）和未来资源研究所（Resources for the Future）。"
+  ],
+  "vocab": [
+    {
+      "word": "hybrid",
+      "meaning": "混合动力"
+    },
+    {
+      "word": "break even",
+      "meaning": "回本"
+    },
+    {
+      "word": "range",
+      "meaning": "续航里程"
+    },
+    {
+      "word": "mixed messages",
+      "meaning": "矛盾信号"
+    },
+    {
+      "word": "aggressive",
+      "meaning": "激进的"
+    },
+    {
+      "word": "in advance",
+      "meaning": "提前"
+    },
+    {
+      "word": "subsidy",
+      "meaning": "补贴"
+    },
+    {
+      "word": "challenging",
+      "meaning": "艰巨的"
+    }
+  ],
+  "author": "Benjamin Paul Leard, Associate Professor of Economics, University of Tennessee",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/lowering-fuel-efficiency-standards-for-cars-could-cost-americans-more-not-save-them-money-295706",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6680",
+  "levelScore": 57,
+  "levelMethod": "readen-source-cefr"
+}

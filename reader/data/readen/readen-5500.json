@@ -1,0 +1,81 @@
+{
+  "id": "readen-5500",
+  "readenId": "5500",
+  "title": "Proud as a peacock: bird that broke into Brisbane home reunited with owners",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "环境",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/environment/2026/nov/06/proud-as-a-peacock-community-effort-sees-bird-that-broke-into-brisbane-home-reunited-with-owners",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Hex was found in an Alexandra Hills home last week admiring himself in the bathroom mirror. Since then, a whole-of-suburb search has been under way",
+  "originalSummary": "Hex was found in an Alexandra Hills home last week admiring himself in the bathroom mirror. Since then, a whole-of-suburb search has been under way",
+  "wordCount": 440,
+  "declaredWordCount": 451,
+  "complete": true,
+  "createdAt": "2026-11-06T03:34:13.000Z",
+  "paragraphs": [
+    "A pet peacock that went on the run after breaking into a Brisbane couple’s house has been reunited with its owners after a week-long chase and a brush with death.",
+    "Alexandra Hills couple Geoff and Delwyn Ballantyne went out for a coffee last week and returned to find Hex the peacock admiring himself in their bathroom mirror.",
+    "The large bird was evicted by wildlife officers and released into nearby bushland. He’s been popping up in back yards ever since, sparking a suburb-wide hunt by hundreds of locals tracking his movements on social media.",
+    "Hex was captured in a residential yard at Alexandra Hills on Thursday. But his owners, local tattoo artist Elliot Ross and his partner Cassie Alexander, were horrified to find he’d collected half a dozen ticks during his time on the run.",
+    "Related: Peacock found in couple’s Brisbane bathroom leads to creative bid to reunite bird with tattoo artist",
+    "They took the peacock to a 24-hour veterinary hospital but the news wasn’t good.",
+    "“We left the clinic with very heavy hearts … genuinely unsure whether we’d see our beautiful boy again,” Alexander said.",
+    "“But they decided to try an antiserum normally used for dogs, which has also been successful in treating other animals, and Hex has responded amazingly.”",
+    "Hex subsequently returned home and was reunited with peahen Nyx, who potentially wasn’t meeting his romantic needs.",
+    "“When it’s breeding season they say it’s good to have two females or the males can go looking elsewhere. We did have another female coming this weekend but I guess we were too late,” Ross said on Friday.",
+    "Friend Jordy Barker was the one who captured Hex.",
+    "“I haven’t caught a peacock before but I used to live on a farm and had to catch turkeys and chickens all the time,” she said. “It was just like catching a turkey.”",
+    "Ross said “we had cornered him and used blankets to cover his escape”.",
+    "Then “Jordy just dived in and grabbed him by his legs. He was going ballistic but she held on. She has no fear.”",
+    "Griffith University professor emeritus Darryl Jones, an urban ecologist and author of Wild Neighbours, has studied how birds respond to their reflections.",
+    "He said earlier this week that Hex might have been lonely – not necessarily looking for love.",
+    "“Most birds would see it as a rival or a threat or something like that, and usually fight it. But this bird might be just lonely,” he said.",
+    "“It’s pretty unusual for two males to be hanging out together, but they will sometimes. Peacocks are not that smart. He might be dumb – but he knows what a female looks like.”"
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "reunite",
+      "meaning": "重聚"
+    },
+    {
+      "word": "evict",
+      "meaning": "驱逐"
+    },
+    {
+      "word": "spark",
+      "meaning": "引发"
+    },
+    {
+      "word": "horrify",
+      "meaning": "使震惊"
+    },
+    {
+      "word": "veterinary",
+      "meaning": "兽医的"
+    },
+    {
+      "word": "subsequently",
+      "meaning": "随后"
+    },
+    {
+      "word": "corner",
+      "meaning": "困住"
+    },
+    {
+      "word": "rival",
+      "meaning": "对手"
+    }
+  ],
+  "author": "Tracey Ferrier",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/environment/2026/nov/06/proud-as-a-peacock-community-effort-sees-bird-that-broke-into-brisbane-home-reunited-with-owners",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5500",
+  "levelScore": 41.3,
+  "levelMethod": "readen-source-cefr"
+}

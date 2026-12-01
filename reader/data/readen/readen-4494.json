@@ -1,0 +1,84 @@
+{
+  "id": "readen-4494",
+  "readenId": "4494",
+  "title": "Microsoft's AI Spending Forecast Slips, a Rarity Among Cloud Giants",
+  "titleZh": "云巨头中少见的例外：微软 AI 支出预期不升反降",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软把 2026 年资本开支预期下调 50 亿美元至约 1700 亿美元，原因是部分第三方 GPU 算力合同延期至 2027 年。季度营收同比增长 19%，Azure 增长 48%，盘后股价涨约 3%。",
+  "originalSummary": "Microsoft cut its 2026 capital spending forecast by $5 billion to about $170 billion after some third-party GPU contracts slipped into 2027. Quarterly revenue rose 19% and Azure grew 48%, sending the shares up about 3% after hours.",
+  "wordCount": 401,
+  "declaredWordCount": 401,
+  "complete": true,
+  "createdAt": "2026-10-29T04:31:23.551Z",
+  "paragraphs": [
+    "Microsoft has trimmed its capital spending forecast for 2026, a rare downward revision for a company at the center of the artificial intelligence build-out. On the company's earnings call, chief financial officer Amy Hood said Microsoft now expects capital expenditures of about $170 billion this year, some $5 billion below the $175 billion it had previously projected. The cut is not a retreat from AI. It is a question of timing: computing capacity that Microsoft had counted on from outside suppliers will arrive later than planned, pushing a slice of that spending into a later period.",
+    "The company had expected to secure additional capacity from third-party providers, but some contracts for GPU compute — the processing power used to train and run AI models — slipped into the second half of Microsoft's fiscal 2027 year, which corresponds to the first half of calendar 2027. Such deals are likely to involve other vendors renting out AI cloud services built on Nvidia's chips. Because the delayed hardware is still coming, Microsoft expects capital expenditures to accelerate in the back half of the fiscal year, once the equipment starts to land.",
+    "The revision arrives at an uneasy moment for the industry. Cloud providers are pouring money into infrastructure — data centers, power supplies and processors — at a pace that has left investors wondering how soon any of it will translate into profit. Microsoft's guidance drew particular attention last quarter because the company did not raise its capital expenditure outlook, in contrast with cloud rivals that have kept increasing their AI budgets. A slightly smaller number is, for once, what the market wanted to see.",
+    "The rest of the quarterly report was harder to argue with. Revenue for the three months to Sept. 30 rose 19% from a year earlier to $92.3 billion. Azure, Microsoft's cloud unit, grew 48% to more than $33 billion, ahead of what Wall Street had forecast.",
+    "Investors responded warmly to the mix of solid growth and a marginally lower spending number. The shares rose about 3% in after-hours trading once the call finished, a sign that the market is currently more worried about runaway budgets than about demand.",
+    "Headcount is under scrutiny too. Microsoft's workforce shrank 2% during the quarter, and earlier in the week the company offered a voluntary severance package to more than a quarter of its employees. A spokesperson said Microsoft expects no more than 5% of eligible staff to accept the offer, pointing to the range of opportunities still available inside the company."
+  ],
+  "translations": [
+    "微软把 2026 年的资本开支预期往下调了一档，对一家身处人工智能基建浪潮中心的公司来说，这样的下调并不常见。在财报电话会议上，首席财务官艾米·胡德表示，微软目前预计今年资本开支约为 1700 亿美元，比此前给出的 1750 亿美元低约 50 亿美元。这不是对 AI 的撤退，而是时间问题：微软原本指望从外部供应商那里获得的算力，会比计划更晚到位，一部分支出因此被推到更晚的周期。",
+    "微软原本预计能从第三方供应商处获得新增算力，但一些 GPU 算力合同滑入公司 2027 财年下半年，对应 2027 年上半年。这类交易很可能涉及其他出租基于英伟达芯片的 AI 云服务的厂商。由于延迟的硬件仍会交付，微软预计本财年下半年的资本开支将提速，等设备陆续到货之后。",
+    "这次调整出现在行业情绪微妙的当口。云服务商把钱大举投向基础设施——数据中心、供电和处理器——速度之快，让投资者开始琢磨这些投入多久才能变成利润。微软的指引之所以在上季度格外受关注，是因为它没有上调资本开支展望，与那些持续加码 AI 预算的云服务对手形成反差。一个略小的数字，这一次恰恰是市场想看到的。",
+    "季报的其他部分则很难挑剔。截至 9 月 30 日的三个月里，营收同比增长 19%，达到 923 亿美元。微软的云业务 Azure 增长 48%，超过 330 亿美元，高于华尔街预期。",
+    "稳健增长加上略微更低的支出数字，让投资者反应积极。电话会议结束后，公司股价在盘后交易中上涨约 3%，这说明眼下市场更担心失控的预算，而不是需求。",
+    "人员规模同样受到关注。本季度微软员工人数减少了 2%，本周早些时候，公司向超过四分之一的员工提供了自愿离职补偿方案。一位发言人表示，微软预计接受该方案的符合条件的员工不超过 5%，并提到公司内部仍有不少发展机会。"
+  ],
+  "vocab": [
+    {
+      "word": "trimmed",
+      "meaning": "削减；下调"
+    },
+    {
+      "word": "capital expenditures",
+      "meaning": "资本开支"
+    },
+    {
+      "word": "forecast",
+      "meaning": "预测；预期"
+    },
+    {
+      "word": "slipped",
+      "meaning": "推迟；滑期"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
+    {
+      "word": "accelerate",
+      "meaning": "加速"
+    },
+    {
+      "word": "guidance",
+      "meaning": "业绩指引"
+    },
+    {
+      "word": "rivals",
+      "meaning": "竞争对手"
+    },
+    {
+      "word": "severance",
+      "meaning": "离职补偿"
+    },
+    {
+      "word": "eligible",
+      "meaning": "符合条件的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4494",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.6,
+  "levelMethod": "readen-source-cefr"
+}

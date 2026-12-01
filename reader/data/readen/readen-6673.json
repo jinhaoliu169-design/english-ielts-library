@@ -1,0 +1,88 @@
+{
+  "id": "readen-6673",
+  "readenId": "6673",
+  "title": "Astronomers Watched a Star Swallow Its Companion Over Seven Years",
+  "titleZh": "天文学家看着一颗恒星用七年吞掉了伴星",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "天文学家借韦布望远镜首次获得恒星吞噬伴星的直接观测证据：仙女座星系外围双星 AT 2025abao（绰号「Bao」），较小恒星进入较大恒星气体包层后，受气体阻力约七年内螺旋下沉并撞入核心，2025 年 10 月引发爆发。研究发表于《自然》。",
+  "originalSummary": "The pair sits outside the Andromeda galaxy and is nicknamed Bao. The small star spiralled inward through the big one's gas and hit its core.",
+  "wordCount": 348,
+  "declaredWordCount": 348,
+  "complete": true,
+  "createdAt": "2026-11-19T04:33:33.785Z",
+  "paragraphs": [
+    "Astronomers have watched a star swallow its smaller companion. For the first time, they have a direct record of the whole event, not just the aftermath.",
+    "The pair sits on the outer edge of the Andromeda galaxy. Researchers built a timeline from two stars circling each other, one pulling the other in, and a burst that followed. The work appeared in Nature on 18 November.",
+    "They call the system Bao, and its two members Big Bao and Little Bao. Big Bao holds about seven times the mass of the Sun, but its radius is roughly 350 times larger, and it shines some 18,000 times brighter. Little Bao is smaller and dimmer than the Sun, with about 0.7 of its mass.",
+    "The small star moved into the outer layers of gas around the big one. Gas slowed it down, its orbit shrank, and over about seven years it spiralled toward the centre until it hit the core. Astronomers know this process as common envelope evolution. Until now they had mostly inferred it from theory and from what the wreckage looked like afterwards.",
+    "The signs came in stages. Big Bao began to brighten around 2018. In February 2023, researchers noticed something odd in old data from NEOWISE, an infrared telescope that had already been retired. By September 2024, another telescope saw dust forming around the star.",
+    "Then, on 17 October 2025, the Zwicky Transient Facility caught an outburst. The star's brightness climbed fast and peaked in under a week. The James Webb telescope looked at it on 24 December 2025, just 47 days after the peak.",
+    "Webb's mid-infrared data, combined with earlier ultraviolet, visible and near-infrared measurements from other telescopes, let the team reconstruct the merger before and after. They estimate that the burst threw out material equal to 0.1 to 0.2 times the mass of the Sun.",
+    "What Bao is now is still open. The two stars appear to have merged, but nobody can yet say what the result looks like. NASA's Roman telescope, which is due to start a wide survey, should turn up more events of this kind — which is how a single observation becomes a way to test the theory."
+  ],
+  "translations": [
+    "天文学家看着一颗恒星吞掉了它较小的伴星。这是第一次，他们有整个事件的直接记录，而不只是事后残留的样子。",
+    "这对恒星位于仙女座星系的外围。研究者把两颗恒星互相绕转、其中一颗把另一颗拉进来、以及随后发生的一次爆发，串成了一条时间线。研究于 11 月 18 日发表在《自然》上。",
+    "他们把这一系统叫作 Bao，两颗成员叫大宝和小宝。大宝的质量约为太阳的七倍，但半径大约是 350 倍，亮度约为一万八千倍。小宝比太阳更小更暗，质量约为太阳的 0.7 倍。",
+    "这颗小恒星进入了较大那颗外围的气体层。气体让它减速，轨道随之收缩，在约七年里它一路螺旋向内，直到撞上核心。天文学家把这个过程称为「共同包层演化」。此前他们大多只能从理论和事后的残骸去推断。",
+    "迹象是一段段出现的。大宝大约从 2018 年起开始变亮。2023 年 2 月，研究者在 NEOWISE 的旧数据里发现了异常——那是一台已经退役的红外望远镜。到 2024 年 9 月，另一台望远镜看到这颗恒星周围开始出现尘埃。",
+    "然后，2025 年 10 月 17 日，兹威基瞬态设施逮到了一次爆发。这颗恒星的亮度迅速上升，不到一周达到峰值。韦布望远镜在 2025 年 12 月 24 日观测了它，距峰值仅 47 天。",
+    "把韦布的中红外观测与其他望远镜此前积累的紫外、可见光和近红外数据放在一起，团队重建了合并前后的过程。他们估计这次爆发抛出的物质约为太阳质量的 0.1 到 0.2 倍。",
+    "Bao 现在是什么状态，仍无定论。两颗恒星看起来已经合并，但还没人能说清结果长什么样。美国宇航局即将开始大范围巡天的罗曼望远镜，应该能发现更多同类事件——这也是单次观测变成检验理论的手段的方式。"
+  ],
+  "vocab": [
+    {
+      "word": "companion",
+      "meaning": "伴星"
+    },
+    {
+      "word": "radius",
+      "meaning": "半径"
+    },
+    {
+      "word": "orbit",
+      "meaning": "轨道"
+    },
+    {
+      "word": "spiral",
+      "meaning": "螺旋（运动）"
+    },
+    {
+      "word": "envelope",
+      "meaning": "包层"
+    },
+    {
+      "word": "dimmer",
+      "meaning": "更暗的"
+    },
+    {
+      "word": "infrared",
+      "meaning": "红外的"
+    },
+    {
+      "word": "outburst",
+      "meaning": "爆发"
+    },
+    {
+      "word": "peak",
+      "meaning": "达到峰值"
+    },
+    {
+      "word": "reconstruct",
+      "meaning": "重建"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6673",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 38.8,
+  "levelMethod": "readen-source-cefr"
+}

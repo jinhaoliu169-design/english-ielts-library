@@ -1,0 +1,86 @@
+{
+  "id": "readen-6121",
+  "readenId": "6121",
+  "title": "A Cancer Vaccine Cut Death Risk 41% in a Phase 3 Leukaemia Trial",
+  "titleZh": "一款癌症疫苗在 3 期试验里把死亡风险降低了 41%",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "SELLAS 宣布实验性癌症疫苗 galinpepimut-S 在急性髓系白血病 3 期 REGAL 试验中达到主要终点：中位总生存期 24 个月，对照组 14.7 个月，死亡风险降低 41%（HR 0.59，P=0.035）。该疫苗为现成型合成多肽疫苗，靶向 WT1 蛋白，股价当日收涨 156.36%。",
+  "originalSummary": "Median survival reached 24 months against 14.7 for the control arm, with a hazard ratio of 0.59. It is an off-the-shelf peptide vaccine, not a personalised one.",
+  "wordCount": 356,
+  "declaredWordCount": 356,
+  "complete": true,
+  "createdAt": "2026-11-18T04:32:48.356Z",
+  "paragraphs": [
+    "The biotech firm SELLAS Life Sciences reported positive results on 17 November from a phase 3 trial of an experimental cancer vaccine in acute myeloid leukaemia. The trial, called REGAL, met its primary endpoint of overall survival.",
+    "Median overall survival was 24 months for patients who received the vaccine and 14.7 months for the control group — a 41% reduction in the risk of death, with a hazard ratio of 0.59 and a two-sided p value of 0.035.",
+    "The shares reflected it. SELLAS rose as much as 243% during the session before closing up 156.36% at $19.15.",
+    "The trial enrolled 126 patients who had returned to complete remission after second-line or later salvage therapy but were not suitable for, or could not receive, an allogeneic stem cell transplant. The vaccine was given on its own as maintenance therapy, with the aim of lengthening remission and survival.",
+    "The vaccine, galinpepimut-S, is not a personalised product. It is made of synthetic peptides and works by prompting the immune system to find and attack cancer cells that express a protein called WT1 — an antigen present in the cancer cells of more than 95% of patients with this leukaemia. It was developed by David Scheinberg and colleagues at Memorial Sloan Kettering, which licensed it to SELLAS in 2014. Because it is off-the-shelf rather than designed around one patient's tumour, it can be given to many patients as manufactured.",
+    "On safety, SELLAS says the vaccine was generally well tolerated and produced no new safety signals. Treatment-related adverse events were mostly grade 1 or 2, with injection-site reactions the most common.",
+    "One result of this kind does not make a product. The vaccine is still investigational and has not been approved; the company plans to meet the FDA about an accelerated pathway and to prepare a biologics licence application, with a target of submitting in the first half of 2027. A p value of 0.035 in 126 patients is real evidence, and it is also the kind of number that a larger trial can move. What the result does establish is that the off-the-shelf approach — a vaccine held in stock and given to whoever needs it, rather than one built per patient — can reach a survival endpoint in a blood cancer."
+  ],
+  "translations": [
+    "生物制药公司 SELLAS Life Sciences 于 11 月 17 日公布了实验性癌症疫苗在急性髓系白血病 3 期试验中的积极结果。这项名为 REGAL 的试验达到了主要终点——总生存期。",
+    "接种疫苗的患者中位总生存期为 24 个月，对照组为 14.7 个月——死亡风险降低 41%，风险比 0.59，双侧 P 值 0.035。",
+    "股价反映了这一点：SELLAS 盘中一度上涨 243%，收盘上涨 156.36%，报 19.15 美元。",
+    "试验纳入 126 名患者，他们经过二线或更后线挽救治疗后再次达到完全缓解，但不适合或无法接受异基因造血干细胞移植。疫苗作为维持治疗单独使用，目标是延长缓解时间与生存期。",
+    "这款疫苗叫 galinpepimut-S，并非个性化产品。它由合成多肽组成，作用方式是促使免疫系统找到并攻击表达 WT1 蛋白的癌细胞——超过 95% 的该类白血病患者癌细胞都表达这一抗原。它由纪念斯隆-凯特琳的戴维·谢恩伯格及其团队开发，2014 年授权给 SELLAS。因为它是现成备货、而非围绕单个患者的肿瘤设计，所以可以按批量生产的方式给很多患者使用。",
+    "安全性方面，SELLAS 称疫苗整体耐受良好，没有出现新的安全性信号。与治疗相关的不良事件多为 1 至 2 级，最常见的是注射部位反应。",
+    "一个这样的结果不能直接变成产品。疫苗仍在临床研发阶段，尚未获批；公司计划与 FDA 会面讨论加速路径，并准备生物制品许可申请，目标在 2027 年上半年提交。126 名患者里得到 P=0.035，是真实的证据，也是那种会被更大规模试验改变的数值。但这个结果确实说明了一件事：现成型路线——疫苗备在库里、谁需要就给谁，而不是每个患者单独做一套——能在血液肿瘤里打到生存终点。"
+  ],
+  "vocab": [
+    {
+      "word": "phase 3 trial",
+      "meaning": "3 期试验"
+    },
+    {
+      "word": "endpoint",
+      "meaning": "研究终点"
+    },
+    {
+      "word": "median",
+      "meaning": "中位数（的）"
+    },
+    {
+      "word": "hazard ratio",
+      "meaning": "风险比"
+    },
+    {
+      "word": "remission",
+      "meaning": "缓解"
+    },
+    {
+      "word": "maintenance therapy",
+      "meaning": "维持治疗"
+    },
+    {
+      "word": "off-the-shelf",
+      "meaning": "现成型的"
+    },
+    {
+      "word": "antigen",
+      "meaning": "抗原"
+    },
+    {
+      "word": "tolerated",
+      "meaning": "耐受（良好）"
+    },
+    {
+      "word": "investigational",
+      "meaning": "研发阶段的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6121",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59.7,
+  "levelMethod": "readen-source-cefr"
+}

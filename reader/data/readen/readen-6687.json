@@ -1,0 +1,76 @@
+{
+  "id": "readen-6687",
+  "readenId": "6687",
+  "title": "I’m engaged but I can’t stop thinking about an old friend. Should I tell him how I feel? | Leading questions",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/20/engaged-but-cant-stop-thinking-about-an-old-friend-advice",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Telling him would risk a lot of harm, advice columnist Eleanor Gordon-Smith writes. If you’re going to take that gamble, you’d better be sure why you’re doing it",
+  "originalSummary": "Telling him would risk a lot of harm, advice columnist Eleanor Gordon-Smith writes. If you’re going to take that gamble, you’d better be sure why you’re doing it",
+  "wordCount": 683,
+  "declaredWordCount": 711,
+  "complete": true,
+  "createdAt": "2026-11-19T14:00:52.000Z",
+  "paragraphs": [
+    "My partner and I are engaged after a whirlwind romance, and I was over the moon when he proposed. He is a wonderful, kind and generous man, and will be an amazing husband. However, I’ve since found out that a friend I’ve known for years has always carried a torch for me, and this knowledge has made me see him in a different light. I can’t stop thinking about him, and it’s making me question if I should marry my fiance. My friend has no idea I feel this way, and has recently got engaged, so nothing has obviously changed, apart from my feelings.",
+    "Do I continue with planning my wedding and push these new feelings down, or do I tell my friend how I feel in case he still feels the same? This indecision is torturing me.",
+    "Eleanor says: Strong feelings tell important truths. Figuring out what important truths they tell is a whole other story.",
+    "Why do you think this discovery made you see your friend so differently? Were you unhappy with your fiance before this; were you attracted to your friend before?",
+    "If not, there’s a chance that the strength of this feeling isn’t a guide to its accuracy.",
+    "Related: My best friend is pregnant. I’m happy for her but not good with babies. How can I be supportive? | Leading questions",
+    "Big life transitions, like getting married, mean foreclosing possibility. For every commitment we make about how life will look, we shut down all the ways it might have looked instead. We decide those other lives will stay permanently unrealised, cold, still. This isn’t a good feeling, even if the thing you’ve chosen is clearly the right choice. Nobody likes to feel the doors of possibility closing. It’s too close to the feeling of running out of time. Before you put on the ring, or take the job, or buy the house – whatever the big decision is – imagination can dance between your options, inhabit them all, give a pretty good simulacrum of what it would be like to have them all. But once you make the commitment, that goes away. If you’re lucky enough to have had multiple good options, that means even rational choices can contain a soupcon of grief. Moving down one life path means declining and mourning multiple others.",
+    "Against that, reminders of possibility can look to us like a flare on a dark sea.",
+    "Sometimes that’s what draws us romantically to a new person, especially at critical life junctures. We mentally go back to them over and over, and not necessarily because of who they are. When we return to the state of weighing our options, we can go back to feeling free. We can go back to that imaginative space where our life still bursts with potential.",
+    "Telling him would risk a lot of harm to your fiance, your friend, and your friend’s fiance. If you’re going to take that gamble, you’d better be sure this sudden attraction is really to him, and not what he represents. It’s exciting to know that he carried a torch for you, of course. But his feelings weren’t enough to prompt him into confessing them, nor to mean he couldn’t imagine marrying someone else. And we don’t yet know whether that torch could light the warm hearth of marriage: a lot of people will love the idea of you.",
+    "Suppose there is a real chance that things would be better with this friend. Is that enough? Are uncertain chances of improvement enough to reject the certainly good? Not usually.",
+    "Most of us don’t trade in a good we’re confident in for the uncertain chance of an uncertain gain. So if it really does feel like this might be a tempting trade, that could be a sign you aren’t ultimately confident about your existing relationship.",
+    "Strong feelings can tell important truths. But there’s a difference between what feelings appear to be saying and the truths they actually tell. On the surface this feeling is saying something about your friend. But the deep truth it’s revealing might be something else altogether."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "whirlwind",
+      "meaning": "旋风式"
+    },
+    {
+      "word": "over the moon",
+      "meaning": "欣喜若狂"
+    },
+    {
+      "word": "generous",
+      "meaning": "慷慨的"
+    },
+    {
+      "word": "carry a torch",
+      "meaning": "暗恋"
+    },
+    {
+      "word": "indecision",
+      "meaning": "犹豫不决"
+    },
+    {
+      "word": "foreclose",
+      "meaning": "排除"
+    },
+    {
+      "word": "flare",
+      "meaning": "信号弹"
+    },
+    {
+      "word": "juncture",
+      "meaning": "关头"
+    }
+  ],
+  "author": "Eleanor Gordon-Smith",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/20/engaged-but-cant-stop-thinking-about-an-old-friend-advice",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6687",
+  "levelScore": 21.4,
+  "levelMethod": "readen-source-cefr"
+}

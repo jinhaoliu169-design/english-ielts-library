@@ -1,0 +1,86 @@
+{
+  "id": "readen-5853",
+  "readenId": "5853",
+  "title": "From Meals on Wheels to Exoskeletons: China's Plan for the Silver Economy",
+  "titleZh": "银发消费的另一面：从适老餐到外骨骼",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "国家发改委介绍「十五五」民生举措，从三方面扩大银发消费：拓展适老消费场景（一刻钟生活圈、社区助餐助浴）、丰富银发业态（旅游列车、老年教育）、加快适老科技研发（脑机接口、智能辅具、机器人）；六部门文件还提到外骨骼、具身智能。",
+  "originalSummary": "The NDRC set out three strands — easier daily consumption, more culture and travel, and age-friendly technology including brain-computer interfaces and care robots.",
+  "wordCount": 286,
+  "declaredWordCount": 286,
+  "complete": true,
+  "createdAt": "2026-11-10T04:31:49.314Z",
+  "paragraphs": [
+    "China's economic planner has set out how it intends to grow the market for products and services aimed at older people, in a briefing on the next five-year plan.",
+    "Zhang Luqin of the National Development and Reform Commission's price department described three strands. The first is making everyday consumption easier: expanding the “15-minute life circle” of neighbourhood services, developing home help with meals, bathing and cleaning, giving supermarkets areas where age-friendly products can be tried, and getting e-commerce platforms to open sections for older shoppers.",
+    "The second is broader offerings — more performances and online video for older audiences, more senior-oriented tourist trains and cruises, high-quality destinations for long stays, and more education. Technology use is to be built into that education, explicitly framed as closing the digital divide.",
+    "The third is technology, and here the plan goes well beyond shopping: food, rehabilitation and care, and safety monitoring, along with brain-computer interfaces, smart assistive devices and robots.",
+    "A joint measure from six ministries goes further, naming embodied AI, large language models, brain-computer interfaces and exoskeletons as technologies to be pushed into elderly care — for tasks that run from incontinence care to rehabilitation to companionship.",
+    "The demographic logic is not in dispute. China's population is ageing quickly and the care burden falls on families that are getting smaller. Anything that reduces the physical work of care — a lift that moves a person without two nurses, a monitor that notices a fall — has an obvious market.",
+    "The harder question is whether the products will be good, and who pays. Much of what is being encouraged sits where a medical device meets a consumer purchase, and in that space the evidence bar and the price sensitivity pull in opposite directions."
+  ],
+  "translations": [
+    "中国的经济规划部门在「十五五」民生发布会上，说明了打算如何做大面向老年人的产品与服务市场。",
+    "国家发展改革委价格司副司长张璐琴从三个方面作了介绍。第一是让日常消费更方便：推进「一刻钟便民生活圈」扩围升级，发展助餐、助浴、助洁等社区与居家上门服务，引导商超设置老年用品体验区，推动电商平台开设面向老年人的专区。",
+    "第二是更丰富的供给——为老年观众提供更多文艺演出与网络视听内容，增加银发旅游列车与邮轮产品，打造高品质的旅居养老目的地，并扩大老年教育供给。技术产品的使用被明确写进老年教育，定位为帮助老年人跨越数字鸿沟。",
+    "第三是技术，而这部分远远超出了「购物」的范畴：适老食品、康复护理、安全风险监测，以及脑机接口、智能辅具和机器人。",
+    "六部门联合印发的措施走得更远，点名具身智能、大语言模型、脑机接口和外骨骼，要求把这些技术推向养老领域——用于从失能照护、康复护理到精神陪护的各类任务。",
+    "人口结构的逻辑没有争议。中国人口正在快速老龄化，而照护负担落在规模越来越小的家庭上。任何能减少照护体力劳动的东西——一台不需要两名护理员就能挪动一个人的升降设备，一个能发现跌倒的监测器——都有明显的市场。",
+    "更难的问题是这些产品会不会好用，以及由谁来付钱。被鼓励的许多东西正处在医疗器械与消费品之间，而在那个位置上，证据门槛与价格敏感度的方向恰好相反。"
+  ],
+  "vocab": [
+    {
+      "word": "silver economy",
+      "meaning": "银发经济"
+    },
+    {
+      "word": "strand",
+      "meaning": "（方案的）一条"
+    },
+    {
+      "word": "assistive",
+      "meaning": "辅助的"
+    },
+    {
+      "word": "exoskeleton",
+      "meaning": "外骨骼"
+    },
+    {
+      "word": "incontinence",
+      "meaning": "失禁"
+    },
+    {
+      "word": "rehabilitation",
+      "meaning": "康复"
+    },
+    {
+      "word": "burden",
+      "meaning": "负担"
+    },
+    {
+      "word": "digital divide",
+      "meaning": "数字鸿沟"
+    },
+    {
+      "word": "ageing",
+      "meaning": "老龄化"
+    },
+    {
+      "word": "price sensitivity",
+      "meaning": "价格敏感度"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5853",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 72.4,
+  "levelMethod": "readen-source-cefr"
+}

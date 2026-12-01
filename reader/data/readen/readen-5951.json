@@ -1,0 +1,88 @@
+{
+  "id": "readen-5951",
+  "readenId": "5951",
+  "title": "BMI Alone Misses Some Obese Patients and Flags Others Who Are Not",
+  "titleZh": "只看 BMI，会漏掉一部分真正的肥胖",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "华中科大潘安团队联合多国专家在《自然》发表研究：基于中、英、美、西四国 84.4 万成年人队列，验证《柳叶刀》2025 年精细化肥胖诊断框架。单凭 BMI 会使 5.2–8.6% 被低估、1.2–3.1% 被高估；临床前肥胖死亡率高 19%，临床肥胖高 69%。",
+  "originalSummary": "Across four national cohorts and 844,000 adults, BMI alone underestimated 5.2–8.6% and overestimated 1.2–3.1%. Ten-year mortality separates the two obesity stages sharply.",
+  "wordCount": 367,
+  "declaredWordCount": 367,
+  "complete": true,
+  "createdAt": "2026-11-13T04:33:04.186Z",
+  "paragraphs": [
+    "A study led by Pan An's team at Huazhong University of Science and Technology, with collaborators from several countries, has tested a refined framework for diagnosing obesity against data from four large cohorts. It was published in Nature on 12 November.",
+    "The dataset covers more than 844,000 adults in China, the United Kingdom, the United States and Spain. The framework being tested was proposed in 2025 by a Lancet Diabetes and Endocrinology Commission. The conclusion is blunt: diagnosing obesity on BMI alone produces a substantial number of missed cases and false ones.",
+    "BMI has long been the core screening measure, and its limits are structural. It captures the ratio of weight to height and nothing else. It cannot distinguish weight gained as fat from weight gained as muscle, and it cannot say whether fat is already impairing how organs function.",
+    "In clinical terms that produces two opposite errors. Some people carry excess body fat and show organ impairment but fall below the BMI threshold, so they are missed. Others have a BMI above the line without excess fat, and are labelled obese when they are not.",
+    "The numbers: compared with the refined framework, BMI alone underestimated the degree of obesity in 5.2% to 8.6% of participants and overestimated it in 1.2% to 3.1%. Francesco Rubino of King's College London, a co-author, said identifying and defining cases more accurately should improve patient outcomes.",
+    "The Lancet framework splits people with excess fat into two groups. Clinical obesity requires organ dysfunction or limitation of daily activity caused by the fat itself. Pre-clinical obesity means excess fat without that damage yet. Among those with excess fat, only 22.7% to 31.3% met the clinical criteria; most were in the earlier stage.",
+    "The difference in risk is large. Over more than ten years of follow-up, all-cause mortality was 19% higher than in healthy people for pre-clinical obesity, and 69% higher for clinical obesity.",
+    "There is also a reason for optimism in the same data. Roughly 77% to 91% of people with pre-clinical obesity did not progress to clinical obesity during follow-up, which suggests that the window before organ function is affected is a real one. Running the analysis across four countries with different health systems is what makes the result more than a single population's quirk."
+  ],
+  "translations": [
+    "由华中科技大学潘安教授团队牵头、多国专家参与的一项研究，用四个大型队列的数据检验了一套更精细的肥胖诊断框架，成果于 11 月 12 日发表在《自然》上。",
+    "数据覆盖中国、英国、美国与西班牙的 84.4 万余名成年人。被检验的框架由《柳叶刀-糖尿病与内分泌学》委员会于 2025 年提出。结论很直接：仅凭 BMI 诊断肥胖，会造成相当数量的漏诊与误诊。",
+    "BMI 长期是筛查的核心指标，而它的局限是结构性的：它捕捉的只是体重与身高的比值，别的都放不进去。它分不清增加的体重来自脂肪还是肌肉，也判断不了脂肪是否已经在损害器官功能。",
+    "落到临床上，这会产生两种方向相反的错误。有些人脂肪过多、并已出现器官功能受损，却因为 BMI 没到线而被漏掉；另一些人 BMI 超线、但并没有脂肪过多，反倒被贴上了肥胖的标签。",
+    "具体数字是：与那套精细框架相比，单用 BMI 会把 5.2% 至 8.6% 的参与者肥胖程度低估，同时把 1.2% 至 3.1% 的人高估。论文共同作者、伦敦国王学院教授弗朗切斯科·鲁比诺表示，更准确地识别与定义病例，应能改善患者的结局。",
+    "《柳叶刀》的框架把脂肪过多的人分成两类。临床肥胖要求存在由脂肪本身导致的器官功能障碍或日常活动受限；临床前肥胖则指脂肪超标、但尚未造成这种损害。在脂肪过多者当中，只有 22.7% 至 31.3% 达到临床肥胖标准，大多数还处在前一阶段。",
+    "两类状态的风险差距很大。在超过十年的随访中，临床前肥胖者的全因死亡率比健康人群高 19%，而临床肥胖者高出 69%。",
+    "同一批数据里也有乐观的理由。约 77% 至 91% 的临床前肥胖者在随访期内没有进展为临床肥胖——这说明器官功能尚未受损的那段窗口是真实存在的。而之所以这个结论不只是一个国家的偶然，是因为四种不同医疗体系下的队列都跑出了相近的结果。"
+  ],
+  "vocab": [
+    {
+      "word": "cohort",
+      "meaning": "队列"
+    },
+    {
+      "word": "screening",
+      "meaning": "筛查"
+    },
+    {
+      "word": "threshold",
+      "meaning": "阈值"
+    },
+    {
+      "word": "underestimate",
+      "meaning": "低估"
+    },
+    {
+      "word": "clinical obesity",
+      "meaning": "临床肥胖"
+    },
+    {
+      "word": "pre-clinical",
+      "meaning": "临床前的"
+    },
+    {
+      "word": "all-cause mortality",
+      "meaning": "全因死亡率"
+    },
+    {
+      "word": "impair",
+      "meaning": "损害"
+    },
+    {
+      "word": "follow-up",
+      "meaning": "随访"
+    },
+    {
+      "word": "progress",
+      "meaning": "进展"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5951",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.6,
+  "levelMethod": "readen-source-cefr"
+}

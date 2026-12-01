@@ -1,0 +1,84 @@
+{
+  "id": "readen-4486",
+  "readenId": "4486",
+  "title": "A Decade After Paris, the Health Toll of Climate Change Is Accelerating",
+  "titleZh": "巴黎协定十年后，气候变化的健康代价正加速累积",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "《柳叶刀倒计时》第十份年度报告显示，巴黎协定签署后，高温、干旱等健康威胁的恶化速度反而加快；2023 年高温相关死亡约 71 万人，其中逾七成可归因于人为变暖。",
+  "originalSummary": "The Lancet Countdown's tenth annual report finds that heat, drought and other health threats have worsened faster in the decade since the Paris Agreement. Heat was linked to about 710,000 deaths in 2023, most of them attributable to human-caused warming.",
+  "wordCount": 543,
+  "declaredWordCount": 543,
+  "complete": true,
+  "createdAt": "2026-10-28T08:19:00.501Z",
+  "paragraphs": [
+    "A decade after the Paris Agreement, the health toll of a warming planet is not merely rising. It is rising faster. That is the central finding of the tenth annual Lancet Countdown report, a global assessment published on Wednesday that tracks the relationship between climate change and human health across 54 indicators. Setting the ten years before the 2015 accord against the decade that followed, its authors found that several of the gravest threats, lethal heat and drought among them, have deteriorated at a quicker pace since governments pledged to keep warming in check. The picture is not uniformly bleak: clean-energy investment has grown, and many countries have moved to shield their populations from climate hazards.",
+    "Heat is where the arithmetic bites hardest. Between 2016 and 2023, the average number of heat-related deaths each year ran almost 36 percent above the 2006–2015 baseline. In 2023 alone, heat was linked to roughly 710,000 deaths worldwide. For the first time, the Countdown team also estimated how much of that burden can be pinned on human-caused warming, attributing more than 70 percent of the 2023 heat deaths to it and close to three million deaths across the eight years as a whole. The damage reaches the economy too: heat exposure is dragging on gross domestic product, with Southeast Asia and Africa suffering most.",
+    "Water tells a parallel story. In 2025, nearly 52 percent of the world's land surface endured at least one month of extreme drought, the second-highest level on record. Satellite observations show that about 80 percent of land areas have been trending persistently wetter or drier since 2003, shifts that put crops, drinking water and sanitation under strain. The current El Niño is expected to deepen drought in some regions, and its effects may last into next year.",
+    "The findings arrive at an awkward moment. Europe has just emerged from a summer of punishing heat in which heatwaves killed tens of thousands of people, and the United Nations is preparing to convene the 31st session of its climate conference, COP31, in Turkey. Simon Stiell, executive secretary of the UN Framework Convention on Climate Change, said in a statement that the climate crisis is inflicting devastating damage on human health, describing a chain of harms that runs from deadly heatwaves and floods to food insecurity, pollution and the spread of disease.",
+    "The report draws on the work of 146 researchers at dozens of institutions, and its authors argue that health belongs at the centre of climate and energy policy rather than at the receiving end of it. Their evidence suggests that cutting emissions pays dividends. In at least 77 countries where air pollution from fossil fuels has fallen since 2016, cleaner air now prevents an estimated 323,000 deaths a year. Yet fossil fuels still supply more than 80 percent of the world's energy, and the pollution they generate is estimated to kill 2.7 million people annually.",
+    "Preparedness is improving, if unevenly. Fifty-six of the World Health Organization's 194 member states now have adaptation plans for health services under a changing climate, up from 14 in 2015. Money remains the sticking point. Emily Bancroft, chief executive of Health Care Without Harm, an organisation that works to reduce the environmental footprint of the health sector, said the growing volume of discussion around these plans is genuinely encouraging, but that a conspicuous gap in funding still separates ambition from delivery."
+  ],
+  "translations": [
+    "巴黎协定签署十年之后，气候变暖带来的健康代价已不只是攀升，而是在加速攀升。这是第十份《柳叶刀倒计时》年度报告的核心结论。这份于周三发布的全球性评估追踪了 54 项指标，用它们衡量气候变化与人类健康之间的关系。报告把 2015 年协定签署之前的十年与之后的十年作对比，发现包括致命高温与干旱在内的若干最严重威胁，在各国承诺控制升温之后恶化得更快。局面也并非一片灰暗：清洁能源投资在增长，许多国家已着手保护本国民众免受气候灾害冲击。",
+    "高温是这笔账里最扎眼的部分。2016 年至 2023 年，每年与高温相关的平均死亡人数比 2006 至 2015 年的基准高出近 36%。仅 2023 年一年，全球就约有 71 万人的死亡与高温有关。倒计时团队还首次估算了其中有多少可归因于人为造成的变暖：他们认为 2023 年高温死亡中超过 70% 由此而来，八年累计死亡人数则接近 300 万。损失也传导到了经济层面：高温暴露正在拖累国内生产总值，东南亚和非洲受影响最重。",
+    "水的情况与此并行。2025 年，全球近 52% 的陆地表面至少经历过一个月的极端干旱，为有记录以来第二高。卫星观测显示，自 2003 年以来，约 80% 的陆地区域呈现出持续变湿或变干的趋势，这些变化让农作物、饮用水与卫生设施承受压力。当前的厄尔尼诺现象预计会让部分地区的干旱加剧，其影响可能延续到明年。",
+    "报告出炉的时机颇为尴尬。欧洲刚刚熬过一个酷热难当的夏天，热浪造成数万人死亡；联合国也正准备在土耳其召开第 31 次气候大会（COP31）。《联合国气候变化框架公约》执行秘书西蒙·斯蒂尔在一份声明中表示，气候危机正在对人类健康造成毁灭性打击，并形容其危害链条从致命热浪与洪水，一直延伸到粮食不安全、污染和疾病传播。",
+    "这份报告建立在数十家机构、146 名研究人员的合作之上，作者们主张，健康应当被置于气候与能源政策的中心，而不是只做政策的承受方。他们的证据显示，减排是有回报的。在至少 77 个自 2016 年以来化石燃料空气污染有所下降的国家，更清洁的空气如今每年可避免约 32.3 万人死亡。但化石燃料仍占全球能源供应八成以上，其产生的污染据估计每年导致 270 万人死亡。",
+    "各国的准备情况在改善，但并不均衡。世界卫生组织 194 个成员国中，已有 56 个制定了面向气候变化的卫生服务适应计划，而 2015 年只有 14 个。钱仍是症结所在。致力于降低医疗行业环境影响的 Health Care Without Harm 首席执行官艾米丽·班克罗夫特表示，围绕这些计划的讨论越来越多，这确实令人鼓舞，但从雄心到落地之间，资金缺口依然明显。"
+  ],
+  "vocab": [
+    {
+      "word": "toll",
+      "meaning": "伤亡人数；代价"
+    },
+    {
+      "word": "lethal",
+      "meaning": "致命的"
+    },
+    {
+      "word": "baseline",
+      "meaning": "基准；基线"
+    },
+    {
+      "word": "endured",
+      "meaning": "经历；经受"
+    },
+    {
+      "word": "sanitation",
+      "meaning": "卫生设施"
+    },
+    {
+      "word": "inflicting",
+      "meaning": "造成（伤害）；施加"
+    },
+    {
+      "word": "adaptation",
+      "meaning": "适应；适应性调整"
+    },
+    {
+      "word": "sticking point",
+      "meaning": "症结；卡住的地方"
+    },
+    {
+      "word": "conspicuous",
+      "meaning": "明显的；显著的"
+    },
+    {
+      "word": "persistently",
+      "meaning": "持续地；一直"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4486",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59.9,
+  "levelMethod": "readen-source-cefr"
+}

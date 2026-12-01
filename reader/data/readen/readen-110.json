@@ -1,0 +1,84 @@
+{
+  "id": "readen-110",
+  "readenId": "110",
+  "title": "LibreOffice Keeps AI Out of Its Default Install, Defying the Feature Arms Race",
+  "titleZh": "LibreOffice 把 AI 挡在默认安装之外，不随功能竞赛起舞",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "文档基金会表示，LibreOffice 默认安装版本在可预见的未来不会内置人工智能功能，理由是文档不离开本地设备才可被审计核验；想用 AI 的用户可以通过扩展接入本机模型。",
+  "originalSummary": "The Document Foundation says its open-source office suite will not ship generative AI in the default build for the foreseeable future, arguing that documents should never leave the device. Users who want AI can wire it in through extensions instead.",
+  "wordCount": 497,
+  "declaredWordCount": 497,
+  "complete": true,
+  "createdAt": "2026-10-07T01:30:43.080Z",
+  "paragraphs": [
+    "The Document Foundation, the non-profit that develops the open-source LibreOffice suite, has ruled out baking artificial intelligence into its default download for the foreseeable future. In a blog post published this week, the foundation said it is not opposed to AI in principle, but that the software people install by default will not carry it. The statement firms up a position the organisation had already taken when it shipped its latest release in late August, at which point it stressed that the suite contained no generative AI features.",
+    "That absence is a deliberate design choice rather than an oversight. Because nothing in the workflow calls out to a server, a document written in LibreOffice never leaves the machine it was typed on, and the software needs no network connection at any stage. With tens of millions of individuals and organisations relying on the suite, the foundation argues that the people who create a document should remain the ones who decide what happens to it.",
+    "The reasoning is less about mistrust of AI than about custody of data. Organisations that handle confidential material, legally privileged documents or personal records are expected to know where that information travels and who can reach it. The only auditable guarantee is that files stayed on a local device; a copy processed on somebody else's hardware offers no such assurance. The foundation's standard, in other words, is not whether AI can help but whether its use can be verified.",
+    "The decision runs against the direction much of the software industry has taken. Vendors have spent recent years adding assistants, chat panels and summarisation buttons to products that never asked for them, and the resulting bloat has worn down the experience of using everyday tools. Some developers have responded by building switches that strip such features out. The objection is not only aesthetic: AI features typically offload work to remote servers, and users are rarely told anything about retention — how long their material is stored, or who else might read it.",
+    "LibreOffice says the bar it has set is practical, not philosophical. To satisfy the foundation, an integrated AI feature would have to keep data on the local device and avoid tying users to a single AI vendor, among other conditions — and no current offering clears all of them. Holding out for those terms is not the same as rejecting the technology outright. The judgment, the foundation insists, reflects the state of AI tools today rather than a verdict on what they may be worth.",
+    "There is an escape hatch. Anyone who wants AI inside the editor can install an extension and point it at a model running on their own machine, keeping the processing local. The foundation says it will keep watching how the technology develops and will revisit the question if something meets its terms. Until then, the default install stays free of AI — a quiet piece of restraint in a market that has made enthusiasm for the technology close to mandatory."
+  ],
+  "translations": [
+    "开发开源办公套件 LibreOffice 的非营利机构文档基金会（The Document Foundation）表示，在可预见的未来，它不会把人工智能做进默认下载版本。该机构本周在一篇博客文章中称，自己并不反对人工智能本身，但用户默认安装的那套软件里不会有这类功能。这一表态把该组织此前已经亮明的立场进一步坐实——八月下旬发布最新版本时，它便强调该套件不含任何生成式人工智能功能。",
+    "这种“缺席”是有意为之的设计，而不是疏漏。由于整个工作流程不会向服务器发出请求，用 LibreOffice 写下的文档始终留在它被敲出来的那台机器上，软件在任何环节都不需要联网。鉴于有数千万个人与机构依赖这套软件，基金会主张：创建文档的人，应当始终是决定文档去向的人。",
+    "这套说法的落点与其说是不信任人工智能，不如说是数据由谁保管。处理机密材料、受法律保密特权保护的文件或个人记录的机构，都需要知道这些信息流向何处、谁能接触到。能够通过审计确认的，只有文件确实留在了本地设备上；一份在别人机器上处理过的副本，给不出这样的保证。换言之，基金会看重的不是人工智能有没有用，而是它的使用能否被核验。",
+    "这一决定与软件业多数厂商的走向相反。近些年，厂商们往原本并不需要这类功能的产品里塞进助手、聊天面板和一键摘要，由此产生的臃肿让日常工具越来越难用；一些开发者于是做出开关，把这类功能直接剔除。反对的理由不只是观感：人工智能功能通常把处理任务转移到远程服务器，而用户很少被告知数据会被保存多久，也很少知道还有谁能看到。",
+    "LibreOffice 称，它设下的门槛是务实的，而非空谈理念。按它的要求，一项集成的 AI 功能必须把数据留在本地设备上，同时不能把用户绑死在某一家 AI 供应商身上，此外还有别的条件——而眼下还没有哪套方案能全部满足。坚持这些条件，并不等于把这项技术一票否决。该基金会强调，这一判断反映的是当下 AI 工具的实际情况，而不是对其价值下定论。",
+    "留了一条通道：想在自己的编辑器里用上人工智能的人，可以安装扩展，把编辑器指向运行在本机的模型，让处理过程留在本地。基金会说会持续跟踪这项技术的走向，若有方案能满足其条件，会重新考虑这个问题。在此之前，默认安装版本依然不含人工智能——在一个把对这项技术的热情近乎变成硬性要求的市场里，这算得上一份安静的克制。"
+  ],
+  "vocab": [
+    {
+      "word": "foreseeable",
+      "meaning": "可预见的"
+    },
+    {
+      "word": "deliberate",
+      "meaning": "有意的；刻意的"
+    },
+    {
+      "word": "privileged",
+      "meaning": "（法律上）受保密特权保护的"
+    },
+    {
+      "word": "auditable",
+      "meaning": "可审计的；可核查的"
+    },
+    {
+      "word": "custody",
+      "meaning": "保管；监管权"
+    },
+    {
+      "word": "offload",
+      "meaning": "转移（任务、数据）；卸下"
+    },
+    {
+      "word": "retention",
+      "meaning": "留存；保留期限"
+    },
+    {
+      "word": "vendor",
+      "meaning": "供应商；厂商"
+    },
+    {
+      "word": "restraint",
+      "meaning": "克制；节制"
+    },
+    {
+      "word": "bloat",
+      "meaning": "臃肿；功能冗余"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/110",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-5653",
+  "readenId": "5653",
+  "title": "Apple Store Staff Accused of Signing Customers Up for Trials They Did Not Want",
+  "titleZh": "Apple Store 被指替顾客按下「同意」",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "博主 Louis Rossmann 指控部分美国 Apple Store 员工借「个性化购物体验」扫码之机，未充分告知便替顾客开通自动续费试用订阅；此前苹果要求「服务附加率」达 40%，上周已取消该指标并发出内部备忘录。",
+  "originalSummary": "A YouTuber alleges staff used a “personalised shopping” QR to open subscription offers and pressed agree on customers' behalf. Apple has cancelled the 40% target.",
+  "wordCount": 258,
+  "declaredWordCount": 258,
+  "complete": true,
+  "createdAt": "2026-11-09T04:31:32.995Z",
+  "paragraphs": [
+    "A YouTube creator has alleged that staff at some US Apple Stores signed customers up for auto-renewing trial subscriptions without their meaningful consent — and that they were doing so under a sales target.",
+    "Louis Rossmann's account, reported this week, describes the mechanism. A customer is asked whether they would like to scan a QR code for a “personalised shopping experience”. If they agree, staff can see on a company device which Apple products they own, which services they subscribe to, and which offers apply to them.",
+    "The employee then shows the offers. The screen has two buttons, agree and decline. Pressing agree charges the customer's default payment method, provided it has not expired — with a free trial that turns into a paid subscription when it ends.",
+    "Until early last week, Apple reportedly required staff to hit a “services attachment rate”. In some stores the target was 40%, meaning that for every ten devices sold, at least four customers had to be signed up for one or more subscriptions.",
+    "Customers who spoke to the creator said the charge after the trial was not always explained. Some described the process being rushed, the trial being presented as a “gift”, and staff pressing agree on the customer's behalf.",
+    "Apple cancelled the metric last week, according to MacRumors, explaining that it makes less sense during the holiday season, when people buy devices as gifts. It also sent stores a memo reminding staff to respect customer privacy and obtain informed consent, naming trial subscriptions and the personalised shopping feature among the cases that matter."
+  ],
+  "translations": [
+    "一位 YouTube 创作者指控，美国部分 Apple Store 的员工在顾客并未真正知情同意的情况下，为其开通了会自动续费的试用订阅——而且是在一项销售指标的压力下这么做的。",
+    "Louis Rossmann 的说法本周被报道，其中描述了具体机制。顾客会被询问是否愿意扫描二维码以获得「个性化购物体验」。若同意，店员就能在公司设备上看到该顾客拥有哪些苹果产品、订阅了哪些服务、以及适用于他的优惠。",
+    "随后店员展示优惠。屏幕上只有两个按钮：同意与拒绝。按下同意，系统就会从顾客的默认付款方式扣款（前提是尚未过期）——这通常是一段免费试用，结束后自动转为付费订阅。",
+    "据报道，直到上周初，苹果仍要求员工完成「服务附加率」。部分门店的目标是 40%——即每卖出十台设备，至少要给四位顾客开通一项或多项订阅。",
+    "向该创作者反映的顾客称，试用期结束后会自动扣费这一点并不总被说明。有人描述流程被草草带过、试用被包装成「赠品」，还有店员直接替顾客点了同意。",
+    "据 MacRumors 报道，苹果上周取消了这项指标，解释是它在假日购物季参考意义较低——那段时间人们常买设备送人。公司还向门店发出内部备忘录，提醒员工尊重顾客隐私、取得知情同意，并特别提到试用订阅与个性化购物功能。"
+  ],
+  "vocab": [
+    {
+      "word": "allege",
+      "meaning": "指控；声称"
+    },
+    {
+      "word": "auto-renew",
+      "meaning": "自动续费"
+    },
+    {
+      "word": "consent",
+      "meaning": "同意"
+    },
+    {
+      "word": "attachment rate",
+      "meaning": "附加率"
+    },
+    {
+      "word": "metric",
+      "meaning": "指标"
+    },
+    {
+      "word": "informed",
+      "meaning": "知情的"
+    },
+    {
+      "word": "convert",
+      "meaning": "转为"
+    },
+    {
+      "word": "on behalf of",
+      "meaning": "代表；替……"
+    },
+    {
+      "word": "memo",
+      "meaning": "内部备忘录"
+    },
+    {
+      "word": "decline",
+      "meaning": "拒绝"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5653",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 32.5,
+  "levelMethod": "readen-source-cefr"
+}

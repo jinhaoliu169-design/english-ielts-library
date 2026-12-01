@@ -1,0 +1,122 @@
+{
+  "id": "readen-5947",
+  "readenId": "5947",
+  "title": "US public workers are fighting to protect their jobs from AI – and some are winning",
+  "titleZh": "美国公共部门员工正奋力保护自己的岗位不被 AI 取代——有些人正在赢",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/12/us-workers-governments-unions-ai",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "随着政府引入 AI，员工在其使用方式上正取得进展，并争取到防范其危害的保障措施",
+  "originalSummary": "As governments adopt AI, workers are gaining ground in how it’s used and securing safeguards against its harms",
+  "wordCount": 1350,
+  "declaredWordCount": 1385,
+  "complete": true,
+  "createdAt": "2026-11-12T15:00:44.000Z",
+  "paragraphs": [
+    "In the shadow of Silicon Valley, workers for the city of Oakland, California, worry the region will deploy AI systems that could increase surveillance and inaccurately evaluate their performance. Pushing for protections to ensure workers won’t be laid off or disciplined by AI, their union overwhelmingly voted on 22 October to authorize a strike, with 94.1% in favor.",
+    "“We just want the city administration to really be intentional about how it’s engaging with AI products,” said Julian Ware, an Oakland spatial data administrator and member of International Federation of Professional and Technical Engineers Local 21. “Sometimes with a fancy new toy, it actually costs more, it’s more difficult to implement and the results are not as good.”",
+    "The nearly unanimous vote had an impact. The city government of Oakland and the union reached a tentative, three-year agreement that includes AI-related protections, such as requiring the city to retrain or reassign workers displaced by AI rather than firing them. As a result, the 5 November strike has been put on hold.",
+    "The Bay Area union is one of many public-sector labor groups nationwide seeking explicit protections against AI and automation, which union representatives say could worsen working conditions and threaten jobs. Following decades of automation efforts by companies and growing concern about AI since ChatGPT’s debut in 2022, ongoing labor disputes reveal hardening battle lines between public-sector bosses and their increasingly vocal workers.",
+    "“The bosses have such zeal for use of this technology,” said John Samuelsen, the Transport Workers Union president and a New York City subway track inspector. “Our members know that automation is the ultimate threat to their jobs … In transport, it’s here, it’s in our faces, we’re fighting it every day.”",
+    "Over the past few years, AI and automation technologies have infiltrated multiple sectors and are gradually making their way into public-sector workplaces across the country. Already, nearly 70% of state and local government agencies say they have adopted or are implementing generative AI, according to a survey by Ernst and Young conducted from July to August 2026. At the same time, workers are organizing and starting to win protections.",
+    "Policy makers have been moving too slowly to address AI’s potential effects on workers, so workers have to fight for themselves, argues Liz Shuler, AFL-CIO president and founder of its Technology Institute. “We’re using our contract negotiations to institute guardrails that policymakers won’t.”",
+    "Some unions have been prepared for this moment, having watched private-sector unions fight similar battles, said Kung Feng, a researcher with the University of California at Berkeley’s Labor Center and former director of San Francisco Jobs With Justice. For example, in 2023, Communications Workers of America recommended AI protections, and won some of them for California workers in October 2026.",
+    "“Workers versus billionaires has been the theme of this whole election … and bargain cycle,” Feng said. “This is the contest that we have over the future of technology in the workplace.”",
+    "Researchers call it bossware: AI tools that public- and private-sector employers are increasingly rolling out across industries to monitor and supervise employees, according to an October report Feng co-authored. Some tools rank and evaluate workers for hiring, firing and promotions. Others track location and activity, monitor productivity, scan biometrics for timekeeping, use cameras, wearable devices and sensors, or leverage analytics to predict emotions.",
+    "Amazon has used algorithms to push workers to operate at dangerous speeds in its warehouses, and now that strategy is being deployed in the public sector, said Lorena Gonzalez, the California Federation of Labor Unions president.",
+    "“We think AI doesn’t belong on big-rig trucks, and it doesn’t belong in hospitals and schools,” Gonzalez said.",
+    "Some automation technologies could aid public-sector workers, like vehicle safety systems in public transit, but humans should always be in charge, providing oversight, Gonzalez said. Computers have been able to fly a plane for years, but every aircraft carries two pilots who can use human judgment and skill to override the system when necessary, she said.",
+    "“If we’re using a computer or AI, it has to be controlled by a human being, not the other way around,” she said.",
+    "Employers in the public sector often deploy automation technologies during claimed attempts to improve efficiency and cut costs when budgets are slim, Feng said. But unions have been pushing for AI protections since the late 2010s, and those battles are only intensifying as automation advances and generative AI becomes more common, he said. Workers’ requests include receiving advance notice before a new technology is rolled out, getting information about that technology and ensuring the right to negotiate over its use, he added.",
+    "Examples abound of worker pushback. Last year, Pennsylvania became the first state to run a pilot program with OpenAI. The state encouraged employees, like unemployment claim workers and social workers, to use ChatGPT Enterprise to test for time savings.",
+    "“But there were no guarantees or agreements for the workers,” said Steve Catanese, president of Service Employees International Union Local 668, which represents more than 10,000 statewide public-sector workers. “With generative AI, workers are building their own gallows sometimes.”",
+    "Then the union spoke up, inspired by the California screenwriters’ victory in 2023, one of the longest strikes in Hollywood history that secured protections against AI replacing writers. The Pennsylvania SEIU Local 668 pushed the governor, Josh Shapiro, to agree to a policy guaranteeing that the state’s use of AI will include employee input and supervision, and that the tech won’t be used to discipline workers.",
+    "“It’s powerful for elected leaders to say, there will always be human public servants under my watch,” Catanese said, referring to commitments that AI won’t displace workers. He expects these issues to resurface when the union negotiates for a new contract in 2027.",
+    "In transportation, public workers in states including Florida and New York are proactively trying to block Waymo and city governments from deploying autonomous vehicles, calling them unsafe and a threat to their jobs. They’re hoping to replicate a 2024 victory in Columbus, Ohio, where the Transport Workers Union secured contracts giving it veto power over any plan by the Central Ohio Transit Authority to deploy autonomous vehicles.",
+    "But the TWU doesn’t oppose new technologies, said Samuelsen, the union president. It supports systems that can aid with collision avoidance and improving bus and train timing, he said.",
+    "But he worries that many industries are pushing for AI and automation without regard for safety. For example, some airlines have begun experimenting with using drones to inspect aircraft from afar rather than relying on human jet mechanics, who can do a more thorough, up-close inspection.",
+    "AI and automation are “in every single element of passenger transport, and even freight transport, that you can imagine. It has completely infiltrated us,” Samuelsen said. “Where there’s no … union that’s willing to fight, workers are doomed.”",
+    "This isn’t the first time emerging technologies have negatively affected labor markets and working conditions across industries, union representatives said.",
+    "“We’ve seen this movie before,” Schuler said. Unions have faced mass job loss before, such as when automation in assembly-line factories in the midwest reduced manufacturing jobs, she said.",
+    "Some legislators, especially at the state level, have been making strides toward new policies. For example, the IFPTE and other unions supported the No Robo Bosses bill in California, which bars employers from relying solely on automated systems to discipline or fire workers. Unions also supported another California bill that prohibited employers from using workplace AI surveillance tools, such as those that could monitor employees’ emotional states. Gavin Newsom signed both into law on 30 September.",
+    "Public-sector workers have also backed AI-related legislation in other states. Public-sector unions in New York supported a law, effective December 2025, that protects workers at state agencies from being displaced by AI.",
+    "Though tech CEOs have warned of AI’s hypothetical risks to humanity, the more pressing issue is how employees are being negatively affected by the technology today, said Keith Brown, executive secretary-treasurer of the Alameda Labor Council, which serves public and private-sector workers in California’s Alameda county.",
+    "“We’ve seen in the news a lot of headlines about the threat of AI destroying civilization,” Brown said. “But for workers, we’ve been facing these harms from AI tech companies for a long time.”"
+  ],
+  "translations": [
+    "在硅谷的阴影下，加利福尼亚州奥克兰市的市政员工担心，这个地区会部署可能加强监控、并错误评价他们工作表现的 AI 系统。为争取保障、确保员工不会因 AI 被裁员或处分，他们的工会于 10 月 22 日以压倒性票数通过授权罢工，赞成率为 94.1%。",
+    "“我们只是希望市政府真正有意识地去想清楚该怎么接触 AI 产品，”奥克兰市空间数据管理员、International Federation of Professional and Technical Engineers Local 21 成员 Julian Ware 说。“有时候一个花哨的新玩具，实际上更贵、更难落地，效果反而更差。”",
+    "这次近乎一致的表决产生了效果。奥克兰市政府与工会达成了一份为期三年的临时协议，其中包含与 AI 相关的保护条款，例如要求该市对被 AI 取代的员工进行再培训或调岗，而不是解雇他们。原定 11 月 5 日的罢工因此暂缓。",
+    "这个湾区工会只是全美众多寻求针对 AI 与自动化明确保护的公共部门劳工团体之一。工会代表称，AI 与自动化可能使工作条件恶化、并威胁就业。在企业数十年的自动化努力、以及自 2022 年 ChatGPT 问世以来对 AI 日益加剧的担忧之后，仍在持续的劳资纠纷显示，公共部门雇主与越来越敢于发声的员工之间，战线正变得愈发分明。",
+    "“老板们对使用这项技术热情极高，”Transport Workers Union 主席、纽约市地铁轨道检查员 John Samuelsen 说。“我们的成员知道，自动化是对他们工作的终极威胁……在交通运输领域，它已经来了，就摆在我们面前，我们每天都在跟它斗。”",
+    "过去几年，AI 与自动化技术已渗入多个行业，并逐渐进入全美各地的公共部门职场。据 Ernst and Young 在 2026 年 7 月至 8 月开展的一项调查，近 70% 的州与地方政府机构表示已采用或正在落实生成式 AI。与此同时，员工正在组织起来，并开始赢得保护。",
+    "AFL-CIO 主席、其 Technology Institute 创始人 Liz Shuler 认为，决策者在应对 AI 对员工的潜在影响上行动太慢，所以员工只能自己争取。“我们正利用合同谈判，设立那些决策者不会去设的护栏。”",
+    "加利福尼亚大学伯克利分校劳工中心研究员、旧金山 Jobs With Justice 前主任 Kung Feng 说，一些工会早已为此做好准备，因为它们看过私营部门工会打类似的仗。例如，Communications Workers of America 在 2023 年提出了 AI 保护建议，并于 2026 年 10 月为加州的员工争取到了其中一部分。",
+    "“劳动者对阵亿万富翁，一直是这整场选举……和这个谈判周期的主题，”Feng 说。“这就是我们在工作场所技术未来上的那场较量。”",
+    "研究人员称之为“bossware”（老板软件）：据 Feng 参与撰写的一份 10 月报告，公共与私营部门雇主正越来越多地在各行业铺开这类 AI 工具，用来监视和管理员工。有些工具对员工进行排名和评估，用于招聘、解雇和晋升。另一些则追踪位置与活动、监控生产率、扫描生物识别信息用于考勤，或动用摄像头、可穿戴设备与传感器，抑或借助分析技术预测情绪。",
+    "加利福尼亚州劳工联合会主席 Lorena Gonzalez 说，Amazon 曾用算法逼迫仓库工人以危险的速度作业，如今这套策略正被搬到公共部门。",
+    "“我们认为 AI 不该用在重型卡车上，也不该用在医院和学校里，”Gonzalez 说。",
+    "Gonzalez 说，有些自动化技术可以帮助公共部门员工，比如公共交通上的车辆安全系统，但主导权应始终在人手里，由人来监督。她说，计算机早就能驾驶飞机，但每架飞机都配两名飞行员，必要时可以凭人的判断和技能接管系统。",
+    "“如果我们使用计算机或 AI，它必须由人来控制，而不是反过来，”她说。",
+    "Feng 说，公共部门的雇主往往在预算紧张时，以“提高效率、削减成本”为名部署自动化技术。但他说，工会自 2010 年代后期起就一直在争取 AI 保护，而随着自动化推进、生成式 AI 日益普及，这些争斗只会更激烈。他补充说，员工的要求包括：在新技术上线前收到预先通知、了解该技术的信息，并确保就其使用进行谈判的权利。",
+    "员工抵制的例子比比皆是。去年，宾夕法尼亚州成为首个与 OpenAI 开展试点项目的州。该州鼓励失业救济申领处理人员、社会工作者等员工使用 ChatGPT Enterprise，以测试能省下多少时间。",
+    "“但对员工来说，没有任何保证或协议，”Service Employees International Union Local 668 主席 Steve Catanese 说，该工会代表着全州一万多名公共部门员工。“有了生成式 AI，员工有时是在给自己搭绞架。”",
+    "随后，工会发声了——受 2023 年加州编剧胜利的鼓舞，那是好莱坞历史上最长的罢工之一，为编剧争得了防止被 AI 取代的保护。宾州 SEIU Local 668 推动州长 Josh Shapiro 同意一项政策，保证该州使用 AI 时会纳入员工的意见与监督，且这项技术不会被用来处分员工。",
+    "“民选领导人说‘在我的任期里，永远会有人类公务员’，这很有力量，”Catanese 说，他指的是 AI 不会取代员工的承诺。他预计，工会 2027 年谈判新合同时，这些问题还会再浮现。",
+    "在交通运输领域，佛罗里达州、纽约州等地的公共部门员工正主动设法阻止 Waymo 和市政府部署自动驾驶汽车，称其不安全，并威胁到他们的工作。他们希望复制 2024 年在俄亥俄州哥伦布市取得的胜利：当时 Transport Workers Union 争得的合同，使其对 Central Ohio Transit Authority 部署自动驾驶汽车的任何计划都拥有否决权。",
+    "但工会主席 Samuelsen 说，TWU 并不反对新技术。他说，工会支持有助于避免碰撞、改善公交与列车准点的系统。",
+    "但他担心，许多行业推进 AI 和自动化时不顾安全。例如，一些航空公司已开始尝试用无人机远程检查飞机，而不再依靠能更彻底地近距离检查的人类喷气机机械师。",
+    "AI 与自动化“存在于你能想象到的客运乃至货运的每一个环节。它已经彻底渗入我们之中，”Samuelsen 说。“在没有……愿意抗争的工会的地方，员工就只能任人宰割。”",
+    "工会代表说，这并非新兴技术第一次对各行各业劳动力市场和工作条件造成负面影响。",
+    "“这部电影我们看过，”Schuler 说。她说，工会以前也经历过大面积失业，比如中西部流水线工厂的自动化减少了制造业岗位。",
+    "一些议员，尤其是州一级的议员，正在推动新政策取得进展。例如，IFPTE 等工会支持了加州的 No Robo Bosses 法案，该法案禁止雇主仅依靠自动化系统来处分或解雇员工。工会还支持了加州另一项法案，禁止雇主使用职场 AI 监控工具，比如可能监视员工情绪状态的工具。Gavin Newsom 于 9 月 30 日签署了这两项法案。",
+    "公共部门员工也在其他州支持了与 AI 相关的立法。纽约州的公共部门工会支持了一项于 2025 年 12 月生效的法律，保护州政府机构的员工不被 AI 取代。",
+    "Alameda Labor Council 执行秘书兼司库 Keith Brown 说，尽管科技公司 CEO 们警告 AI 对人类存在假想中的风险，但更紧迫的问题是员工当下正如何受到这项技术的伤害。该委员会服务于加州阿拉米达县的公共与私营部门员工。",
+    "“我们在新闻里看到很多关于 AI 威胁毁灭文明的标题，”Brown 说。“但对员工来说，我们早已长期承受这些 AI 科技公司带来的伤害。”"
+  ],
+  "vocab": [
+    {
+      "word": "surveillance",
+      "meaning": "监视"
+    },
+    {
+      "word": "discipline",
+      "meaning": "惩戒"
+    },
+    {
+      "word": "authorize",
+      "meaning": "授权"
+    },
+    {
+      "word": "tentative",
+      "meaning": "初步的"
+    },
+    {
+      "word": "displace",
+      "meaning": "取代"
+    },
+    {
+      "word": "zeal",
+      "meaning": "狂热"
+    },
+    {
+      "word": "guardrail",
+      "meaning": "限制措施"
+    },
+    {
+      "word": "bossware",
+      "meaning": "监控软件"
+    }
+  ],
+  "author": "Ramin Skibba",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/12/us-workers-governments-unions-ai",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5947",
+  "levelScore": 75.6,
+  "levelMethod": "readen-source-cefr"
+}

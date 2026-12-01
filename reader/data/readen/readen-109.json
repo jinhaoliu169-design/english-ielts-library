@@ -1,0 +1,86 @@
+{
+  "id": "readen-109",
+  "readenId": "109",
+  "title": "A Cubic Kilometre of Antarctic Ice Earns a Solo Physics Nobel",
+  "titleZh": "一立方公里南极冰层，赢得独享的物理学诺奖",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "弗朗西斯·哈尔岑独享 2026 年诺贝尔物理学奖，理由是把南极冰层建成冰立方中微子天文台，并借此捕获来自太阳系之外的高能中微子。",
+  "originalSummary": "Francis Halzen has won the 2026 Nobel Prize in Physics on his own, honoured for turning Antarctic ice into the IceCube observatory and for the high-energy neutrinos it caught from beyond the solar system.",
+  "wordCount": 465,
+  "declaredWordCount": 465,
+  "complete": true,
+  "createdAt": "2026-10-06T12:30:34.270Z",
+  "paragraphs": [
+    "The 2026 Nobel Prize in Physics has gone to a single researcher, Francis Halzen, for turning a cubic kilometre of Antarctic ice into an instrument for catching particles from the far universe. The award cites his decisive contribution to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin: elusive particles that carry word of violent processes far beyond the solar system.",
+    "Halzen was born in Tienen, Belgium, in March 1944 and is 82 this year. He has spent most of his career at the University of Wisconsin-Madison. His is the first solo physics prize in 34 years; the last went to Georges Charpak, the Polish-born French physicist honoured in 1992 for his work on particle detectors.",
+    "The citation credits a simple but stubborn conviction: that the ice sheet at the South Pole could be used to track neutrinos. Neutrinos carry no electric charge and barely respond to matter, which makes them hard to catch but also immune to the forces that bend other particles in flight. When one does strike a nucleus, it releases a flash of light, and sensors buried in clear ice can follow the trail. Halzen proposed doing exactly that in 1988. Support gathered quickly, and within a few years his team was testing detectors in the ice.",
+    "The site was chosen for its silence. Deep ice is shielded from the interference that clutters experiments elsewhere, and the Antarctic plateau is geologically calm, free of the tremors that would fog the record. The technical case was matched by a practical one: the medium was already there, and it was enormous.",
+    "Enormous was the point. High-energy neutrinos are so rare that only a vast volume can be expected to catch enough collisions to matter, and each extra stretch of instrumented ice buys more chances. IceCube, finished in 2011, strings light sensors through a full cubic kilometre, a detector with no rival in scale. Its first high-energy neutrinos appeared soon after.",
+    "A few years later came the signal researchers had been waiting for: neutrinos that could only have come from far outside the solar system. Such particles are born in the same places as cosmic rays, in natural accelerators that fling matter out at energies up to a million times beyond anything a laboratory can reach. But unlike those charged particles, neutrinos travel in straight lines and arrive with their energy intact, so they point back towards their sources.",
+    "For astronomy the payoff is a new kind of messenger. Starlight is absorbed and scattered on its long journey, and charged cosmic rays are bent by magnetic fields, so neither can be traced back to its birthplace with confidence. A neutrino that crosses deep space arrives unbent and undimmed, carrying information no other channel can supply. The hunt for the sources it points to is now under way."
+  ],
+  "translations": [
+    "2026 年诺贝尔物理学奖授予弗朗西斯·哈尔岑一人，表彰他把南极一立方公里的冰层改造成捕捉远方宇宙粒子的仪器。评语提到他对冰立方中微子天文台的决定性贡献，以及发现具有天体物理起源的高能中微子——这些难以捉摸的粒子带来了太阳系之外剧烈过程的消息。",
+    "哈尔岑 1944 年 3 月出生于比利时蒂嫩，今年 82 岁，职业生涯大部分时间在威斯康星大学麦迪逊分校度过。这是物理学奖 34 年来首次只颁给一位科学家；上一位独享该奖的是波兰裔法国物理学家乔治·夏帕克，他因粒子探测器方面的工作于 1992 年获奖。",
+    "评语称赞的是一个朴素而固执的信念：南极冰盖可以用来追踪中微子。中微子不带电荷，几乎不与物质发生作用，这既让它们难以捕捉，也让它们不受那些偏转其他飞行中粒子的力的影响。当中微子真的撞上原子核时，会发出一道闪光，埋在清澈冰层中的传感器便能循着这道光迹追踪。哈尔岑在 1988 年就提出了这个设想。支持很快聚集起来，几年之内，他的团队就在冰层里测试探测器了。",
+    "选址看中的是这里的安静。深层冰不受别处实验所遭遇的干扰，南极高原地质稳定，没有会搅乱记录的地震。技术上的理由之外还有现实上的理由：介质本来就摆在那里，而且体量巨大。",
+    "巨大正是关键。高能中微子极其稀少，只有足够大的体积才有可能捕捉到足够多的碰撞，每多一段布设传感器的冰层，就多一分机会。2011 年建成的冰立方在整整一立方公里的冰体中布下光传感器，规模无出其右。它很快就发现了首批高能中微子。",
+    "几年后，研究人员等来了那个信号：一些中微子只可能来自太阳系之外的远方。这类粒子与宇宙线诞生于同样的场所——天然加速器把物质抛射出去，能量可达实验室所能达到的百万倍。但与那些带电粒子不同，中微子沿直线飞行，抵达时能量不减，因此能指回它们的源头。",
+    "对天文学而言，回报是一种全新的信使。星光在漫长旅途中会被吸收和散射，带电宇宙线会被磁场偏转，两者都无法可靠地追溯出生地。而穿越深空的中微子抵达时既未偏转也未减弱，携带着其他任何渠道都给不出的信息。追寻它们所指源头的探索，如今已经开始。"
+  ],
+  "vocab": [
+    {
+      "word": "decisive",
+      "meaning": "决定性的"
+    },
+    {
+      "word": "observatory",
+      "meaning": "天文台；观测站"
+    },
+    {
+      "word": "astrophysical",
+      "meaning": "天体物理的"
+    },
+    {
+      "word": "conviction",
+      "meaning": "坚定的信念"
+    },
+    {
+      "word": "shielded",
+      "meaning": "被遮蔽的；受保护的"
+    },
+    {
+      "word": "interference",
+      "meaning": "干扰"
+    },
+    {
+      "word": "plateau",
+      "meaning": "高原"
+    },
+    {
+      "word": "tremors",
+      "meaning": "轻微地震；震动"
+    },
+    {
+      "word": "vast",
+      "meaning": "巨大的；广阔的"
+    },
+    {
+      "word": "intact",
+      "meaning": "完好无损的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/109",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 65.5,
+  "levelMethod": "readen-source-cefr"
+}

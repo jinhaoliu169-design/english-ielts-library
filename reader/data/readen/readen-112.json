@@ -1,0 +1,86 @@
+{
+  "id": "readen-112",
+  "readenId": "112",
+  "title": "All-Organic Membrane Packs 75.5% COF and Cuts Carbon Capture to $38 a Tonne",
+  "titleZh": "全有机膜 COF 填充率达 75.5%，碳捕集成本降至每吨 38 美元",
+  "level": "C2",
+  "levelZh": "C2",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "天津大学团队研制的全有机混合基质膜把单晶 COF 填充量提升到 75.5% 的体积分数，二氧化碳渗透率达到 74,800 Barrer。初步技术经济分析给出的捕集成本约为每吨 38 美元，但这一数字仍属预测。",
+  "originalSummary": "A Tianjin University team has loaded an all-organic membrane with single-crystal COFs to 75.5 percent of its volume, lifting carbon dioxide permeance to 74,800 Barrer. An initial analysis puts capture at about $38 a tonne, though the economics remain projections.",
+  "wordCount": 674,
+  "declaredWordCount": 674,
+  "complete": true,
+  "createdAt": "2026-10-08T02:52:37.002Z",
+  "paragraphs": [
+    "A team at Tianjin University has built a membrane that pulls carbon dioxide out of industrial exhaust far more readily than ordinary polymer films, and at a fraction of the usual cost. The all-organic material packs single-crystal covalent organic frameworks — COFs, a class of porous crystalline structures — into 75.5 percent of its volume, a loading that researchers in the field had regarded as out of reach. The work was published online in Nature Energy on 7 October, with collaborators at EPFL in Switzerland and the University of Southern California.",
+    "Carbon capture is central to any plan for cutting industrial emissions, but the exhaust from power stations, cement kilns and steel mills is an awkward target: the carbon dioxide in it is dilute, while the total volume of gas is enormous. Scrubbing it out with chemical solvents works, yet the energy penalty is steep and the equipment costly. Membranes offer an alternative — gas is pushed through a thin film, and carbon dioxide crosses faster than nitrogen — but flue gas service demands a combination that is hard to deliver: high permeance, sharp selectivity, years of stability and a manufacturing route that scales.",
+    "Mixed-matrix membranes were meant to resolve that trade-off. They disperse porous fillers, which conduct gas quickly, inside a polymer that is cheap and easy to cast into modules. In practice the two components are chemically mismatched, and that poor compatibility has proved stubborn: fillers clump, voids open at the interface, and the polymer continues to control what passes through, leaving the filler as a minor additive rather than a highway. Earlier fixes tried to glue the phases together with stronger interfacial forces, but a tighter bond did little to change where the transport actually happens.",
+    "The Tianjin group, led by Jiang Zhongyi and He Guangwei, took the opposite approach, borrowing a trick from cell membranes. Instead of forcing the phases to adhere tightly, the researchers tuned the interactions so that COF particles sit in the polymer under a deliberately weak interfacial grip — enough to keep the film coherent, loose enough to let the filler network connect to itself. Balancing filler–polymer and filler–filler forces let the crystals load uniformly at that 75.5 percent fraction. At such density the framework is no longer an additive: it forms a continuous, percolating network that is the dominant route for molecular transport, while the polymer still supplies flexibility and solution processability.",
+    "Tested against simulated flue gas, the membrane's carbon dioxide permeance rose by orders of magnitude, surpassing the best values in the literature and reaching about 70 percent of the theoretical figure calculated for a film of pure COF. Measured permeance was 74,800 Barrer, the unit commonly used for gas transport through membranes, with a carbon dioxide-to-nitrogen selectivity of about 20. Commercial polymer membranes used for post-combustion capture typically sit in the tens to low hundreds of Barrer. The film also held its performance under moisture, sulfur oxides and nitrogen oxides — gases that degrade many candidate materials.",
+    "An initial techno-economic analysis, run under stated process and cost assumptions, put capture at roughly $38 per tonne of carbon dioxide. That sits inside the range the literature reports for membrane separation, generally $26 to $80 per tonne, although the comparison with established amine absorption, at $30 to $66, is less clear-cut than the headline number implies. A separate group at the Guangdong Technion-Israel Institute of Technology, led by Lin Zhihong, arrived at a similar figure by another route, using thermally driven chemical modification to bring costs down from about $68 a tonne, a reduction of some 44 percent.",
+    "Jiang, the paper's corresponding author, described the project as an attempt to turn a stubborn industrial problem into a materials-science one: the team's long-term aim, he said, is to treat the difficulty of cutting industrial carbon as a question about high-end membranes. The film is still a laboratory result, and the economics rest on assumptions about module design and plant scale. Even so, it points to a way of making membranes that combine performance, durability and ordinary manufacturing — the three qualities that flue gas capture in the power, cement and steel sectors will need."
+  ],
+  "translations": [
+    "天津大学的一个研究团队研制出一种新型膜材料，能从工业废气中分离二氧化碳，效率远高于常规聚合物膜，成本也大幅降低。这种全有机材料把单晶共价有机框架（COF，一类多孔晶体结构）填充到体积的 75.5%，而这一填充比例此前被同行认为难以实现。相关成果于 10 月 7 日在线发表于《自然·能源》，合作方包括瑞士洛桑联邦理工学院和美国南加州大学的研究人员。",
+    "碳捕集是工业减排的关键一环，但电厂、水泥窑和钢铁厂的烟气并不好处理：其中二氧化碳浓度低，气体总量却极大。用化学溶剂把二氧化碳吸收出来固然可行，能耗与设备成本却很高。膜分离提供了另一条路——气体被压过一层薄膜，二氧化碳的穿透速度快于氮气——但烟气工况对膜提出了很难同时满足的要求：高渗透性、高选择性、多年稳定运行，以及可放大的制备工艺。",
+    "混合基质膜原本被寄望于解决这一矛盾。这类材料把传导气体很快的多孔填料分散在廉价、易成膜的聚合物中。但在实际中，两种组分在化学上并不相配，这种相容性差的问题也很难解决：填料团聚、界面出现空隙，透过膜的物质仍由聚合物主导，填料于是只是次要添加剂，而非通道。此前的改进思路是用更强的界面作用把两相粘牢，但结合得更紧并未改变传输究竟发生在何处。",
+    "由姜忠义、何光伟带领的天津大学团队反其道而行，从细胞膜的结构中获得灵感。他们没有强行让两相紧密黏附，而是调节相互作用，使 COF 颗粒在聚合物中处于一种刻意较弱的界面“抓握”之下——足以让膜保持完整，又松到让填料彼此连成网络。通过平衡“填料—聚合物”与“填料—填料”两种作用力，晶体得以均匀填充到 75.5% 的体积分数。在如此高的密度下，框架不再是添加剂：它形成连续、贯穿的渗流网络，成为分子传输的主导通道，而聚合物仍提供柔性与溶液加工性。",
+    "在模拟烟气测试中，该膜的二氧化碳渗透性提升了数个数量级，超过文献中的最高值，达到纯 COF 膜理论计算值的约 70%。实测渗透率为 74,800 Barrer（膜气体传输常用的计量单位），二氧化碳/氮气选择性约为 20。用于燃烧后捕集的商用聚合物膜通常在数十至低数百 Barrer 的量级。该膜在含水汽、硫氧化物和氮氧化物的条件下性能同样保持稳定——这些气体会使许多候选材料失效。",
+    "一项初步技术经济分析在设定的流程与成本假设下，算出捕集成本约为每吨二氧化碳 38 美元。这落在文献所报道的膜分离成本区间（一般为每吨 26 至 80 美元）之内；不过与成熟的胺基吸收法（每吨 30 至 66 美元）相比，这一数字的优势并不像标题看上去那样明确。另一个由林志宏带领的广东以色列理工学院团队用不同路径得到了相近的结果：以热驱动化学改性把成本从每吨约 68 美元降到约 38 美元，降幅约 44%。",
+    "论文通信作者姜忠义把这项研究描述为一次尝试：把棘手的工业难题转化为材料科学问题。他说，团队长期的目标是把降低工业碳排放的困难当作高端膜材料的课题来对待。这种膜目前仍是实验室成果，其经济性取决于组件设计与装置规模等假设。即便如此，它提示了一条路径——让膜材料同时兼顾性能、耐久性与常规制造工艺，而这三点正是电力、水泥和钢铁行业烟气碳捕集所需要的。"
+  ],
+  "vocab": [
+    {
+      "word": "trade-off",
+      "meaning": "权衡；取舍"
+    },
+    {
+      "word": "compatibility",
+      "meaning": "相容性；兼容性"
+    },
+    {
+      "word": "processability",
+      "meaning": "可加工性；加工性能"
+    },
+    {
+      "word": "flue gas",
+      "meaning": "烟气；烟道气"
+    },
+    {
+      "word": "permeance",
+      "meaning": "渗透性；渗透率"
+    },
+    {
+      "word": "selectivity",
+      "meaning": "选择性"
+    },
+    {
+      "word": "percolating",
+      "meaning": "贯穿的；渗流的"
+    },
+    {
+      "word": "orders of magnitude",
+      "meaning": "数个数量级"
+    },
+    {
+      "word": "techno-economic",
+      "meaning": "技术经济的"
+    },
+    {
+      "word": "dominant",
+      "meaning": "主导的；占优势的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/112",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 85.9,
+  "levelMethod": "readen-source-cefr"
+}

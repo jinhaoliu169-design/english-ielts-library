@@ -1,0 +1,84 @@
+{
+  "id": "readen-88",
+  "readenId": "88",
+  "title": "Bill Gates Wants Robots to Pay the Same Payroll Tax as People",
+  "titleZh": "盖茨主张让取代人力的机器缴纳同样的工资税",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软联合创始人比尔·盖茨重提旧议：若机器大规模取代人力，企业应为机器缴纳与人类员工同等的社保税，以保障失业者收入并维持税基；他还主张对 AI 令牌征税，为再培训筹资。",
+  "originalSummary": "Bill Gates argues that if machines take over enough human work, companies should owe the same social-insurance charges a human employee would generate. He also suggests taxing AI tokens to slow the substitution of people and fund retraining.",
+  "wordCount": 437,
+  "declaredWordCount": 437,
+  "complete": true,
+  "createdAt": "2026-10-01T06:29:35.598Z",
+  "paragraphs": [
+    "Bill Gates wants robots to pay their way. The Microsoft co-founder and philanthropist has revived his proposal that companies replacing human workers with machines should owe the same social-insurance charges a human employee would have generated. If automation pushes enough people out of the labor market, he argues, society is entitled to decide how the income of displaced workers is protected — and a levy on the machines is one way to fund that guarantee.",
+    "His template is the payroll tax that already finances American social insurance. Employers and employees each contribute a share of wages to programs such as Social Security and Medicare, and the charge applies whatever the work involves. Gates proposes defining a unit of labor and taxing it at the same rate no matter who or what performs it: a robot filling a human's job would then pay what the human would have paid, keeping both the worker's claim on the safety net and the government's revenue base intact.",
+    "The case rests on a warning he has repeated for years. In an essay published in August, Gates described the shock to office work as comparatively light and suggested that blue-collar jobs could soon face the same pressure. Physical robots still trail software models in capability, but he contends that the gap will close faster than the public assumes, particularly once humanoid machines become practical.",
+    "He has attached a second, finer-grained idea to the same problem: taxing the tokens that AI systems burn through as they generate text, code and images. Those units of computation are a rough proxy for how much machine labor is being bought. A charge on them, he suggests, would take some pace out of the substitution of machines for people while raising money to retrain workers and strengthen the social safety net.",
+    "The idea itself is not new. Gates raised it in 2017, in an interview with Kevin Delaney, then chief executive of Quartz, and the years since have not moved him. He remains a strong supporter, while conceding that no robot tax would neutralize the risks that arrive with advanced AI. Its role, as he frames it, is narrower: one part of a sensible response rather than the whole of one.",
+    "That framing explains why the proposal keeps resurfacing as generative AI moves from demonstration to deployment. A tax on automation would first have to settle what counts as a unit of labor and where the charge lands — questions any government taking it up would need to answer. The argument Gates is pressing is less about mechanics than about distribution: who pays for the transition, and who keeps its gains."
+  ],
+  "translations": [
+    "比尔·盖茨希望机器也为自己的岗位买单。这位微软联合创始人、慈善家重提旧议：用机器取代人力的企业，应当缴纳与人类员工同等的社保费用。他认为，如果自动化让足够多的人退出劳动力市场，社会有权决定如何保障失业者的收入，而对机器征税正是为这份保障出钱的一种办法。",
+    "他参照的是美国现行的工资税。雇主与雇员各按工资比例向社会保障、联邦医疗保险等项目缴款，无论这份工作具体做什么，这笔钱照收。盖茨建议先界定一个“劳动单位”，无论由人还是由机器完成，都按同一标准征税：机器人顶替了人的岗位，就缴纳人本该缴的那份，劳动者的保障资格与政府的税收基础都能维持。",
+    "这套主张建立在他反复发出的警告之上。在今年 8 月发表的一篇长文中，盖茨称办公室岗位受到的冲击相对还算轻，并暗示蓝领岗位很快会承受同样的压力。实体机器人的能力仍落后于软件模型，但他认为差距缩小得会比公众预想的更快，人形机器人一旦实用化尤其如此。",
+    "针对同一个问题，他还提出过一个更细的思路：对 AI 系统生成文本、代码和图像时消耗的令牌征税。这些计算单位大致可以衡量机器劳动被购买了多少。对它们收费，他认为既能稍微放慢机器替代人的速度，又能为职业再培训和强化社会安全网筹到钱。",
+    "这个想法并不新鲜。2017 年，盖茨在接受时任 Quartz 首席执行官凯文·德莱尼采访时提出过机器人税，此后多年他的立场没有改变。他依然是坚定的支持者，但也承认任何机器人税都无法消除先进 AI 带来的风险。按他的定位，它只是合理应对方案中的一环，而非全部。",
+    "这种定位也解释了，为什么随着生成式 AI 从演示走向落地，这个提议会一再被提起。对自动化征税，必须先厘清什么算一个劳动单位、税负最终落在谁头上——任何政府真要推行都得先回答这些问题。而盖茨想推动的争论，与其说是技术细节，不如说是分配：转型的成本由谁承担，收益又归谁。"
+  ],
+  "vocab": [
+    {
+      "word": "philanthropist",
+      "meaning": "慈善家"
+    },
+    {
+      "word": "payroll tax",
+      "meaning": "工资税；薪资税"
+    },
+    {
+      "word": "levy",
+      "meaning": "税款；征收额"
+    },
+    {
+      "word": "displaced",
+      "meaning": "被迫离开岗位的；流离失所的"
+    },
+    {
+      "word": "safety net",
+      "meaning": "社会保障网；安全网"
+    },
+    {
+      "word": "revenue",
+      "meaning": "财政收入；税收"
+    },
+    {
+      "word": "substitution",
+      "meaning": "替代；替换"
+    },
+    {
+      "word": "humanoid",
+      "meaning": "人形的；类人的"
+    },
+    {
+      "word": "neutralize",
+      "meaning": "抵消；使失效"
+    },
+    {
+      "word": "retrain",
+      "meaning": "再培训；转岗培训"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/88",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 54.8,
+  "levelMethod": "readen-source-cefr"
+}

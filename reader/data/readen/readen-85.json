@@ -1,0 +1,86 @@
+{
+  "id": "readen-85",
+  "readenId": "85",
+  "title": "Reddit to Kill RSS Feeds and Public API in Bid to Curb AI Scraping",
+  "titleZh": "为遏制 AI 抓取，Reddit 将关闭 RSS 订阅与公共 API",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Reddit 将于 11 月 13 日停止支持 RSS 订阅，并在 2027 年 3 月关闭公共 API，称二者已成为大规模抓取的通道。依赖订阅源接收提醒的版主被建议改用 Discord 中继应用，站外订阅者则没有替代方案。",
+  "originalSummary": "Reddit will stop supporting RSS feeds on November 13 and close its public API in March 2027, arguing that both have become channels for bulk scraping. Moderators who rely on feeds for alerts are being steered toward a Discord relay app, and outside subscribers get no replacement.",
+  "wordCount": 533,
+  "declaredWordCount": 533,
+  "complete": true,
+  "createdAt": "2026-10-01T02:29:43.478Z",
+  "paragraphs": [
+    "Reddit is retiring RSS feeds. Support for the format ends on November 13, and the company's public application programming interface — the pipe most outside tools use to read the site — closes in March 2027. Both changes were unveiled on Wednesday in a batch of updates for moderators and developers, and Reddit is framing them less as product decisions than as defenses against automated traffic.",
+    "In its notice, the company argued that RSS has drifted from its origins and now serves as a familiar doorway for bulk scraping and automated misuse. Reddit allowed that the format has long been cherished by people who want a more open internet, and thanked those who used feeds to follow its communities. The courtesy did not soften the outcome: no like-for-like replacement is planned.",
+    "RSS — Really Simple Syndication, originally Rich Site Summary — is a standardized feed that lets readers and apps pull fresh posts from a site without visiting it. It thrived in the blogging era, when newsreaders were the default way to track dozens of publications at once. Google ran the best-known reader until it discontinued the service in 2013; Feedly and a crowd of independent apps divided the market afterwards. Because a feed hands over posts in a structured, machine-readable form, it is also simple to ingest automatically — precisely the property Reddit now objects to.",
+    "Commerce is never far from such decisions. Reddit's archive of user-generated discussion has become a business in its own right through data-licensing deals with artificial-intelligence companies. The company disclosed that revenue outside advertising rose 24% year over year to $43 million in the second quarter. Free, machine-readable access sits awkwardly beside that line of business, and Reddit no longer seems willing to let its corpus be harvested for nothing.",
+    "For moderators, the loss is practical rather than philosophical. Many had wired feeds into alerts that flag new posts, reports and rule-breaking threads, and Reddit is steering them toward a Discord relay app built on its Devvit developer platform. Teams are being told to audit their setups and finish migrating before November 13 to avoid interruptions. For subscriptions outside the moderator community, the company has conceded that there is no substitute. Moderators complained as soon as rumors of the change surfaced, warning that running a forum without feeds becomes markedly harder, and ordinary readers made much the same point about how they browse.",
+    "The API shutdown is the wider blow. Tools that read Reddit discussions automatically — social-listening products, research instruments, AI assistants that quote threads when answering questions — lose their access in March 2027 unless their operators sign commercial agreements with the company. Developers of already-licensed third-party apps and bots have until January 12, 2027, to register; anyone who misses that deadline forfeits API access.",
+    "Reddit also reported progress on its Rules Hub and on revisions to automated moderation, and said it is adding guardrails to Old Reddit, the stripped-down text version that predates the modern interface. Access will increasingly require a login, initially for moderators and recently active accounts, then restricted to people who have used the old site within the previous six months. The company again cited malicious scraping and automated traffic. Read together, the changes narrow how outsiders reach Reddit's content, turning an open door into a gate."
+  ],
+  "translations": [
+    "Reddit 正在让 RSS 订阅退场。该格式的支持将于 11 月 13 日终止，而公司的公共应用程序接口——大多数站外工具读取平台内容的通道——将在 2027 年 3 月关闭。两项调整于周三与其他面向版主和开发者的更新一同公布，Reddit 将其定位为对自动化流量的防御，而非产品层面的取舍。",
+    "在公告中，公司称 RSS 早已偏离初衷，如今成了大规模抓取与自动化滥用的常见入口。Reddit 承认这一格式长期受到希望互联网更开放的人珍视，并感谢借订阅源持续关注其社区的用户。客气话并未改变结果：平台没有计划提供对等的替代方案。",
+    "RSS 即简易信息聚合（Really Simple Syndication，早期称 Rich Site Summary），是一种标准化订阅源，让读者和应用无需访问站点即可获取新帖。它在博客时代兴盛，当时新闻阅读器是人们同时追踪数十家媒体的默认方式。谷歌运营的阅读器最为知名，直到 2013 年停服；此后 Feedly 与一批独立应用瓜分了市场。由于订阅源以结构化、可机器读取的形式交付帖子，它也很容易被自动抓取——而这正是 Reddit 如今所反对的特性。",
+    "商业考量始终与这类决定相伴。凭借与人工智能公司的数据授权交易，Reddit 的用户生成内容档案本身已成为一门生意。公司披露，第二季度广告以外的收入同比增长 24%，达到 4,300 万美元。免费、可机器读取的访问权限与这门生意格格不入，Reddit 似乎也不再愿意让自己的语料被无偿抓取。",
+    "对版主而言，损失是实际的操作问题，而非理念之争。许多人把订阅源接入了提醒流程，用于标记新帖、举报和违规主题，Reddit 正引导他们转向基于 Devvit 开发者平台构建的 Discord 中继应用。官方要求各团队梳理现有设置，并在 11 月 13 日前完成迁移，以免工作中断。对于版主社区之外的订阅用途，公司已承认没有替代品。相关传闻刚出现时版主们便已抱怨，称失去订阅源后管理论坛会明显更难；普通读者也从自己浏览内容的角度提出了同样的意见。",
+    "公共 API 的关闭影响更广。自动读取 Reddit 讨论的工具——舆情监测产品、研究工具、在回答问题时引用帖子的 AI 助手——将在 2027 年 3 月失去访问权限，除非运营方与公司签署商业协议。已获授权的第三方应用和机器人开发者须在 2027 年 1 月 12 日前完成注册；错过期限者将被收回 API 访问权限。",
+    "Reddit 还通报了规则中心的进展和自动版主机制的调整，并表示正在为 Old Reddit——早于现代界面的极简纯文字版本——增设防护。访问将越来越多地要求登录，起初面向版主和近期活跃账号，之后仅限过去六个月内使用过旧版站点的用户。公司再次将恶意爬取与自动化流量列为理由。合起来看，这些变化收窄了外界接触 Reddit 内容的通道，敞开的大门正在变成一道闸口。"
+  ],
+  "vocab": [
+    {
+      "word": "scraping",
+      "meaning": "网络抓取；爬取数据"
+    },
+    {
+      "word": "bulk",
+      "meaning": "大批量的；成批的"
+    },
+    {
+      "word": "cherished",
+      "meaning": "珍视；珍爱"
+    },
+    {
+      "word": "corpus",
+      "meaning": "语料库；（大宗的）文本资料"
+    },
+    {
+      "word": "disclosed",
+      "meaning": "披露；公开"
+    },
+    {
+      "word": "relay",
+      "meaning": "中继；转接"
+    },
+    {
+      "word": "migrating",
+      "meaning": "迁移；转移"
+    },
+    {
+      "word": "conceded",
+      "meaning": "承认（常指不情愿地）"
+    },
+    {
+      "word": "forfeits",
+      "meaning": "丧失；被没收"
+    },
+    {
+      "word": "guardrails",
+      "meaning": "防护措施；护栏"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/85",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60.4,
+  "levelMethod": "readen-source-cefr"
+}

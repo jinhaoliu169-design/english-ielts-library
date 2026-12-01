@@ -1,0 +1,86 @@
+{
+  "id": "readen-6731",
+  "readenId": "6731",
+  "title": "A Player Met His Late Friend's AI Driver in a Racing Game",
+  "titleZh": "他在赛车游戏里遇到了已故好友的 AI 车手",
+  "level": "A1",
+  "levelZh": "A1",
+  "topic": "社会",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "《极限竞速：地平线 6》玩家 Samohteht 在游戏里遇到四个月前离世好友留下的 Drivatar AI 车手，两车并排巡航。他说「有时候这是我离再见到他最近的方式」。视频获超 177 万点赞；Drivatar 会学习玩家驾驶习惯，在原玩家去世后仍可能继续出现。",
+  "originalSummary": "Forza Horizon 6 builds an AI driver from each player's habits. Four months after his friend died, one of them pulled up beside him.",
+  "wordCount": 284,
+  "declaredWordCount": 284,
+  "complete": true,
+  "createdAt": "2026-11-21T00:31:58.400Z",
+  "paragraphs": [
+    "A player of the racing game Forza Horizon 6 has shared something that happened to him inside it. He met the AI driver of a friend who died four months ago. For a short time, the two of them drove side by side.",
+    "The player, Samohteht, posted a video on Instagram. In it, he pulls up beside a car driven by the Drivatar of his friend, whose account name was Mabel1411. Then the two cars run together down the road.",
+    "“My best friend left four months ago,” he wrote. “Every so often I meet his Drivatar in Forza Horizon 6. For a little while we can cruise together again. No words needed, no goodbye, no sadness. Just two friends driving side by side, as if nothing had happened.”",
+    "He said the short moment made the world feel normal again. “I know it is only a game, but sometimes this is the closest I can get to seeing him again.” He ended with a birthday message: “Happy birthday. I miss you, brother.”",
+    "The video has more than 1.77 million likes. Samohteht thanked the people who commented, saying there were too many kind messages to answer one by one. “We remembered him together. He would be proud.”",
+    "A Drivatar is a feature of the Forza series. The game studies how a real player drives and builds an AI driver out of those habits. That driver then turns up at random in other people's games. The system first appeared in 2005 and gained online sharing in 2013.",
+    "Because it keeps a player's driving style, a Drivatar can keep appearing after the person who made it has died. That is what happened here. The game did not know, and did not need to."
+  ],
+  "translations": [
+    "一位《极限竞速：地平线 6》的玩家分享了他在游戏里遇到的一件事。他遇到了四个月前离世的好友留下的 AI 车手。有一小段时间，两个人又并排开起了车。",
+    "这位玩家叫 Samohteht，他把视频发在 Instagram 上。视频里，他并到一辆车旁边，那辆车由他好友的 Drivatar 驾驶，好友的账号名是 Mabel1411。随后两辆车一起向前开。",
+    "「我最好的朋友四个月前离开了，」他写道，「每隔一段时间，我就会在《极限竞速：地平线 6》里遇见他的 Drivatar。有那么一小会儿，我们又能一起兜风。不需要说话，没有告别，也没有悲伤。就是两个朋友并排开着车，好像什么都没发生过。」",
+    "他说这短暂的一刻让世界重新正常了。「我知道这只是一款游戏，但有时候，这是我离再见到他最近的方式。」最后他写了一句生日祝福：「生日快乐。我很想你，兄弟。」",
+    "这段视频获得了超过 177 万个赞。Samohteht 向留言的人道谢，说暖心的话太多，已经没法一条条回。「我们一起纪念了他。他会感到骄傲的。」",
+    "Drivatar 是《极限竞速》系列的一项功能。游戏会研究真实玩家的开车方式，用这些习惯造出一个 AI 车手。这个车手之后会随机出现在别人的游戏里。这套系统最早出现在 2005 年，2013 年加入了在线分享。",
+    "因为它保留着一名玩家的驾驶风格，所以造出它的那个人去世之后，这个 Drivatar 仍可能继续出现。这次发生的就是这件事。游戏并不知道，也不需要知道。"
+  ],
+  "vocab": [
+    {
+      "word": "late",
+      "meaning": "已故的"
+    },
+    {
+      "word": "pull up beside",
+      "meaning": "并到旁边"
+    },
+    {
+      "word": "cruise",
+      "meaning": "兜风"
+    },
+    {
+      "word": "habit",
+      "meaning": "习惯"
+    },
+    {
+      "word": "at random",
+      "meaning": "随机地"
+    },
+    {
+      "word": "appear",
+      "meaning": "出现"
+    },
+    {
+      "word": "style",
+      "meaning": "风格"
+    },
+    {
+      "word": "comment",
+      "meaning": "评论"
+    },
+    {
+      "word": "message",
+      "meaning": "留言"
+    },
+    {
+      "word": "normal",
+      "meaning": "正常的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6731",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 2.9,
+  "levelMethod": "readen-source-cefr"
+}

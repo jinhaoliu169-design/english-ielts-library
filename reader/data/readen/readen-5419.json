@@ -1,0 +1,82 @@
+{
+  "id": "readen-5419",
+  "readenId": "5419",
+  "title": "Anne Carson’s Nobel-winning, genre-defying work bridges the gap between ancient Greek literature and modern life",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "文化",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/anne-carsons-nobel-winning-genre-defying-work-bridges-the-gap-between-ancient-greek-literature-and-modern-life-294020",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "Whether via her fill-in-the-blank translations or guest appearances on indie rock albums, Anne Carson has infused antiquity with a contemporary tongue",
+  "originalSummary": "Whether via her fill-in-the-blank translations or guest appearances on indie rock albums, Anne Carson has infused antiquity with a contemporary tongue",
+  "wordCount": 819,
+  "declaredWordCount": 859,
+  "complete": true,
+  "createdAt": "2026-10-09T20:08:29.000Z",
+  "paragraphs": [
+    "The same year that Christopher Nolan’s “The Odyssey” has broken box office record after box office record, Canadian poet, essayist and translator Anne Carson has been awarded the Nobel Prize in literature at the age of 76.",
+    "Although Nolan and Carson differ in approach, medium and critical reception, both have sought to make works of ancient Greece new for a contemporary audience.",
+    "This creative accessibility is likely at least part of why the Nobel committee has seen fit to honor Carson’s “bold and inventive” body of work, which defies genre: Her poems, essays, translations, stage productions and collaborations often evoke another time and place but speak freshly and vividly to audiences today.",
+    "Take, for example, her 2019 staged performance, “Norma Jeane Baker of Troy.” In it, Carson overlays Helen of Troy with Marilyn Monroe in order to explore the destructive power of beauty. By revisiting an ancient figure blamed for the Trojan war through the lens of a 20th-century sex symbol, Carson invites audiences to reflect on the ways both women have come to represent glamour and tragedy.",
+    "Her 2015 translation of the play “Antigone,” which toured internationally, hews closer to Sophocles’ original. Yet her lively version inflects this ancient tragedy with a contemporary voice. Creon’s lament over his dead wife, which Richard C. Jebb translates as “O miserable that I am, and steeped in miserable anguish!” is rendered in her translation “now I am perfectly blended with pain.” Jebb’s Antigone says “ah me unhappy! who have no home on the earth or in the shades” whereas Carson’s says “I’m a strange new kind of inbetween thing aren’t I” about her dilemma.",
+    "Other projects of hers veer into forms the ancient world would have had trouble recognizing. She collaborated with artist Rosanna Bruno on a 2021 graphic novel adaptation of Euripides’ play “The Trojan Women,” first performed in 415 B.C.E. In 2025, she even read her poems on an album for the indie rock band Rheostatics. Dave Bidini, one of the band’s founding members, described Carson as an artist who “hasn’t been afraid to experiment with language, to carve a place that’s her own with her work.”",
+    "The originality of her contribution can also arise from a refusal to do what many tend to expect from translations of ancient works in particular.",
+    "“If Not, Winter,” her 2002 translation of Sappho, drew attention to the fragmentary nature of Sappho’s surviving work.",
+    "Only one complete poem of Sappho’s entire corpus exists: her “Ode to Aphrodite.” Of the remaining fragments, some are lengthy, some only a word or two long, often quoted by other ancient authors. A number were found in shreds of papyri likely recycled to wrap mummies.",
+    "In her translation, where papyri were tattered or a word obscured, Carson indicates this by using brackets and white space. Rather than eliding them, Carson ends up bringing attention to these absences – an utterly distinctive choice.",
+    "Carson states in the introduction to the translation that the brackets “imply a free space of imaginal adventure,” an invitation to fill in the blank of language now lost to us. Additionally, as classicist and translator Emily Wilson notes, Carson “adds no possessive pronouns or definite articles” that are not present in the Greek, another way she lets contemporary readers meet Sappho’s fragments head on.",
+    "Where Carson lets an ancient voice speak without interposition, some have found “her particular kind of austerity” wanting. Wilson, for instance, is critical of Carson’s refusal to tilt her translation in a way that acknowledges the important role that Sappho’s gender and sexuality have played in her reception over time.",
+    "Wilson further critiques Carson’s “An Oresteia,” her 2010 translation and adaptation of plays by Aeschylus, Sophocles and Euripides.",
+    "Wilson writes that Carson “is acutely conscious of the differences, in mood, worldview and style, among the three tragedians she translates. It is, then, a disappointment that she does not entirely succeed in making them sound properly distinct from one another.”",
+    "It may be that the most distinctive voice in Carson’s translations of ancient authors is her own. But even her original work owes an evident debt to the words of others. She writes with and through other literary voices throughout her work.",
+    "Her long poem “The Glass Essay” explores romantic heartbreak and familial sorrow in dialogue with the life and work of Emily Brontë.",
+    "“Nox,” an art book and work of poetry created after her brother’s passing, is also an exploration of the elegy that the Roman poet Catullus wrote to his own brother over 2,000 years before.",
+    "And this is what Carson so often does so well: She draws the past into the present and refreshes it for us with a poet’s capacity for language and a classicist’s awareness of the long legacy of literature.",
+    "Amy Cannon does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "award",
+      "meaning": "授予"
+    },
+    {
+      "word": "contemporary",
+      "meaning": "当代的"
+    },
+    {
+      "word": "defy",
+      "meaning": "不受限于"
+    },
+    {
+      "word": "evoke",
+      "meaning": "唤起"
+    },
+    {
+      "word": "destructive",
+      "meaning": "破坏性的"
+    },
+    {
+      "word": "dilemma",
+      "meaning": "困境"
+    },
+    {
+      "word": "fragmentary",
+      "meaning": "零散的"
+    },
+    {
+      "word": "legacy",
+      "meaning": "传承"
+    }
+  ],
+  "author": "Amy Cannon, Associate Professor of Writing, USC Dornsife College of Letters, Arts and Sciences",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/anne-carsons-nobel-winning-genre-defying-work-bridges-the-gap-between-ancient-greek-literature-and-modern-life-294020",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5419",
+  "levelScore": 70.1,
+  "levelMethod": "readen-source-cefr"
+}

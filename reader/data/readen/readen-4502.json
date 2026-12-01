@@ -1,0 +1,84 @@
+{
+  "id": "readen-4502",
+  "readenId": "4502",
+  "title": "TSMC's 24-Hour R&D Experiment Failed in Six Months, and Hours Were Never the Answer",
+  "titleZh": "通宵研发实验半年夭折，台积电称问题从来不在工时",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "台积电曾让研发工程师通宵开发，试图以时间优势追赶美国对手，这一计划约半年便告失败。此后公司转向研发与制造共担成败的一体化协作。",
+  "originalSummary": "TSMC once put its R&D engineers on a round-the-clock schedule to catch up with American rivals. The program collapsed in about six months, pushing the chipmaker toward a team culture in which development and manufacturing share both the work and the blame.",
+  "wordCount": 433,
+  "declaredWordCount": 433,
+  "complete": true,
+  "createdAt": "2026-10-30T04:31:20.893Z",
+  "paragraphs": [
+    "TSMC once wagered that it could out-engineer its rivals simply by staying awake longer. The bet lasted about six months. Speaking to a group of university students, the chipmaker's executive vice president and co-chief operating officer recalled a short-lived program called Night Owl, which put R&D engineers on development work after dark so that the company's labs would never go quiet. The goal was to buy time. It did not buy progress.",
+    "On paper, the logic was not absurd. TSMC was then behind on process technology and eager to close the gap with international competitors. If its own engineers worked around the clock while American rivals put in eight-hour days, the company would accumulate a decisive surplus of hours — and, the reasoning went, a matching surplus of breakthroughs. Night Owl was meant to convert that arithmetic into working silicon.",
+    "Reality refused the equation. The night shifts generated fatigue and activity, but not the kind of output the program was designed to produce. The executive's conclusion was blunt: research and development depends on thinking, judgment and invention, not on labor. It is brain work, he argued, and adding hours to a schedule does not add insight to a team. Once that became clear, the experiment was wound down.",
+    "The failure proved more useful than the plan. It pushed TSMC to question a second assumption — that R&D could perfect a process behind closed doors and then hand it over, like a finished package, to its fabs, the plants that turn that process into chips. That sequential model had already caused trouble: manufacturing inherited problems it had no part in creating and had little room to tackle them early. What replaced it was an approach the company calls One Team.",
+    "Under One Team, R&D and manufacturing are treated as a single group chasing the same target rather than as consecutive legs of a relay. Responsibility for the outcome is shared instead of transferred at the handoff. The edges are deliberately blurry: fabs are pulled into development while a new process is still being defined, and the overlap between the two sides is stretched rather than compressed.",
+    "The payoff shows up on the production line. When a new process moves from development into volume manufacturing, early involvement by fab engineers makes the ramp smoother, because the people who will run the process have already lived with its quirks. And when something goes wrong on a line, teams that share a working vocabulary can attack the root cause together faster than a single department grinding through it alone. Neither improvement requires anyone to stay later."
+  ],
+  "translations": [
+    "台积电曾赌，只要比对手醒得更久，就能在工程上跑在前面。这场赌局只撑了大约半年。在与大学生交流时，这家芯片制造商的执行副总经理暨共同营运长回忆起一个名为“夜猫子”的短命计划：研发工程师被安排在天黑之后继续做开发，好让公司的实验室永远不安静下来。目标是买时间，结果没买到进展。",
+    "纸面上看，这套逻辑并不荒唐。当时台积电在制程技术上落后，急于缩小与国际竞争对手的差距。如果自家工程师连轴转，而美国对手一天只干八小时，公司就能攒出可观的时间余量——按这套推理，也就能攒出同样可观的突破。夜猫子计划就是想把这笔时间账换成能用的硅片。",
+    "现实不肯接受这个等式。夜班带来的是疲惫和动作，却不是计划想要的那种产出。这位高管的结论很直白：研发靠的是思考、判断与发明，不是劳动力。他说，这是脑力活，往日程表里加钟点，并不会给团队加见识。这一点看清之后，实验就收了场。",
+    "失败比计划本身更有用。它促使台积电去质疑第二个假设：研发可以关起门来把制程做到完美，然后像交付一件成品那样交给晶圆厂——也就是真正把制程变成芯片的工厂。这套串行模式此前已经出过问题：制造端接手了自己并未参与制造的问题，也缺少提早处理它们的余地。取代它的，是公司称之为“一个团队”（One Team）的做法。",
+    "在“一个团队”之下，研发与制造被当作朝同一目标前进的一个整体，而不是接力赛中前后相接的两棒。对结果的责任由各方共担，而不是在交接点上转手。边界被有意做得模糊：新制程还在定义阶段，晶圆厂就已被拉进开发；双方的交接重叠期被拉长，而不是压缩。",
+    "回报出现在产线上。当新制程从开发走向量产，晶圆厂工程师的早期参与会让产能爬坡更平稳，因为将来真正运行这套制程的人，早已和它的脾气打过交道。而当产线出了问题，共用一套语言的团队可以一起追根因，比单一部门独自死磕要快。这两项改善，都不需要谁多熬一会儿。"
+  ],
+  "vocab": [
+    {
+      "word": "short-lived",
+      "meaning": "短暂的；短命的"
+    },
+    {
+      "word": "around the clock",
+      "meaning": "昼夜不停地；连轴转"
+    },
+    {
+      "word": "accumulate",
+      "meaning": "积累；累积"
+    },
+    {
+      "word": "surplus",
+      "meaning": "盈余；过剩的量"
+    },
+    {
+      "word": "sequential",
+      "meaning": "按顺序的；串行的"
+    },
+    {
+      "word": "handoff",
+      "meaning": "交接；移交"
+    },
+    {
+      "word": "inherit",
+      "meaning": "接手；承袭（问题）"
+    },
+    {
+      "word": "root cause",
+      "meaning": "根本原因"
+    },
+    {
+      "word": "quirk",
+      "meaning": "怪癖；（机器的）特性"
+    },
+    {
+      "word": "ramp",
+      "meaning": "（产能）爬坡；逐步放量"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4502",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 46,
+  "levelMethod": "readen-source-cefr"
+}

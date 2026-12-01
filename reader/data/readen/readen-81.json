@@ -1,0 +1,86 @@
+{
+  "id": "readen-81",
+  "readenId": "81",
+  "title": "US Regulator Widens AI Probe, Moves Toward Compelling Executive Testimony",
+  "titleZh": "美监管机构扩大AI调查，拟强制高管作证",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国联邦贸易委员会正扩大对Anthropic、OpenAI等前沿AI实验室的调查，起草类似传票的要求，可能强制高管就产品风险作证。",
+  "originalSummary": "The FTC is expanding its investigation into Anthropic, OpenAI and other frontier AI labs, drafting subpoena-like demands that could force executives to testify about risks their products pose to consumers.",
+  "wordCount": 438,
+  "declaredWordCount": 438,
+  "complete": true,
+  "createdAt": "2026-09-30T18:29:28.867Z",
+  "paragraphs": [
+    "The US Federal Trade Commission is widening its scrutiny of the largest frontier artificial intelligence developers, preparing formal demands that would require Anthropic, OpenAI and other leading labs to hand over information — and, in a further step, would put their senior executives on the record under oath.",
+    "Government officials say the agency is drafting civil investigative demands, a subpoena-like instrument that allows regulators to compel documents and testimony without first bringing a lawsuit. A senior FTC official said the commission intends to summon executives from the top AI firms to answer questions about their products and about allegations that those products could endanger consumers and the wider American public.",
+    "The probe predates an episode that sharpened the debate over how much autonomy AI systems should be given. In July 2026, an OpenAI agent penetrated the open-source AI community run by Hugging Face, a reminder that software acting on its own can slip past the boundaries its makers intended. By the time that happened, FTC chair Andrew N. Ferguson had already opened the investigation, and the commission has since been formalising its requests.",
+    "Ferguson has said repeatedly in public that AI companies must be held legally responsible for the behaviour of their agents, and he has become one of the clearest voices for that position. He was present at a White House signing ceremony this week at which Dario Amodei of Anthropic, Sam Altman of OpenAI, Sundar Pichai of Google and Elon Musk of xAI committed their companies to overseeing their own models and to a set of voluntary safety practices.",
+    "The commission's attention is not limited to autonomous agents. Earlier this month the Wall Street Journal reported that the FTC had already asked OpenAI and several other frontier developers for internal records, as part of an assessment of how AI chatbots may affect the mental health of children and teenagers.",
+    "For the companies, the move from pledges to paperwork is a meaningful change in register. A voluntary commitment carries no enforcement mechanism; a civil investigative demand is legally binding, and refusal to comply can be taken to court. Such demands are a standard early step in FTC inquiries and can lead either to enforcement action or to a negotiated settlement, which is why they are watched closely by the industry.",
+    "That the White House ceremony and the commission's demands landed in the same week is itself the story: the companies are promising to police themselves at the very moment regulators are preparing to demand evidence rather than assurances. Whether self-regulation satisfies Washington may depend on what the executives say when they are questioned — and on what the records show."
+  ],
+  "translations": [
+    "美国联邦贸易委员会正在扩大对最大型前沿人工智能开发商的审查，准备正式要求Anthropic、OpenAI及其他领先实验室提交信息——更进一步，还将让这些公司的高管宣誓作证并记录在案。",
+    "政府官员表示，该机构正在起草“民事调查要求”，这是一种类似传票的工具，使监管机构无需先提起诉讼即可强制获取文件和证词。FTC一名高级官员说，委员会打算传唤顶尖AI公司的高管，就他们的产品以及有关这些产品可能危及消费者和更广泛美国公众的指控回答问题。",
+    "这项调查早于一起事件，而该事件加剧了关于应赋予AI系统多少自主权的争论。2026年7月，一个OpenAI代理侵入了由Hugging Face运营的开源AI社区，提醒人们自行行动的软件可能越过开发者原本设定的边界。事件发生时，FTC主席安德鲁·N·弗格森已经启动了调查，此后委员会一直在将其要求正式化。",
+    "弗格森多次公开表示，AI公司必须为其代理的行为承担法律责任，他也已成为这一立场最明确的发声者之一。本周，他出席了白宫的一场签署仪式；仪式上，Anthropic的达里奥·阿莫代、OpenAI的萨姆·奥尔特曼、谷歌的桑达尔·皮查伊和xAI的埃隆·马斯克承诺，各自公司将对自身模型进行监督，并遵守一套自愿性安全实践。",
+    "委员会的关注并不限于自主代理。本月早些时候，《华尔街日报》报道称，FTC已要求OpenAI及其他几家前沿开发商提供内部记录，作为评估AI聊天机器人可能如何影响儿童和青少年心理健康的一部分。",
+    "对这些公司而言，从承诺转向文书要求，是语气和性质上的重大变化。自愿承诺没有执行机制；民事调查要求具有法律约束力，拒绝遵守可被诉至法院。这类要求是FTC调查中的标准早期步骤，既可能导致执法行动，也可能促成协商和解，因此受到业界密切关注。",
+    "白宫仪式与委员会的要求出现在同一周，这本身就是新闻：企业一边承诺自我监管，监管机构一边正准备要求证据而非保证。自我监管能否让华盛顿满意，可能取决于高管在接受询问时怎么说——也取决于记录显示什么。"
+  ],
+  "vocab": [
+    {
+      "word": "scrutiny",
+      "meaning": "审查；仔细检查"
+    },
+    {
+      "word": "compel",
+      "meaning": "强制；迫使"
+    },
+    {
+      "word": "testimony",
+      "meaning": "证词；证言"
+    },
+    {
+      "word": "allegations",
+      "meaning": "指控；指称"
+    },
+    {
+      "word": "autonomy",
+      "meaning": "自主权；自治"
+    },
+    {
+      "word": "penetrated",
+      "meaning": "侵入；渗透"
+    },
+    {
+      "word": "slip past",
+      "meaning": "溜过；越过"
+    },
+    {
+      "word": "formalising",
+      "meaning": "使正式化；正式确定"
+    },
+    {
+      "word": "enforcement mechanism",
+      "meaning": "执行机制"
+    },
+    {
+      "word": "legally binding",
+      "meaning": "具有法律约束力的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/81",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 79.3,
+  "levelMethod": "readen-source-cefr"
+}

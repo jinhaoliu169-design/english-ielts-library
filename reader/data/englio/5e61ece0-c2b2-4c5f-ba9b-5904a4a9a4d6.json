@@ -1,0 +1,24 @@
+{
+  "id": "5e61ece0-c2b2-4c5f-ba9b-5904a4a9a4d6",
+  "title": "Music Aids Surgical Recovery",
+  "titleZh": "研究表明音乐可以帮助手术患者减少止痛药用量、更快苏醒并减轻压力。医生和音乐治疗师认为音乐在手术室中具有实际的治疗价值。",
+  "level": "A1",
+  "levelZh": "A1",
+  "topic": "健康",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/5e61ece0-c2b2-4c5f-ba9b-5904a4a9a4d6",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "研究表明音乐可以帮助手术患者减少止痛药用量、更快苏醒并减轻压力。医生和音乐治疗师认为音乐在手术室中具有实际的治疗价值。",
+  "wordCount": 99,
+  "declaredWordCount": 113,
+  "complete": true,
+  "createdAt": "2026-02-24T00:34:14.083308+00:00",
+  "paragraphs": [
+    "Music can help patients recover from surgery. Doctors played flute music to a patient. Before her operation, doctors gave the patient drugs. The drugs blocked pain signals and relaxed the woman. However, she could still hear music. This means she needed fewer painkilling drugs. She woke up faster after her surgery.",
+    "A doctor explained that music wasn't just background music. It helped patients need fewer painkillers. A music therapist said music was important in the operating theatre. She wants patients to \"wake up clear-headed, alert… and ideally pain-free\" after surgery. She said music helped control pain and reduce stress."
+  ],
+  "levelOriginal": "A2",
+  "levelScore": 9.27,
+  "levelMethod": "full-text-cefr-v1"
+}

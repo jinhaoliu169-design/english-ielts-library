@@ -1,0 +1,88 @@
+{
+  "id": "readen-5914",
+  "readenId": "5914",
+  "title": "Online Shops Send Cheaper Versions to Buyers They Expect Will Not Complain",
+  "titleZh": "网店会给「料定不会退货」的买家发更便宜的版本",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中消协就网购「AB 货」发声：同一链接同一价格，按消费者画像区别发货（展示 A 货、实发 B 货），偏远地区与维权成本高者被定向发降级品。中消协从以次充好、算法画像差别待遇、破坏公平竞争三方面定性，并指向个人信息与公平交易权益。",
+  "originalSummary": "China's consumer association splits “AB goods” into three violations: passing off inferior stock, profiling-based differential shipping, and damage to fair competition.",
+  "wordCount": 452,
+  "declaredWordCount": 452,
+  "complete": true,
+  "createdAt": "2026-11-12T04:31:57.545Z",
+  "paragraphs": [
+    "China's consumer association has weighed in on a practice known as “AB goods”: the same product listing, at the same price, with materially different quality shipped to different buyers depending on who they are.",
+    "The pattern is precise. The listing shows the good version — call it A — and the parcel contains the cheap one, B. Rural and remote buyers get the downgrade, on the reasoning that returning an item is inconvenient and complaining costs more than it is worth; urban buyers, or those known to be persistent, receive the version the photographs promised.",
+    "The Consumer Association divides the legality into three parts. The first is straightforward: passing off inferior goods infringes the right to know and the right to choose. Consumer protection law requires truthful and complete information about quality, and where a merchant shows what the product is, the delivered product has to match. Showing one thing and shipping another is not a marketing quirk; it may amount to fraud.",
+    "The second is more interesting, because it is about how the decision gets made. Using profile data to decide who receives which version engages both personal information rights and the right to fair dealing. The personal information law requires automated decisions to be transparent and fair, and forbids unreasonable differential treatment in transaction conditions including price; the algorithm recommendation rules say the same about differential treatment based on a buyer's preferences or purchasing history.",
+    "The third is that it corrupts competition. Fake quality information misleads, and differential treatment breaks fairness, which erodes trust in online shopping generally rather than only in the merchant doing it.",
+    "It is not a new phenomenon. Reporting in May described the operating model: the A goods exist to clear the platform's entry requirements, while the B goods come from small workshops; when a complaint arrives, the merchant answers the inspection with genuine stock.",
+    "Two experiments make the scale visible. A reviewer sent slippers, hair clips and cotton trousers to Shenzhen, to Dezhou in Shandong and to Huangmei in Hubei. Shenzhen received the better goods; the others arrived pale, dented, with elastic that did not work. In August, a 79-yuan top was reported to cost about 35 yuan in its A version and under 20 in its B version — and, more tellingly, B versions sent to county towns returned at under 2%, while the same B version sent to tier-one cities returned at up to 20%.",
+    "Regulation has moved. Rules on platform pricing, in force since 10 April 2026, prohibit differential pricing and differential shipping based on consumer profiling, and name this practice as a priority. Pinduoduo published its own enforcement notice in September, listing three violation categories with penalties ranging from demotion and delisting to withheld withdrawals and deposits applied to compensation."
+  ],
+  "translations": [
+    "中国消费者协会就一种被称为「AB 货」的做法公开发声：同一个商品链接、同一个价格，却按照买家是谁，寄出品质明显不同的东西。",
+    "套路很具体。页面展示的是好东西——叫它 A 货——包裹里装的却是便宜的那种，B 货。偏远农村的买家收到降级品，理由是退货不便、维权成本高于所得；城区买家，或者被认为会较真的买家，拿到的才是图片承诺的那一版。",
+    "中消协把这件事的法律性质拆成三层。第一层最直接：以次充好，侵害消费者的知情权与自主选择权。消费者权益保护法要求真实、全面地提供质量信息，商家以实物样品等方式表明质量状况的，实际质量应当与之相符。展示一种、发出另一种，不是营销上的小花招，而可能构成欺诈。",
+    "第二层更值得注意，因为它指向「这个决定是怎么做出的」。用画像数据决定谁收到哪一版，同时触及个人信息权益与公平交易权。个人信息保护法要求自动化决策保证透明度与结果公平公正，不得在交易价格等交易条件上实行不合理差别待遇；算法推荐管理规定对基于偏好、交易习惯的差别待遇也说了同样的话。",
+    "第三层是它破坏了竞争秩序。虚假的质量信息会误导人，差别对待会破坏公平——而受损的不只是那一家商家，而是人们对整个网络消费的信任。",
+    "这也不是新现象。今年 5 月的报道描述过运行方式：A 货用来满足平台的准入门槛与资质要求，实际发货的 B 货来自小作坊；一旦有人举报，商家就用正规出厂的产品去应付排查。",
+    "两组实验让规模变得可见。一位测评博主把拖鞋、发卡、棉裤分别寄往深圳、山东德州和湖北黄梅：深圳收到的是明显更好的品相，另外两地收到的颜色浅、有坑洼、松紧带失效。8 月的报道则给出成本：一款 79 元的打底衫，A 货成本约 35 元，B 货不到 20 元；更能说明问题的是退货率——发往县城乡镇的 B 货稳定在 2% 以下，同样的 B 货发往一线城市，退货率可能高达 20%。",
+    "监管已经跟上。2026 年 4 月 10 日起施行的《互联网平台价格行为规则》明确禁止基于消费者画像的差异化定价与差异化发货，并把这一做法列入重点整治。拼多多 9 月也发布了专项治理公告，列出三类重点违规情形，处罚从降权、下架到限制提现、扣除保证金用于赔付。"
+  ],
+  "vocab": [
+    {
+      "word": "profile",
+      "meaning": "（用户）画像"
+    },
+    {
+      "word": "pass off",
+      "meaning": "以次充好"
+    },
+    {
+      "word": "downgrade",
+      "meaning": "降级品"
+    },
+    {
+      "word": "differential",
+      "meaning": "差异化的"
+    },
+    {
+      "word": "transparency",
+      "meaning": "透明度"
+    },
+    {
+      "word": "tier-one",
+      "meaning": "一线（城市）"
+    },
+    {
+      "word": "inspection",
+      "meaning": "检查；排查"
+    },
+    {
+      "word": "erosion",
+      "meaning": "侵蚀"
+    },
+    {
+      "word": "deposit",
+      "meaning": "保证金"
+    },
+    {
+      "word": "quirk",
+      "meaning": "小花招；怪癖"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5914",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57,
+  "levelMethod": "readen-source-cefr"
+}

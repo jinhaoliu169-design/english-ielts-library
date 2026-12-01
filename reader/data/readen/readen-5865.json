@@ -1,0 +1,96 @@
+{
+  "id": "readen-5865",
+  "readenId": "5865",
+  "title": "Anthropic targets valuation of up to $1.4tn in stock market flotation",
+  "titleZh": "Anthropic 寻求在上市中达到最高 1.4 万亿美元估值",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/10/anthropic-valuation-stock-market-flotation-ipo-wall-street-ai",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "此前有报道称，在投资者对 AI 热情降温之前，Claude 聊天机器人的开发商曾瞄准在华尔街进行 2 万亿美元估值的 IPO",
+  "originalSummary": "Claude chatbot developer had been reported to be aiming for $2tn IPO on Wall Street before investors cooled on AI",
+  "wordCount": 643,
+  "declaredWordCount": 654,
+  "complete": true,
+  "createdAt": "2026-11-10T16:13:13.000Z",
+  "paragraphs": [
+    "Anthropic is seeking a valuation of up to $1.4tn (£1.1tn) in its imminent stock market flotation, short of the $2tn that had been expected before investors started to question the durability of the AI boom.",
+    "The developer of the Claude chatbot was widely reported to be targeting a $2tn initial public offering on Wall Street but its sights have been set lower, according to a US regulatory filing on Tuesday.",
+    "Anthropic is aiming to raise up to $64.4bn by selling 825m shares in the IPO priced up to $78 a share. The California-based company will also raise a further $26bn via a separate private placement deal ⁠with cornerstone investors including the Google parent, Alphabet, and the chipmaker Nvidia.",
+    "An extra $9.7bn could be raised from a so-called greenshoe offering, which kicks in if investor demand is high and would take the total amount raised by Anthropic to approximately $100bn if the shares sold at the top end of the price range.",
+    "At the upper bracket of the $70-$78 per share price range, Anthropic would be worth $1.4tn on a fully diluted basis – which means taking into account all the common shares in the company in existence, including employee stock options.",
+    "Trading in Anthropic shares is expected to begin next week. Investor jitters over the AI boom were crystallised last week when the US midterm elections produced victories for datacentre opponents. This has added to already existing concerns, such as how quickly – or if at all – companies can generate a return on their spending on AI infrastructure.",
+    "Brian Hopkins, a principal analyst at Forrester Research, said the midterm elections gave investors the chance to correct valuations that they were beginning to have concerns about, because of worries about the financial sustainability of the AI build-out. The election results brought those concerns to a head, Hopkins said. “The market needed an excuse to correct itself a little bit in terms of valuations,” he said. “The US election spook is what has caused it.” As a consequence, Anthropic’s valuation has also been lowered from an anticipated $2tn, he added.",
+    "The largest ever stock market listing is Elon Musk’s SpaceX, which joined the US stock market with a valuation of $1.78tn, raising $75bn. The company, whose assets include Musk’s rocket launch business and the X social media platform, is now worth just under $2tn.",
+    "However, the $100bn that could be raised in the Anthropic offering will exceed the amount raised by SpaceX.",
+    "Dario Amodei, Anthropic’s chief executive, is selling about $260m worth of shares in the float, as are his six fellow co-founders. At the top of the price range the co-founders’ stakes will be worth more than $18bn each.",
+    "A Chinese spying scandal enveloping Nvidia, a cornerstone company for AI investors, also threatens to overshadow the industry but has not affected share prices so far – other than Nvidia’s.",
+    "The updated Anthropic filing stated that the company’s annual revenue is now running at $81bn as of 31 October, up $10bn from the previous month.",
+    "Anthropic’s main expenditure is on the computing power, from datacentres, that is key to developing and operating its AI systems. According to its prospectus, Anthropic has compute purchase commitments and lease agreements of more than $70bn over the next 12 months and more than $450bn by 2030, with a further $450bn due by 2045.",
+    "In a podcast appearance earlier this year, Anthropic’s Amodei explained how compute commitments had to be matched by revenue growth.",
+    "“I could buy $1tn of compute that starts at the end of 2027. If my revenue is not $1tn, if it’s even $800bn, there’s no force on Earth, there’s no hedge on Earth, that could stop me from going bankrupt,” he told podcaster Dwarkesh Patel.",
+    "On Tuesday the Financial Times reported that the investment bank Goldman Sachs, which is leading the float along with Morgan Stanley, is forecasting Anthropic will generate annual revenues of $600bn by 2030."
+  ],
+  "translations": [
+    "Anthropic 在即将进行的上市中寻求最高 1.4 万亿美元（1.1 万亿英镑）的估值，低于投资者开始质疑 AI 热潮持久性之前所预期的 2 万亿美元。",
+    "此前广泛报道称，这款 Claude 聊天机器人的开发商瞄准在华尔街进行 2 万亿美元估值的首次公开发行（IPO），但根据周二提交的一份美国监管文件，其目标已经下调。",
+    "Anthropic 计划在 IPO 中发售 8.25 亿股，每股定价最高 78 美元，筹资至多 644 亿美元。这家总部位于加利福尼亚的公司还将通过一项单独的私募配售交易再筹集 260 亿美元，基石投资者包括谷歌母公司 Alphabet 和芯片制造商 Nvidia。",
+    "如果投资者需求旺盛，所谓的“绿鞋”超额配售还可额外筹集 97 亿美元；若股票以价格区间上限售出，Anthropic 的总筹资额将达到约 1000 亿美元。",
+    "在每股 70 至 78 美元价格区间的上限，按完全稀释口径计算，Anthropic 的估值将达到 1.4 万亿美元——所谓完全稀释，是指计入公司现有全部普通股，包括员工股票期权。",
+    "Anthropic 的股票预计将于下周开始交易。上周，美国中期选举中反对数据中心的候选人获胜，使投资者对 AI 热潮的不安情绪集中爆发。这加剧了原本就存在的担忧，例如企业多快——或者究竟能否——从 AI 基础设施支出中获得回报。",
+    "Forrester Research 首席分析师 Brian Hopkins 表示，中期选举给了投资者一个机会，去修正那些他们因担心 AI 建设财务可持续性而开始质疑的估值。Hopkins 说，选举结果使这些担忧达到顶点。“市场需要一个借口，在估值方面稍微自我修正一下，”他说。“是美国大选带来的惊吓导致了这一切。”他补充说，因此 Anthropic 的估值也从预期的 2 万亿美元下调。",
+    "史上规模最大的上市是 Elon Musk 的 SpaceX，其登陆美国股市时估值 1.78 万亿美元，筹资 750 亿美元。这家公司的资产包括 Musk 的火箭发射业务和 X 社交媒体平台，目前估值略低于 2 万亿美元。",
+    "不过，Anthropic 此次发行可能筹集的 1000 亿美元将超过 SpaceX 的筹资额。",
+    "Anthropic 首席执行官 Dario Amodei 将在本次上市中出售价值约 2.6 亿美元的股票，他的六位联合创始人也将如此。若按价格区间上限计算，每位联合创始人的持股价值将超过 180 亿美元。",
+    "一场围绕 Nvidia 的中国间谍丑闻也威胁给整个行业蒙上阴影。Nvidia 是 AI 投资者的基石公司，但迄今为止，除 Nvidia 自身外，这起丑闻尚未影响其他公司的股价。",
+    "Anthropic 更新后的文件显示，截至 10 月 31 日，公司年化收入已达 810 亿美元，比上月增加 100 亿美元。",
+    "Anthropic 的主要支出用于来自数据中心的计算能力，这对开发和运行其 AI 系统至关重要。根据其招股说明书，Anthropic 未来 12 个月的计算采购承诺和租赁协议超过 700 亿美元，到 2030 年将超过 4500 亿美元，到 2045 年还将有 4500 亿美元到期。",
+    "在今年早些时候的一次播客露面中，Anthropic 的 Amodei 解释了计算承诺必须与收入增长相匹配。",
+    "“我可以购买 1 万亿美元的计算能力，从 2027 年底开始。如果我的收入达不到 1 万亿美元，哪怕只有 8000 亿美元，地球上没有任何力量、没有任何对冲手段能阻止我破产，”他告诉播客主持人 Dwarkesh Patel。",
+    "周二，英国《金融时报》报道称，与 Morgan Stanley 共同牵头此次上市的投资银行 Goldman Sachs 预测，Anthropic 到 2030 年将实现 6000 亿美元的年收入。"
+  ],
+  "vocab": [
+    {
+      "word": "imminent",
+      "meaning": "即将的"
+    },
+    {
+      "word": "durability",
+      "meaning": "持久性"
+    },
+    {
+      "word": "filing",
+      "meaning": "申报文件"
+    },
+    {
+      "word": "cornerstone",
+      "meaning": "基石投资者"
+    },
+    {
+      "word": "jitters",
+      "meaning": "紧张不安"
+    },
+    {
+      "word": "crystallise",
+      "meaning": "使明确"
+    },
+    {
+      "word": "sustainability",
+      "meaning": "可持续性"
+    },
+    {
+      "word": "prospectus",
+      "meaning": "招股书"
+    }
+  ],
+  "author": "Dan Milmo Global technology editor",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/10/anthropic-valuation-stock-market-flotation-ipo-wall-street-ai",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5865",
+  "levelScore": 58,
+  "levelMethod": "readen-source-cefr"
+}

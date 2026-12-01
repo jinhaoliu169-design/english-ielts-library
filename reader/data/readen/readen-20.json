@@ -1,0 +1,84 @@
+{
+  "id": "readen-20",
+  "readenId": "20",
+  "title": "The Fifth Paradigm: How AI Is Industrializing Scientific Discovery",
+  "titleZh": "第五范式：AI正在把科学发现工业化",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "人工智能被称为科学研究的“第五范式”。它最深远的影响，或许不是让实验更快，而是让科学发现与可销售产品之间的鸿沟消失。",
+  "originalSummary": "Artificial intelligence is being called the fifth paradigm of science, and its most disruptive effect may not be faster experiments but the disappearance of the gap between a discovery and a sellable product.",
+  "wordCount": 895,
+  "declaredWordCount": 895,
+  "complete": true,
+  "createdAt": "2026-05-27T15:00:05.001Z",
+  "paragraphs": [
+    "When the 2024 Nobel Prizes in physics and chemistry were announced, a term long confined to specialist circles broke into public view: AI for Science, or AI4S. The attention was deserved, but the label understates the shift. After experimental, theoretical, computational and data-intensive science, a growing number of researchers call AI4S a fifth paradigm: not a faster instrument but a different way of producing knowledge. The distinction matters. Artificial intelligence is no longer confined to the chores that made it familiar, such as searching the literature, drafting reviews and producing reports and slides. It now sits inside the framing of questions, the generation of hypotheses, the design of experiments and the verification of results.",
+    "The methodological pivot is easiest to see in fields that once ran on intuition and patience. Proteins, materials and the climate are now studied as models: physical systems mapped into a digital space that can be computed over, searched, optimized, verified and reused. The consequence is economic as much as technical. When a candidate can be tested thousands of times in simulation before anything is built, the marginal cost of a scientific answer falls sharply, and problems long dismissed as too slow, too expensive or simply untestable return to the agenda. Google DeepMind's GNoME predicted 2.2 million new crystal structures, a haul comparable to eight centuries of human discovery, with direct consequences for solid-state batteries and chip materials. Microsoft's MatterGen goes further, generating materials to meet a stated design requirement rather than screening whatever nature happens to offer.",
+    "Drug discovery shows the same compression in time rather than volume. Finding a target and settling on a preclinical candidate once took four to five years; with AI in the loop, the industry speaks of one to one and a half years. Gains of that size might finally dent the sector's double-ten reputation, roughly a billion dollars and a decade on average for every approved medicine. Weather forecasting has already been rebuilt: GraphCast and GenCast from DeepMind, Aurora from Microsoft and Nvidia's FourCastNet have outperformed the best numerical systems and been bought by national meteorological services. Small wonder that large technology companies have opened AI4S laboratories in life sciences and materials, staking early claims to commercial value that has not yet been booked.",
+    "If the first wave is the payoff from discovery, the second is the business of enabling it. AI4S binds data, computing, engineering and research questions together more tightly than any earlier method, and no single model wins on its own. A result needs curated scientific data, specialized models, computing platforms, automated experiments, instrument interfaces, standards, validation services and the pilot-scale capacity to turn a finding into something manufacturable. Every link raises a question an industry must answer: is the data ready for AI? Can experiments and validation run as a closed loop? Can a model's output be translated into process parameters? Around those questions a new ecosystem has formed, spanning scientific data services, automated laboratories, pilot plants for new materials, high-performance computing, model toolchains and instrument standards. Investors who once hunted for a single breakout market now talk of a trillion-scale opportunity spread across all of them.",
+    "The third wave unsettles the familiar sequence. Knowledge production has acquired direct productive value, which makes research itself an industrial form. The old path ran from a paper to engineering validation and replication, then to manufacturing, then to market, losing years and capital at every handoff. Under AI4S, discovery, validation and production collapse into a digital loop of data, model and validation, where a finding is tested against application constraints the moment it is generated. The intermediate state between science and industry disappears. That is why Demis Hassabis could collect a Nobel Prize while Isomorphic Labs, the company he founded, raised $600 million: in this paradigm a prize-winning result and a sellable product can be, physically, the same file. GNoME did not publish a theory of crystals; it published 2.2 million candidate structures ready for downstream screening. GraphCast did not rewrite the equations of atmospheric dynamics; it shipped an inference model that weather agencies can swap in. The lag between publishing a paper and founding a company is vanishing accordingly. In China, teams behind recent AI4S papers in top journals have routinely set up companies at the same time, a pairing that was rare until very recently.",
+    "Part of the explanation is disciplinary. Computer science is unusual in that its object of study and its method are the same thing, and AI4S carries that trait outward into every field that can be represented digitally. It also injects software's defining economics, the near-zero marginal cost of copying, into an activity that has always been expensive and handmade. Computable scientific objects plus engineered research workflows move knowledge production out of the era of individual flashes of insight and into one of standardized, high-throughput, scalable output. The change is real but unfinished. Process stability, cost control, industrial support and market access still stand between a promising result and a product, and many fields lack reusable data, affordable automated laboratories, or models whose results can be repeated and explained. The direction, though, is legible. Steam multiplied muscle, computing multiplied calculation, and AI4S may multiply discovery. Thomas Kuhn's argument in The Structure of Scientific Revolutions still applies: a paradigm does not add to the old world, it supplies the rules of a new one."
+  ],
+  "translations": [
+    "2024年诺贝尔物理学奖与化学奖公布时，一个长期只在专业圈内流传的说法进入了公众视野：AI for Science，简称AI4S。这种关注是应得的，但这个标签低估了变化的性质。在实验科学、理论科学、计算科学和数据密集型科学之后，越来越多的研究者把AI4S称为“第五范式”：它不是更快的仪器，而是一种不同的知识生产方式。这一区别很重要。人工智能早已不局限于那些让它为人熟知的琐事，比如检索文献、撰写综述、生成报告和幻灯片。它已经进入问题的提出、假设的生成、实验的设计以及结果的验证。",
+    "方法上的转折，在那些曾经依靠直觉与耐心的领域里最容易看清。蛋白质、材料与气候如今都被当作模型来研究：把物理系统映射进一个可计算、可检索、可优化、可验证、可复用的数字空间。其后果既是技术的，也是经济的。当一个候选方案在真正造出任何东西之前就能在仿真中被测试成千上万次，一个科学答案的边际成本便会急剧下降，而那些长期被认为太慢、太贵或根本无法检验的问题，又重新回到议程上。谷歌DeepMind的GNoME预测了220万种新的晶体结构，数量相当于人类过去八百年的发现总和，对固态电池和芯片材料都有直接影响。微软的MatterGen走得更远：它按既定的设计要求直接生成材料，而不是在自然界碰巧提供的选项里筛选。",
+    "药物发现体现的是同一种压缩，只不过压缩的是时间而非数量。过去，从确定靶点到锁定临床前候选化合物需要四到五年；有了AI参与，业界谈论的是一年到一年半。这样的增益或许终能撼动该行业“双十”的名声——每款获批药物平均约需十亿美元和十年时间。气象预报则已经被重新搭建：DeepMind的GraphCast和GenCast、微软的Aurora以及英伟达的FourCastNet，性能超过了最好的数值预报系统，并被多国气象部门采购。难怪大型科技公司纷纷在生命科学和材料领域开设AI4S实验室，提前占住那些尚未兑现的商业价值。",
+    "如果说第一重浪潮是科学发现带来的回报，第二重浪潮就是让这些发现得以发生的生意。AI4S把数据、计算、工程与科研问题比以往任何方法都更紧密地绑在一起，而任何一项成果都不是单一模型的胜利。一个结果需要经过筛选的科学数据、专用模型、算力平台、自动化实验、仪器接口、标准、验证服务，以及把发现变成可制造之物的中试能力。每一个环节都提出一个产业必须回答的问题：数据是否已经为AI做好准备？实验与验证能否以闭环方式运行？模型的输出能否转化为工艺参数？围绕这些问题，一个新的生态已经形成，涵盖科学数据服务、自动化实验室、新材料中试平台、高性能计算、模型工具链与仪器标准。曾经只寻找单一爆发市场的投资者，如今谈论的是一个分布在上述所有环节、规模达万亿级的机遇。",
+    "第三重浪潮动摇了人们熟悉的顺序。知识生产获得了直接的生产力价值，研究本身因此成为一种产业形态。旧路径从一篇论文出发，经过工程验证与复现，再到制造，最后进入市场，每一次交接都要损耗时间与资本。在AI4S之下，发现、验证与生产被压缩进“数据—模型—验证”的数字闭环，一项发现在生成的那一刻就要接受应用约束的检验。科学发现与产业应用之间的中间态消失了。这正是为什么哈萨比斯可以一边领取诺贝尔奖，一边让自己创立的Isomorphic Labs融资6亿美元：在这一范式下，一项诺奖级成果与一件可销售的产品，在物理形态上可以是同一个文件。GNoME发表的不是晶体理论，而是220万个可供下游直接筛选的候选结构。GraphCast改写的不是大气动力学方程，而是交付了一个气象部门可以立即替换的推理模型。于是，“发论文”与“办公司”之间的时滞正在消失。在中国，近年把AI4S论文送上顶级期刊的团队，往往会同步成立公司，这种搭配直到不久之前还十分罕见。",
+    "部分原因在于学科基因。计算机科学的特别之处在于，它的研究对象与研究方法本是同一件事，而AI4S把这一特质向外扩散到一切可以被数字化表征的领域。它还把软件的根本经济学——复制几乎不增加边际成本——注入到一项历来昂贵且靠手工完成的活动之中。可计算的科学对象加上工程化的研究流程，把知识生产从个人灵光一现的时代，带入标准化、高通量、可规模化产出的时代。变化是真实的，但远未完成。工艺稳定性、成本控制、产业配套与市场准入，仍然横亘在一项有前景的成果与一件产品之间；许多领域还缺少可复用的数据、负担得起的自动化实验室，以及结果可重复、可解释的模型。不过方向是清晰的。蒸汽放大了体力，计算放大了运算，而AI4S或许会放大发现本身。库恩在《科学革命的结构》中的论断依然适用：新范式不是给旧世界做加法，而是提供新世界的规则。"
+  ],
+  "vocab": [
+    {
+      "word": "paradigm",
+      "meaning": "范式；典范"
+    },
+    {
+      "word": "marginal cost",
+      "meaning": "边际成本"
+    },
+    {
+      "word": "verification",
+      "meaning": "验证；核实"
+    },
+    {
+      "word": "replication",
+      "meaning": "复现；重复实验"
+    },
+    {
+      "word": "inference",
+      "meaning": "推理；推断"
+    },
+    {
+      "word": "curated",
+      "meaning": "经筛选整理的"
+    },
+    {
+      "word": "high-throughput",
+      "meaning": "高通量的"
+    },
+    {
+      "word": "handoff",
+      "meaning": "交接；移交"
+    },
+    {
+      "word": "legible",
+      "meaning": "清晰的；可辨识的"
+    },
+    {
+      "word": "dent",
+      "meaning": "削弱；打击"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/20",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 68.3,
+  "levelMethod": "readen-source-cefr"
+}

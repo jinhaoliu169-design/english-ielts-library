@@ -58,6 +58,19 @@ a:focus-visible {
   font-weight: 650;
 }
 
+.reader-entry {
+  display: inline-flex;
+  margin-top: 22px;
+  padding: 10px 16px;
+  border: 1px solid #111;
+  border-radius: 9px;
+}
+
+.reader-entry a {
+  font-weight: 650;
+  text-decoration: none;
+}
+
 table {
   width: 100%;
   margin-top: 12px;

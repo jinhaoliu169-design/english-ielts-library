@@ -1,0 +1,86 @@
+{
+  "id": "readen-4487",
+  "readenId": "4487",
+  "title": "Opera Pitches a Web Standard for Running AI on Your Own Machine",
+  "titleZh": "Opera 提出网页新标准，让 AI 在自己机器上运行",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Opera 提出名为 WebAI 的网页标准，让 AI 模型在用户自己的设备上运行而不必依赖云端，并已在 Opera One 中推出早期预览。该公司称这一做法既省钱又护隐私，但代价是会加重本地硬件的负担。",
+  "originalSummary": "Opera has proposed WebAI, a browser standard that runs AI models on a user's own device rather than in the cloud, and shipped an early preview in Opera One. The company says this saves money and keeps data local, though local models load the hardware harder.",
+  "wordCount": 559,
+  "declaredWordCount": 559,
+  "complete": true,
+  "createdAt": "2026-10-28T08:19:00.715Z",
+  "paragraphs": [
+    "Opera wants the browser to be the place where artificial intelligence actually runs. The company has introduced a proposed web standard called WebAI that lets AI models execute on a user's own machine rather than in a data center, and it has begun putting an early version of the idea into its main browser. The pitch is simple: tasks people now hand to cloud chatbots, from drafting text to sorting material to tracing how one fact relates to another, can happen on the computer in front of them, with no subscription and no upload.",
+    "WebAI is deliberately model-agnostic. Opera says the standard is meant to support a wide range of open-weight systems rather than lock users into one vendor. Google's Gemma, an open-weight family the search giant first released two years ago, is one example the company cites; on Macs, the standard can also call Apple's on-device foundation models. The project grows out of earlier work at Opera on bringing locally running large language models into the browser.",
+    "The capability is available now as an early preview in Opera One, Opera's flagship browser, and users have to turn it on themselves. The company says its gaming- and streaming-oriented browser GX and Neon, built around AI agents that carry out tasks, will follow shortly. The opt-in requirement is the point: nothing runs on the machine unless the person at the keyboard decides it should.",
+    "Open weights are what make the arrangement possible. Instead of renting access to a model through an API, a user can download one and run it on their own hardware, usually free of charge. Because the trained parameters are published, developers can inspect a model, fine-tune it and adapt it to their own needs, a far looser arrangement than a closed service allows. The freedom has limits, though. Open-weight releases often carry licenses that restrict commercial use or forbid certain kinds of modification, which separates them from software released under a fully open-source license.",
+    "Privacy is the argument Opera leans on hardest. Data handled by a local model does not have to leave the device, and there is no monthly bill for a cloud AI service. By Opera's account, developers can add AI features without standing up inference infrastructure or paying for every request, while users get help without a subscription and keep whatever they type on their own hardware. The company frames the whole arrangement as a question of control: the AI on your computer answers to you.",
+    "The case for local processing has strengthened as assistants have grown more capable and more intrusive. Users routinely hand over large amounts of personal information to chatbots, often without a clear picture of how it is stored or who can see it. Keeping the computation on the device narrows that exposure without closing it entirely. Opera has spent years promoting digital privacy as a selling point, and WebAI follows the same logic.",
+    "The trade-off is physical. A model running on a laptop competes with everything else on that machine for memory, power and cooling, and a computer that felt comfortable a moment ago can start to struggle. Opera acknowledges that how well WebAI performs will depend on the hardware underneath it. For someone with a recent machine, keeping every prompt to themselves may look like a fair price; for everyone else, the cloud is not going away."
+  ],
+  "translations": [
+    "Opera 想让浏览器成为 AI 真正落地运行的地方。这家公司推出了一项名为 WebAI 的拟议网页标准，让 AI 模型在用户自己的机器上执行，而不是在数据中心里跑，并且已开始把这一设想的早期版本放进自家主力浏览器。它的卖点很简单：如今人们交给云端聊天机器人的那些活——起草文字、给材料归类、理清一条信息与另一条信息之间的关联——都可以在眼前的电脑上完成，不用订阅，也不用上传。",
+    "WebAI 有意做到不绑定任何模型。Opera 表示，这套标准意在支持范围广泛的开放权重系统，而不是把用户锁死在单一厂商身上。谷歌两年前首次发布的开放权重模型系列 Gemma，就是该公司举的例子之一；在 Mac 上，这套标准还可以调用苹果的端侧基础模型。该项目源自 Opera 早先将本地运行的大语言模型引入浏览器的工作。",
+    "该功能目前以早期预览版的形式在 Opera 的旗舰浏览器 Opera One 中提供，并且需要用户自己动手开启。该公司称，面向游戏与直播用户的浏览器 GX，以及围绕可执行任务的 AI 智能体打造的 Neon，不久后也会跟进。必须由用户选择开启，恰恰是关键所在：除非坐在键盘前的人决定启用，否则机器上什么都不会跑。",
+    "开放权重是这套安排得以成立的前提。用户不必再通过 API 租用模型的访问权，而是可以下载一个模型，在自己的硬件上运行，通常还免费。由于训练好的参数是公开的，开发者可以检视模型、对它做微调，并按自己的需要加以改造，这比封闭服务给出的空间宽松得多。不过这种自由也有边界：开放权重的发布往往附带许可条款，限制商业使用或禁止某些类型的修改，这正是它与以完全开源许可发布的软件的区别。",
+    "隐私是 Opera 最着力强调的理由。本地模型处理的数据不必离开设备，也不必为云端 AI 服务按月掏钱。按 Opera 的说法，开发者无需搭建推理基础设施、也不必为每一次请求付费，就能为产品加上 AI 功能；用户则不必购买订阅，输入的内容留在自己的硬件上。该公司把整件事说成是一个控制权问题：你电脑上的 AI 听你的。",
+    "随着 AI 助手变得更强、也更深入地介入私人领域，本地处理的理由愈发充分。用户动辄把大量个人信息交给聊天机器人，却往往不清楚这些数据如何存储、谁能看到。把计算留在设备上，缩小了这种暴露面，但并没有把它完全堵上。Opera 多年来一直把数字隐私当作卖点，WebAI 延续的正是同一条逻辑。",
+    "代价是实打实的。跑在笔记本上的模型，要和这台机器上其他一切争抢内存、电力和散热，刚才还从容的电脑可能转眼就开始吃力。Opera 承认，WebAI 的表现取决于底下的硬件。对用着较新机器的人来说，让每一条提示词都留在自己手里，也许算得上公道的价钱；对其他人来说，云端并不会消失。"
+  ],
+  "vocab": [
+    {
+      "word": "open-weight",
+      "meaning": "开放权重的"
+    },
+    {
+      "word": "model-agnostic",
+      "meaning": "与具体模型无关的；模型无关的"
+    },
+    {
+      "word": "parameters",
+      "meaning": "参数"
+    },
+    {
+      "word": "fine-tune",
+      "meaning": "微调"
+    },
+    {
+      "word": "inference",
+      "meaning": "推理（运行模型得出结果）"
+    },
+    {
+      "word": "opt-in",
+      "meaning": "需主动选择开启的"
+    },
+    {
+      "word": "exposure",
+      "meaning": "暴露面；风险敞口"
+    },
+    {
+      "word": "intrusive",
+      "meaning": "侵扰性的；打探隐私的"
+    },
+    {
+      "word": "selling point",
+      "meaning": "卖点"
+    },
+    {
+      "word": "trade-off",
+      "meaning": "取舍；代价"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4487",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 45.9,
+  "levelMethod": "readen-source-cefr"
+}

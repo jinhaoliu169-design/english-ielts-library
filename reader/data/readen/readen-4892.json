@@ -1,0 +1,33 @@
+{
+  "id": "readen-4892",
+  "readenId": "4892",
+  "title": "UK Government's Controversial Contracts with Palantir Technologies",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "政治",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "本文批评英国政府与美国科技公司Palantir签订NHS和国防部合同，认为这威胁民主问责制和数据主权，并揭示了该公司与美国政治的联系。",
+  "originalSummary": "本文批评英国政府与美国科技公司Palantir签订NHS和国防部合同，认为这威胁民主问责制和数据主权，并揭示了该公司与美国政治的联系。",
+  "wordCount": 249,
+  "declaredWordCount": 252,
+  "complete": true,
+  "createdAt": "2026-02-24T04:00:00.000Z",
+  "paragraphs": [
+    "For 100 years, the UK government has led us through existential threats, including two world wars. But instead of resisting the latest threat to democratic accountability, it has welcomed it with open arms: Palantir Technologies. This polarising US surveillance giant provides data-fusion and AI platforms used by the US for immigration enforcement and by Israel in the Gaza conflict. Its software amplifies state power through militarised analytics and opaque algorithms. The current government hasn’t just surrendered citizens’ data rights to Palantir – it has paid for the privilege. Palantir is a power project rooted in data dominance, treating sensitive public information not as sacrosanct, but as fuel for systems designed to concentrate control.",
+    "How did this happen? Disclosures from the Jeffrey Epstein files cast light on Palantir’s expansion within an increasingly Americanised and rotten British establishment. Epstein associate Peter Thiel co-founded Palantir, while Epstein’s friend, Peter Mandelson, introduced the company to Keir Starmer in Washington. This opened the door for a £330m NHS contract, and also a £240m Ministry of Defence deal that was awarded without competitive tender.",
+    "Let the UK stand as a warning of what happens when a “special relationship” curdles into dependency – trading sovereignty for code designed to control. The government is sufficiently anxious about Trump’s ability to turn off US-owned payment systems, and the disruption this would cause, to begin planning an alternative. Why then is the government not equally concerned about the UK’s heavy dependence on tech giants that have close ties to the US administration?"
+  ],
+  "translations": [],
+  "vocab": [],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/4892",
+  "levelScore": 67,
+  "levelMethod": "readen-source-cefr"
+}

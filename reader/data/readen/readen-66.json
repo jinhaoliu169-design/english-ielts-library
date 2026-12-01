@@ -1,0 +1,84 @@
+{
+  "id": "readen-66",
+  "readenId": "66",
+  "title": "DeepSeek Opens V4-Flash API Beta With Stronger Agent Skills",
+  "titleZh": "DeepSeek 推出 V4-Flash API 公测，智能体能力更强",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "DeepSeek 已开放 V4-Flash 官方 API 公测，称其智能体任务表现全面优于 V4-Pro-Preview；Pro API 及 App/网页端模型暂不变，完整 V4-Pro 即将发布。",
+  "originalSummary": "DeepSeek has opened a public beta for the official DeepSeek-V4-Flash API, claiming stronger agent performance than V4-Pro-Preview across a broad benchmark suite. The Pro API and app/web models are unchanged, with a full V4-Pro release promised soon.",
+  "wordCount": 314,
+  "declaredWordCount": 314,
+  "complete": true,
+  "createdAt": "2026-07-31T06:32:54.048Z",
+  "paragraphs": [
+    "DeepSeek has opened a public beta for the official API version of DeepSeek-V4-Flash, putting a model tuned for agent-style work in front of developers. The company says the release is substantially stronger at agent tasks than V4-Pro-Preview, the earlier model it uses as a comparison point. The benchmark figures were published alongside the API release.",
+    "The benchmark figures are broad. On Terminal Bench 2.1, DeepSeek-V4-Flash scored 82.7, and it recorded 54.2 on NL2Repo, 76.7 on Cybergym, 54.4 on DeepSWE and 70.3 on Toolathlon verified. The remaining scores were 25.2 on Agent Last Exam, 25.1 on Automation Bench (Public), 68.7 on DSBench-FullStack and 59.6 on DSBench-Hard.",
+    "Agent capabilities refer to a model's ability to carry out multi-step tasks, use tools and operate within software environments, rather than simply answer a single question. The benchmarks used here cover software engineering, terminal commands, cyber tasks, tool use and full-stack development, giving developers a broad view of what the model is being measured against. That has become an important testing ground for coding agents.",
+    "For developers, the official V4-Flash adds native support for the Responses API format and has been specifically adapted for Codex. The Responses API is an interface format for structuring model outputs, while Codex is a coding-focused tool. DeepSeek-V4-Flash-0731 keeps the same model structure and size as DeepSeek-V4-Flash-preview; the company says it has only been post-trained again, a further training stage used to refine behavior after initial model training.",
+    "DeepSeek said an official V4-Pro release will follow as soon as possible. The beta does not change V4-Pro's API or the models behind the app and web products.",
+    "The public beta gives developers early access to the Flash model through the API, with setup guidance published alongside the update. The practical test will come from real agent workflows, not just benchmark tables. Teams using V4-Pro or the app and web models will see no change yet."
+  ],
+  "translations": [
+    "DeepSeek 已开放 DeepSeek-V4-Flash 官方 API 版本的公开测试，将一款面向智能体式任务调优的模型推向开发者。该公司称，与作为对比对象的早期模型 V4-Pro-Preview 相比，此次发布在智能体任务上表现明显更强。基准测试数据随 API 发布一同公布。",
+    "基准测试数据覆盖面很广。在 Terminal Bench 2.1 上，DeepSeek-V4-Flash 得分为 82.7；在 NL2Repo 上为 54.2，在 Cybergym 上为 76.7，在 DeepSWE 上为 54.4，在 Toolathlon verified 上为 70.3。其余得分包括：Agent Last Exam 25.2、Automation Bench (Public) 25.1、DSBench-FullStack 68.7 和 DSBench-Hard 59.6。",
+    "智能体能力指模型执行多步骤任务、使用工具以及在软件环境中操作的能力，而不仅仅是回答单个问题。这里采用的基准测试覆盖软件工程、终端命令、网络安全任务、工具使用和全栈开发，让开发者能全面了解该模型是在什么范围内接受衡量。这已成为编码智能体的重要试验场。",
+    "对开发者而言，官方 V4-Flash 新增了对 Responses API 格式的原生支持，并针对 Codex 进行了专门适配。Responses API 是一种用于组织模型输出的接口格式，而 Codex 则是一款面向编程的工具。DeepSeek-V4-Flash-0731 与 DeepSeek-V4-Flash-preview 保持相同的模型结构和规模；公司表示，它只是重新进行了后训练——这是在初始模型训练之后用于进一步优化行为的一个训练阶段。",
+    "DeepSeek 表示，将尽快推出官方 V4-Pro 版本。此次公测不会改变 V4-Pro 的 API，也不会改变 App 和网页产品背后的模型。",
+    "此次公开测试让开发者可以通过 API 提前使用 Flash 模型，相关设置指南随更新一同发布。真正的考验将来自实际的智能体工作流，而不只是基准测试表格。使用 V4-Pro 或 App、网页端模型的团队目前不会看到任何变化。"
+  ],
+  "vocab": [
+    {
+      "word": "public beta",
+      "meaning": "公开测试版"
+    },
+    {
+      "word": "substantially",
+      "meaning": "显著地"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准测试"
+    },
+    {
+      "word": "carry out",
+      "meaning": "执行"
+    },
+    {
+      "word": "multi-step",
+      "meaning": "多步骤的"
+    },
+    {
+      "word": "native support",
+      "meaning": "原生支持"
+    },
+    {
+      "word": "adapted",
+      "meaning": "适配"
+    },
+    {
+      "word": "post-trained",
+      "meaning": "后训练"
+    },
+    {
+      "word": "refine",
+      "meaning": "优化；改进"
+    },
+    {
+      "word": "practical",
+      "meaning": "实际的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/66",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 33.8,
+  "levelMethod": "readen-source-cefr"
+}

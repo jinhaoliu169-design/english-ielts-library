@@ -1,0 +1,26 @@
+{
+  "id": "c4888773-77ec-497e-8bea-d0abee4d9168",
+  "title": "Otters Enjoy Snowy Morning at Baltimore Aquarium",
+  "titleZh": "巴尔的摩国家水族馆的一对水獭在雪中嬉戏，监控摄像头捕捉到它们在暴风雪天气中玩耍的有趣场景，水族馆在社交媒体上分享了这一温馨时刻。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "生活",
+  "source": "AP News",
+  "reference": "AP News",
+  "sourceUrl": "https://englio.ai/article/c4888773-77ec-497e-8bea-d0abee4d9168",
+  "sourceHome": "https://apnews.com/",
+  "summary": "巴尔的摩国家水族馆的一对水獭在雪中嬉戏，监控摄像头捕捉到它们在暴风雪天气中玩耍的有趣场景，水族馆在社交媒体上分享了这一温馨时刻。",
+  "wordCount": 122,
+  "declaredWordCount": 120,
+  "complete": true,
+  "createdAt": "2026-02-24T06:06:48.531421+00:00",
+  "paragraphs": [
+    "A pair of otters slid into their week with an early morning romp in the snow at Baltimore’s National Aquarium. Security cameras captured the fun around 7 a.m. at the aquarium, which described the otters as “rolling, sliding and romping through the snow” on an outside deck near the city’s Inner Harbor.",
+    "While a nor’easter blasted much of the Northeast, one of the visiting otters at the aquarium rolled on its back on the snowy deck before scampering into a running start to slide across the snow.",
+    "“Marylanders may have been fretting about the snow, but the otters visiting our Harbor Wetland exhibit were not!” the aquarium wrote in a Facebook post.",
+    "Otters are common in Maryland’s rivers, marshes and tidal areas."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 23.21,
+  "levelMethod": "full-text-cefr-v1"
+}

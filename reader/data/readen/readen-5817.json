@@ -1,0 +1,86 @@
+{
+  "id": "readen-5817",
+  "readenId": "5817",
+  "title": "A Microsoft Patent Would Rewrite What a Speaker Says, and Fix Their Lips",
+  "titleZh": "一项专利：把直播里说的话换掉，还把嘴型对上",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软申请专利 US 2026/0341309 A1：AI 实时监听直播音频，按预设规则或观众画像（年龄、语言、地区）替换或删除词语，并重新生成画面让嘴型与新语音同步，输出延迟 1–10 秒；也包含实时翻译。目前仅为公开申请，7 月审查员已驳回相关权利要求。",
+  "originalSummary": "The system removes filler and stutters, translates live — and redraws the mouth so no seam shows. Examiners rejected the claims in July, which is routine.",
+  "wordCount": 320,
+  "declaredWordCount": 320,
+  "complete": true,
+  "createdAt": "2026-11-09T10:31:51.699Z",
+  "paragraphs": [
+    "Microsoft has filed a patent application for a system that rewrites what a person says during a live broadcast, in close to real time — and redraws their lips to match, so that viewers cannot tell the words were changed.",
+    "The application, published as US 2026/0341309 A1, describes an AI agent that listens to the audio and flags words for alteration or removal according to preset rules or a viewer's profile — age, language, country. A generative model then replaces those words, smooths the audio across each edit, and synthesises new frames so the speaker's mouth follows the new sound.",
+    "The list of targets is revealing. It includes filler words, stutters, mispronounced words and offensive language, but also ordinary regional speech: “y'all”, or the idiom “bite the bullet”. The output is delayed by one to ten seconds to leave time for the processing.",
+    "The patent also covers translation. If the speaker's language is not in the viewer's profile, the system can substitute translated speech and redraw the mouth to fit it — in effect, a dub that looks like the original performance.",
+    "The suggested settings are lectures, award ceremonies, game shows and sports broadcasts, with the system running on AR glasses, phones, tablets or the camera itself. One claim mentions keeping the original recording as “ground truth” — a detail that says a good deal about what the rest of the pipeline is.",
+    "Two caveats matter. This is a published application, not a granted patent: examiners rejected the claims on 29 July this year, which is a routine step, and Microsoft can respond and amend. And the company has not said whether it intends to build any of it.",
+    "The direction, though, is clear enough to argue about. This is not censorship in the ordinary sense — removing stutters and filler is something many speakers would ask for. But the same machinery can change meaning, and the persuasive part is precisely that it leaves no visible seam."
+  ],
+  "translations": [
+    "微软提交了一项专利申请：在直播过程中近乎实时地改写一个人说出口的话——并重绘他的嘴唇动作，让观众看不出这些话被换过。",
+    "这份以 US 2026/0341309 A1 公开的申请描述了一个 AI 智能体，它监听音频，按预设规则或观众画像（年龄、语言、国家）标记需要修改或删除的词。随后生成模型替换这些词，平滑处理每处改动前后的音频衔接，并合成新画面，让说话者的嘴型跟随新的声音。",
+    "它要处理的对象名单很说明问题：包括口头填充词、口吃、读错的词和冒犯性语言，但也包括普通的地区性说法——比如「y'all」，或习语「bite the bullet」。输出延迟一到十秒，为处理留出时间。",
+    "该专利还涵盖翻译。如果说话者使用的语言不在观众画像里，系统可以替换成翻译后的语音，并把嘴型重绘得与之匹配——实际上就是一段看起来像原声演出的配音。",
+    "申请里列举的场景包括讲座、颁奖典礼、游戏节目和体育直播，系统可运行在 AR 眼镜、手机、平板或摄像机本身。有一项权利要求提到保留原始录像作为「真实依据」——这个细节颇能说明流水线的其余部分是什么。",
+    "两个前提必须说清。这只是已公开的申请，而非已授权的专利：审查员在今年 7 月 29 日驳回了相关权利要求，这属于常规环节，微软可以回应并修改。公司也未表示是否打算真的把它做出来。",
+    "但方向已经清楚到可以争论了。这不算通常意义上的审查——去掉口吃和填充词，很多说话人自己就会要求。可同一套机器也能改变意思，而它最有说服力的地方，恰恰在于不留下任何接缝。"
+  ],
+  "vocab": [
+    {
+      "word": "patent application",
+      "meaning": "专利申请"
+    },
+    {
+      "word": "alteration",
+      "meaning": "改动"
+    },
+    {
+      "word": "profile",
+      "meaning": "（用户）画像"
+    },
+    {
+      "word": "synthesise",
+      "meaning": "合成"
+    },
+    {
+      "word": "filler",
+      "meaning": "填充词"
+    },
+    {
+      "word": "idiom",
+      "meaning": "习语"
+    },
+    {
+      "word": "dub",
+      "meaning": "配音（版）"
+    },
+    {
+      "word": "ground truth",
+      "meaning": "真实依据；基准事实"
+    },
+    {
+      "word": "caveat",
+      "meaning": "限定条件"
+    },
+    {
+      "word": "seam",
+      "meaning": "接缝"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5817",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 47,
+  "levelMethod": "readen-source-cefr"
+}

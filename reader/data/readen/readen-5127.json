@@ -1,0 +1,33 @@
+{
+  "id": "readen-5127",
+  "readenId": "5127",
+  "title": "Supreme Court Strikes Down Trump Tariffs, Attorney Demands Refund",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "政治",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "美国最高法院裁定特朗普总统使用紧急权力征收关税违宪，代表原告的律师要求联邦政府退款。特朗普随后宣布将根据另一项法律提高全球关税。",
+  "originalSummary": "美国最高法院裁定特朗普总统使用紧急权力征收关税违宪，代表原告的律师要求联邦政府退款。特朗普随后宣布将根据另一项法律提高全球关税。",
+  "wordCount": 182,
+  "declaredWordCount": 182,
+  "complete": true,
+  "createdAt": "2026-02-24T04:00:00.000Z",
+  "paragraphs": [
+    "Neal Katyal, one of the attorneys who argued on behalf of plaintiffs in the U.S. Supreme Court case against Trump's tariffs, told Morning Edition that his clients want a refund from the federal government.",
+    "\"There's a pretty commonsense principle, which is if you've collected a bunch of money illegally and the court says it's illegal, then you've got to give it back,\" Katyal said. \"It's not a finders keepers rule in this country. We have a system of justice.\"",
+    "Last week, the Supreme Court struck down President Trump's sweeping use of emergency powers to impose tariffs under the International Emergency Economic Powers Act (IEEPA). The 6-3 ruling is a major setback for the president's economic policy agenda. The next day, Trump announced in a social media post that he would raise global tariffs from 10% to 15% under a different law. While discussing the ruling with NPR's Steve Inkseep, Katyal, who represented U.S. businesses that objected to the tariffs, said that under the U.S. Constitution \"it is up to Congress to set the tariffs and not the president acting on his own.\""
+  ],
+  "translations": [],
+  "vocab": [],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5127",
+  "levelScore": 40,
+  "levelMethod": "readen-source-cefr"
+}

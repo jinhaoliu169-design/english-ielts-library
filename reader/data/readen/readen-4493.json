@@ -1,0 +1,84 @@
+{
+  "id": "readen-4493",
+  "readenId": "4493",
+  "title": "Leak Exposes Records of 40,000 Homeland Security Employees",
+  "titleZh": "泄密事件曝光四万名国土安全部员工档案",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一家推动数据透明的非营利组织公布了据称涉及美国国土安全部逾四万名雇员的资料，其中有人在监控与卧底岗位上工作。该部门称正积极处置，这是一个月内第三起引发关注的美国政府数据泄露事件。",
+  "originalSummary": "A transparency nonprofit has published files said to cover more than 40,000 Homeland Security employees, among them staff in surveillance and undercover work. The department is responding, and the release is the third major U.S. government data breach in a month.",
+  "wordCount": 539,
+  "declaredWordCount": 539,
+  "complete": true,
+  "createdAt": "2026-10-29T04:31:23.388Z",
+  "paragraphs": [
+    "A transparency nonprofit has published personnel files said to cover more than 40,000 employees of the U.S. Department of Homeland Security, among them people whose work involves surveillance and human intelligence — the gathering of information from people rather than from technical systems. Distributed Denial of Secrets, an organization that releases leaked material in the name of public interest, put the files out on Oct 28, and news of the disclosure spread the next day.",
+    "The records reach across several of the department's component agencies, including Immigration and Customs Enforcement, Customs and Border Protection, Homeland Security Investigations and the Cybersecurity and Infrastructure Security Agency. Names, phone numbers and email addresses make up the bulk of the material. More revealing are the job titles and the membership lists of internal email groups, which together show which law enforcement personnel handle special operations, surveillance, computer forensics and undercover assignments — detail normally kept well away from public view.",
+    "Responsibility was claimed by a group calling itself the Department of Peace, which has said before that it broke into the department's systems. In March it claimed to have taken contract documents between the agency and outside suppliers. The group did not answer questions about the latest release at once. In a statement circulated with the files, it argued that because Homeland Security employees hold information about the public, the public should in fairness hold information about them, and said the material could help curb the harm the department does and support efforts to that end.",
+    "Homeland Security said it had learned of a possible breach and was taking active steps to deal with it, that it would make sure its staff were properly protected, and that it would keep the public informed as more became clear. The episode is the third major leak of U.S. government data to draw wide attention in a month. In September a group known as ShinyHunters said it had stolen a large quantity of FBI material, including sensitive job information and medical records for thousands of employees. Last week the Department of Defense was named in a class action brought over the exposure of records belonging to millions of serving and former military personnel.",
+    "Some of the files appear to be genuine. A comparison with credit bureau records and with material gathered by District 4 Labs, a dark-web intelligence service, matched the personal details of six employees. Three of them were reached by telephone and confirmed their numbers and other information; one said the disclosure had been news to them. Parts of the cache echo what employees have posted openly on LinkedIn, while other entries set out an internal chain of command the department has never published, along with programs and operations that were not publicly known.",
+    "The practical danger falls hardest on staff whose names were never meant to circulate. A roster that pairs a person with a unit is enough to expose someone who works undercover, or to hand a hostile actor a starting point for pressure and harassment. It also revives an awkward question for agencies that hold sensitive information about the public: whether the same kind of material about their own employees can be kept safe, and how quickly those affected are told when it cannot."
+  ],
+  "translations": [
+    "一家主张数据透明的非营利组织公布了一批人事档案，据称涉及美国国土安全部逾四万名雇员，其中有人从事监控与人力情报工作——即通过人来获取信息，而非依赖技术系统。以公共利益为名发布泄密材料的组织 Distributed Denial of Secrets 于 10 月 28 日放出这批文件，消息在次日扩散开来。",
+    "资料覆盖该部多个下属机构，包括移民与海关执法局、海关与边境保护局、国土安全调查局以及网络安全和基础设施安全局。姓名、电话号码和电子邮箱地址占了大宗。更能说明问题的是职务名称与内部邮件组的成员名单，两者合起来可以看出哪些执法人员负责特别行动、监控、计算机取证和卧底任务——这类细节通常远离公众视野。",
+    "一个自称“和平部”的组织声称对此负责，该组织此前就曾表示侵入过国土安全部的系统。今年 3 月，它声称拿到了该部门与外部供应商之间的合同文件。对于本次泄露，该组织没有立即回应提问。在随文件一同发布的声明中，它辩称：既然国土安全部雇员掌握着公众的信息，公众理当同样掌握他们的信息；这些资料有助于减少该部门造成的伤害，并支持为此采取的行动。",
+    "国土安全部表示，已获悉可能发生数据泄露，正积极采取措施应对，将确保员工得到适当保护，并在情况进一步明朗后向公众通报。这是一个月内第三起引发广泛关注的美国政府数据泄露事件。9 月，一个名为 ShinyHunters 的组织声称窃取了联邦调查局的大量资料，其中包括数千名员工的敏感岗位信息与医疗记录。上周，美国国防部因数百万名现役及退役军人的资料外泄而被提起集体诉讼。",
+    "部分文件看起来是真的。将其与征信机构记录以及暗网情报服务 District 4 Labs 收集的材料比对后，有六名员工的个人信息吻合。其中三人通过电话取得联系，确认了电话号码等信息；一人表示此前对泄露一无所知。这批资料中有一部分与员工在领英上公开的信息一致，另一些条目则披露了该部门从未公开的内部指挥链条，以及此前不为人知的计划与行动。",
+    "实际危险最集中于那些本不该被公开姓名的员工。一份把人名与所属单位对应起来的名单，就足以让从事卧底工作的人暴露，也足以给怀有敌意者提供施压与骚扰的起点。对那些掌握公众敏感信息的机构来说，这还带出一个难堪的问题：关于自家雇员的同类材料能否守住，守不住时又要多久才会告知受影响的人。"
+  ],
+  "vocab": [
+    {
+      "word": "cache",
+      "meaning": "（数据或文件的）储存；一批藏匿的材料"
+    },
+    {
+      "word": "breach",
+      "meaning": "（数据）泄露；安全缺口"
+    },
+    {
+      "word": "disclosure",
+      "meaning": "披露；公开"
+    },
+    {
+      "word": "roster",
+      "meaning": "名册；名单"
+    },
+    {
+      "word": "surveillance",
+      "meaning": "监控；监视"
+    },
+    {
+      "word": "undercover",
+      "meaning": "卧底的；秘密工作的"
+    },
+    {
+      "word": "forensics",
+      "meaning": "取证；法证分析"
+    },
+    {
+      "word": "class action",
+      "meaning": "集体诉讼"
+    },
+    {
+      "word": "exposure",
+      "meaning": "曝光；外泄"
+    },
+    {
+      "word": "echo",
+      "meaning": "与……相似；呼应"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4493",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 45.8,
+  "levelMethod": "readen-source-cefr"
+}

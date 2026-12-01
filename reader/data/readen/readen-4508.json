@@ -1,0 +1,86 @@
+{
+  "id": "readen-4508",
+  "readenId": "4508",
+  "title": "Horizon CEO Takes Aim at Inflated Compute Ratings for Smart-Driving Chips",
+  "titleZh": "地平线 CEO 抨击智驾芯片算力标注浮夸",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "地平线创始人余凯公开批评智驾芯片算力标注浮夸，称有厂商把标称值吹到稠密算力的七倍。地平线今后将为每款芯片同时公布两个数字，其中一个他直言是“吹牛算力”。",
+  "originalSummary": "Horizon Robotics founder Yu Kai accuses rivals of inflating smart-driving chip specs, with some claiming up to seven times the dense compute. His company will now publish two figures: a comparable number and what he calls the bragging figure.",
+  "wordCount": 351,
+  "declaredWordCount": 351,
+  "complete": true,
+  "createdAt": "2026-10-31T00:31:21.394Z",
+  "paragraphs": [
+    "The founder of smart-driving chip maker Horizon Robotics has turned on his own industry's marketing, arguing that the compute figures companies print on launch slides have drifted so far from reality that customers can no longer tell what they are comparing.",
+    "Yu Kai made the case in a post on Weibo on October 30, in answer to a question about whether Horizon could produce smart-driving chips rated in the thousands of TOPS, or trillions of operations per second. Instead of promising bigger numbers, he used the question to explain how the industry arrives at the ones it already advertises.",
+    "The reference point, as he described it, is NVIDIA. Anyone working in chips knows that the company quotes its smart-driving parts at twice their dense compute: the Orin X delivers 127 TOPS on a dense basis but goes to market at 254 TOPS. Most rivals settled on the same convention, Yu said, precisely so that customers could compare one vendor with another.",
+    "That discipline has since given way. Some companies now multiply dense compute by six or seven and present the result as equivalent compute. Yu described that escalation as having broken through cosmic scale, leaving his own company struggling to keep up.",
+    "Horizon's answer is to print both numbers. Future products will carry an NV compute rating, meaning dense compute doubled to match the NVIDIA convention, alongside an equivalent compute rating that Yu bluntly called the bragging figure. The Journey 6P, for instance, is listed at 560 TOPS of NV compute and 1,960 TOPS of equivalent compute.",
+    "The gap comes down to how the units are counted. Dense compute measures peak throughput without exploiting sparsity, the shortcut of skipping zero values in a neural network's arithmetic, which can roughly double a headline number. The letters stay the same; what sits behind them does not.",
+    "Yu said the dual labelling had easily met the challenge netizens had set him. Among the replies, one reader suggested a line of small print for future launch slides: equivalent figures exist for rivals to line up against, not for consumers to get excited about. Yu answered that the suggestion was taken."
+  ],
+  "translations": [
+    "智能驾驶芯片公司地平线的创始人，把矛头对准了自己行业的营销话术。他认为，各家公司在发布会幻灯片上印出的算力数字已经离现实太远，客户根本分不清自己在比较什么。",
+    "余凯在 10 月 30 日的一条微博中提出了这一观点。当时有人问他，地平线能否做出标称数千 TOPS 的智驾芯片。他没有承诺更大的数字，而是借这个问题解释了行业现有数字是怎么算出来的。",
+    "他给出的参照系是英伟达。芯片圈的人都知道，英伟达的智驾芯片按稠密算力的两倍标称：Orin X 的稠密算力为 127 TOPS，对外却标到 254 TOPS。余凯说，多数同行都沿用了同一套惯例，目的正是让客户能在不同厂商之间横向比较。",
+    "但这种克制已经不复存在。余凯称，现在有公司把稠密算力乘以六到七倍，再冠以“等效算力”的名义。他把这种加码形容为突破了宇宙尺度，连自己公司都跟不上节奏。",
+    "地平线的做法是把两个数字都写出来。今后的产品会同时标注“NV 算力”——即按英伟达口径翻倍的稠密算力——以及余凯直言就是“吹牛算力”的等效算力。以征程 6P 为例，其 NV 算力为 560 TOPS，等效算力为 1960 TOPS。",
+    "两个数字之间的差距，根源在于单位怎么数。稠密算力衡量的是不利用稀疏特性时的峰值吞吐；稀疏计算会跳过神经网络运算中大量的零值，从而把标称数字大致翻上一倍。字母没有变，背后的含义却变了。",
+    "余凯说，这样一来，网友们交给他的任务就轻松完成了。评论区里有人建议，以后发布会 PPT 可以加一行小字：等效算力只是给同行对齐用的，不是让消费者上头的。余凯回复说，建议采纳。"
+  ],
+  "vocab": [
+    {
+      "word": "drifted",
+      "meaning": "逐渐偏离"
+    },
+    {
+      "word": "reference point",
+      "meaning": "参照基准"
+    },
+    {
+      "word": "settled on",
+      "meaning": "选定；达成一致"
+    },
+    {
+      "word": "convention",
+      "meaning": "惯例；约定俗成的做法"
+    },
+    {
+      "word": "given way",
+      "meaning": "让位；不复存在"
+    },
+    {
+      "word": "escalation",
+      "meaning": "升级；加码"
+    },
+    {
+      "word": "bluntly",
+      "meaning": "直截了当地"
+    },
+    {
+      "word": "sparsity",
+      "meaning": "稀疏性"
+    },
+    {
+      "word": "throughput",
+      "meaning": "吞吐量"
+    },
+    {
+      "word": "small print",
+      "meaning": "小字说明；附属细则"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4508",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55.5,
+  "levelMethod": "readen-source-cefr"
+}

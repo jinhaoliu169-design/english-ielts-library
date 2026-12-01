@@ -1,0 +1,122 @@
+{
+  "id": "readen-5944",
+  "readenId": "5944",
+  "title": "From washing dishes at Denny’s to rockstar of AI: the rise and fall of Nvidia’s Jensen Huang",
+  "titleZh": "从在 Denny’s 洗盘子到 AI 界的摇滚明星：Nvidia 掌门 Jensen Huang 的崛起与陨落",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/12/rise-and-fall-of-nvidia-ceo-jensen-huang-profile",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "技术专长加上与人打交道的能力，让这家芯片制造商的联合创始人（如今已辞职）在客户和投资者面前占尽优势",
+  "originalSummary": "Technical expertise and an ability to engage gave the chipmaker’s co-founder, who has now resigned, the edge with customers and investors",
+  "wordCount": 1111,
+  "declaredWordCount": 1131,
+  "complete": true,
+  "createdAt": "2026-11-12T16:17:31.000Z",
+  "paragraphs": [
+    "Jensen Huang wasn’t always in his trademark leather jacket. When the multibillionaire, now former Nvidia chief executive was a teenager in the US, his first job was waiting tables and washing dishes at a branch of Denny’s.",
+    "“It teaches you humility, it teaches you hard work, it teaches you hospitality,” he said in 2023 of his time at the diner chain.",
+    "Decades later, having become one of the richest people on the planet, Huang put on a Denny’s apron in tribute to his former employer at an Nvidia event in 2025.",
+    "By this point Huang had become a rockstar of the artificial intelligence boom – befitting his signature item of clothing – feted around the world by investors, fellow tech executives and politicians.",
+    "The company that Huang co-founded makes the computer chips that are integral to the development and operation of AI systems such as ChatGPT.",
+    "Demand for Nvidia’s products has surged as hundreds of billions of dollars have been poured into a technology that, according to its many promotors, will transform the global economy. The crude analogy is that Huang and Nvidia have become the main purveyors of shovels in the AI gold rush.",
+    "In technical jargon, its AI chips are known as graphics processor units (GPUs), which were originally designed to handle the graphics for video games. But it turned out that a GPU’s ability to carry out masses of technical calculations simultaneously and quickly is very handy for developing and operating AI systems, which have a voracious appetite for data crunching.",
+    "Nvidia is also very good at creating networks of its chips, which produces the computing power artificial intelligence needs, and provides the CUDA software that helps the company’s GPUs perform so well for AI customers.",
+    "Jen-Hsun Huang, 63, was born in Taiwan to a chemical engineer father and a schoolteacher mother. Decades later, the island would become the centre of chip manufacturing and the foundry for Nvidia’s highly advanced chips.",
+    "But his life was largely lived outside Taiwan. After a spell living in Thailand, Huang moved to the US when he was 10 – he is a joint citizen of Taiwan and the US – and has said he is “always an immigrant”.",
+    "Accidentally enrolled by his uncle into a juvenile reform school in Kentucky, he anglicised his name and showed educational flair. Huang went to high school in Oregon and in 1984 he graduated with a degree in electrical engineering from Oregon State University, where he met his future wife, Lori, with whom he had a son and a daughter, both now Nvidia employees.",
+    "He then completed a master’s degree in the same subject at Stanford University – in the heart of Silicon Valley – in 1992. A year later he founded Nvidia with fellow engineers Chris Malachowsky and Curtis Priem, during a meeting in a booth at Denny’s. The name is a riff on the Latin term for envy, invidia, an emotion that the company wanted its rivals to feel.",
+    "Huang’s technical expertise also gave him an edge with customers and investors, according to The Nvidia Way, a biography of the company and its co-founder by Tae Kim.",
+    "The book quotes Tench Coxe, an Nvidia board member and early investor, who said Huang stood out.",
+    "“When you meet Jensen Huang, even with dozens of other graphics companies, you realise this is a guy you want to do business with,” said Tench. “What made him great is he is an engineer and he is a computer scientist.”",
+    "Nvidia started out making graphics chips for personal computers. It released what is widely regarded as the world’s first GPU, the GeForce 256, in 1999 and as the technology became more and more powerful academic researchers realised it could accelerate AI development. Nvidia GPUs were used to create AlexNet, the neural network developed by Alex Krizhevsky, the OpenAI-co-founder Ilya Sutskever and the Nobel prize winner Geoffrey Hinton at the University of Toronto in 2012 – and a key moment in the history of modern AI.",
+    "Six months after the launch of ChatGPT, Nvidia’s valuation reached $1tn (£756bn) in May 2023 and kept growing, hitting $5tn on October last year – the first ever company to reach such a milestone. However, it has fallen to about $4tn this week after allegations that Huang had conducted affairs with a Chinese spy and an Nvidia executive, leading to his resignation on Thursday.",
+    "Huang’s 3.6% stake in Nvidia has given him considerable wealth. His fortune is valued at $145bn, according to Bloomberg, the 13th highest in the world.",
+    "The importance of Nvidia’s products to the AI revolution have made Huang rich, powerful and famous. He is often seen at tech conferences or in the presence of global leaders, including Donald Trump with whom he has developed a rapport. Meta’s Mark Zuckerberg, another mighty Silicon Valley founder, has described Huang as “Taylor Swift, but for tech”.",
+    "One UK tech industry insider who has met Huang at various tech and government events describes the Nvidia CEO as having an “ability to engage” that marked him out from other executives in his peer group.",
+    "“He’s like a good politician,” said the source. “I think the sector has lost one of its best communicators.”",
+    "The source added that Huang had no problem getting access to the upper echelons of governments. “Everyone wanted to meet him.”",
+    "However, Huang’s undoubted drive and charisma had a flipside, according to Stephen Witt, a journalist who interviewed the executive as part of his award-winning book about Huang and his company, The Thinking Games. In his final chat with a “visibly exhausted” Huang in 2024, Witt describes the interviewee’s voice “crescendoing with anger” as he mulls a question about what new jobs will be created by AI.",
+    "Railing against the perception that AI will take jobs, Huang says to Witt: “We make the marginal cost of things zero, generation after generation after generation, and this exact conversation happens every single time!”",
+    "A shocked Witt writes: “His anger seemed uncontained, omnidirectional and wildly inappropriate.”",
+    "Although, to be clear, Witt also states in the book: “Huang possessed magnetic charisma, could be funny as hell, and, when he wasn’t losing his shit, was capable of warmth and great empathetic understanding.”",
+    "The anger in this last confrontation wears off, according to Witt, as Huang adds: “I am super normal.”",
+    "And it is a very normal failing, extramarital infidelity, that has brought Huang down. It is a lesson in humility that Nvidia, and its investors, were not expecting Huang to receive decades on from those shifts at Denny’s.",
+    "On Monday 30 November, join Dan Milmo and Prof Dame Wendy Hall and Stuart J Russell as they discuss the warnings surrounding artificial intelligence and how we can separate fact from speculation. Livestreamed only. Book tickets here or at guardian.live"
+  ],
+  "translations": [
+    "Jensen Huang 并非一直穿着他那件标志性的皮衣。这位如今已卸任的 Nvidia 首席执行官、身家数十亿的富豪，十几岁时在美国的第一份工作，是在一家 Denny’s 餐厅端盘子、洗盘子。",
+    "“它教会你谦逊，教会你勤奋，也教会你待客之道，”他在 2023 年回忆起自己在这家连锁餐厅的经历时说。",
+    "数十年后，已成为地球首富级人物的 Huang，在 2025 年的一场 Nvidia 活动上系上 Denny’s 的围裙，向前雇主致敬。",
+    "到那时，Huang 已成为人工智能热潮中的摇滚明星——这与他标志性的那件衣服颇为相称——在世界各地受到投资者、科技界同行和政界人士的追捧。",
+    "Huang 参与创办的这家公司，生产 ChatGPT 等 AI 系统开发与运行不可或缺的计算机芯片。",
+    "随着数千亿美元涌入这项技术——按众多鼓吹者的说法，它将改变全球经济——市场对 Nvidia 产品的需求激增。说得粗白些：在 AI 淘金热中，Huang 和 Nvidia 成了主要的卖铲人。",
+    "用技术行话说，它的 AI 芯片被称为图形处理器（GPU），最初是为处理电子游戏画面而设计的。但人们后来发现，GPU 能同时、快速地完成大量技术计算，这对开发和运行对数据运算如饥似渴的 AI 系统极为有用。",
+    "Nvidia 还非常擅长把自家芯片组成网络，从而产出人工智能所需的算力，并提供 CUDA 软件，使其 GPU 在为 AI 客户服务时表现出众。",
+    "Jen-Hsun Huang，63 岁，出生于台湾，父亲是化学工程师，母亲是教师。数十年后，这座岛屿成了芯片制造的中心，也是 Nvidia 最先进芯片的代工厂所在地。",
+    "但他的人生大部分在台湾以外度过。在泰国生活过一段时间后，Huang 10 岁时移居美国——他同时拥有台湾地区和美国的身份——并说自己“永远是个移民”。",
+    "他的叔叔误打误撞把他送进了肯塔基州一所少年管教学校；他在那里把名字改成了英文形式，并显露出学业上的天分。Huang 在俄勒冈州读高中，1984 年从 Oregon State University 取得电气工程学位，并在那里结识了后来的妻子 Lori，两人育有一子一女，如今都在 Nvidia 工作。",
+    "随后，他于 1992 年在位于硅谷核心的 Stanford University 取得同专业硕士学位。一年后，他与同为工程师的 Chris Malachowsky、Curtis Priem 在 Denny’s 的一个卡座里开会，共同创办了 Nvidia。公司名字取自拉丁语中表示“嫉妒”的词 invidia，那是他们希望竞争对手感受到的情绪。",
+    "据 Tae Kim 撰写的公司及联合创始人传记《The Nvidia Way》，Huang 的技术专长也让他在客户和投资者面前占得优势。",
+    "书中引述 Nvidia 董事、早期投资人 Tench Coxe 的话，说 Huang 格外突出。",
+    "“当你见到 Jensen Huang，即便同时还有几十家图形公司，你也会意识到，这是你想与之做生意的人，”Tench 说。“他之所以出色，是因为他既是工程师，又是计算机科学家。”",
+    "Nvidia 起家时做的是个人电脑的图形芯片。1999 年，它推出了被普遍视为全球首款 GPU 的 GeForce 256；随着这项技术越来越强大，学术研究者意识到它可以加速 AI 的发展。2012 年，多伦多大学的 Alex Krizhevsky、OpenAI 联合创始人 Ilya Sutskever 和诺贝尔奖得主 Geoffrey Hinton 用 Nvidia GPU 打造出神经网络 AlexNet——这是现代 AI 历史上的一个关键时刻。",
+    "ChatGPT 发布六个月后，Nvidia 的估值在 2023 年 5 月达到 1 万亿美元（7560 亿英镑），并持续增长，去年 10 月达到 5 万亿美元，成为首家抵达这一里程碑的公司。但在有指控称 Huang 与一名中国间谍及一名 Nvidia 高管有婚外情、并导致他于周四辞职之后，本周其估值已回落至约 4 万亿美元。",
+    "Huang 持有的 3.6% Nvidia 股份为他带来了可观的财富。据 Bloomberg 估算，其身家为 1450 亿美元，在全球排名第 13。",
+    "Nvidia 产品对 AI 革命的重要性，让 Huang 富有、有权势，也出了名。他常出现在科技会议上，或与各国领导人同场，包括与他建立了默契的 Donald Trump。另一位硅谷巨头、Meta 的 Mark Zuckerberg 曾形容 Huang 是“科技界的 Taylor Swift”。",
+    "一位曾在多场科技与政府活动中见过 Huang 的英国科技业内人士说，这位 Nvidia 首席执行官有一种“与人打交道的能力”，使他在同级别高管中显得与众不同。",
+    "“他像个优秀的政治家，”这位消息人士说。“我认为这个行业失去了一位最出色的沟通者。”",
+    "该消息人士还说，Huang 要进入各国政府高层毫无障碍。“人人都想见他。”",
+    "不过，据记者 Stephen Witt 说，Huang 毋庸置疑的干劲与魅力也有另一面。Witt 为撰写他那本获奖的 Huang 与 Nvidia 传记《The Thinking Games》采访了这位高管。在 2024 年与“明显筋疲力尽”的 Huang 的最后一次交谈中，Witt 描述说，当被问到 AI 将创造哪些新工作时，受访者的嗓音“因愤怒而越来越响”。",
+    "针对外界认为 AI 会夺走工作的看法，Huang 对 Witt 发作道：“我们一代又一代地把东西的边际成本降到零，而每一次都是同样的对话！”",
+    "震惊的 Witt 写道：“他的愤怒似乎毫无节制、不分对象，而且极不恰当。”",
+    "不过要说清楚，Witt 在书中也写道：“Huang 拥有磁石般的魅力，可以非常搞笑；而且在没有发飙的时候，他能表现出温暖和极强的共情理解力。”",
+    "据 Witt 说，这最后一次交锋中的怒气渐渐消退，Huang 补了一句：“我超级正常。”",
+    "而把他拉下马的，正是一个非常普通的缺陷——婚外情。这是一堂关于谦逊的课，而 Nvidia 和它的投资者都没料到，Huang 会在离开 Denny’s 那些班次几十年后补上这一课。",
+    "11 月 30 日星期一，欢迎与 Dan Milmo、Wendy Hall 教授女爵士和 Stuart J Russell 一起，讨论围绕人工智能的种种警告，以及我们如何分清事实与猜测。仅限线上直播。可在此处或 guardian.live 购票。"
+  ],
+  "vocab": [
+    {
+      "word": "humility",
+      "meaning": "谦逊"
+    },
+    {
+      "word": "fete",
+      "meaning": "盛赞"
+    },
+    {
+      "word": "purveyor",
+      "meaning": "供应商"
+    },
+    {
+      "word": "voracious",
+      "meaning": "贪婪的"
+    },
+    {
+      "word": "flair",
+      "meaning": "天赋"
+    },
+    {
+      "word": "milestone",
+      "meaning": "里程碑"
+    },
+    {
+      "word": "rapport",
+      "meaning": "默契"
+    },
+    {
+      "word": "charisma",
+      "meaning": "魅力"
+    }
+  ],
+  "author": "Dan Milmo Global technology editor",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/12/rise-and-fall-of-nvidia-ceo-jensen-huang-profile",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5944",
+  "levelScore": 59.4,
+  "levelMethod": "readen-source-cefr"
+}

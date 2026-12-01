@@ -1,0 +1,108 @@
+{
+  "id": "readen-6085",
+  "readenId": "6085",
+  "title": "Jensen Huang scandal illustrates why human nature is cybersecurity’s weakest link",
+  "titleZh": "Jensen Huang（黄仁勋）丑闻说明：为何人性是网络安全最薄弱的一环",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "文化",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/jensen-huang-scandal-illustrates-why-human-nature-is-cybersecuritys-weakest-link-296763",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "声音、肢体接触和面对面交流，会让人更信任他人、更顺从，也更愿意透露敏感信息。",
+  "originalSummary": "Voice, physical touch and face-to-face interactions make people more trusting, compliant and willing to share sensitive information.",
+  "wordCount": 937,
+  "declaredWordCount": 962,
+  "complete": true,
+  "createdAt": "2026-11-17T19:53:14.000Z",
+  "paragraphs": [
+    "The end of Jensen Huang’s tenure at Nvidia is steeped in irony. The chief executive of a company whose growth has been propelled by the seemingly unstoppable rise of artificial intelligence was brought down by a vulnerability that no algorithm can eliminate: human nature.",
+    "Huang’s resignation from the chipmaker he co-founded followed reports of multiple affairs, most notably one with Alice Huang, a business executive whom U.S. authorities suspect of spying for China. The company says no secrets were leaked.",
+    "In a world increasingly focused on protecting private information against high-tech hacking schemes, Huang’s downfall is a reminder that, as the infamous hacker Kevin Mitnick observed, the “human factor is truly security’s weakest link.”",
+    "Huang is hardly the first person in a powerful position to lower their defenses. In 2023, Italian Premier Giorgia Meloni spoke candidly about foreign affairs in a call with Russian pranksters who recorded and released the conversation. In 2011, former CIA Director David Petraeus gave his biographer, with whom he was having an affair, access to notebooks containing classified information.",
+    "These cases raise an important question: Why would someone with an entire security apparatus at their disposal let their guard down in an ordinary conversation or an intimate moment?",
+    "Part of the answer comes down to the ways in which we are wired to react to other human beings. As a social psychologist who studies how people respond to requests, I’ve seen how a human voice, a simple touch or the mere physical presence of another person can be persuasive. Social cues that increase a sense of familiarity and intimacy can make people feel safer, more trusting – and more willing to hand over money, comply with requests, divulge information or take risks.",
+    "Mitnick has been called “the most notorious hacker of all time.” Until his arrest in 1995, he spent years gaining access to privileged information at companies such as Nokia and Motorola. He pulled off his espionage not by writing sophisticated code-breaking software but by having conversations with his targets.",
+    "He would call people up and talk them into handing over their passwords by claiming to be the new IT guy or someone’s boss’s colleague. The people he spoke to overwhelmingly believed him.",
+    "In other words, Mitnick recognized the power of the human voice.",
+    "Studies show that hearing a person’s voice, as compared to reading their written thoughts, makes that person seem more capable and relatable. Interactions via phone, video chat and voice chat also create stronger social bonds than the same kinds of interactions via text or email.",
+    "Perhaps for these reasons, people are more effective at persuading others to do things for them over the phone compared to when they make the same requests by text. In a study I conducted with social psychologist Mahdi Roghanizad, participants asked other people for favors through randomly assigned communication channels. They received about twice as many “yes” responses over the phone as they did by email.",
+    "When it comes to obtaining company secrets or circumventing export laws, a human voice may be all you need. And that isn’t the only edge people have.",
+    "Studies have found that human touch can also have surprising effects on tipping behavior, acquiescence and risk-taking.",
+    "In a famous 1984 study, a server who lightly touched diners as she handed them their change received bigger tips. In another classic psychology study, female experimenters approached 178 strangers and asked them for change to use a nearby pay phone. When the experimenters lightly touched the arm of a person they approached, that person was 76% more likely to agree to give the change.",
+    "The researchers theorized that these light touches created a sense of familiarity. That familiarity, in turn, made people more willing to open their wallets.",
+    "Other research suggests that light touch can also make people feel safer and more willing to take risks. In a 2010 study, participants were more willing to take financial risks when a female experimenter gave them a light, comforting pat on their shoulder.",
+    "Perhaps the most well-known study of influence, Stanley Milgram’s infamous shock experiment, illustrates how much it can matter to be in the room when you ask someone to do something they may be feeling uneasy about.",
+    "In the original study, an experimenter stood behind participants and instructed them to administer purportedly dangerous shocks to someone they thought was just another participant. The experimenter asked participants to incrementally increase the intensity of the shocks. Nearly two-thirds of participants went all the way to the highest shock setting. In a variation of the study, however, the experimenter left the room and gave instructions over the phone. In this version, only 22.5% went that far.",
+    "Although researchers continue to debate how to interpret Milgram’s findings, my colleagues and I have similarly found that people are far more likely to say yes when we ask them to do something face-to-face.",
+    "In one study, participants who made requests in person were 34 times more likely to get a yes than those who made requests by email. In another study, in-person requests were significantly more effective than requests made over the phone or video call.",
+    "Cyberattacks and phishing emails pose real threats to security. But sometimes the biggest threats come from the people in the room with you. While we don’t know exactly what transpired between Jensen Huang and Alice Huang, her proximity to the Nvidia CEO illustrates a vulnerability that even the best cybersecurity measures can struggle to guard against.",
+    "Vanessa Bohns does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "Jensen Huang（黄仁勋）在英伟达（Nvidia）任期的终结充满讽刺意味。这位首席执行官执掌的公司，靠人工智能看似不可阻挡的崛起而一路高歌，而他本人却栽在了一种任何算法都无法消除的弱点上：人性。",
+    "黄仁勋从这家他参与创办的芯片公司辞职，此前有报道称他有多段婚外情，其中最引人关注的是与Alice Huang的一段关系——这位企业高管被美国当局怀疑为中国从事间谍活动。公司表示没有机密外泄。",
+    "在这个日益专注于保护私人信息、防范高科技黑客手段的世界上，黄仁勋的失势提醒人们：正如臭名昭著的黑客Kevin Mitnick所言，“人的因素才是安全中最薄弱的一环”。",
+    "黄仁勋远不是第一个放松警惕的权位人物。2023年，意大利总理Giorgia Meloni（梅洛尼）在与俄罗斯恶作剧者的通话中坦率谈及外交事务，对方录下并公开了这段对话。2011年，前美国中央情报局（CIA）局长David Petraeus（彼得雷乌斯）让与自己有婚外情的传记作者接触了记有机密信息的笔记本。",
+    "这些案例引出一个重要问题：一个手握整套安全体系的人，为什么会在一次普通交谈或亲密时刻卸下防备？",
+    "部分答案在于我们面对他人时的本能反应方式。作为一名研究人们如何回应请求的社会心理学家，我见过人声、一次轻触，甚至仅仅是另一个人的在场，就能产生说服力。那些增强熟悉感和亲密感的社会线索，会让人感到更安全、更信任对方——也更愿意掏钱、答应请求、透露信息或承担风险。",
+    "Mitnick被称为“史上最臭名昭著的黑客”。在1995年被捕之前，他多年间不断获取诺基亚（Nokia）、摩托罗拉（Motorola）等公司的内部特权信息。他完成这些刺探靠的不是编写高明的破解软件，而是与目标对象交谈。",
+    "他会给人们打电话，自称是新来的IT人员或某人老板的同事，说服对方交出密码。与他通话的人绝大多数都相信了他。",
+    "换句话说，Mitnick认识到了人声的力量。",
+    "研究表明，与阅读一个人写下的想法相比，听到他的声音会让这个人显得更有能力、更易亲近。通过电话、视频聊天和语音聊天进行的互动，也比通过短信或电子邮件进行的同类互动更能建立牢固的社会联结。",
+    "也许正因如此，人们通过电话说服别人帮自己做事的成功率，要高于用文字提出同样的请求。在我与社会心理学家Mahdi Roghanizad合作的一项研究中，参与者通过随机分配的沟通渠道向他人求助。他们通过电话得到的“好”的答复，大约是电子邮件的两倍。",
+    "在获取公司机密或规避出口法规这件事上，一副人声可能就足够了。而这还不是人际手段唯一的优势。",
+    "研究发现，肢体接触还会对小费行为、顺从程度和冒险意愿产生出人意料的影响。",
+    "在1984年一项著名研究中，一名女服务员在把零钱递给顾客时轻触对方，得到的小费更多。在另一项经典心理学研究中，女性实验者走向178名陌生人，向他们借零钱去用附近的付费电话。当实验者轻触所接近对象的胳膊时，对方同意给零钱的可能性高出76%。",
+    "研究者推测，这些轻触营造出了一种熟悉感；而这种熟悉感又让人更愿意打开钱包。",
+    "其他研究显示，轻触还能让人感到更安全、更愿意冒险。在2010年的一项研究中，当女性实验者轻拍参与者肩膀以示安慰时，参与者更愿意承担财务风险。",
+    "也许最著名的关于影响力的研究——Stanley Milgram（米尔格拉姆）那个声名不佳的电击实验——说明了：当你要求别人做一件他可能感到不安的事时，是否身处同一房间会产生多大影响。",
+    "在原版研究中，实验者站在参与者身后，指示他们对一个他们以为只是另一位参与者的人施加据称危险的电击，并要求逐步加大电击强度。近三分之二的参与者一路加到了最高档位。然而在该研究的一个变体中，实验者离开房间，改通过电话下达指令。这一版本中，只有22.5%的人做到了那一步。",
+    "尽管研究者至今仍在争论如何解读米尔格拉姆的发现，我和同事也发现了类似情况：当我们当面请别人做某件事时，对方答应的可能性要高得多。",
+    "在一项研究中，当面提出请求的参与者得到肯定答复的可能性，是通过电子邮件提出请求者的34倍。在另一项研究中，当面请求的效果明显优于通过电话或视频通话提出的请求。",
+    "网络攻击和钓鱼邮件确实对安全构成威胁。但有时最大的威胁来自与你同处一室的人。虽然我们并不确切知道黄仁勋与Alice Huang之间发生了什么，但她与这位英伟达首席执行官的近身关系，恰恰暴露出一种连最完善的网络安全措施也难以防范的弱点。",
+    "Vanessa Bohns未在本文可能受益的任何公司或机构任职、提供咨询、持有股份或获取经费，除其学术职务外，未披露其他相关隶属关系。"
+  ],
+  "vocab": [
+    {
+      "word": "irony",
+      "meaning": "讽刺"
+    },
+    {
+      "word": "vulnerability",
+      "meaning": "脆弱性"
+    },
+    {
+      "word": "resignation",
+      "meaning": "辞职"
+    },
+    {
+      "word": "divulge",
+      "meaning": "透露"
+    },
+    {
+      "word": "espionage",
+      "meaning": "间谍活动"
+    },
+    {
+      "word": "acquiescence",
+      "meaning": "默许"
+    },
+    {
+      "word": "theorized",
+      "meaning": "推测"
+    },
+    {
+      "word": "proximity",
+      "meaning": "邻近"
+    }
+  ],
+  "author": "Vanessa Bohns, Braunstein Family Professor and Chair of Organizational Behavior, Cornell University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/jensen-huang-scandal-illustrates-why-human-nature-is-cybersecuritys-weakest-link-296763",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6085",
+  "levelScore": 54.5,
+  "levelMethod": "readen-source-cefr"
+}

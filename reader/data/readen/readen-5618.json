@@ -1,0 +1,84 @@
+{
+  "id": "readen-5618",
+  "readenId": "5618",
+  "title": "She Was Fired for Using an AI Tool at Work. A Court Gave Her the Job Back",
+  "titleZh": "她用 AI 办公被开除，法院判公司赔钱",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "保险公司法务吴女士把整理后的内部数据表上传到领导推荐的第三方 AI 平台，一个月后以「严重违反信息安全规定」被开除。法院认为其无泄露故意、公司也无禁止使用 AI 的规定，判撤销解除并赔偿 4.6 万余元，二审维持。",
+  "originalSummary": "The company had a confidentiality policy but no rule about third-party AI. It could not show a leak either — so “serious violation” had nothing to point at.",
+  "wordCount": 320,
+  "declaredWordCount": 320,
+  "complete": true,
+  "createdAt": "2026-11-07T10:31:46.963Z",
+  "paragraphs": [
+    "A legal counsel at an insurance company in China has won her job back after being dismissed for using a third-party AI tool at work, in a case that turns on a simple question: can you break a rule that does not exist?",
+    "According to state broadcaster CCTV, the employee, surnamed Wu, uploaded a table of internal audit findings — which she had processed herself — to an AI platform in July 2024, to speed up slide-making and data analysis. The platform was not her own choice: her department head and her direct manager had recommended it more than once.",
+    "A month later the company dismissed her for “seriously violating information security rules”. She took the case to the labour arbitration commission in Beijing's Chaoyang district, and then to court.",
+    "The court found no evidence that she intended to leak anything, and held that this was not enough to establish the serious breach that would justify dismissal. It ordered the company to withdraw the termination, reinstate the contract, and pay about 46,000 yuan in lost wages and bonus differences. The company appealed; the second instance upheld the ruling, which is now final.",
+    "The reasoning is the useful part. The company had a confidentiality policy, information security rules and a non-disclosure agreement — but none of them prohibited using third-party AI tools, none addressed AI use specifically, and the company had run no training on it. It also failed to show that the files were core confidential material, or that anything had actually leaked, been lost or been damaged. Arguing that a platform's general data-retention policy creates a leak risk was not enough.",
+    "The wider lesson is not that uploading company data to an AI tool is safe. It is that “serious violation” has to point at a rule the employee was actually bound by — and that a company which recommends a tool without writing any rules about it leaves itself very little to stand on."
+  ],
+  "translations": [
+    "中国一名保险公司的法务员工因在工作中使用第三方 AI 工具被开除，如今赢回了工作。这个案子落在一个简单的问题上：你能违反一条并不存在的规则吗？",
+    "据央视财经报道，这位吴姓员工在 2024 年 7 月把一份自己整理加工过的内部稽核问题数据表上传到一个 AI 平台，用来加快 PPT 制作与数据分析。这个平台不是她自己挑的：她的部门领导和直属领导都多次推荐过。",
+    "一个月后，公司以「严重违反信息安全等相关规定」为由解除了劳动合同。她先到北京市朝阳区劳动人事争议仲裁委员会申请仲裁，随后诉至法院。",
+    "法院认为，没有证据表明她有泄露的故意，而这不足以构成可以解除劳动合同的「严重违纪」。法院判决撤销解除通知、继续履行劳动合同，并支付工资损失与年终奖差额等共计四万六千余元。公司上诉，二审维持原判，判决现已生效。",
+    "值得看的是说理部分。公司确实有保密制度、信息安全管理规定，也与员工签了保密协议——但没有任何一条禁止使用第三方 AI 工具，没有针对 AI 办公的专门规定，也没有开展过相关培训。公司也没能证明这些文件属于核心保密信息，或实际发生了泄露、损失与声誉损害。仅凭平台通用的数据留存规则推定存在泄密风险，并不足够。",
+    "更普遍的教训不是「把公司数据传上 AI 工具很安全」，而是：「严重违纪」必须指向一条员工确实受其约束的规则——而一家推荐了工具却从未为它写过任何规定的公司，等于没给自己留下什么立足点。"
+  ],
+  "vocab": [
+    {
+      "word": "counsel",
+      "meaning": "法务；法律顾问"
+    },
+    {
+      "word": "dismissal",
+      "meaning": "解雇"
+    },
+    {
+      "word": "arbitration",
+      "meaning": "仲裁"
+    },
+    {
+      "word": "breach",
+      "meaning": "违反"
+    },
+    {
+      "word": "reinstate",
+      "meaning": "恢复（职位）"
+    },
+    {
+      "word": "non-disclosure",
+      "meaning": "保密的"
+    },
+    {
+      "word": "confidential",
+      "meaning": "机密的"
+    },
+    {
+      "word": "intent",
+      "meaning": "故意；意图"
+    },
+    {
+      "word": "retention",
+      "meaning": "留存"
+    },
+    {
+      "word": "appeal",
+      "meaning": "上诉"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5618",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51,
+  "levelMethod": "readen-source-cefr"
+}

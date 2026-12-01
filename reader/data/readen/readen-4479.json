@@ -1,0 +1,84 @@
+{
+  "id": "readen-4479",
+  "readenId": "4479",
+  "title": "Nvidia Puts a $2,000-a-Year Price Tag on Its AI Agent Software",
+  "titleZh": "英伟达为 AI 智能体软件定价：每卡每年约两千美元",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "黄仁勋提出，运行英伟达 AI 智能体全套软件需为每块 GPU 每年支付约 2000 美元；按 500 万块 GPU 测算，五年可带来约 500 亿美元收入，但适用范围与所含软件仍不明朗。",
+  "originalSummary": "Jensen Huang has put a rough price on Nvidia's AI agent software: about $2,000 per GPU a year, a figure that could reach $50 billion over five years on five million licensed chips. The company has yet to say which GPUs or which software the fee covers.",
+  "wordCount": 560,
+  "declaredWordCount": 560,
+  "complete": true,
+  "createdAt": "2026-10-26T04:30:41.760Z",
+  "paragraphs": [
+    "Nvidia has put a price tag on the software half of its business. Speaking at the company's GTC conference in Berlin on Oct 22, chief executive Jensen Huang said customers who run its full stack of AI agent software on the large computing plants it calls AI factories should expect to pay around $2,000 for each GPU every year. Video of the remarks circulated more widely a few days later.",
+    "The figure looks modest beside the cost of the hardware, but it scales with the installed base. At $2,000 a processor, five million licensed GPUs would bring in roughly $10 billion a year, and about $50 billion over five years if customers keep renewing. That scenario was sketched by FourWeekMBA, a business analysis publication; Nvidia has not endorsed the arithmetic, and the estimate is best read as an illustration of the model rather than a forecast.",
+    "Many questions remain. Nvidia has not said which GPUs the figure applies to, whether it is a flat rate across its product lines, or which programs a license would actually cover. Nor is it clear whether the software offered at that price overlaps with what customers already buy. The distinction matters because Nvidia already sells enterprise software: its AI Enterprise platform is listed at $4,500 per GPU a year. The $2,000 number is lower, but the company has not confirmed that the two prices buy the same products on the same terms, so it should not be read as an announced price cut.",
+    "The timing reflects a shift in what customers are being asked to run. Enterprises are moving from chatbots to agents — systems that call tools, read data and carry out tasks on their own — and deploying them at scale creates new problems of security and oversight. On Oct 21, Nvidia published a reference design called OpenShell that combines its Vera Rubin computing infrastructure, Vera CPUs and BlueField-4 data processors fitted with Nvidia's Sentry security components. OpenShell gives agents a controlled environment, setting the boundaries of what they may do and which tools and resources they may reach. Sentry monitors their behavior independently and can quarantine any agent that tries to step outside those limits. The aim is to enforce rules in the infrastructure itself rather than rely on a guardrail inside a model or an application.",
+    "OpenShell extends an open agent security platform Nvidia introduced in September, carrying the same approach into enterprise infrastructure and edge devices. Hardware and software partners are building on it. Anthropic has paired OpenShell with BlueField hardware and its Claude managed agents, so that enterprises can govern what an agent may touch within an execution sandbox. Salesforce has built a Slack bridge for OpenShell that lets administrators review access requests, approve or deny permissions and follow what agents are doing without leaving the messaging app.",
+    "The pricing talk fits an argument Huang has been making for some time: that Nvidia is no longer simply a supplier of GPUs. The company now sells networking equipment, complete systems, enterprise software and infrastructure for AI workloads, and it has pushed into healthcare, automotive, telecom and life sciences. On the BG2Pod podcast, he said the day may come when people stop describing Nvidia as a chip company at all. What he has not said is when the $2,000 arrangement would take effect, which software it would include, or how it would sit alongside the enterprise licenses Nvidia already sells."
+  ],
+  "translations": [
+    "英伟达为自己业务中的软件部分挂上了价签。10 月 22 日，公司首席执行官黄仁勋在柏林 GTC 大会上表示，在英伟达称之为“AI 工厂”的大型算力设施上运行其整套 AI 智能体软件的客户，应为每块 GPU 每年支付约 2000 美元。相关讲话视频在数日后进一步流传开来。",
+    "与硬件成本相比，这个数字看起来并不高，但它会随装机规模放大。按每块处理器 2000 美元计算，500 万块获得授权的 GPU 每年可带来约 100 亿美元收入；若客户持续续费，五年合计约 500 亿美元。这一情景由商业分析机构 FourWeekMBA 勾勒，英伟达并未认可这套测算，该估算更适合看作对收费模式的示例，而非业绩预测。",
+    "仍有不少问题待解。英伟达没有说明这一价格适用于哪些 GPU、是否为覆盖各条产品线的统一费率，也没有说明一份授权究竟包含哪些软件；同样不清楚的是，以此价格提供的软件是否与客户已购买的产品重叠。这一区分之所以重要，是因为英伟达本就在销售企业级软件：其 AI Enterprise 平台标价为每块 GPU 每年 4500 美元。2000 美元更低，但公司并未确认两个价格对应同样的产品与条款，因此不应将其解读为官方降价。",
+    "此时谈软件收费，反映的是客户被要求运行的东西正在变化。企业正从聊天机器人转向智能体——这类系统会调用工具、读取数据并自行完成任务——大规模部署它们会带来安全与监管上的新问题。10 月 21 日，英伟达发布了一套名为 OpenShell 的参考架构，整合 Vera Rubin 算力基础设施、Vera CPU，以及搭载英伟达 Sentry 安全组件的 BlueField-4 数据处理器。OpenShell 为智能体提供受控环境，划定其行动边界以及可调用的工具和资源。Sentry 独立监控智能体的行为，并能隔离任何试图越界的智能体。其目的在于把规则的执行放到基础设施层面，而不是依赖模型或应用内部的防护栏。",
+    "OpenShell 延续了英伟达 9 月推出的开放智能体安全平台，把同样的思路延伸到企业基础设施与边缘设备。硬件与软件伙伴正在其之上构建产品。Anthropic 将 OpenShell 与 BlueField 硬件及其 Claude 托管智能体结合，使企业能够在执行沙箱内管控智能体可以触及的内容。Salesforce 则为 OpenShell 开发了 Slack 桥接工具，管理员无需离开这一通讯应用，就能审核访问申请、批准或拒绝权限，并跟踪智能体的运行情况。",
+    "这番定价表态契合黄仁勋一段时间以来的论点：英伟达早已不只是 GPU 供应商。公司如今销售网络设备、整机系统、企业软件以及面向 AI 负载的基础设施，并已进入医疗、汽车、通信和生命科学等领域。在 BG2Pod 播客中，他表示总有一天人们可能不再把英伟达称作芯片公司。他尚未说明的是，这套每年 2000 美元的方案何时生效、包含哪些软件，以及它将如何与英伟达现有的企业软件授权并存。"
+  ],
+  "vocab": [
+    {
+      "word": "price tag",
+      "meaning": "价签；标价"
+    },
+    {
+      "word": "stack",
+      "meaning": "（软件）技术栈；整套产品"
+    },
+    {
+      "word": "installed base",
+      "meaning": "装机量；现有用户规模"
+    },
+    {
+      "word": "scenario",
+      "meaning": "情景；设想"
+    },
+    {
+      "word": "forecast",
+      "meaning": "预测；预报"
+    },
+    {
+      "word": "flat rate",
+      "meaning": "统一费率；一口价"
+    },
+    {
+      "word": "oversight",
+      "meaning": "监督；监管"
+    },
+    {
+      "word": "quarantine",
+      "meaning": "隔离；隔离处理"
+    },
+    {
+      "word": "guardrail",
+      "meaning": "防护栏；约束机制"
+    },
+    {
+      "word": "sandbox",
+      "meaning": "沙箱；隔离测试环境"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4479",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 44.7,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-6718",
+  "readenId": "6718",
+  "title": "China Now Has 25 Million Charging Points for Electric Cars",
+  "titleZh": "中国的电动车充电枪已经超过 2500 万个",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "国家能源局数据显示，截至 2026 年 10 月底中国电动汽车充电设施（枪）达 2539.1 万个，同比增长 36.2%；其中公共 528.3 万个（单枪平均约 51.37 千瓦）、私人 2010.8 万个（同比 +42.5%）。截至 3 月底车桩比为 2.12:1，2020 年为 3.5:1。",
+  "originalSummary": "Private chargers grew 42.5% in a year, and there is now about one charging point for every two electric cars — down from one for three and a half in 2020.",
+  "wordCount": 252,
+  "declaredWordCount": 252,
+  "complete": true,
+  "createdAt": "2026-11-20T04:32:43.443Z",
+  "paragraphs": [
+    "China had 25.39 million charging points for electric cars at the end of October, according to the National Energy Administration. That is 36.2% more than a year earlier.",
+    "The growth is mostly at home rather than on the street. Private charging points reached 20.1 million, up 42.5% in a year. Public chargers, the ones anyone can use, came to 5.28 million, up 16.5%.",
+    "The public network also got faster. Its combined rated power is 271 million kilowatts, which works out to about 51.4 kilowatts for each charging point on average.",
+    "These numbers describe a ratio that matters more than the total. At the end of March, China had about 45.5 million electric cars on the road and a ratio of 2.12 cars for every charging point. In 2020 the same figure was 3.5 to one.",
+    "There is a target behind this. Six government departments set out a plan in September 2025 to double charging capacity over three years: 28 million charging points and more than 300 million kilowatts of public charging power by the end of 2027, enough for over 80 million electric cars.",
+    "The pace has been steady rather than sudden. The total passed 20 million in December 2025 and reached 24.78 million by the end of September, before adding another 600,000 in October.",
+    "A ratio, though, is not the same as a convenience. Two cars per charging point could mean one charger outside a building where a hundred people live, or one on every street. The figures released this week say how much equipment exists; they do not say how long anyone waits on a Saturday morning at the motorway services."
+  ],
+  "translations": [
+    "据国家能源局数据，截至 10 月底中国电动汽车充电设施（枪）达 2539.1 万个，比一年前增加 36.2%。",
+    "增量主要在家里，而不是街上。私人充电设施达到 2010.8 万个，同比增长 42.5%；任何人都能用的公共充电设施为 528.3 万个，增长 16.5%。",
+    "公共网络也在变快。其额定总功率为 2.71 亿千瓦，折算下来每把枪平均约 51.4 千瓦。",
+    "这些数字描述的是一个比总量更重要的比例。截至 3 月底，中国上路电动车约 4550 万辆，平均每一个充电点对应 2.12 辆车；2020 年这个数字是 3.5 比 1。",
+    "背后有一个目标。六个部门在 2025 年 9 月提出方案，要在三年内让充电能力翻倍：到 2027 年底建成 2800 万个充电设施、超过 3 亿千瓦公共充电容量，满足 8000 万辆以上电动车的充电需求。",
+    "节奏是稳步的，而不是突然的。总量在 2025 年 12 月突破 2000 万，9 月底达到 2477.7 万个，10 月又增加了 60 万个。",
+    "但一个比例并不等于方便。平均每个充电点对应两辆车，这可能意味着某栋住着上百人的楼外只有一把枪，也可能意味着每条街都有。本周公布的数据说的是设备有多少，没说的是周六早上在高速服务区，人到底要等多久。"
+  ],
+  "vocab": [
+    {
+      "word": "charging point",
+      "meaning": "充电点（枪）"
+    },
+    {
+      "word": "public charger",
+      "meaning": "公共充电桩"
+    },
+    {
+      "word": "ratings",
+      "meaning": "额定功率"
+    },
+    {
+      "word": "ratio",
+      "meaning": "比例"
+    },
+    {
+      "word": "target",
+      "meaning": "目标"
+    },
+    {
+      "word": "capacity",
+      "meaning": "容量"
+    },
+    {
+      "word": "double",
+      "meaning": "翻倍"
+    },
+    {
+      "word": "convenience",
+      "meaning": "便利"
+    },
+    {
+      "word": "motorway",
+      "meaning": "高速公路"
+    },
+    {
+      "word": "figure",
+      "meaning": "数字"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6718",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 20.1,
+  "levelMethod": "readen-source-cefr"
+}

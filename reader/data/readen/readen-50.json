@@ -1,0 +1,84 @@
+{
+  "id": "readen-50",
+  "readenId": "50",
+  "title": "Four States Refuse ICE Untraceable Plates, and DOJ Wants a Court Order",
+  "titleZh": "四州拒绝为ICE发放无法追踪的车牌，司法部寻求法院强制令",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国司法部起诉华盛顿、马萨诸塞、俄勒冈和缅因四州，因其拒绝向ICE发放无法追踪的车辆牌照。诉状以两家追踪网站作为“开盒”证据，但两家均禁止此类行为，文件也几乎拿不出实际损害。",
+  "originalSummary": "The Justice Department is suing Washington, Massachusetts, Oregon and Maine for denying ICE untraceable vehicle plates. Its complaints point to two tracking websites as evidence of doxing, though both ban the practice and the filings offer almost no proof of harm.",
+  "wordCount": 736,
+  "declaredWordCount": 736,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.645Z",
+  "paragraphs": [
+    "Four states are in court defending their refusal to hand ICE the untraceable plates its agents' cars carry, and the Justice Department (DOJ) wants judges to force them back in line. Washington, Massachusetts, Oregon and Maine all narrowed access to secret vehicle paperwork for ICE staff, and none budged after demand letters set a May 22 deadline. The suits invoke the supremacy clause and seek permanent injunctions. For proof of danger, they cite two websites that map ICE operations — both forbid publishing private details about agents.",
+    "Local and state police may still obtain plates that keep their vehicle details out of sight; ICE agents, under the four policies, may not. That gap, DOJ argues, puts federal employees under a different rulebook and breaches the Constitution. Without cover, the suits continue, agents become easier to harass and follow, while the people they mean to arrest get a better shot at slipping away. Secrecy also blocks requests for vehicle files — a second safeguard the filings stress. Amateur watchers, they note, now film operations and post the footage online.",
+    "Neither site does what the word implies. ICEList.info bills itself as a shared chronicle of ICE activity — detentions, arrests, removals — naming agents only where evidence ties them to an operation, and deleting posts meant to expose them, its About page says. Dominick Skinner, who owns the project, said it does not reveal where agents live. ICESpy.org runs uploaded photographs through facial recognition against public LinkedIn portraits, steering visitors only toward material agents posted themselves; a notice stresses that menacing a government employee is a felony and that nothing beyond self-reported detail exists. Civil liberties groups invoke the First Amendment. DOJ defines doxing as circulating someone's Social Security number, street address, phone numbers or personal email. A spot check of 100 profiles found only work contact details already public.",
+    "In January DOJ said death threats against ICE agents had risen 8,000 percent, citing no source, then released a voicemail left on January 24 for a Minnesota agent: the caller hoped his wife and mother would die, wished a bus would leave him paralysed and told him to kill himself. Kristi Noem, then homeland security chief, said such intimidation would not be tolerated and warned that harming or exposing an agent would bring the harshest prosecution the law allows. The suits name one doxing defendant, Gregory John Curcio, 68, of Santa Monica, charged last September with putting an ICE lawyer's street address on Facebook and urging readers to send police there on a false emergency. That announcement said the address was her mother's and the harassment dated to January 2024. An October statement that Mexican organised-crime figures were plotting with Chicago gangs to monitor, harass and kill agents produced no arrests. Open-records lawsuits also accuse the government of pressing platforms to delete posts about ICE operations over vague doxing claims.",
+    "The states describe a narrower aim. Shenna Bellows, Maine's secretary of state, said her office stopped supplying plates for civil inquiries after rumours of a deployment to Maine and reports of abuses in Minnesota and beyond raised concern, and that Maine wanted assurance its plates would not serve lawless ends. Maura Healey, the Massachusetts governor, said bureaus doing legitimate criminal work remain eligible, but that ICE will not say whom it arrests or why, and that she will not enable its tactics. Washington's refusal rests on a statute, the Keep Washington Working Act, which bars state offices from assisting government registration or spying efforts that target residents by race, faith, national origin or immigration status. DOJ's own Maine complaint concedes that states have no cause to refuse their own police, since civil deportation work is a national responsibility alone. Washington may also say some ICE arrests rest on racial profiling, breaching state law.",
+    "Details differ. Washington halted both new and renewed secret plates in October 2025; Massachusetts did the same early in 2026, withdrawing the privilege from ICE and Customs and Border Protection; Oregon paused applications from all government bureaus in April and, if it resumes them, would withhold secrecy from civil deportation inquiries. Maine still grants plates, but only when the requesting bureau's head attests in writing that the vehicles will not serve civil deportation work — a statement that could bring perjury charges, a $2,000 fine, or a prison term of up to twelve months. None of the four has rescinded its policy, and whether DOJ must prove doxing for a court to hear its case is unresolved."
+  ],
+  "translations": [
+    "四个州正为拒绝向 ICE 发放无法追踪的车牌而在法庭上应诉，这种车牌供其探员的车辆使用；司法部（DOJ）则希望法官强制它们照办。华盛顿、马萨诸塞、俄勒冈和缅因四州都收紧了 ICE 人员获取保密车辆材料的渠道，在要求函设定的 5 月 22 日期限过后也无一让步。这些诉讼援引宪法最高条款，并寻求永久禁令。至于危险确实存在的证据，它们只举出两家追踪 ICE 行动的网站——两家都禁止公开探员的私人信息。",
+    "逻辑很简单。地方和州警察仍能拿到可隐藏车辆信息的车牌，而在四州政策下，ICE 探员拿不到。司法部认为，这一差别让联邦雇员遵守另一套规则，因而违宪。诉状称，失去掩护后，探员更容易遭到骚扰和跟踪，他们想要逮捕的人也更容易溜走。保密还挡下了调取车辆档案的申请——这是诉状强调的第二重保障。诉状还指出，业余监督者如今会拍下执法过程并把影像发到网上。",
+    "按两家网站自己的说法，它们做的并不是这个词所指的事。ICEList.info 自称是一份共享的 ICE 行动记录——涵盖拘留、逮捕和驱逐——其“关于”页面称，只有在证据能把探员与某次行动对应起来时才会列出姓名，并会删除意在曝光他们的帖子。项目所有者多米尼克·斯金纳说，网站不会透露探员住在哪里。ICESpy.org 用面部识别把上传的照片与领英上的公开头像比对，只把访客引向探员本人发布的内容；网站提示，威胁政府雇员属于重罪，除自报信息外并无其他内容。公民自由团体援引第一修正案。司法部把“开盒”定义为散布他人的社保号、住址、电话号码或个人邮箱。对 100 份资料的抽查只发现了本就公开的工作联系方式。",
+    "今年 1 月，司法部称针对 ICE 探员的死亡威胁上升了 8000%，却没有说明依据，随后公布了一段 1 月 24 日留给明尼苏达州一名探员的语音留言：来电者希望他的妻子和母亲去死，盼他被公交车撞成瘫痪，还叫他自杀。时任国土安全部长的克里斯蒂·诺姆说，这类恐吓不会被容忍，并警告伤害或曝光探员者将被依法从严追究。诉状只列出一名“开盒”被告：68 岁的圣莫尼卡居民格雷戈里·约翰·柯西奥，去年 9 月被控把一名 ICE 律师的住址发到脸书上，并鼓动读者以虚假紧急情况报警上门。该公告称，这个地址其实是律师母亲的，骚扰行为可追溯至 2024 年 1 月。10 月的一份声明称，墨西哥有组织犯罪分子正与芝加哥帮派合谋监视、骚扰并杀害探员，但并未带来任何逮捕。公开记录相关诉讼同样指责政府以含糊的“开盒”指控施压平台，删除有关 ICE 行动的帖子。",
+    "各州表示自己的目标要窄得多。缅因州州务卿申娜·贝洛斯说，在有关 ICE 将在该州部署的传闻以及明尼苏达等地滥权报道引发担忧后，州政府停止为民事调查提供车牌；缅因希望得到保证，其车牌不会被用于违法目的。马萨诸塞州州长莫拉·希利说，从事正当刑事工作的机构仍有资格，但 ICE 既不肯说明抓谁，也不肯说明原因，她不会为其做法提供便利。华盛顿州的拒绝依据一项法规——《保持华盛顿就业法》，该法禁止州机构协助那些因种族、信仰、民族出身或移民身份而针对本州居民的政府登记或监控行动。司法部自己在缅因州的诉状中承认，各州没有理由拒绝本州警察，因为民事驱逐执法本就只属于联邦政府。华盛顿州还可能主张，部分 ICE 逮捕建立在种族定性之上，违反了本州法律。",
+    "各州细节不同。华盛顿州于 2025 年 10 月停止发放和续发保密车牌；马萨诸塞州在 2026 年初跟进，取消 ICE 与海关和边境保护局的资格；俄勒冈州在 4 月暂停受理所有政府机构的申请，若恢复受理，也打算对民事驱逐调查不予保密。缅因州仍会发牌，但须由申请机构负责人书面证明车辆不会用于民事驱逐执法——这样的声明可能招致伪证指控、2000 美元罚款，或最长十二个月的监禁。四州均未撤销政策；司法部是否必须证明“开盒”确已发生、法院才会审理其主张，目前仍无定论。"
+  ],
+  "vocab": [
+    {
+      "word": "untraceable",
+      "meaning": "无法追踪的"
+    },
+    {
+      "word": "supremacy clause",
+      "meaning": "（美国宪法）最高条款"
+    },
+    {
+      "word": "injunctions",
+      "meaning": "禁令"
+    },
+    {
+      "word": "chronicle",
+      "meaning": "编年记录；记事"
+    },
+    {
+      "word": "doxing",
+      "meaning": "开盒；人肉搜索"
+    },
+    {
+      "word": "statute",
+      "meaning": "法规；成文法"
+    },
+    {
+      "word": "concedes",
+      "meaning": "承认；让步承认"
+    },
+    {
+      "word": "attests",
+      "meaning": "证明；书面声明"
+    },
+    {
+      "word": "perjury",
+      "meaning": "伪证罪"
+    },
+    {
+      "word": "withhold",
+      "meaning": "拒绝给予；隐瞒"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/50",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 69.4,
+  "levelMethod": "readen-source-cefr"
+}

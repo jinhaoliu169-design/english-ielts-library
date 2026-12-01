@@ -1,0 +1,84 @@
+{
+  "id": "readen-77",
+  "readenId": "77",
+  "title": "Microsoft's Project Quine Links Biology AI to Real Lab Experiments",
+  "titleZh": "微软Project Quine：连接生物AI与真实实验",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软研究院推出实验性多模态AI系统Project Quine，旨在连接计算生物学与湿实验，帮助在昂贵测试前筛选并优先评估药物候选物。",
+  "originalSummary": "Microsoft Research has unveiled Project Quine, an experimental multimodal AI system that links computational biology with lab experiments and could help prioritize drug candidates before costly testing.",
+  "wordCount": 430,
+  "declaredWordCount": 430,
+  "complete": true,
+  "createdAt": "2026-09-30T14:29:33.672Z",
+  "paragraphs": [
+    "Microsoft Research has introduced an experimental multimodal AI system that it hopes can make drug discovery faster and more efficient by connecting computational biology with physical laboratory work. Called Project Quine, the system is described as a “world model” for biology—a model intended to build an internal representation of biological systems and link computer-based modeling with wet-lab experiments, which are experiments performed on actual biological samples.",
+    "The project was developed by Microsoft Research with Harvard University and the Broad Institute of MIT. Its scope is deliberately broad: it combines a shared representation of genomics, proteins, chemistry, cell states and biological imaging with an interactive reasoning framework. Rather than treating each area as a separate silo, the design is meant to let the system handle information from several fields at once and perform integrated cross-model analysis. Researchers seeking early access can apply to the newly opened Quine Fellows program.",
+    "For drug discovery, the promise lies in prioritization. Scientists could use Project Quine to screen candidates computationally and rank them before committing limited laboratory resources to the most promising ones. Microsoft says this could help break through some of the bottlenecks in conventional drug development, potentially saving years of work and millions of dollars. The system might also point researchers toward treatment paths they had not previously considered.",
+    "An early test involved pancreatic ductal adenocarcinoma cell lines. Over a single weekend, Project Quine prioritized compounds that were expected to shift cells from a classical state to a basal-like state. It also identified some unexpected phenotypic responses, meaning changes in cell behavior or characteristics that researchers had not predicted. Such results are notable because they suggest the system can do more than sort existing candidates; it can also surface biological signals that might otherwise be missed.",
+    "Microsoft emphasized that Project Quine remains experimental and is limited to research use, not clinical use. Any result obtained through the system must undergo rigorous human evaluation to confirm whether it is correct, because AI can still make mistakes. That caution matters in biology, where a promising computational finding may not hold up when tested in a living system.",
+    "As the technology moves beyond the research stage, Microsoft plans to broaden access through products such as Microsoft Discovery and to provide more commercial tools over time. For now, the project’s appeal is practical rather than futuristic: it is meant to help scientists decide which experiments are most worth doing before costly lab work begins. If it works as hoped, it could shorten part of the long, expensive path between a biological idea and a candidate treatment."
+  ],
+  "translations": [
+    "微软研究院推出了一套实验性多模态AI系统，希望通过连接计算生物学与实体实验室工作，使药物发现更快、更高效。该系统名为Project Quine，被描述为生物学的“世界模型”——一种旨在构建生物系统内部表征，并将计算机建模与湿实验室实验（即在真实生物样本上进行的实验）联系起来的模型。",
+    "该项目由微软研究院与哈佛大学以及麻省理工学院布罗德研究所共同开发。其范围刻意设定得很广：它将基因组学、蛋白质、化学、细胞状态和生物成像的共享表征与交互式推理框架结合起来。该设计不是把每个领域当作独立孤岛，而是要让系统同时处理来自多个领域的信息，并进行跨模型整合分析。希望尽早使用的研究人员可以申请新开放的Quine Fellows项目。",
+    "对药物发现而言，其前景在于优先级排序。科学家可以利用Project Quine在计算上筛选候选物，并在将有限的实验室资源投入最有希望的项目之前对其进行排序。微软表示，这可能有助于突破传统药物研发中的一些瓶颈，可能节省数年工作和数百万美元。该系统还可能引导研究人员走向他们此前未曾考虑过的治疗路径。",
+    "早期测试涉及胰腺导管腺癌细胞系。在一个周末内，Project Quine优先筛选出预期可使细胞从经典状态转变为基底样状态的化合物。它还识别出一些意外的表型反应，即研究人员未曾预测到的细胞行为或特征变化。这类结果值得注意，因为它们表明该系统不仅能对现有候选物进行排序，还能揭示原本可能被遗漏的生物学信号。",
+    "微软强调，Project Quine仍处于实验阶段，仅限于研究用途，不用于临床。通过该系统获得的任何结果都必须经过严格的人工评估，以确认其是否正确，因为AI仍可能出错。这种谨慎在生物学中很重要，因为一个有前景的计算发现，在活体系统中测试时可能并不成立。",
+    "随着该技术走出研究阶段，微软计划通过Microsoft Discovery等产品扩大使用范围，并随着时间的推移提供更多商业工具。目前，该项目的吸引力在于实用而非未来感：它旨在帮助科学家在开始昂贵的实验室工作之前，决定哪些实验最值得做。如果它能如预期般奏效，就可能缩短从生物学想法到候选疗法之间漫长而昂贵道路的一部分。"
+  ],
+  "vocab": [
+    {
+      "word": "multimodal",
+      "meaning": "多模态的"
+    },
+    {
+      "word": "computational biology",
+      "meaning": "计算生物学"
+    },
+    {
+      "word": "wet-lab",
+      "meaning": "湿实验的；实操实验室的"
+    },
+    {
+      "word": "representation",
+      "meaning": "表征；表示"
+    },
+    {
+      "word": "framework",
+      "meaning": "框架"
+    },
+    {
+      "word": "silo",
+      "meaning": "孤岛；独立隔间"
+    },
+    {
+      "word": "prioritization",
+      "meaning": "优先级排序"
+    },
+    {
+      "word": "phenotypic",
+      "meaning": "表型的"
+    },
+    {
+      "word": "rigorous",
+      "meaning": "严格的；严谨的"
+    },
+    {
+      "word": "clinical",
+      "meaning": "临床的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/77",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59.9,
+  "levelMethod": "readen-source-cefr"
+}

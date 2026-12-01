@@ -1,0 +1,86 @@
+{
+  "id": "readen-106",
+  "readenId": "106",
+  "title": "Nobel Prize in Medicine Goes to Three Scientists Who Made Neurons Answer to Light",
+  "titleZh": "诺贝尔医学奖授予三位科学家：让神经细胞对光作出反应",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "2026 年诺贝尔生理学或医学奖授予三位科学家，表彰他们把藻类中的光敏蛋白做成光遗传学工具，从而能用光精确开关活体大脑里的神经细胞。",
+  "originalSummary": "The 2026 Nobel Prize in Physiology or Medicine has gone to Karl Deisseroth, Peter Hegemann and Georg Nagel for turning a light-sensitive algal protein into optogenetics, a method for switching individual neurons on and off with light.",
+  "wordCount": 463,
+  "declaredWordCount": 463,
+  "complete": true,
+  "createdAt": "2026-10-05T12:30:36.271Z",
+  "paragraphs": [
+    "Three scientists who turned a light-sensitive protein from single-celled algae into a switch for living neurons have won the 2026 Nobel Prize in Physiology or Medicine. Karl Deisseroth, who holds posts at the Howard Hughes Medical Institute and Stanford University, shares the award with Peter Hegemann of Humboldt University in Berlin and Georg Nagel of the University of Würzburg. The prize is the first of this year's six Nobels to be announced, and it recognises the discoveries behind optogenetics — the technique their work made possible.",
+    "Optogenetics lets researchers drive nerve cells with light. Switch a chosen population of neurons on or off and you can watch, in a living brain, what those cells actually do: how they shape a memory, colour a mood or steer a behaviour. Because the control is instant and confined to the cells carrying the light-sensitive protein, the method turned questions that had been largely theoretical into experiments.",
+    "The story starts with an alga. Hegemann had long been curious about how Chlamydomonas, a single-celled organism that swims, finds its way towards light. In the early 2000s he and Nagel traced the behaviour to a protein they called channelrhodopsin, which sits in the alga's outer membrane. Blue light makes the protein open a pore; charged ions rush into the cell, and the influx produces an electrical signal — the currency neurons use to talk to one another.",
+    "What made the discovery consequential was that the protein keeps working when it is moved. Insert channelrhodopsin into almost any cell, the two researchers found, and that cell becomes sensitive to light. Deisseroth then carried the gene into rat neurons. Shining blue light on the cells fired nerve impulses on command. He published the result in 2005 and, two years later, showed that the same optical switch worked inside the brains of living mice.",
+    "The technique, soon named optogenetics, spread rapidly through neuroscience. Because a researcher can activate one set of circuits and leave neighbouring ones untouched, it became possible to probe what a particular pathway contributes to memory, emotion or behaviour, and to ask how those mechanisms fail in neurological and psychiatric disease.",
+    "Per Svenningsson, chair of the Nobel Committee for Physiology or Medicine, said the approach had given brain research tools that had once been hard to imagine, and had let scientists map neural connections and activity in new ways.",
+    "Optogenetics is now edging out of the laboratory. Clinical researchers are testing whether light-driven channels can restore some vision in people whose sight has been damaged. The committee described the field as one that grew from a basic biological observation into an essential instrument for studying the brain, and said it had fundamentally changed how scientists understand the organ's workings — with memory, emotion and other complex functions still being opened up to experiment."
+  ],
+  "translations": [
+    "把单细胞藻类身上的一种光敏蛋白变成控制活体神经元的开关，这项工作让三位科学家摘得 2026 年诺贝尔生理学或医学奖。任职于霍华德·休斯医学研究所与斯坦福大学的卡尔·迪塞罗斯，与柏林洪堡大学的彼得·黑格曼、维尔茨堡大学的格奥尔格·纳格尔共同分享该奖。这是今年六大诺贝尔奖项中率先公布的一个，表彰的正是光遗传学背后的那些发现——这门技术由此成为可能。",
+    "光遗传学让研究人员用光来驱动神经细胞。把选定的那批神经元打开或关闭，就能在活体大脑里直接看到它们究竟在做什么：如何塑造一段记忆、如何影响情绪、如何左右行为。由于这种控制既即时，又只作用于携带光敏蛋白的细胞，许多原本只能停留在设想层面的问题，变成了可以动手做的实验。",
+    "故事要从一种藻类说起。黑格曼一直好奇：会游动的单细胞生物莱茵衣藻，究竟是怎样朝着光的方向前进的。21 世纪初，他与纳格尔把这一行为追到了一种蛋白上，并称之为通道视紫红质——它位于藻类细胞的外膜上。蓝光一照，蛋白便打开一个孔道，带电离子涌入细胞，这股内流产生电信号，而电信号正是神经元彼此交流所用的“语言”。",
+    "真正让这项发现意义重大的是：这种蛋白换个地方照样管用。两人发现，把通道视紫红质导入几乎任何细胞，该细胞就对光敏感了。迪塞罗斯随后把相关基因转入大鼠神经元，蓝光一照，神经冲动便应声而至。2005 年他公布了这一结果，两年后又证明，同一个光学开关在活体小鼠的脑中同样有效。",
+    "这门很快被命名为光遗传学的技术，迅速在神经科学界铺开。研究者可以只激活一组神经回路，而不去碰旁边的回路，于是就能检验某条通路对记忆、情绪或行为究竟起了什么作用，也能追问这些机制在神经疾病与精神疾病中是如何失调的。",
+    "诺贝尔生理学或医学奖委员会主席佩尔·斯文宁松表示，这一方法为大脑研究提供了曾经难以想象的手段，让科学家得以用新的方式绘制神经连接与神经活动。",
+    "如今，光遗传学正从实验室走向临床。不少研究人员在尝试用光控通道，帮助视力受损的患者恢复部分视觉。评选机构把这一领域描述为：从一项基础生物学观察，成长为大家研究大脑的必备工具，并从根本上改变了科学家对大脑工作机制的理解——记忆、情绪以及其他复杂功能，仍在向实验敞开。"
+  ],
+  "vocab": [
+    {
+      "word": "optogenetics",
+      "meaning": "光遗传学"
+    },
+    {
+      "word": "neurons",
+      "meaning": "神经元"
+    },
+    {
+      "word": "ions",
+      "meaning": "离子"
+    },
+    {
+      "word": "channelrhodopsin",
+      "meaning": "通道视紫红质"
+    },
+    {
+      "word": "membrane",
+      "meaning": "膜；细胞膜"
+    },
+    {
+      "word": "influx",
+      "meaning": "涌入；流入"
+    },
+    {
+      "word": "consequential",
+      "meaning": "重要的；有重大影响的"
+    },
+    {
+      "word": "circuits",
+      "meaning": "回路；环路"
+    },
+    {
+      "word": "probe",
+      "meaning": "探查；探究"
+    },
+    {
+      "word": "psychiatric",
+      "meaning": "精神科的；精神疾病的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/106",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 61.3,
+  "levelMethod": "readen-source-cefr"
+}

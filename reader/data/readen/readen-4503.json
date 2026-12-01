@@ -1,0 +1,86 @@
+{
+  "id": "readen-4503",
+  "readenId": "4503",
+  "title": "Neuralink Speech Implant Reaches 75 Words a Minute in First Week",
+  "titleZh": "Neuralink 语音植入体首周即达每分钟 75 词",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Neuralink 称，一名渐冻症患者在植入其语音脑机接口后的第一周即达到每分钟 75 词的输出速度，在 12.5 万词词库下错误率为 5.8%。数据仅来自一名参与者，且尚未经过同行评审。",
+  "originalSummary": "Neuralink says a person with ALS hit 75 words per minute in the first week of using its experimental speech implant, with a 5.8 per cent word error rate across a 125,000-word vocabulary. The results come from one participant and have not been peer reviewed.",
+  "wordCount": 364,
+  "declaredWordCount": 364,
+  "complete": true,
+  "createdAt": "2026-10-30T04:31:21.047Z",
+  "paragraphs": [
+    "A person with ALS reached a rate of 75 words per minute in the first week of using an experimental brain implant, Neuralink has said. The figure, disclosed in a company post on 28 October and at a scientific meeting, places the device inside the range of ordinary conversation — a threshold that speech-restoring interfaces have long struggled to reach.",
+    "Accuracy did not collapse as speed rose. Over a vocabulary of 125,000 words, the system recorded a word error rate of 5.8 per cent — roughly one mistake in every 17 words. The company argues this is low enough for a listener to recover the speaker's meaning even when individual words come out wrong.",
+    "The numbers come from VOICE, an early feasibility study of the company's speech-restoration programme. Its lead investigator, Dr. Nader Pouratian, presented the data at the 2026 annual meeting of NEALS. The trial intends to enrol about six people who have lost the ability to communicate through ALS, spinal cord injury or stroke.",
+    "Speed is not the study's main question. The primary measure is safety, defined as device- or procedure-related adverse events in the twelve months after implantation. Speech performance is a secondary endpoint — a reminder that the trial is built to establish whether the implant can be tolerated before it is judged on fluency.",
+    "For people with ALS, the disease steadily erodes the muscles that produce speech and the fine control behind typing, closing off the fastest routes to being understood. A system that reliably converts intended words into text, and then into synthesised voice, could lower that barrier, returning something closer to the tempo of an ordinary exchange than the slow, effortful alternatives available today.",
+    "Important caveats remain. Neuralink has released the results through social media and a conference hall rather than a peer-reviewed paper, and the figures rest on a single participant. The company has not specified which tasks were used, how text output compared with the synthesised speech, or whether performance held steady across sessions.",
+    "The early signal still matters. If a handful of further participants reproduce it, the question changes from whether such implants can work at all to how quickly they can be made safe, affordable and dependable enough to use every day."
+  ],
+  "translations": [
+    "一名肌萎缩侧索硬化症（ALS，俗称“渐冻症”）患者在植入实验性脑机接口后的第一周，输出速度就达到每分钟 75 个单词，这是 Neuralink 公布的数据。这一数字出现在公司 10 月 28 日发布的一篇博文和一场学术会议上，已落入日常对话的速度区间——而这正是语音恢复类接口长期难以跨过的门槛。",
+    "速度提上去之后，准确率并没有崩掉。在 12.5 万词的词库下，该系统的词错误率为 5.8%，大约每 17 个词错 1 个。公司认为，这一水平足以让听者即便听到个别错词，也能还原说话人想表达的意思。",
+    "数据来自 VOICE，即该公司语音恢复项目的早期可行性研究。研究负责人 Nader Pouratian 博士在 2026 年 NEALS 年会上介绍了这些数据。该试验计划招募约 6 名因 ALS、脊髓损伤或中风而失去沟通能力的参与者。",
+    "速度并不是这项研究要回答的主要问题。首要评价指标是安全性，即在植入后 12 个月内发生的、与设备或手术相关的不良事件；语音表现只是次要指标。这也提醒人们：试验首先要确认这款植入体能否被耐受，然后才谈得上是否流畅。",
+    "对 ALS 患者来说，疾病会一点点侵蚀发声所需的肌肉，以及打字所依赖的精细控制，把最快捷的表达通道逐一关闭。若一套系统能稳定地把“想说的话”转成文字、再转成合成语音，这道门槛就可能被显著降低——交流的节奏会更接近寻常对话，而不是眼下那些缓慢而费力的替代方式。",
+    "但重要的保留意见仍在。Neuralink 是通过社交平台和会议报告公布结果的，而非经过同行评审的论文；这些数字也仅来自一名参与者。公司没有说明测试用的是哪类任务、文字输出与合成语音的表现分别如何，也没有说明这种表现能否在多次使用中保持稳定。",
+    "早期信号仍有分量。如果再有几名参与者复现这一结果，问题就会从“这类植入体究竟能不能用”，转向“多快能让它足够安全、可负担、可靠，从而进入日常使用”。"
+  ],
+  "vocab": [
+    {
+      "word": "feasibility",
+      "meaning": "可行性"
+    },
+    {
+      "word": "threshold",
+      "meaning": "门槛；临界值"
+    },
+    {
+      "word": "disclosed",
+      "meaning": "披露；公开"
+    },
+    {
+      "word": "investigator",
+      "meaning": "研究者；主要研究者"
+    },
+    {
+      "word": "enrol",
+      "meaning": "招募；使注册参加"
+    },
+    {
+      "word": "endpoint",
+      "meaning": "终点指标"
+    },
+    {
+      "word": "erodes",
+      "meaning": "侵蚀；逐渐削弱"
+    },
+    {
+      "word": "synthesised",
+      "meaning": "合成的"
+    },
+    {
+      "word": "peer-reviewed",
+      "meaning": "经同行评审的"
+    },
+    {
+      "word": "reproduce",
+      "meaning": "复现；重复得出"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4503",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59,
+  "levelMethod": "readen-source-cefr"
+}

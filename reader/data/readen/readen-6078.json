@@ -1,0 +1,84 @@
+{
+  "id": "readen-6078",
+  "readenId": "6078",
+  "title": "Apple Rewrote Mac Permissions to Limit What AI Agents Can Reach",
+  "titleZh": "苹果重写了 Mac 的权限：限制 AI 智能体能碰到什么",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果自 macOS 27.3 Beta 2 起改革「完全磁盘访问」与「设备控制与数据访问」权限：后者拆为「系统与应用保护覆盖」与「辅助功能」，用户可只开放单个应用或文件夹、设为每次询问，跨应用控制时菜单栏出现透明度指示器。古尔曼称这是在为自家 AI 智能体提前铺路。",
+  "originalSummary": "Full Disk Access is being split, standing grants can become per-request, and a menu-bar indicator appears when one app controls another.",
+  "wordCount": 327,
+  "declaredWordCount": 327,
+  "complete": true,
+  "createdAt": "2026-11-17T04:34:00.006Z",
+  "paragraphs": [
+    "Apple said in a notice on 16 November that, starting with the macOS 27.3 Beta 2 developer preview, it is changing how Mac apps obtain Full Disk Access and the permission it calls device control and data access. The stated target is AI agent apps that reach too far into a user's files or take over the system.",
+    "Full Disk Access is the blunt instrument in question: an app that holds it can read files, mail, messages and browsing history. Under the new scheme the existing setting is split into “system and app protection overrides” and “accessibility”, so a user can see which files an assistant can read and which programs it can control — and can choose to be asked every time.",
+    "Apple is also encouraging users not to hand over the whole disk but only the specific app or folder a job requires, and to set an app to request permission each time rather than grant standing access. When one app controls another through the new setting, a transparency indicator appears in the menu bar.",
+    "For developers this means reworking onboarding flows and making sure apps still work when they hold only limited folder or app access. Backup and accessibility tools can apply for special authorisation to keep behaving as before on a fresh install, and permissions granted before macOS 27.3 continue to work for now.",
+    "Mark Gurman of Bloomberg read the change as positioning. Apple, he wrote, is “starting to sell its own AI agent two years early”: agents that file documents, fill in forms and work across applications will need exactly these permissions, and a user already taught to think carefully about granting them will be quicker to trust Apple's version.",
+    "That may be the most interesting thing about the revision. Whether or not the framing is fair, the security model and the business model are being built at the same time — and the permission dialog a user meets first will shape which assistant they end up trusting."
+  ],
+  "translations": [
+    "苹果在 11 月 16 日的公告中表示，从 macOS 27.3 Beta 2 开发者预览版开始，它将改变 Mac 应用获取「完全磁盘访问」以及「设备控制与数据访问」权限的方式。它明说的目标是那些把手伸得太远的 AI 智能体应用。",
+    "「完全磁盘访问」正是那把钝器：拿到它的应用可以读取文件、邮件、信息和浏览记录。新方案把原有设置拆成「系统与应用保护覆盖」和「辅助功能」，用户因此能看清一个助手可以读哪些文件、控制哪些程序——并且可以选择「每次询问」。",
+    "苹果还鼓励用户不要把整块磁盘交出去，只开放完成某项工作所需的那个应用或文件夹，并把应用设成每次都要请求权限，而不是一次授权长期有效。当一个应用通过新设置控制另一个应用时，菜单栏会出现一个透明度指示器。",
+    "对开发者来说，这意味着要重做引导流程，并确保应用在只有有限的文件夹或应用权限时仍能正常工作。备份与辅助技术类应用可以申请特殊授权，以便在新安装时保持原有体验；用户在 macOS 27.3 之前已授予的权限，暂时仍然有效。",
+    "彭博社的马克·古尔曼把这解读为定位问题。他写道，苹果「提前两年开始推销自家的 AI 智能体」：那些帮你整理文件、填写表单、跨应用办事的智能体，需要的正是这些权限；而一个已经被教会「授权要谨慎」的用户，会更快信任苹果的版本。",
+    "这也许是这次改动最值得注意的地方。不管这个解读公不公平，安全模型和商业模式是同时在搭的——而用户先遇到的那个权限弹窗，会决定他最终信任哪个助手。"
+  ],
+  "vocab": [
+    {
+      "word": "permission",
+      "meaning": "权限"
+    },
+    {
+      "word": "full disk access",
+      "meaning": "完全磁盘访问"
+    },
+    {
+      "word": "override",
+      "meaning": "覆盖（设置）"
+    },
+    {
+      "word": "standing access",
+      "meaning": "长期授权"
+    },
+    {
+      "word": "indicator",
+      "meaning": "指示器"
+    },
+    {
+      "word": "onboarding",
+      "meaning": "引导（流程）"
+    },
+    {
+      "word": "authorisation",
+      "meaning": "授权"
+    },
+    {
+      "word": "agent",
+      "meaning": "智能体"
+    },
+    {
+      "word": "positioning",
+      "meaning": "定位"
+    },
+    {
+      "word": "transparency",
+      "meaning": "透明度"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6078",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.6,
+  "levelMethod": "readen-source-cefr"
+}

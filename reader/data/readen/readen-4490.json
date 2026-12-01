@@ -1,0 +1,86 @@
+{
+  "id": "readen-4490",
+  "readenId": "4490",
+  "title": "A Claude Model Found 62 Chrome Holes and a 53-Minute Path to Linux Root",
+  "titleZh": "Claude 模型挖出 62 个 Chrome 漏洞，并用 53 分钟直取 Linux root",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Anthropic 称一款未公开的内部 Claude 模型在 Chrome、Safari、安卓、Windows 和 Linux 中找到可利用漏洞，并串联成 5 条可运行的攻击链，其中一条 53 分钟即可拿到 Linux root 权限。",
+  "originalSummary": "Anthropic says an unreleased internal Claude model found exploitable flaws in Chrome, Safari, Android, Windows and Linux, chaining several of them into five working attacks, including a 53-minute route to root on Linux.",
+  "wordCount": 610,
+  "declaredWordCount": 610,
+  "complete": true,
+  "createdAt": "2026-10-29T00:31:41.482Z",
+  "paragraphs": [
+    "An unreleased internal model from Anthropic has been set loose on everyday software, and the results read like a seasoned attacker's notebook. In a report published on 27 October, the company said the system found exploitable flaws in Chrome, Safari, Android, Windows and Linux, then bundled several of them into five attack chains that actually run. Every issue went through coordinated disclosure and has been fixed. The striking part is not any single bug but the spread: browser escapes, a locked phone, a remote crash and a straight path to root, all found by the same model.",
+    "Chrome took the heaviest hit. Anthropic's submissions to Google produced 62 critical or high-severity CVE entries, including 13 sandbox escapes and 21 flaws that let an attacker seize the renderer process, the component that turns code into the page you see. The repairs arrived with Chrome 156. To show the bugs were real, the model wrote exploit code of its own: a proof of concept that opened the Calculator app on a stock macOS machine within seconds of a page loading.",
+    "Safari and Android followed, along very different lines. On Apple's browser, the model built a chain that sidesteps the same-origin policy, the rule that stops one site from reading another's data. A malicious page could therefore reach material from accounts the user was already signed into, from browsing history and cookies to email and banking sessions. Apple confirmed the problem and shipped a fix the same day. The Android chain is narrower and blunter: it needs the handset physically, but with a locked Pixel 9 plugged in over USB it can lift photos and other personal files. Google said the matter has been handled.",
+    "Windows offered a reminder that availability counts too. The focus there was CVE-2026-33096, a flaw rated 7.5. No credentials and no user interaction are needed: an attacker only has to aim traffic at a server answering HTTP/3 requests to bring it down, and the crash can be triggered again and again. The defect is an out-of-bounds read in the kernel's implementation of QUIC, the transport protocol underneath HTTP/3. Microsoft patched it in April 2026.",
+    "The Linux finding is the one infrastructure teams should study closely. CVE-2026-98432 sits in the kernel's networking stack and targets machines running a Multipath TCP listener. Sending packets is enough, with no login, no prompt and no click, to obtain a root shell on the box. Anthropic clocked the whole run at 53 minutes: 48 spent leaking a kernel pointer that the exploit needed, five spent firing the command.",
+    "Seen together, the five chains form a tour of modern exploitation. One starts with a V8 bug, slips past Chrome's memory sandbox, then leans on a CacheStorage race and a use-after-free in FedCM to execute code outside the browser's defences. Another turns a single click into data from other sites. A third empties a locked phone's photo library. A fourth crashes a server remotely, on demand. The fifth walks from raw packets to root without the target ever noticing. Each run began with a human researcher's opening hint; from there the model located the flaws and wrote the exploit code itself, the stage that normally eats the most skilled human hours.",
+    "Anthropic is careful to note that the model behind the work is internal and unreleased, and that the findings went to vendors rather than onto the open market. Even so, the exercise hints at a shift. Vulnerability research has long been limited by the supply of people who can read code and think like an attacker; a system that does both, quickly, changes the economics of finding bugs before someone with worse intentions does. Whether defenders get the same leverage is the open question."
+  ],
+  "translations": [
+    "Anthropic 让一款尚未公开的内部模型去排查日常软件，交出的结果读起来像老练攻击者的笔记。该公司在 10 月 27 日发布的报告中称，这套系统在 Chrome、Safari、安卓、Windows 和 Linux 中都找出了可利用漏洞，并把其中若干漏洞拼成 5 条真正能跑通的攻击链。所有问题均按协调披露流程上报并已修复。真正引人注意的不是某一个漏洞，而是覆盖面：浏览器逃逸、锁屏手机、远程崩溃，以及一条直通 root 的路径，全都出自同一个模型。",
+    "Chrome 承受的冲击最重。Anthropic 提交给谷歌的报告共产生 62 个严重或高危 CVE，其中 13 个是沙箱逃逸，21 个可让攻击者控制渲染进程——也就是把代码变成你所见页面的那个组件。修复随 Chrome 156 发布。为证明漏洞确实存在，模型自己写出了利用代码：一个概念验证程序在页面加载后数秒内，就在未改动的 macOS 系统上打开了计算器应用。",
+    "Safari 与安卓的情况则沿着完全不同的方向展开。在苹果浏览器上，模型构建的攻击链绕过了同源策略——阻止一个网站读取另一个网站数据的规则。于是恶意页面可以触达用户已登录账号的资料，从浏览历史、Cookie 到邮箱和网银会话。苹果确认了该问题，并在同一天发布修复。安卓那条链更窄也更直接：它需要拿到手机本体，但只要把处于锁屏状态的 Pixel 9 通过 USB 接入，就能取走照片等个人文件。谷歌表示该问题已得到处理。",
+    "Windows 提醒人们，可用性同样算数。那里的重点是编号 CVE-2026-33096、评分 7.5 的漏洞。攻击者既不需要凭据也不需要用户交互：只要向响应 HTTP/3 请求的服务器发送流量就能将其打垮，而且这种崩溃可以反复触发。缺陷出在内核对 QUIC（HTTP/3 之下的传输协议）的实现中，属于越界读取。微软已于 2026 年 4 月发布补丁。",
+    "Linux 的发现最值得基础设施团队细看。CVE-2026-98432 位于内核网络栈，针对的是运行多路径 TCP 监听器的机器。只需发送数据包——不用登录、没有提示、无需点击——就能在该机器上拿到 root shell。Anthropic 记录整轮耗时 53 分钟：48 分钟用于泄露利用所需的内核指针，5 分钟用于执行命令。",
+    "把 5 条链放在一起看，几乎是一部现代漏洞利用的巡礼。一条从 V8 引擎漏洞起步，绕过 Chrome 的内存沙箱，再借助 CacheStorage 竞态条件和 FedCM 的释放后使用缺陷，在浏览器防线之外执行代码。一条把一次点击变成其他站点的数据。一条清空锁屏手机的照片库。一条按需远程打崩服务器。还有一条从原始数据包一路走到 root，目标全程毫无察觉。每一轮都始于人类研究员给出的一句初始提示；此后模型自行定位漏洞、编写利用代码——而这通常是最消耗资深人力的环节。",
+    "Anthropic 特意说明，承担这项工作的是内部未公开的模型，相关发现交给了厂商，而非流向公开市场。即便如此，这次演练仍暗示着一种转变。漏洞研究长期受限于这样的人才供给：既能读代码、又能像攻击者那样思考；而一套两者兼备且速度很快的系统，会改变赶在别有用心者之前找到漏洞这件事的成本结构。防御方能否获得同样的杠杆，仍是悬而未决的问题。"
+  ],
+  "vocab": [
+    {
+      "word": "exploitable",
+      "meaning": "可利用的"
+    },
+    {
+      "word": "coordinated disclosure",
+      "meaning": "协调披露"
+    },
+    {
+      "word": "renderer process",
+      "meaning": "渲染进程"
+    },
+    {
+      "word": "sandbox",
+      "meaning": "沙箱"
+    },
+    {
+      "word": "same-origin policy",
+      "meaning": "同源策略"
+    },
+    {
+      "word": "proof of concept",
+      "meaning": "概念验证"
+    },
+    {
+      "word": "out-of-bounds read",
+      "meaning": "越界读取"
+    },
+    {
+      "word": "exploitation",
+      "meaning": "漏洞利用"
+    },
+    {
+      "word": "root shell",
+      "meaning": "root 权限命令行"
+    },
+    {
+      "word": "leverage",
+      "meaning": "杠杆；优势"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4490",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 45.8,
+  "levelMethod": "readen-source-cefr"
+}

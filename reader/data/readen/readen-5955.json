@@ -1,0 +1,88 @@
+{
+  "id": "readen-5955",
+  "readenId": "5955",
+  "title": "China Is Building a Proton Accelerator to Break Down Nuclear Waste",
+  "titleZh": "中国在建一台质子加速器，用来「打碎」长寿命核废料",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "全球首个加速器驱动嬗变研究装置 CiADS 正在广东惠州建设，预计 2027 年建成。它以质子加速器轰击液态铅铋靶产生中子，注入次临界反应堆「击碎」长寿命高放核废料，转为短寿命或稳定核素。装置为兆瓦级，含 10 MW 驱动系统。",
+  "originalSummary": "China's CiADS will fire near-light-speed protons at a lead-bismuth target to flood a subcritical reactor with neutrons, shortening the life of the worst waste.",
+  "wordCount": 418,
+  "declaredWordCount": 418,
+  "complete": true,
+  "createdAt": "2026-11-13T10:33:33.738Z",
+  "paragraphs": [
+    "The world's first accelerator-driven transmutation research facility is under construction in Huizhou, in southern China's Guangdong province, and is expected to be completed in 2027. Its purpose is to make the most troublesome kind of nuclear waste stop being troublesome.",
+    "The problem it addresses is one every nuclear programme shares. Spent fuel contains long-lived, highly radioactive isotopes that stay dangerous for hundreds of thousands of years, which is why disposal is a political problem as much as an engineering one.",
+    "The idea behind accelerator-driven systems reverses part of the usual logic. Instead of relying on a chain reaction to sustain itself, a proton accelerator pushes protons to near the speed of light and fires them into a heavy-metal target — liquid lead-bismuth — which throws off a flood of neutrons.",
+    "Those neutrons are injected into a subcritical reactor, one designed so that it cannot sustain a chain reaction on its own. There they bombard long-lived high-level waste, breaking it into shorter-lived or stable nuclides. The toxicity falls, and so does the time over which the material has to be guarded.",
+    "The engineering difficulty is not the physics but the coupling: a high-power accelerator, a target that survives the beam, and a reactor that stays safely subcritical while handling that much power. Chinese teams worked on the problem for more than a decade and, in 2021, produced an ADS superconducting linear accelerator prototype that met its key specifications.",
+    "The design figures, from a 2018 feasibility study by the Institute of Modern Physics, are 42,550 square metres of new construction, a total investment of 1.817 billion yuan and a six-year build. CiADS aims to be the first megawatt-class facility of its kind operating with high-power coupling: a fully superconducting accelerator drive system at 10 megawatts of thermal power, roughly 2.5 megawatts of beam power, and about 7.5 megawatts in the subcritical core and blanket, capable of more than 24 hours of full-power coupled operation.",
+    "The facility comprises the superconducting linac, a high-power spallation target, the subcritical core and blanket, and the control system. It is now at the stage of equipment installation and integrated commissioning; the front end of the linac and a prototype liquid lead-bismuth target have been built and tested.",
+    "What comes next is a series of coupling experiments at increasing power, which is the point at which the concept either works as an integrated machine or does not. If it does, the payoff is a waste stream that is dangerous for centuries rather than geological time — a difference that matters less for the physics than for the politics."
+  ],
+  "translations": [
+    "全球首个加速器驱动嬗变研究装置正在广东惠州建设，预计 2027 年建成。它要解决的问题是：让最麻烦的那一类核废料不再麻烦。",
+    "这个问题所有核电国家都躲不开。乏燃料里含有长寿命、高放射性的核素，危险期长达数十万年——所以处置从来不只是工程问题，也是政治问题。",
+    "加速器驱动系统的思路，把通常的逻辑反了过来。它不靠链式反应自行维持，而是用质子加速器把质子推到接近光速，去打一个重金属靶——液态铅铋——迸发出海量中子。",
+    "这些中子被注入一座「次临界反应堆」：它的设计保证自身无法维持链式反应。中子在这里轰击长寿命高放废料，把它们打碎成短寿命或稳定的核素。毒性降下来了，需要被看管的时间也降下来了。",
+    "真正的困难不在物理，而在「耦合」：一台高功率加速器、一个能扛住束流的靶，以及一座在大功率下仍安全保持次临界的反应堆。中国团队攻关十余年，于 2021 年做出满足关键指标的 ADS 超导直线加速器样机。",
+    "按 2018 年中科院近代物理所的可行性研究，工程新建建筑面积 42550 平方米，总投资 18.17 亿元，建设期六年。CiADS 的目标是成为全球首个实现高功率耦合运行的兆瓦级装置：全超导加速器驱动系统热功率 10 兆瓦，束流功率约 2.5 兆瓦，次临界堆芯与包层约 7.5 兆瓦，可实现单次超过 24 小时的满功率耦合运行。",
+    "装置主要包括超导直线加速器、高功率散裂靶、次临界堆芯与包层以及总控制系统。目前它已进入设备安装与集成调试阶段，加速器前端与液态铅铋散裂靶原型件都已研制并测试完成。",
+    "接下来是一系列逐级提升功率的耦合实验——概念能不能变成一台真正运转的整机，就看这一步。如果成了，代价是：这些废料的危险期从地质尺度缩短到几百年。这个差别对物理学的意义，其实不如对政治的意义大。"
+  ],
+  "vocab": [
+    {
+      "word": "transmutation",
+      "meaning": "嬗变"
+    },
+    {
+      "word": "spent fuel",
+      "meaning": "乏燃料"
+    },
+    {
+      "word": "isotope",
+      "meaning": "同位素"
+    },
+    {
+      "word": "subcritical",
+      "meaning": "次临界的"
+    },
+    {
+      "word": "spallation target",
+      "meaning": "散裂靶"
+    },
+    {
+      "word": "neutron",
+      "meaning": "中子"
+    },
+    {
+      "word": "linac",
+      "meaning": "直线加速器"
+    },
+    {
+      "word": "coupling",
+      "meaning": "耦合"
+    },
+    {
+      "word": "commissioning",
+      "meaning": "调试"
+    },
+    {
+      "word": "blanket",
+      "meaning": "包层"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5955",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 74,
+  "levelMethod": "readen-source-cefr"
+}

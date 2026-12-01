@@ -1,0 +1,98 @@
+{
+  "id": "readen-5935",
+  "readenId": "5935",
+  "title": "Time running out for young people to receive meningitis B vaccines in UK",
+  "titleZh": "英国年轻人接种 B 型脑膜炎疫苗的时间所剩无几",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "社会",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/society/2026/nov/12/time-running-out-young-people-meningitis-b-vaccines-uk",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "UKHSA 表示，在这项一次性活动中，仅有 28% 的 18 岁和 19 岁年轻人接种了第一剂",
+  "originalSummary": "Just 28% of 18- and 19-year-olds have received their first dose in one-off campaign, UKHSA says",
+  "wordCount": 702,
+  "declaredWordCount": 707,
+  "complete": true,
+  "createdAt": "2026-11-12T14:16:18.000Z",
+  "paragraphs": [
+    "The clock is ticking for young people in the UK to receive vaccinations to protect against meningitis B, experts have said, as figures reveal fewer than one in three eligible in a one-off campaign have received their first dose.",
+    "Earlier this year, an unprecedented outbreak of meningitis B in Kent and clusters of cases in Dorset and Berkshire caused three deaths, as well as lifelong health consequences among some of those who survived.",
+    "As a result, the government announced in June a one-off, time-limited programme offering young adults two doses of a vaccine that protects against most strains of MenB bacteria.",
+    "But figures from the UK Health Security Agency have revealed just 28.2% of 18- and 19-year-olds have received a first dose. Dr Shamez Ladhani, a consultant epidemiologist at the UKHSA, said time was running out for young people to get both doses of the vaccine, and he urged those eligible to book an appointment.",
+    "He said: “The deadline for getting your first dose is 31 December, so please don’t leave it until the end of term or forget it amongst all the Christmas and other holiday festivities.”",
+    "Prof Andrew Pollard, the director of the Oxford Vaccine Group, also raised concerns. He said: “While we can’t be sure whether there will be more student outbreaks of meningitis as happened earlier this year in Kent, it is very worrying to me that uptake is so low.",
+    "“MenB vaccines can’t stop all cases, but they are still highly effective. It would be a tragedy if even one preventable case were to occur when we have the tools to keep our young people safe.”",
+    "Two doses of the vaccine, given at least 28 days apart, are needed for protection, and UKHSA says second doses will be available until 31 March 2027. The latest data suggests almost 70% of 18- and 19-year-olds who have received a first dose have already had their second dose.",
+    "According to the UKHSA, all those born between 1 September 2007 and 31 August 2008 are eligible for the vaccinations, as well as people under the age of 25 who started university, or residential further education, for the first time this autumn.",
+    "The UKHSA said freshers had a risk about seven times higher than their peers who did not go to university. Experts have said factors such as shared accommodation, parties and large social networks can aid the spread of the bacteria.",
+    "Dr Eliza Gil, a clinical lecturer at the London School of Hygiene & Tropical Medicine, said the peak season for invasive MenB infection was typically December to March. She said: “The decision to make the vaccine offer time-limited likely reflects both modelled cost-effectiveness and an attempt to ensure eligible young people have their first vaccine dose before peak season, so that they have immune protection by the time they are most likely to be exposed.",
+    "“Although the overall risk of MenB remains low, if eligible young people are not vaccinated in sufficient numbers, or in time for peak season, the vaccine programme is likely to be less effective in preventing further outbreaks.”",
+    "Henry Gregg, the chief executive of the National Pharmacy Association, said further action was needed to promote the offer. He said: “This should also include universities promoting this campaign strongly to those living in residential accommodation.”",
+    "Dr Michael Head, an associate professor in global public health at the University of Southampton, said there was a case for reconsidering the December deadline, alongside enhanced health promotion campaigns.",
+    "“The risk of meningitis doesn’t suddenly disappear on 1 January. Young people will continue to mix inside and outside of universities,” he said. “I would also favour a wider review of whether MenB vaccination should routinely be offered to adolescents.”",
+    "The charity Meningitis Now and the National Union of Students also back routine MenB vaccination for young people, while earlier this year the Joint Committee on Vaccination and Immunisation recommended a routine single MenB booster jab for 15-year-olds who had MenB vaccinations as infants, with two doses for those who missed out.",
+    "Gregg said an annual campaign should replace an ad-hoc, standalone event. He said: “MenB is an extremely serious illness and we must do all we can to minimise the risk of tragic outbreaks that we have already seen this year in Kent, Berkshire and Dorset.”"
+  ],
+  "translations": [
+    "专家表示，英国年轻人接种 B 型脑膜炎疫苗的时间正一分一秒地流逝；数据显示，在这项一次性活动中，符合条件的年轻人里接种了第一剂的还不到三分之一。",
+    "今年早些时候，Kent 出现前所未有的 B 型脑膜炎疫情，Dorset 与 Berkshire 也出现聚集性病例，共造成 3 人死亡，一些幸存者还留下终身健康问题。",
+    "为此，政府于 6 月宣布了一项一次性、有期限的计划，为年轻成年人提供两剂疫苗，可预防大多数 MenB 细菌菌株。",
+    "但英国卫生安全局（UK Health Security Agency，UKHSA）的数据显示，18 岁和 19 岁人群中仅有 28.2% 接种了第一剂。UKHSA 顾问流行病学家 Shamez Ladhani 博士表示，年轻人接种两剂疫苗的时间已经不多，他敦促符合条件者尽快预约。",
+    "他说：“第一剂的接种截止日期是 12 月 31 日，所以请不要拖到学期结束，也别在圣诞和其他节日的热闹里把它忘了。”",
+    "牛津疫苗组（Oxford Vaccine Group）主任 Andrew Pollard 教授也表达了担忧。他说：“我们无法确定是否还会出现今年早些时候在 Kent 那样的学生脑膜炎疫情，但接种率如此之低，让我非常担心。",
+    "“MenB 疫苗无法阻止所有病例，但仍非常有效。在我们已有工具保护年轻人安全的情况下，哪怕出现一例本可预防的病例，都会是一场悲剧。”",
+    "要获得保护需接种两剂，两剂之间至少间隔 28 天。UKHSA 表示，第二剂可接种至 2027 年 3 月 31 日。最新数据表明，已接种第一剂的 18 岁和 19 岁人群中，近 70% 已完成第二剂。",
+    "据 UKHSA 说明，2007 年 9 月 1 日至 2008 年 8 月 31 日之间出生的所有人，以及今年秋季首次进入大学或寄宿制继续教育机构、年龄未满 25 岁的人，都符合接种条件。",
+    "UKHSA 表示，大一新生的风险约为未上大学的同龄人的 7 倍。专家称，合住宿舍、聚会和庞大的社交网络等因素都会助长这种细菌的传播。",
+    "伦敦卫生与热带医学院（London School of Hygiene & Tropical Medicine）临床讲师 Eliza Gil 博士表示，侵袭性 MenB 感染的高峰期通常在 12 月至次年 3 月。她说：“把疫苗接种设为限时提供，可能既反映了模型测算的成本效益，也意在确保符合条件的年轻人在高峰期到来前接种第一剂，从而在暴露风险最大的时候已经具备免疫保护。",
+    "“尽管 MenB 的总体风险仍然较低，但如果符合条件的年轻人接种人数不足，或未能赶在高峰期前接种，该疫苗计划在预防更多疫情方面很可能效果打折。”",
+    "全国药房协会（National Pharmacy Association）首席执行官 Henry Gregg 表示，需要采取进一步行动宣传这项接种服务。他说：“这也应包括由大学向住在学生宿舍的人大力推广这项活动。”",
+    "南安普敦大学（University of Southampton）全球公共卫生副教授 Michael Head 博士表示，有理由重新考虑 12 月的截止期限，同时加强健康宣传活动。",
+    "“脑膜炎的风险不会在 1 月 1 日突然消失。年轻人仍会在校内外交往聚集，”他说，“我也赞成更广泛地审视是否应把 MenB 疫苗作为青少年的常规接种项目。”",
+    "慈善机构 Meningitis Now 和全国学生联合会（National Union of Students）也支持为年轻人常规接种 MenB 疫苗；今年早些时候，疫苗接种与免疫联合委员会（Joint Committee on Vaccination and Immunisation）建议，对婴儿时期接种过 MenB 疫苗的 15 岁青少年常规补种一剂 MenB 加强针，错过接种者则补两剂。",
+    "Gregg 表示，应以每年一次的常规活动取代这种临时性的单独行动。他说：“MenB 是一种极其严重的疾病，我们必须竭尽所能，把今年在 Kent、Berkshire 和 Dorset 已经出现的那种悲剧性疫情风险降到最低。”"
+  ],
+  "vocab": [
+    {
+      "word": "vaccination",
+      "meaning": "接种"
+    },
+    {
+      "word": "eligible",
+      "meaning": "有资格的"
+    },
+    {
+      "word": "dose",
+      "meaning": "剂量"
+    },
+    {
+      "word": "unprecedented",
+      "meaning": "史无前例的"
+    },
+    {
+      "word": "lifelong",
+      "meaning": "终身的"
+    },
+    {
+      "word": "uptake",
+      "meaning": "接种率"
+    },
+    {
+      "word": "preventable",
+      "meaning": "可预防的"
+    },
+    {
+      "word": "fresher",
+      "meaning": "大一新生"
+    }
+  ],
+  "author": "Nicola Davis Science correspondent",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/society/2026/nov/12/time-running-out-young-people-meningitis-b-vaccines-uk",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5935",
+  "levelScore": 61.3,
+  "levelMethod": "readen-source-cefr"
+}

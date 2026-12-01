@@ -1,0 +1,84 @@
+{
+  "id": "readen-4501",
+  "readenId": "4501",
+  "title": "Reddit Moves to Put Its Content Behind a Login, With AI Crawlers in Its Sights",
+  "titleZh": "Reddit 要把帖子锁进登录墙，真正想拦的是 AI 抓取",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Reddit 计划让登录成为阅读站内大部分内容的前提，CEO 赫夫曼给出的首要理由是阻止 AI 抓取内容。由于 59% 的日活用户以访客身份访问，这项调整将影响平台的大多数使用者。",
+  "originalSummary": "Reddit plans to make signing in the default way to read most of the site, with its chief executive citing AI scraping as the biggest reason. Since 59% of its daily visitors arrive logged out, the change would reach most of the people who use the platform.",
+  "wordCount": 482,
+  "declaredWordCount": 482,
+  "complete": true,
+  "createdAt": "2026-10-30T04:31:20.735Z",
+  "paragraphs": [
+    "Reddit is preparing to make signing in the price of admission for most of what it publishes. In a post announcing the shift, chief executive Steve Huffman framed the move around personalization, engagement and advertising, but he put the protection of Reddit's content from AI scraping at the top of the list. The decision lands on a platform whose visitors have long been able to read it without an account, and on a user base where logged-out traffic is not a fringe case but the majority.",
+    "The company's third-quarter shareholder letter supplies the scale. Reddit counted 130.3 million daily unique visitors, of whom 76.8 million were guests and 53.5 million were signed in. That works out to 59% of active users browsing without an account in the quarter, which means the change would reshape the experience for most of the people who show up each day rather than for a small minority.",
+    "Huffman's argument is that a signed-in audience is a better audience. Signing in, he wrote, lets people find the content and communities most relevant to them, and logged-in sessions tend to produce more activity. It also gives the business richer signals for advertising. The final benefit he cited is defensive: keeping the platform's corpus of posts and comments out of the reach of crawlers that train or feed AI models, and positioning Reddit to comply with new rules being introduced in various countries.",
+    "Not everything is going behind the wall. Reddit's front page, Huffman said, will stay open to everyone, a decision he described as both practical and important. People should be able to share posts, and anyone arriving from a search engine or an external link should be able to see what that link points to. Visitors who drop in once from a shared link or a search result, he added, are not the main target of the change.",
+    "The reaction underneath his post was largely hostile. Users asked whether looking up a quick answer would now mean fighting a login prompt, and Huffman conceded that the company still has to test where the line should sit. Others argued that Reddit should be investing in new features and fixing what already exists instead of raising the barrier to entry, and some drew a comparison with X or Pinterest, where following a shared link can end at a sign-up screen.",
+    "Reddit has allowed guests to read most of the site since it launched in 2005, with the old interface and age-restricted material as the exceptions. Under the new plan, permissions will be divided between guests and members, and Huffman said the company is still working out exactly how. Trials in selected markets outside the United States are expected in the coming months. For a platform that has spent two decades as one of the web's most linkable places, the experiment will test how much of that openness can be traded away before the audience notices."
+  ],
+  "translations": [
+    "Reddit 正准备把登录变成阅读站内大部分内容的前提。在宣布这一调整的帖子里，首席执行官史蒂夫·赫夫曼把个性化推荐、用户互动和广告都摆上了台面，但排在第一位的是保护 Reddit 的内容不被 AI 抓取。这一决定落在一个长期允许访客免登录阅读的平台上，而它的访客流量并非边缘个案，而是用户中的多数。",
+    "公司第三季度致股东信给出了规模。Reddit 当季日均独立访客为 1.303 亿人，其中访客 7680 万人，登录用户 5350 万人。折算下来，该季度有 59% 的活跃用户在没有账号的情况下浏览，这意味着调整会改变每天到访的大多数人的使用体验，而不只是一小部分人。",
+    "赫夫曼的论点是，登录的用户是更好的用户。他写道，登录之后人们更容易找到与自己最相关的内容和社区，登录状态通常也带来更高的活跃度；对生意而言，这还能提供更丰富的广告定向信号。他给出的最后一项理由带有防御性质：把平台积累的帖子和评论语料挡在抓取程序之外，避免它们被用于训练或喂养 AI 模型，同时让 Reddit 更好地对接各国陆续出台的新规。",
+    "并非所有内容都会被关进墙里。赫夫曼表示，Reddit 首页将继续对所有人开放，他认为这一点既实用也重要。用户应当能够分享帖子，而从搜索引擎或外部链接跳转过来的人，也应该能看到链接指向的内容。他补充说，通过分享链接或搜索结果偶尔来一次的访客，并不是这次调整的主要对象。",
+    "帖子下方的反应以反对为主。用户追问，以后临时查个答案是不是都得先闯过登录弹窗，赫夫曼承认公司还得测试这条线该划在哪里。另一些人认为，Reddit 应当把精力投到新功能和修补现有体验上，而不是抬高进入门槛；还有人把它与 X 或 Pinterest 相比——在那两个平台，点开别人分享的链接，最后往往停在注册页。",
+    "自 2005 年上线以来，Reddit 一直允许访客阅读站内大部分内容，旧版界面和年龄受限内容除外。按照新方案，访客与会员的权限将被重新划分，赫夫曼说具体怎么划公司仍在摸索，未来几个月会在美国以外的部分市场先行试验。对一个二十年来始终是全网最容易外链的场所之一的平台来说，这场试验要检验的是：在用户察觉之前，这种开放还能被让渡掉多少。"
+  ],
+  "vocab": [
+    {
+      "word": "price of admission",
+      "meaning": "入场代价，参与的前提条件"
+    },
+    {
+      "word": "scraping",
+      "meaning": "（自动化）抓取，爬取"
+    },
+    {
+      "word": "fringe",
+      "meaning": "边缘的，非主流的"
+    },
+    {
+      "word": "reshape",
+      "meaning": "重塑，改变……的形态"
+    },
+    {
+      "word": "corpus",
+      "meaning": "语料库，文本集合"
+    },
+    {
+      "word": "defensive",
+      "meaning": "防御性的，出于防守的"
+    },
+    {
+      "word": "conceded",
+      "meaning": "承认（通常不情愿地）"
+    },
+    {
+      "word": "hostile",
+      "meaning": "敌意的，强烈反对的"
+    },
+    {
+      "word": "barrier to entry",
+      "meaning": "进入门槛，准入壁垒"
+    },
+    {
+      "word": "openness",
+      "meaning": "开放性，不设限的状态"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4501",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 34.1,
+  "levelMethod": "readen-source-cefr"
+}

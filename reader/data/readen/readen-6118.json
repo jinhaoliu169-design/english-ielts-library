@@ -1,0 +1,86 @@
+{
+  "id": "readen-6118",
+  "readenId": "6118",
+  "title": "General Motors Will Add 20% More Robots in North American Plants by 2028",
+  "titleZh": "通用汽车要在北美工厂多装 20% 的机器人",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "路透社援引知情人士称，通用汽车计划到 2028 年把北美工厂的机器人与自动化规模提高 20%，并在印第安纳州科科莫自研组装厂内运输机器人；新合同评审也会给供应商的自动化水平打分。现有劳资合同 2028 年到期，UAW 主席此前警告 AI 与自动化可能损害工人利益。",
+  "originalSummary": "It is also building its own machines in Indiana and scoring suppliers on how automated they are. The UAW contract expires in 2028.",
+  "wordCount": 320,
+  "declaredWordCount": 320,
+  "complete": true,
+  "createdAt": "2026-11-18T00:33:06.515Z",
+  "paragraphs": [
+    "General Motors plans to increase the use of robots and other automation in its North American factories by 20% by 2028, according to two people cited by Reuters, as labour costs rise and the pressure to manufacture in the United States grows.",
+    "The company is also developing robots of its own, assembled at a plant in Kokomo, Indiana, with the focus on autonomous mobile machines that move parts around inside a factory. It still buys equipment from outside suppliers as well.",
+    "Suppliers are being pulled into the programme. Two people familiar with GM's supply chain said the company now asks parts makers bidding on new contracts to submit automation plans, scores how automated they are, and uses that score in reviewing the contract.",
+    "GM describes the motive in the usual terms: better safety, better quality, more efficiency. \"As global competition intensifies, we will keep using these technologies to support our manufacturing teams,\" it said.",
+    "The context is a cost gap that American carmakers have complained about for years. They say their labour costs are higher than overseas rivals' — and higher than those of newer competitors such as Tesla, most of whose American plants are non-union.",
+    "The current labour agreement expires in 2028, the same year the automation target is due, which means the two will be negotiated together. Shawn Fain, president of the United Auto Workers, has warned that more AI and automation could hurt workers. At the union's convention in June he put it sharply: productivity has grown at an unprecedented rate while workers have not shared the gains, and \"that is theft\" — and if AI helps that happen, it has to be stopped.",
+    "Mikael Taylor, GM's director of robotics strategy, argued in February for designing production processes around the strengths of both. The question he posed is the one the next contract will have to answer: how do you get the most out of workers and machines at the same time?"
+  ],
+  "translations": [
+    "据路透社援引两名知情人士，通用汽车计划到 2028 年把北美工厂的机器人与其他自动化技术的使用规模提高 20%——推动力是劳动力成本上升，以及在美国本土制造的压力增大。",
+    "公司还在自研机器人，并在印第安纳州科科莫的一家工厂组装，重点是用于厂内零部件运输的自主移动机器人。它同时也仍然从外部供应商采购设备。",
+    "供应商也被卷了进来。两名熟悉通用汽车供应链的人士说，公司现在要求竞标新合同的零部件厂商提交自动化方案，给它们的自动化水平打分，并把分数作为合同评审的一部分。",
+    "通用的说法是常规的：更好的安全、更好的质量、更高的效率。「随着全球竞争加剧，我们会继续用这些技术来支持制造团队。」公司表示。",
+    "背景是美国车企抱怨了多年的成本差距。它们说自己的劳动力成本高于海外对手，也高于特斯拉这类新玩家——特斯拉在美国的工厂大多没有工会。",
+    "现行劳资合同 2028 年到期，与自动化目标同一年，这意味着两件事会被放在一张桌子上谈。美国汽车工人联合会主席肖恩·费恩已警告，AI 与自动化程度提高可能伤害工人。今年 6 月的工会大会上他说得很直接：生产率以前所未有的幅度增长，工人却没有分享到成果，「这就是盗窃」——如果 AI 让这件事继续发生，就必须制止。",
+    "通用汽车机器人战略总监米凯尔·泰勒在 2 月主张，应围绕「人和机器各自的长处」来设计生产流程。他提出的问题，正是下一份合同必须回答的那个：怎样让员工和机器同时发挥最大作用？"
+  ],
+  "vocab": [
+    {
+      "word": "automation",
+      "meaning": "自动化"
+    },
+    {
+      "word": "autonomous",
+      "meaning": "自主的"
+    },
+    {
+      "word": "supplier",
+      "meaning": "供应商"
+    },
+    {
+      "word": "bid",
+      "meaning": "竞标"
+    },
+    {
+      "word": "non-union",
+      "meaning": "无工会的"
+    },
+    {
+      "word": "labour agreement",
+      "meaning": "劳资合同"
+    },
+    {
+      "word": "productivity",
+      "meaning": "生产率"
+    },
+    {
+      "word": "negotiate",
+      "meaning": "谈判"
+    },
+    {
+      "word": "motive",
+      "meaning": "动机"
+    },
+    {
+      "word": "efficiency",
+      "meaning": "效率"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6118",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 56.7,
+  "levelMethod": "readen-source-cefr"
+}

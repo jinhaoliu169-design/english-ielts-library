@@ -1,0 +1,84 @@
+{
+  "id": "readen-5849",
+  "readenId": "5849",
+  "title": "ChatGPT Still Takes More Than 81% of AI Chatbot Traffic",
+  "titleZh": "ChatGPT 占 AI 聊天机器人流量八成以上，而九成用户不在美国",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Graphite 基于 Similarweb 数据的研究显示：ChatGPT 占全球主要 AI 聊天机器人流量 81% 以上，无对手达到 10%；美国仅占全球 AI 流量 8.8%，月访问量达 760 亿次、同比增长 37%。",
+  "originalSummary": "No rival reaches 10%, and more than nine-tenths of AI usage happens outside the United States — the market is both concentrated and less American than its builders.",
+  "wordCount": 287,
+  "declaredWordCount": 287,
+  "complete": true,
+  "createdAt": "2026-11-10T00:32:14.096Z",
+  "paragraphs": [
+    "Earlier this year, ChatGPT's grip on the AI market looked as though it might be loosening, with Google's Gemini and Anthropic's Claude gaining ground. A new study suggests otherwise: ChatGPT now accounts for more than 81% of traffic to major AI chatbots worldwide, and no competitor reaches 10%.",
+    "The research comes from Graphite, a growth marketing firm, which used Similarweb data to measure visits to the main AI services and the traffic they send on to other sites. Ethan Smith, its chief executive, led the work.",
+    "The figure is surprising partly because it contradicts the impression that attention creates. Claude has grown quickly over the past year and Gemini has expanded fast, but both started from much lower bases, and neither has closed the gap.",
+    "It also complicates the story that ChatGPT's explosive growth had stalled. Usage climbed steeply in the first half of 2025 and then sat roughly flat for seven months. This year it has picked up again: monthly visits rose by nearly 20% and reached 61.35 billion in September, a record. Reporting last week put weekly active users at 1.2 billion.",
+    "The study has a second thread, about where AI sends people. Referral traffic from AI services to external websites grew 92% over the year, and ChatGPT accounted for 60% of it. On Google's side, AI Overviews now appear in 62% of US search queries, and AI Mode drew 491 million US web visits in August.",
+    "The most striking finding is geographic. The United States leads in building AI, but generates only 8.8% of global AI traffic — more than nine-tenths of usage happens elsewhere. Total monthly visits to major AI services reached 76 billion, up 37% on a year earlier. The market is still growing quickly, and it is far less American than the companies building it."
+  ],
+  "translations": [
+    "今年早些时候，随着谷歌 Gemini 与 Anthropic 的 Claude 取得进展，ChatGPT 对 AI 市场的掌控看上去有所松动。一项新研究给出的结论相反：ChatGPT 目前占全球主要 AI 聊天机器人流量的 81% 以上，没有任何竞争对手达到 10%。",
+    "这项研究来自增长营销公司 Graphite，使用 Similarweb 的数据衡量主要 AI 服务的访问量，以及它们导向其他网站的流量。主导该工作的是公司首席执行官伊桑·史密斯。",
+    "这个数字之所以令人意外，部分是因为它与注意力造成的印象相反。过去一年 Claude 增长很快，Gemini 扩张也迅速，但两者的起点都低得多，谁都没能缩小差距。",
+    "它也让「ChatGPT 的高速增长已经停滞」这一说法站不住脚。2025 年上半年使用量陡升，随后七个月基本走平。今年以来增长重新提速：月访问量增长近 20%，9 月达到 613.5 亿次，创下纪录。上周的报道称其周活跃用户已达 12 亿。",
+    "研究还有第二条线索：AI 把人送去哪里。过去一年，从 AI 服务导向外部网站的引荐流量增长了 92%，其中 ChatGPT 贡献了 60%。在谷歌一侧，AI 概览目前已出现在美国 62% 的搜索查询中，AI 模式在 8 月获得了 4.91 亿次美国网页访问。",
+    "最值得注意的发现是地理分布。美国在构建 AI 上领先，却只产生全球 AI 流量的 8.8%——九成以上的使用发生在别处。主要 AI 服务的月访问总量达到 760 亿次，同比增长 37%。市场仍在快速扩张，而它比建造它的那些公司要「不美国」得多。"
+  ],
+  "vocab": [
+    {
+      "word": "grip",
+      "meaning": "掌控"
+    },
+    {
+      "word": "rival",
+      "meaning": "竞争对手"
+    },
+    {
+      "word": "base",
+      "meaning": "基数；起点"
+    },
+    {
+      "word": "stall",
+      "meaning": "停滞"
+    },
+    {
+      "word": "plateau",
+      "meaning": "进入平台期"
+    },
+    {
+      "word": "referral traffic",
+      "meaning": "引荐流量"
+    },
+    {
+      "word": "query",
+      "meaning": "查询"
+    },
+    {
+      "word": "account for",
+      "meaning": "占（比例）"
+    },
+    {
+      "word": "contradict",
+      "meaning": "与……相矛盾"
+    },
+    {
+      "word": "striking",
+      "meaning": "引人注目的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5849",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 39,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-727",
+  "readenId": "727",
+  "title": "Milky Way Worlds Split Into Two Families, and Their Star Knows Which",
+  "titleZh": "银河系行星分两大家族，恒星出身早已写好归属",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一项针对银河系 300 个多行星系统的研究把这类系统分为两大家族：一类范围广阔、质量沉重，一类结构紧凑、行星大小相近。研究认为，分野的根源在于宿主恒星自身的性质，这或能帮天文学家锁定可能宜居的星球。",
+  "originalSummary": "A survey of 300 well-studied planetary systems finds they fall into two distinct families, one wide and heavy, one compact and even, and traces the split to the properties of their host stars. The sorting could help astronomers pick out worlds that might stay habitable.",
+  "wordCount": 614,
+  "declaredWordCount": 614,
+  "complete": true,
+  "createdAt": "2026-10-15T10:30:37.090Z",
+  "paragraphs": [
+    "The Milky Way's planetary systems appear to come in two distinct kinds, and which one a system belongs to may be settled by the star it formed around. That is the conclusion of an analysis of 300 multi-planet systems, the best-studied subset of the thousands astronomers have found so far. The work, led by researchers at Italy's National Institute for Astrophysics (INAF), suggests that what a planetary system becomes is written, at least in part, before its planets have finished forming, with consequences for the hunt for worlds that could support life.",
+    "The team frames the question in terms any family doctor would recognise. Diego Turrini, an INAF researcher involved in the study, said the group began by asking what sets the properties astronomers observe today: whether they were fixed at birth or shaped over billions of years of evolution. The answer, he said, falls somewhere between the two. The survey points to what the team calls a genetic link between a planetary system and its host star: the star a planet is born around leaves a mark that helps decide where the system ends up.",
+    "One family is sprawling and heavy. These systems typically hold two to ten times the mass of the solar system, and their planets circle stars more massive than the Sun. Their host stars are comparatively poor in elements heavier than hydrogen and helium, everything astronomers loosely call metal, a label that has confused newcomers for decades.",
+    "The other family is compact and light. Its planets are close in mass and size to one another, a pattern researchers describe as peas in a pod, and they orbit stars no more massive or metal-rich than the Sun. Their orbits sit far inside Mercury's, the innermost planet of our own system.",
+    "To sort the systems, the researchers looked at how far their orbits depart from a single, flat, circular plane. That measure works as a fossil record of past violence, because a tidy arrangement is hard to preserve through giant collisions or through planets flung out of the system entirely. Systems in the first family show signs of repeated upheaval; those in the second are comparatively placid. The team traces the difference to subtle variations in the environment where planets formed, which in turn reflect the properties of the host star. Those properties, the researchers argue, shape not only how planets assemble but how the system behaves afterwards, including whether it passes through episodes of instability and catastrophic impacts.",
+    "Much of the analytical work went into ruling out a simpler explanation. Camilla Danielski, a team member at the University of Valencia, said the hardest part was deciding whether the two families are real or an artefact of the limits of current instruments. In the end, the group concluded that the observational selection effect explains only the tip of the iceberg, and that a deeper structural difference lies beneath it. Computer simulations of systems started from a range of initial conditions backed the picture.",
+    "The simulations also offered a mechanism for the wide, heavy systems. Danae Polychroni, who led the project, said the runs that reproduced their dynamics all shared one feature: the system was unstable from the moment it formed. With more raw material available around the host star, planets grew oversized, and the system could not settle down into a stable arrangement. The study was published in Nature Astronomy on 13 October. For astronomers, the practical value lies in the sorting itself. If a star's mass and chemistry can predict how turbulent its planetary system will be, observers can narrow the search for calm, long-lived systems where a planet in the habitable zone might have kept its climate, and its chances, intact."
+  ],
+  "translations": [
+    "银河系中的行星系统似乎只分成两类，而一个系统属于哪一类，可能早在其围绕的那颗恒星成形时就已经注定。这是对 300 个多行星系统所做分析得出的结论——在天文学家迄今发现的数千个此类系统当中，它们的数据最为完整。这项研究由意大利国家天体物理研究所（INAF）的科研人员牵头，暗示一个行星系统最终的模样，至少有一部分在行星尚未完全成形时就已写好，而这关系到人类寻找可能支撑生命的星球。",
+    "研究团队把问题提得像家庭医生问诊那样朴素。参与研究的 INAF 研究员迭戈·图里尼说，他们最初想弄清的是：今天观测到的那些行星系统特征究竟由什么决定——是诞生之初就已定型，还是在数十亿年的演化中逐步塑造。他说，答案介于两者之间。这项调查指向团队所称的一种“遗传关联”：行星在哪颗恒星周围诞生，那颗恒星就会留下印记，影响这个系统最终的走向。",
+    "其中一族的系统范围广阔、质量沉重。这类系统的总质量通常是太阳系的 2 至 10 倍，行星围绕质量大于太阳的恒星公转。它们的宿主恒星中比氢、氦更重的元素相对稀少——天文学家把这些元素统称为“金属”，这个叫法几十年来一直让初学者犯迷糊。",
+    "另一族则紧凑而轻盈。族内各行星的质量和尺寸彼此接近，研究者形容为“豆荚里的豌豆”；它们围绕的恒星在质量和金属丰度上都不高于太阳，轨道则远在水星轨道以内——水星是我们太阳系最靠内的行星。",
+    "为了给这些系统分类，研究人员考察了行星轨道偏离同一平面、同一圆轨道的程度。这项指标像一份记录过往动荡的“化石档案”：整齐的轨道排布很难在巨型碰撞或行星被整个抛出系统之后保留下来。第一族的系统显示出反复动荡的痕迹，第二族则相对平静。团队把差异追溯到行星形成环境的细微不同，而这些不同又源于宿主恒星自身的性质。研究者认为，恒星的性质不仅塑造行星如何组装，也左右系统日后的演化，包括它是否会经历失稳阶段与灾难性的撞击。",
+    "分析工作中的大量精力，花在排除一个更简单的解释上。团队成员、西班牙瓦伦西亚大学的卡米拉·丹尼尔斯基说，最难的部分是判断这两族系统真实存在，还是当前仪器观测能力有限造成的假象。最终，团队认为观测选择效应只是冰山一角，其下隐藏着更深层的结构差异。从不同初始条件出发的计算机模拟，也支持了这一图景。",
+    "模拟还为那些范围广阔、质量沉重的系统提供了一种机制。课题负责人达娜厄·波利赫罗尼说，凡是能重现这类系统动力学特征的模拟，都具备同一个特点：系统自诞生起就不稳定。宿主恒星周围可供利用的原始物质更多，行星便长得过大，系统也就无法安定下来。这项研究于 10 月 13 日发表在《自然·天文学》上。对天文学家而言，真正的用处正在于这套分类本身：如果一颗恒星的质量与化学成分能预判其行星系统会有多动荡，观测者就可以缩小范围，去寻找那些平静而长久的系统——在那里，一颗位于宜居带的行星或许仍保住了自己的气候，也保住了机会。"
+  ],
+  "vocab": [
+    {
+      "word": "subset",
+      "meaning": "子集；其中一部分"
+    },
+    {
+      "word": "sprawling",
+      "meaning": "范围广阔的；铺展开的"
+    },
+    {
+      "word": "comparatively",
+      "meaning": "相对而言；比较起来"
+    },
+    {
+      "word": "peas in a pod",
+      "meaning": "（像）一个豆荚里的豌豆；彼此极为相似"
+    },
+    {
+      "word": "upheaval",
+      "meaning": "剧变；动荡"
+    },
+    {
+      "word": "placid",
+      "meaning": "平静的；温和的"
+    },
+    {
+      "word": "catastrophic",
+      "meaning": "灾难性的"
+    },
+    {
+      "word": "artefact",
+      "meaning": "（观测）假象；人为产物"
+    },
+    {
+      "word": "turbulent",
+      "meaning": "动荡的；剧烈的"
+    },
+    {
+      "word": "habitable zone",
+      "meaning": "宜居带"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/727",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 65.8,
+  "levelMethod": "readen-source-cefr"
+}

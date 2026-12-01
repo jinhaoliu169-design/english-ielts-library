@@ -1,0 +1,86 @@
+{
+  "id": "readen-5855",
+  "readenId": "5855",
+  "title": "Claude Code Wrote Passwords Into a Settings File. Some of Them Reached GitHub",
+  "titleZh": "Claude Code 把密码写进了项目文件，然后被推上了 GitHub",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Apiiro 研究显示：超 10 万份 Claude Code 本地设置文件被上传到公开仓库，约 1100 份含机密；结合 git 历史与聊天记录共识别 1994 个仓库中的 2539 个真实凭据，涉及 63 家组织。根源是「不再询问」的授权规则会连同命令原文一并写入。",
+  "originalSummary": "The rule file records the command a developer approved — including any secret in it. Apiiro found 2,539 real credentials across 1,994 public repositories.",
+  "wordCount": 329,
+  "declaredWordCount": 329,
+  "complete": true,
+  "createdAt": "2026-11-10T10:32:13.208Z",
+  "paragraphs": [
+    "Claude Code has been writing developers' secrets into a settings file that sometimes ends up in public GitHub repositories. A security firm counted 2,539 real credentials across 1,994 repositories.",
+    "The research, by Apiiro and reported by Ars Technica, found more than 100,000 Claude Code local settings files uploaded to public repositories; about 1,100 contained database passwords, API tokens, private keys or root login details. Combining those files with git history, shared settings and agent chat logs produced the larger figure.",
+    "The 63 affected organisations include student teams, startups, software agencies and established vendors. What leaked includes Azure database passwords, Square production tokens, SSH root credentials and, in one case, the owner password for a medical records database.",
+    "The mechanism is mundane. When Claude Code asks permission to run a shell command and the developer chooses “yes, and don't ask again”, the rule is written to .claude/settings.local.json. The command text is recorded too — so if the command contained a password or a token, so does the file.",
+    "That file is supposed to be excluded by the developer's global .gitignore, but the exclusion does not reliably reach every repository: a project cloned onto another machine, or an ordinary folder later turned into a git repository, can slip past it. The researchers also report that Claude Code sometimes committed settings changes without asking.",
+    "Two details make it worse. The larger the allowlist, the likelier a secret: one file in ten over 8 KB contained a real one, against fewer than one in five hundred under 500 bytes. And deleting the file does not recall it — anyone who forked the repository keeps their copy.",
+    "It is not a new problem. Bug reports from August 2025 said the settings file might not be added to .gitignore correctly; they were closed after 60 days of inactivity. Boris Cherny of the Claude Code team said on Hacker News on 7 November that the team is studying preventive measures, that settings files should never be committed, and that built-in secret scanning is under consideration."
+  ],
+  "translations": [
+    "Claude Code 一直在把开发者的密钥写进一个设置文件，而这个文件有时会被推到公开的 GitHub 仓库里。一家安全公司统计出 1994 个仓库中的 2539 个真实凭据。",
+    "这项由安全公司 Apiiro 完成、经 Ars Technica 报道的研究发现，超过 10 万份 Claude Code 本地设置文件被上传至公开仓库，其中约 1100 份含有数据库密码、API Token、私钥或 root 登录信息。再结合 git 历史、共享设置与智能体聊天记录，得出了更大的总数。",
+    "学生团队、初创公司、软件代理机构，也有成熟供应商——被波及的组织共 63 家。泄漏物里既有 Azure 数据库的口令和 SSH 的 root 登录信息，也有 Square 的生产令牌；最严重的一例，是一个医疗记录数据库的拥有者密码。",
+    "机制很平常。当 Claude Code 询问是否允许运行某条 shell 命令、开发者选择「是，且不再询问」时，这条授权规则会被写入 .claude/settings.local.json。命令原文也会被记录下来——所以如果命令里带着密码或 token，文件里也就有了。",
+    "这个文件本应被开发者全局的 .gitignore 排除，但这条排除并不总能作用到每个仓库：项目被克隆到另一台电脑，或者一个普通文件夹后来才被初始化为 git 仓库，都可能绕过去。研究者还表示，Claude Code 有时会在未经询问的情况下自行提交设置文件的改动。",
+    "两个细节让情况更糟。允许列表越大，越可能藏有密钥：8KB 以上的文件里每十个就有一个含真实密钥，而小于 500 字节的文件中不到五百分之一。另外，删掉文件并不能收回它——任何 fork 过该仓库的人都留着自己那份。",
+    "这并不是新问题。2025 年 8 月就有 bug 报告指出设置文件可能未被正确加入 .gitignore，这些报告在 60 天无活动后被关闭。11 月 7 日，Claude Code 团队的 Boris Cherny 在 Hacker News 上回应称，团队正在研究预防措施，设置文件本就不该被提交，并考虑把密钥扫描内置进产品。"
+  ],
+  "vocab": [
+    {
+      "word": "credential",
+      "meaning": "凭据"
+    },
+    {
+      "word": "token",
+      "meaning": "令牌"
+    },
+    {
+      "word": "private key",
+      "meaning": "私钥"
+    },
+    {
+      "word": "allowlist",
+      "meaning": "允许列表"
+    },
+    {
+      "word": "version control",
+      "meaning": "版本控制"
+    },
+    {
+      "word": "commit",
+      "meaning": "提交"
+    },
+    {
+      "word": "fork",
+      "meaning": "复刻（仓库）"
+    },
+    {
+      "word": "secret scanning",
+      "meaning": "密钥扫描"
+    },
+    {
+      "word": "mundane",
+      "meaning": "平常的"
+    },
+    {
+      "word": "exclude",
+      "meaning": "排除"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5855",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59.1,
+  "levelMethod": "readen-source-cefr"
+}

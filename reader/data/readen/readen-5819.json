@@ -1,0 +1,84 @@
+{
+  "id": "readen-5819",
+  "readenId": "5819",
+  "title": "Galaxy AI Is About to Start Charging, and Even the Free Tier Has Limits",
+  "titleZh": "免费两年的 Galaxy AI，要开始收钱了",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "三星正准备测试 Galaxy AI Premium 订阅，月费 4.99 美元（年付 47.99 美元）：付费功能含手机端 AI 视频生成、Bixby Action 跨应用自动化与每日简报；免费功能保留但设使用额度，用尽需买积分或升级 Max 套餐（额度 4 倍）。",
+  "originalSummary": "Samsung is reportedly testing a $4.99 monthly tier. The free features stay — with usage caps — while video generation and cross-app automation move behind the wall.",
+  "wordCount": 265,
+  "declaredWordCount": 265,
+  "complete": true,
+  "createdAt": "2026-11-09T10:31:52.075Z",
+  "paragraphs": [
+    "Samsung has kept Galaxy AI free since launch, with a standing caveat that it might not stay that way. It now appears to be preparing the bill: a subscription called Galaxy AI Premium, at $4.99 a month.",
+    "According to reports, Samsung is setting up an early-access programme for the service. Participants get a larger allowance of AI features and a dashboard showing how much of each they have used. Joining is opt-in, and charges during the trial are refunded.",
+    "A free tier remains, with Browsing Assist, Now Brief, Creative Studio, Smart Capture, the Samsung Keyboard, Photo Assist and a personal agent. But even those features come with limits — a number of uses per feature, or a credit allowance — and when it runs out, users either buy more credits or move to a Max tier that multiplies the standard allowance by four.",
+    "What moves behind the paywall is the more demanding work: generating video on the phone, cross-app task automation through Bixby Action, and the daily briefing. Subscribers also get higher limits everywhere else.",
+    "The pricing reported is $4.99 a month or $47.99 a year, with the cost of extra credits still unclear. Samsung has not given a launch date, and the service may not survive its own trial.",
+    "The logic is not mysterious. Generative features cost money every time they run, and phone makers spent two years giving them away to sell hardware. A subscription is the obvious way to stop a gift from becoming a liability — and capping the free tier is what makes the upgrade feel like a natural next step rather than a new purchase."
+  ],
+  "translations": [
+    "三星自推出以来一直免费提供 Galaxy AI，但始终附带一句：未来可能收费。现在看来，账单要来了：一项名为 Galaxy AI Premium 的订阅，每月 4.99 美元。",
+    "据报道，三星正为该服务筹备早期体验计划。参与者会获得更大的 AI 功能使用额度，以及一个显示各项功能已用多少的面板。加入需要主动选择，测试期间产生的费用会退还。",
+    "免费套餐仍然保留，包含浏览助手、Now Brief、创意工作室、智能截图、三星键盘、照片助手与个人智能体。但即便是这些功能也设有限制——按次数或按积分——用尽之后，用户要么购买额外积分，要么升级到 Max 套餐，额度为标准套餐的四倍。",
+    "被挪到付费墙后的是更吃算力的部分：在手机上生成视频、通过 Bixby Action 跨应用自动执行任务，以及每日简报。订阅用户在其他所有功能上也会获得更高额度。",
+    "报道的价格是每月 4.99 美元、年付 47.99 美元，额外积分如何计价尚不清楚。三星未公布上线时间，该服务也可能过不了自己的测试期。",
+    "其逻辑并不神秘。生成式功能每运行一次都要花钱，而手机厂商花两年把这些功能免费送出去，是为了卖硬件。订阅是让「赠品」不至于变成「负债」的显然办法——而给免费套餐设上限，正是为了让升级看起来是顺理成章的下一步，而不是一次新的购买。"
+  ],
+  "vocab": [
+    {
+      "word": "subscription",
+      "meaning": "订阅"
+    },
+    {
+      "word": "tier",
+      "meaning": "档位；套餐"
+    },
+    {
+      "word": "allowance",
+      "meaning": "额度"
+    },
+    {
+      "word": "opt-in",
+      "meaning": "主动选择的"
+    },
+    {
+      "word": "automation",
+      "meaning": "自动化"
+    },
+    {
+      "word": "paywall",
+      "meaning": "付费墙"
+    },
+    {
+      "word": "caveat",
+      "meaning": "附带条件"
+    },
+    {
+      "word": "credit",
+      "meaning": "积分；额度单位"
+    },
+    {
+      "word": "liability",
+      "meaning": "负债；负担"
+    },
+    {
+      "word": "compute",
+      "meaning": "算力"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5819",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 36.3,
+  "levelMethod": "readen-source-cefr"
+}

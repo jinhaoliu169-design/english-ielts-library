@@ -1,0 +1,86 @@
+{
+  "id": "readen-43",
+  "readenId": "43",
+  "title": "Coal Ash Rules Face a Public Grilling as Washington Steps Back",
+  "titleZh": "煤灰监管权下放各州，联邦听证会反对声一片",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "环保署拟废除2024年的煤灰监测规定、把监管权交给各州，线上听证会上反对声持续数小时；行业团体则称这是对矿产资源的合理利用。",
+  "originalSummary": "The EPA's plan to repeal a 2024 coal ash monitoring rule and let states set their own terms drew hours of hostile testimony at a virtual hearing. Industry groups defended the rewrite as sensible reuse of a mineral resource.",
+  "wordCount": 741,
+  "declaredWordCount": 741,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.559Z",
+  "paragraphs": [
+    "A proposal to hand most coal ash regulation to the states drew hostile testimony on Thursday, with witnesses telling federal officials that power-plant waste is poisoning wells and that state agencies cannot be trusted to police it. The US Environmental Protection Agency hosted the virtual hearing, one the law requires before the rule can be finalized, and critics lined up to condemn the plan.",
+    "Unveiled in April, the package would scrap a 2024 Biden-era measure that required power companies to keep watch on ash sites at plants that no longer generate electricity. It would also relax groundwater safeguards near those sites, exempt storage areas from oversight, and let owners postpone, scale back or skip cleanup altogether. Oversight and enforcement would become largely a state matter, and states could in some cases set aside the national baseline. Lee Zeldin, the EPA's administrator, called the changes \"commonsense\" and said they would restore energy dominance, accommodate odd conditions at particular plants and strengthen what he called cooperative federalism.",
+    "Ash is what remains after coal is burned for electricity: a grey powder carrying mercury, arsenic and lead at levels tied to cancer and other harm. Slightly over half of each year's output goes to what the industry calls beneficial use, as filler for concrete, wallboard and other goods. The rest sits at working and shuttered plants, sealed under soil or water. Regulators have flagged the hazard for decades: a 2002 report found leaky linings beneath ash basins and landfills letting contaminants seep into aquifers and push them past safe limits. A 2022 study from Earthjustice and partner groups put the share of US coal plants tainting groundwater above 90 percent.",
+    "Opponents argued that the safeguards were earned, not handed out: the product of years of research, court fights and measured harm. Jennifer Cassel, a lawyer 15 years at Earthjustice, described what happens to water near an ash dump: it thickens with pollutants the way tea darkens when the bag steeps too long. Storms made fiercer by a warming climate, she said, have deepened the danger, and families beside the dumps keep finding new cancer cases at rates they will not accept as ordinary. The agency, she told the panel, knows the evidence intimately, because it assembled it.",
+    "Health research filled much of the session. Kristina Zierold, who teaches at the University of Mississippi, has studied the waste's effects on children since 2011 and in 2015 won an NIH grant to examine brain development in children aged six to 14. Her team sampled dust and air in homes and tested the children's mental health. Exposed youngsters, she reported, were likelier to be depressed and to struggle in class than peers who were not. Trouble at school can echo for decades, she said; childhood depression can isolate a child, blunt learning and, at the extreme, end in suicide. Would anyone want their own kids playing where ash has settled, breathing it in? She would not.",
+    "Industry groups disagreed. John Ward, of the American Coal Ash Association, a trade body promoting reuse, backed the agency's plan to strike the criteria that define beneficial use, describing ash as a domestic resource the country underuses in cement, wallboard, farming and potentially critical minerals. Leah Pilconis, a vice president at the American Cement Association who handles policy and legal issues, said the additive makes concrete stronger and longer-lasting and sustains construction supply chains. Her group wants ash bound for cement kilns treated as a manufacturing input rather than a waste stream, a shift, she said, that would open up stockpiled ash as fresh supplies thin out.",
+    "Past failures shadowed the session. Brianna Knisley, who runs Appalachian Voices' work on public power, pointed to the 2008 spill at the Kingston Fossil Plant, calling it one of the country's worst industrial accidents and a preview of deference to companies. The 900 people hired to clean it up, she said, worked without protective equipment after being assured the ash was safe enough to eat; hundreds fell ill and dozens have died. She has also seen ash used as fill on children's ball fields and piles left uncovered behind a playground, open to the wind. Angie Mummaw, an organizer for the same group, lives in Tennessee beside the Cumberland Fossil Plant; her community, she said, is written off as a sacrifice zone while the industry lobbies for lasting carve-outs rather than cleaning up. Without firm federal rules and real enforcement, Knisley warned, neither state agencies nor the companies will protect the people who live nearby."
+  ],
+  "translations": [
+    "一项把大部分煤灰监管权交给各州的提案，周四在听证会上招来一片敌意证词。发言者告诉联邦官员，电厂废料正在污染水井，而州级机构根本不值得信任、管不住这个行业。这场线上听证会由美国国家环境保护局主办，是规则定稿前法律规定的必经程序，批评者轮番发言谴责该方案。",
+    "这套方案于4月公布，将废除拜登政府2024年出台的规定——该规定要求电力公司持续监测已不再发电的电厂煤灰堆场。方案还会放宽这些场址周边的地下水保护，让贮存区免受监管，并允许业主推迟、缩减甚至完全不做清理。监测与执法将基本交由各州负责，某些情况下各州还可搁置联邦基准。环保署署长李·泽尔丁称这些改动“符合常理”，说它们将恢复能源主导地位、照顾个别电厂的特殊情况，并强化他所称的合作联邦主义。",
+    "煤灰是煤燃烧发电后的残余物：一种灰色粉末，含汞、砷和铅，其浓度与癌症及其他损害相关。每年略超一半的产量被用于行业所称的“有益利用”，作为混凝土、墙板等产品的填料。其余则留在运行中和已关闭的电厂，用土或水封存。监管机构几十年前就注意到了危害：2002年的一份报告发现，灰池和填埋场的防渗层不达标，污染物因此渗入含水层，把水质推过安全限值。2022年，地球正义组织与伙伴团体的研究认为，全美逾九成燃煤电厂正以这种方式污染地下水。",
+    "反对者认为，这些保障不是白给的，而是多年研究、诉讼与有据可查的损害换来的。在地球正义组织执业15年的律师珍妮弗·卡塞尔描述了煤灰堆场附近的水会变成什么样：污染物让它变得浓稠，就像茶包泡得太久。她说，气候变暖加剧的暴风雨让危险更深，堆场旁的居民不断发现新的癌症病例，比例之高让他们无法当作正常。她还对听证小组说，环保署对这份记录一清二楚，因为记录正是它自己写的。",
+    "健康研究占了听证会大半个下午。密西西比大学的克里斯蒂娜·齐罗尔德自2011年起研究这种废料对儿童的影响，2015年获得美国国立卫生研究院（NIH）资助，考察6至14岁儿童的大脑发育。她的团队在儿童家中采集灰尘与空气样本，并检测孩子们的心理健康状况。她报告说，接触煤灰的孩子比未接触的同龄人更容易抑郁，在课堂上也更吃力。她说，学业受挫的影响可能延续数十年；童年抑郁会让孩子自我封闭、学习受阻，极端情况下甚至自杀。谁愿意让自己的孩子在落满煤灰的地方玩耍、把它吸进去？她不愿意。",
+    "行业团体则不认同。美国煤灰协会的约翰·沃德支持环保署取消界定“有益利用”的标准，说煤灰是一种在国内未被充分利用的资源，可用于水泥、墙板、农业，乃至潜在的关键矿产。美国水泥协会副主席、负责政策与法律事务的莉亚·皮尔科尼斯说，这种掺料能让混凝土更坚固耐久，并支撑建筑供应链。她的协会希望把用于水泥窑的煤灰当作生产原料而非废物流——她说，随着新料供应减少，这一转变能让存量煤灰重新可用。",
+    "往日的失败也笼罩着这场听证会。负责阿巴拉契亚之声公共电力事务的布里安娜·尼斯利提到2008年金斯顿化石燃料电厂的泄漏事故，称那是美国最严重的工业事故之一，也预示了把决定权让给企业会有什么后果。她说，参与清理的900名工人没有防护装备，还被告知这些煤灰干净得可以吃；数百人患病，数十人已经死亡。她还见过煤灰被用作儿童球场的填充料，也见过游乐场背后露天堆放的灰堆，任由风吹散。同为该组织组织者、住在田纳西州坎伯兰化石燃料电厂旁的安吉·穆莫说，她的社区被当作牺牲区，而行业游说的是长期豁免，不是清理。尼斯利最后警告：没有强有力的联邦规则和真正的执法，州级机构和这些企业都不会保护住在附近的居民。"
+  ],
+  "vocab": [
+    {
+      "word": "oversight",
+      "meaning": "监管；监督"
+    },
+    {
+      "word": "testimony",
+      "meaning": "证词；证言"
+    },
+    {
+      "word": "exempt",
+      "meaning": "使豁免；免除"
+    },
+    {
+      "word": "postpone",
+      "meaning": "推迟；延期"
+    },
+    {
+      "word": "aquifers",
+      "meaning": "含水层"
+    },
+    {
+      "word": "contaminants",
+      "meaning": "污染物；杂质"
+    },
+    {
+      "word": "deference",
+      "meaning": "顺从；让位"
+    },
+    {
+      "word": "sacrifice zone",
+      "meaning": "牺牲区"
+    },
+    {
+      "word": "isolate",
+      "meaning": "使孤立；隔离"
+    },
+    {
+      "word": "carve-outs",
+      "meaning": "例外条款；特殊豁免"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/43",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 68.1,
+  "levelMethod": "readen-source-cefr"
+}

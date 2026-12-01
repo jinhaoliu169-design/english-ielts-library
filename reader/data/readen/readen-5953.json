@@ -1,0 +1,86 @@
+{
+  "id": "readen-5953",
+  "readenId": "5953",
+  "title": "Xiami Is Back, Five Years After It Shut Down",
+  "titleZh": "虾米关停五年后回来了，这次是 AI",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "阿里 ATH 团队的 AI 音乐创作平台「快乐虾米」上线 iOS 与安卓，用户用自然语言描述情绪与曲风，AI 完成歌词、作曲、编曲与演唱；国内标准会员约 30 元/月可生成 150 首。这是「Happy 系列」第三位成员，虾米这一名字时隔五年多重回阿里的音乐版图。",
+  "originalSummary": "Alibaba's AI music app turns a sentence into lyrics, arrangement and vocals. Unlike the old streaming service, it launched with a rights-holder partnership already signed.",
+  "wordCount": 374,
+  "declaredWordCount": 374,
+  "complete": true,
+  "createdAt": "2026-11-13T04:33:04.511Z",
+  "paragraphs": [
+    "Alibaba has released an AI music creation app called HappyShrimp on iOS and Android. Users describe the mood, style, story or era they want in plain language; the system writes the lyrics, composes, arranges and sings it.",
+    "It is the third member of Alibaba's Happy family of models, after the video generator HappyHorse and HappyOyster, a 3D interactive video model for game developers. It was built by the company's ATH unit and first appeared as a desktop web beta on 17 August this year.",
+    "The design choice worth noting is that it generates a whole song end to end rather than stitching together separate lyric, melody and arrangement steps. There are two modes: one produces a full vocal track, the other an instrumental bed for short video, podcasts or documentary scores. Users can also supply their own lyrics and have the system compose and sing around them.",
+    "Two features suggest the team has thought about how people actually use these tools. A saved \"music recipe\" lets a user reuse the same parameters to produce several versions quickly, and a reference mode takes the style and instrumentation of an uploaded track without copying the original singer's voice.",
+    "Pricing in China is about 30 yuan a month for the standard tier, which allows 150 songs — roughly 0.2 yuan each. Overseas, membership starts at $14.90 a month, with credit packs from $9.90.",
+    "The name is the more interesting part. Xiami was Alibaba's music streaming service until it shut down in February 2021, and its farewell letter admitted the difficulty of securing music rights. HappyShrimp is a different product with a different economics — it generates music rather than licensing it — but the company did not repeat the old mistake: on its first day it announced a strategic partnership with Taihe Music Group covering industry collaboration and co-created AI musicians, bringing rights holders into the ecosystem from the start.",
+    "That is the real lesson of the revival. Generative models make it cheap to produce music; they do not make it cheap to be sued over the training data or the rights to a voice. Signing with a label before launch rather than after a dispute is a small detail that says a great deal about what the industry learned in the five years Xiami was gone."
+  ],
+  "translations": [
+    "阿里巴巴在 iOS 与安卓上线了一款名为「快乐虾米」的 AI 音乐创作应用。用户用日常语言描述想要的情绪、风格、故事或年代，系统负责写词、作曲、编曲并演唱出来。",
+    "这是阿里「Happy 系列」模型的第三位成员，前两位是视频生成模型 HappyHorse 与面向游戏开发者的三维交互视频模型 HappyOyster。产品由阿里 ATH 事业群研发，今年 8 月 17 日先以桌面网页 Beta 形式亮相。",
+    "值得注意的设计取舍是：它端到端生成整首歌，而不是把作词、旋律、编曲拆成几步再拼接。它有两种模式：一种产出带人声的完整歌曲，另一种产出无人声的器乐伴奏，适合短视频、播客或纪录片配乐。用户也可以自己提供歌词，让系统围绕歌词谱曲与演唱。",
+    "有两个功能说明团队想过人们实际会怎么用这些工具。一是可保存的「音乐配方」，用同一套参数快速产出多个版本；二是参考模式，可以取用上传音频的曲风与配器方向，但不复刻原歌手的音色。",
+    "国内标准会员约每月 30 元，可生成 150 首——折合每首约 0.2 元。海外会员起售 14.90 美元/月，积分包 9.90 美元起。",
+    "更有意思的是名字。虾米曾是阿里的音乐流媒体服务，2021 年 2 月关停，其告别信坦承了获取音乐版权的困难。快乐虾米是一个不同的产品、一套不同的账——它生成音乐，而不是授权音乐——但公司没有重复旧错误：上线首日就宣布与太合音乐集团达成战略合作，围绕产业生态共建与 AI 音乐人共创，从一开始就把版权方纳入进来。",
+    "这才是这次回归真正的教训。生成式模型让做音乐变便宜了；它并没有让「训练数据」和「声音权利」的官司变便宜。在发布前而不是在纠纷后与唱片公司签约，是个很小的细节，却颇能说明虾米缺席的这五年里，行业学到了什么。"
+  ],
+  "vocab": [
+    {
+      "word": "end to end",
+      "meaning": "端到端"
+    },
+    {
+      "word": "arrangement",
+      "meaning": "编曲"
+    },
+    {
+      "word": "instrumental",
+      "meaning": "器乐的；无人声的"
+    },
+    {
+      "word": "tier",
+      "meaning": "档位；套餐"
+    },
+    {
+      "word": "licence",
+      "meaning": "授权使用"
+    },
+    {
+      "word": "rights holder",
+      "meaning": "版权方"
+    },
+    {
+      "word": "soundtrack",
+      "meaning": "配乐"
+    },
+    {
+      "word": "clone",
+      "meaning": "复制；克隆"
+    },
+    {
+      "word": "streaming",
+      "meaning": "流媒体"
+    },
+    {
+      "word": "co-create",
+      "meaning": "共创"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5953",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57.6,
+  "levelMethod": "readen-source-cefr"
+}

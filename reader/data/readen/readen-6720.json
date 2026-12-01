@@ -1,0 +1,86 @@
+{
+  "id": "readen-6720",
+  "readenId": "6720",
+  "title": "NetEase's Games Business Shrank, and Its Founder Blamed Short Dramas",
+  "titleZh": "网易游戏收入下滑，丁磊把原因指向短剧",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "网易三季度游戏及相关增值服务收入 229 亿元、同比降 1.7%，为 2024 年三季度以来首次下滑；丁磊在业绩会上称短剧今年爆炸式增长、对注意力吸引力巨大，短期内确实影响游戏。QuestMobile 数据显示短剧去重用户已达 8.51 亿。",
+  "originalSummary": "Games revenue fell 1.7% in the third quarter, the first drop since 2024. Short dramas now reach 851 million users in China.",
+  "wordCount": 319,
+  "declaredWordCount": 319,
+  "complete": true,
+  "createdAt": "2026-11-20T10:32:40.975Z",
+  "paragraphs": [
+    "NetEase's games business is its largest source of revenue, and in the third quarter it shrank. Revenue from games and related value-added services came to 22.9 billion yuan, 1.7% less than a year earlier — the first year-on-year decline since the third quarter of 2024, after gains of 6.9% and 9.7% in the two quarters before.",
+    "The group's total revenue was 27.9 billion yuan, down 1.8%, and net profit was 8.4 billion, down about 2.5%. Because games carry the highest margins, the gross margin slipped 2 points to 69%.",
+    "Asked on the earnings call what was happening, the founder and chief executive Ding Lei pointed at a different kind of screen. Short dramas, he said, have grown explosively this year and hold attention powerfully, and they genuinely do affect games in the short term.",
+    "The numbers behind that answer are large. According to QuestMobile, 851 million people in China were using short dramas as of May 2026, counting each person once. Hongguo, a free short-drama app, had 356 million monthly active users, up 79.1% in a year.",
+    "Official figures point the same way. The broadcasting regulator reported in September that more than 800 million people in China watch micro-dramas, that the market passed 100 billion yuan in 2025, and that 430,000 micro-dramas were released in the first eight months of this year — thirteen times the whole of last year. More than nine in ten of those were made with AI.",
+    "What Ding described is competition for time rather than for money. A game asks for an hour and a short drama asks for three minutes, and there are now hundreds of thousands of them, most cheap enough to produce that almost anything can be tried. That is a different opponent from another game.",
+    "One quarter does not settle it. NetEase has had weak quarters before, and a single drop of 1.7% is a small number. But it is the first decline in two years, and the explanation offered from the top of the company was not about its own games."
+  ],
+  "translations": [
+    "游戏是网易最大的收入来源，而它在第三季度缩水了。游戏及相关增值服务收入 229 亿元，比一年前少 1.7%——这是自 2024 年三季度以来的首次同比下滑，此前两个季度分别增长 6.9% 与 9.7%。",
+    "集团总收入 279 亿元，下降 1.8%；净利润 84 亿元，下降约 2.5%。由于游戏毛利率最高，整体毛利率下滑 2 个百分点至 69%。",
+    "在业绩电话会上被问到发生了什么，创始人兼首席执行官丁磊把手指向了另一块屏幕。他说，短剧今年爆发式增长，对注意力的吸引力巨大，短期内确实会影响游戏。",
+    "这个回答背后的数字很大。据 QuestMobile，截至 2026 年 5 月，中国有 8.51 亿人在使用短剧，按人去重统计。免费短剧应用红果的月活跃用户为 3.56 亿，一年增长 79.1%。",
+    "官方数据指向同一方向。广电总局 9 月公布，中国有超过 8 亿人观看微短剧；2025 年市场规模突破千亿元；今年前八个月上线微短剧 43 万部，是去年全年的十三倍。其中九成以上由 AI 制作。",
+    "丁磊描述的是对时间的争夺，而不是对金钱的争夺。一款游戏要你一个小时，一部短剧只要三分钟，而这样的短剧现在有几十万部，制作成本低到几乎什么都可以试一试。这和一个同类游戏构成的对手不一样。",
+    "一个季度说明不了什么。网易以前也有过疲软的季度，1.7% 的跌幅也不是个大数字。但这是两年来的第一次下滑，而公司最高层给出的解释，说的不是它自己的游戏。"
+  ],
+  "vocab": [
+    {
+      "word": "revenue",
+      "meaning": "收入"
+    },
+    {
+      "word": "decline",
+      "meaning": "下滑"
+    },
+    {
+      "word": "margin",
+      "meaning": "利润率"
+    },
+    {
+      "word": "short drama",
+      "meaning": "短剧"
+    },
+    {
+      "word": "attention",
+      "meaning": "注意力"
+    },
+    {
+      "word": "monthly active users",
+      "meaning": "月活跃用户"
+    },
+    {
+      "word": "explosive",
+      "meaning": "爆炸式的"
+    },
+    {
+      "word": "regulator",
+      "meaning": "监管机构"
+    },
+    {
+      "word": "competition",
+      "meaning": "竞争"
+    },
+    {
+      "word": "settle",
+      "meaning": "定论"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6720",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 27.5,
+  "levelMethod": "readen-source-cefr"
+}

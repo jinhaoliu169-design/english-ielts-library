@@ -1,0 +1,112 @@
+{
+  "id": "readen-6679",
+  "readenId": "6679",
+  "title": "Abbott spent 12 years neglecting Texas air pollution – a new governor can start cleaning it up",
+  "titleZh": "Abbott 放任得州空气污染12年——新州长可以开始治理了",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/abbott-spent-12-years-neglecting-texas-air-pollution-a-new-governor-can-start-cleaning-it-up-296400",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "一位大气科学家解释即将卸任的得州州长如何绕开联邦针对烟尘、烟雾和雾霾的规定，以及他的继任者能做些什么。",
+  "originalSummary": "An atmospheric scientist explains how the outgoing Texas governor sidestepped federal rules on soot, smog and haze – and what his successor can do about it.",
+  "wordCount": 983,
+  "declaredWordCount": 1008,
+  "complete": true,
+  "createdAt": "2026-11-19T13:41:07.000Z",
+  "paragraphs": [
+    "When air quality monitors in 10 Texas counties showed soot above the new federal health limit in 2024, Gov. Greg Abbott faced a choice. He could direct the Texas Commission on Environmental Quality to develop plans to cut air pollution in all 10. Or he could heed the agency’s advice: blame six counties’ pollution mostly on sources beyond Texas, and clean up just four.",
+    "Abbott chose neither. Weeks after President Donald Trump returned to office in 2025, the governor asked the U.S. Environmental Protection Agency to declare the entire state in compliance with the federal standard for fine particulate matter, known as PM2.5. If the EPA agreed, Texas would skirt the need to write a plan to control the deadliest air pollutant.",
+    "As an atmospheric scientist, I was stunned. I had seen Texas and other states do too little to control air pollution for years. But I hadn’t imagined a governor would override his own regulators to avoid making a plan altogether.",
+    "Texas air pollution had declined for decades, but during Abbott’s 12 years in office, progress in reducing PM2.5 and ozone smog largely stalled.",
+    "Now, the election of Democratic state Rep. Gina Hinojosa to succeed Abbott in January 2027 offers a chance to get Texas pollution trending downward again.",
+    "Hinojosa has a history of supporting efforts to clean up pollution, including a climate plan proposed in 2021 to cut emissions. But progress won’t come easily. Abbott’s appointees still run the Texas Commission on Environmental Quality, and Republicans still control the state Senate.",
+    "PM2.5 is tiny, with diameters of 2.5 microns or less, so it can be inhaled deep into the lungs and enter the bloodstream. Exposure has been linked to heart attacks, strokes, respiratory problems and many other ailments.",
+    "Some PM2.5 is emitted directly as particles, such as in diesel exhaust and wildfire smoke. Other particles form in the atmosphere from sulfur dioxide, nitrogen oxides and hydrocarbon gases emitted by power plants, vehicles and other sources.",
+    "Abbott’s dodge of PM2.5 standards fit a pattern of going easy on polluters.",
+    "Houston and Dallas have missed deadline after deadline to meet federal ozone standards. State regulators blame much of the smog on foreign sources. This fall, Abbott persuaded the Trump administration to reconsider how severely the two regions’ smog is classified, a step that could loosen the pollution controls required there.",
+    "Under Abbott, state regulators have also rarely cracked down on unauthorized pollution releases. Of 21,769 such events reported by refineries, chemical plants and other facilities over six years, they classified fewer than 1% as “excessive,” the designation that requires a company to fix the problem.",
+    "Texas’ coal power plants emit more sulfur dioxide than any other state’s. That gas forms sulfate particles, a major ingredient of PM2.5 and haze. Federal rules have required new coal plants to install scrubbers, which remove sulfur dioxide from smokestack gases, since 1979. But older plants were exempted, and several in Texas still run without them.",
+    "A 2016 Obama administration plan to reduce Texas’ haze and a narrower Biden administration proposal in 2023 would have required several plants to install or upgrade scrubbers. In 2025 the Trump administration accepted Texas’ own haze plans, which required no new scrubbers. Critics of the federal plans had warned that some plants would close instead because of the cost, reducing electricity supplies.",
+    "But scrubbers are a long-established technology, and their health benefits dwarf their costs. When I worked at Georgia’s environmental agency in the mid-2000s, we negotiated a timetable for Georgia Power to install scrubbers and retire outdated plants. Atlanta’s PM2.5 levels fell about 40% over the next decade, and the lights stayed on just fine.",
+    "Research by my group at Rice University has found that PM2.5 from Texas coal plants, formed mostly from their sulfur dioxide, kills hundreds of people a year. Wind and solar power or geothermal energy could replace their output, with batteries filling in when winds are slow and sunshine weak.",
+    "No polluter has benefited more from Abbott’s neglect than the W.A. Parish power plant, whose smokestacks loom over my hikes at Brazos Bend State Park southwest of Houston.",
+    "Three of its four coal units have no scrubbers at all. Parish emitted three times as much sulfur dioxide as all other facilities in the Houston region combined in 2024. Our modeling linked its pollution to 177 deaths a year. Since sulfate, which forms from sulfur dioxide, is the second-largest ingredient in Houston’s PM2.5, any serious cleanup plan would have to tackle Parish.",
+    "Hinojosa’s first test will come within weeks of her inauguration, when the U.S. EPA faces a court-ordered deadline to announce which counties violate its PM2.5 standard.",
+    "The number of Texas counties exceeding the limit is now at 14. Wildfire smoke and other exceptional events may explain some of the problem, but most of those counties need plans to cut the local emissions driving their PM2.5 levels.",
+    "Hinojosa can withdraw Abbott’s zero-county request and ask the EPA to designate counties as failing to meet the standard where the data warrants it, triggering a need to write cleanup plans.",
+    "In my view, those plans should start with overdue controls on emissions at the dirtiest coal plants. The state also needs to cut pollution from refineries, chemical plants, industrial flares and ports to meet the standards. Expanding grants to replace old diesel engines would cut soot and smog.",
+    "Better plans would include more monitors. Many counties, including Fort Bend, Texas’ eighth-most-populous county and home to Parish, don’t have a single PM2.5 monitor. Others don’t measure what their PM2.5 is made of. Because PM2.5 is a stew of carbon, sulfate, nitrate, ammonium, dust and other compounds, knowing the mix is key to controlling it cost-effectively.",
+    "Abbott spent 12 years explaining away Texas’ dirty air. A new governor can finally clear it.",
+    "Daniel Cohan does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "2024年，得克萨斯州10个县的空气质量监测数据显示，烟尘浓度超过了联邦新的健康限值，州长 Greg Abbott 面临两个选择：他可以指示得克萨斯州环境质量委员会（Texas Commission on Environmental Quality）为全部10个县制定削减空气污染的计划；也可以采纳该机构的建议——把其中6个县的污染主要归咎于得州以外的排放源，只治理4个县。",
+    "Abbott 两个都没选。2025年总统 Donald Trump 重新执政几周后，这位州长便请求美国国家环境保护局（EPA）宣布全州都符合细颗粒物（即 PM2.5）的联邦标准。如果 EPA 同意，得州就可以免于制定控制这种最致命空气污染物的计划。",
+    "作为一名大气科学家，我大为震惊。多年来，我见惯了得州和其他州在控制空气污染上做得太少。但我没想到，一位州长会推翻自己监管机构的意见，只为把制定计划这件事整个躲掉。",
+    "得州的空气污染曾连续几十年下降，但在 Abbott 执政的12年里，PM2.5 和臭氧烟雾的减排进展基本停滞。",
+    "如今，民主党州众议员 Gina Hinojosa 当选，将于2027年1月接替 Abbott，这为让得州污染重新走上下降轨道提供了机会。",
+    "Hinojosa 一向支持治理污染的努力，包括2021年提出的一项削减排放的气候计划。但进展不会轻松。得州环境质量委员会仍由 Abbott 任命的人执掌，共和党也仍控制着州参议院。",
+    "PM2.5 极其微小，直径不超过2.5微米，因此能被吸入肺部深处并进入血液。已有研究将其暴露与心脏病发作、中风、呼吸系统疾病以及许多其他疾病联系起来。",
+    "一部分 PM2.5 是以颗粒物形式直接排放的，例如柴油尾气和野火烟雾中的颗粒。另一些颗粒则是由电厂、车辆等来源排放的二氧化硫、氮氧化物和碳氢化合物气体在大气中形成的。",
+    "Abbott 规避 PM2.5 标准的做法，符合他一贯对污染者网开一面的模式。",
+    "休斯敦和达拉斯在达到联邦臭氧标准上错过了一个又一个截止期限。州监管机构把大部分烟雾归咎于境外来源。今年秋天，Abbott 说服 Trump 政府重新考虑这两个地区烟雾严重程度的定级，此举可能放松当地所需的污染控制。",
+    "在 Abbott 任内，州监管机构也很少严查未经许可的污染排放。六年间，炼油厂、化工厂等设施报告的这类事件共21,769起，其中被定为“过量”的不足1%——而这一认定才要求企业整改。",
+    "得州燃煤电厂的二氧化硫排放量超过美国任何其他州。这种气体会形成硫酸盐颗粒，是 PM2.5 和雾霾的主要成分。自1979年起，联邦规定就要求新建燃煤电厂安装洗涤塔（scrubber），从烟道气中去除二氧化硫。但老电厂被豁免，得州仍有多座电厂在没有洗涤塔的情况下运行。",
+    "奥巴马政府2016年一项减少得州雾霾的计划，以及拜登政府2023年一项范围更窄的提案，本会要求多座电厂安装或升级洗涤塔。2025年，Trump 政府接受了得州自己提出的雾霾治理方案，该方案不要求新增任何洗涤塔。联邦计划的批评者此前曾警告，出于成本考虑，一些电厂会干脆关停，从而减少电力供应。",
+    "但洗涤塔是一项成熟已久的技术，其健康收益远超成本。2000年代中期我在佐治亚州环保机构工作时，我们与 Georgia Power 谈定了一份时间表，要求该公司安装洗涤塔并关停老旧电厂。此后十年，亚特兰大的 PM2.5 水平下降了约40%，而灯一直亮得好好的。",
+    "我在莱斯大学（Rice University）的团队研究发现，得州燃煤电厂产生的 PM2.5（主要由其排放的二氧化硫形成）每年导致数百人死亡。风电、太阳能或地热能可以替代它们的发电量，在风力不足、日照微弱时由电池补上。",
+    "在 Abbott 的放任中受益最大的污染源，莫过于 W.A. Parish 电厂——它的烟囱高耸在我常去徒步的休斯敦西南 Brazos Bend State Park 上空。",
+    "它的四台燃煤机组中有三台完全没有洗涤塔。2024年，Parish 的二氧化硫排放量是休斯敦地区所有其他设施总和的三倍。我们的模型将其污染与每年177例死亡联系起来。由于由二氧化硫形成的硫酸盐是休斯敦 PM2.5 中第二大成分，任何认真的治理计划都必须解决 Parish 的问题。",
+    "Hinojosa 的第一次考验将在她就职后几周内到来：届时美国 EPA 须按法院规定的期限，公布哪些县违反了其 PM2.5 标准。",
+    "目前得州超标县的数量已增至14个。野火烟雾和其他异常事件或许能解释其中一部分问题，但其中大多数县都需要制定计划，削减推高本地 PM2.5 水平的排放。",
+    "Hinojosa 可以撤回 Abbott 那份“零个县超标”的请求，并在数据支持的情况下请 EPA 将相关县认定为未达标，从而触发制定治理计划的义务。",
+    "在我看来，这些计划应首先对最脏的燃煤电厂实施早已该上的排放控制。得州还需要削减炼油厂、化工厂、工业火炬和港口的污染，才能达标。扩大更换老旧柴油发动机的补贴，可以减少烟尘和烟雾。",
+    "更好的方案还应包括增设监测点。许多县——包括得州人口第八多的 Fort Bend 县，也就是 Parish 电厂所在地——连一个 PM2.5 监测点都没有。还有些县不检测 PM2.5 的成分。由于 PM2.5 是碳、硫酸盐、硝酸盐、铵、粉尘及其他化合物的混合物，掌握其成分构成是经济有效地控制它的关键。",
+    "Abbott 花了12年为得州的脏空气找借口。一位新州长终于可以让它清澈起来。",
+    "Daniel Cohan 不为任何可能因本文获益的公司或组织工作、提供咨询、持有股份或接受资助，除其学术任职外，未披露其他相关隶属关系。"
+  ],
+  "vocab": [
+    {
+      "word": "override",
+      "meaning": "推翻"
+    },
+    {
+      "word": "ailment",
+      "meaning": "病症"
+    },
+    {
+      "word": "emit",
+      "meaning": "排放"
+    },
+    {
+      "word": "dodge",
+      "meaning": "逃避"
+    },
+    {
+      "word": "crack down",
+      "meaning": "严厉打击"
+    },
+    {
+      "word": "exempt",
+      "meaning": "豁免"
+    },
+    {
+      "word": "dwarf",
+      "meaning": "使相形见绌"
+    },
+    {
+      "word": "overdue",
+      "meaning": "早该做的"
+    }
+  ],
+  "author": "Daniel Cohan, Professor of Civil and Environmental Engineering, Rice University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/abbott-spent-12-years-neglecting-texas-air-pollution-a-new-governor-can-start-cleaning-it-up-296400",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6679",
+  "levelScore": 60.4,
+  "levelMethod": "readen-source-cefr"
+}

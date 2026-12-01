@@ -1,0 +1,86 @@
+{
+  "id": "readen-6713",
+  "readenId": "6713",
+  "title": "Free AI Models Have Cut the Cost of Digitising Old Books to Cents",
+  "titleZh": "免费 AI 模型把古书数字化的成本降到了几分钱",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Hugging Face 的丹尼尔·范斯特里恩用 850 页材料（含 1771 年版《大英百科全书》与历史档案）对比 8 款 OCR 模型：识别 1000 页的成本从 2025 年 4 月模型的约 0.51 美元降到 2026 年 10 月模型的不到 0.1 美元；优化运行方式带来的节省不亚于换新模型。",
+  "originalSummary": "One thousand scanned pages now cost under ten cents to read. A researcher compared eight models on the 1771 Encyclopaedia Britannica and old archives.",
+  "wordCount": 279,
+  "declaredWordCount": 279,
+  "complete": true,
+  "createdAt": "2026-11-20T00:32:32.334Z",
+  "paragraphs": [
+    "Reading text out of scanned books and archives has become cheap. Free, openly available AI models have pushed the price down sharply, according to a comparison of eight of them.",
+    "Daniel van Strien, who works at Hugging Face, tested the models on 850 pages. The material included old natural history books, the 1771 edition of the Encyclopaedia Britannica, and typed and printed historical records.",
+    "Every model ran on the same card, an Nvidia RTX PRO 6000 that he rented through Hugging Face for $2.75 an hour. Holding image size constant, the earliest model in the test — RolmOCR, released in April 2025 — cost about $0.51 to read 1,000 pages. The newest, LightOnOCR-3-0.8B from October 2026, came in under $0.1.",
+    "At that rate, a million pages would cost roughly $65 to $130 in rented computing. What used to be a project with a budget attached is turning into something an individual can try.",
+    "Van Strien also found that how a model is run matters as much as which model it is. Spreading the work evenly across pages, scanning at a smaller size, updating the software and using a faster card saved about as much as moving to a newer model — in some cases more.",
+    "On accuracy, the newest models were at least as good as the earliest on book pages. They are not perfect. Some invented text on blank pages, and some repeated the same output over and over.",
+    "That last problem is the one to watch. When a system makes up words on an empty page, a digitised archive full of confident nonsense is worse than no archive at all. The cost curve is real and it is steep; the checking of what comes out is still a human job."
+  ],
+  "translations": [
+    "从扫描版书籍和档案里提取文字，已经变得很便宜。对八款模型的对比显示，免费、开放可得的 AI 模型把价格压下去了不少。",
+    "在 Hugging Face 工作的丹尼尔·范斯特里恩用 850 页材料做了测试。其中包括旧版自然历史书籍、1771 年版《大英百科全书》，以及打字和印刷的历史档案。",
+    "所有模型都跑在同一张卡上——一块英伟达 RTX PRO 6000，他向 Hugging Face 租用，每小时 2.75 美元。在图像尺寸相同的情况下，测试中最早的模型 RolmOCR（2025 年 4 月发布）识别 1000 页约需 0.51 美元；最新的 LightOnOCR-3-0.8B（2026 年 10 月）不到 0.1 美元。",
+    "按这个水平，100 万页的租用算力成本大约在 65 到 130 美元之间。过去需要专门做预算的项目，正在变成个人也能试一试的事。",
+    "范斯特里恩还发现，模型怎么跑和用哪个模型一样重要。把任务更均匀地分配到各页、用更小的扫描尺寸、更新软件、换更快的卡，省下来的钱和换新模型差不多，有时更多。",
+    "准确率方面，最新模型在书籍页面上至少不逊于最早的模型。但它们并不完美：有些会在空白页上凭空生成文字，有些会反复输出同样的内容。",
+    "最后那个问题值得盯住。当系统在空白页上编出字来，一个满是自信胡话的数字化档案，比没有档案更糟。成本曲线是真的，而且很陡；核对输出的内容，仍然是人的工作。"
+  ],
+  "vocab": [
+    {
+      "word": "digitise",
+      "meaning": "数字化"
+    },
+    {
+      "word": "scan",
+      "meaning": "扫描（件）"
+    },
+    {
+      "word": "archive",
+      "meaning": "档案"
+    },
+    {
+      "word": "rent",
+      "meaning": "租用"
+    },
+    {
+      "word": "hold constant",
+      "meaning": "保持不变"
+    },
+    {
+      "word": "accuracy",
+      "meaning": "准确率"
+    },
+    {
+      "word": "invent",
+      "meaning": "凭空生成"
+    },
+    {
+      "word": "spread the work",
+      "meaning": "分摊任务"
+    },
+    {
+      "word": "budget",
+      "meaning": "预算"
+    },
+    {
+      "word": "nonsense",
+      "meaning": "胡话"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6713",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 18.8,
+  "levelMethod": "readen-source-cefr"
+}

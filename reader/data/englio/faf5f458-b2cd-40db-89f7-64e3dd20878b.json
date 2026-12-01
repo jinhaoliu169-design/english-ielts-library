@@ -1,0 +1,26 @@
+{
+  "id": "faf5f458-b2cd-40db-89f7-64e3dd20878b",
+  "title": "The Neuroscience of Olympic Performance and Pressure",
+  "titleZh": "",
+  "level": "A2",
+  "levelZh": "A2",
+  "topic": "体育",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "https://englio.ai/article/faf5f458-b2cd-40db-89f7-64e3dd20878b",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "本文探讨了2026年冬季奥运会中运动员的表现与大脑对奖励和压力的反应之间的关系，由约翰斯·霍普金斯大学的生物医学工程师和神经科学家维克拉姆·奇布解释。",
+  "wordCount": 165,
+  "declaredWordCount": 176,
+  "complete": true,
+  "createdAt": "2026-02-24T03:35:44.242242+00:00",
+  "paragraphs": [
+    "The 2026 Winter Olympics are unfolding in Milan and Cortina and we can't look away: We're watching athletes fly down mountains on skis and glide — sometimes slipping and falling — on the ice.",
+    "Vikram Chib is a biomedical engineer and neuroscientist at Johns Hopkins University. His lab studies performance and how the brain responds to rewards. And he says rewards aren't just for Olympians. Reward is baked into basically everything humans do. \"That could be getting a gold medal, right?\" he says. \"Or it could be, you know, reaching for a cup of water.\"",
+    "Those rewards — and the pressure that comes with them — can improve performance. \"You see a lot of Olympic and world records broken in the Olympics,\" Chib says. \"And so one way to think about that — I mean, this is just speculative — could be that…. added reward pushes them beyond their limit.\"",
+    "But even Olympians are human. And that pressure can come at a cost to the brain. Sometimes, we choke under the pressure."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 12.97,
+  "levelMethod": "full-text-cefr-v1"
+}

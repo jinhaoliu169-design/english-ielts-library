@@ -1,0 +1,450 @@
+:root {
+  color-scheme: light;
+  --canvas: #f1efea;
+  --paper: #fbfaf7;
+  --paper-bright: #ffffff;
+  --paper-deep: #f4f2ed;
+  --ink: #14171a;
+  --ink-soft: #34383c;
+  --muted: #6b7074;
+  --faint: #8b9094;
+  --line: #e4e1da;
+  --line-strong: #c8c4bb;
+  --moss: #a8452c;
+  --moss-dark: #8a3721;
+  --blue: #6d7f8f;
+  --clay: #8c3b2a;
+  --highlighter: #eed17a;
+  --highlighter-soft: #f8ebb7;
+  --shadow: 0 10px 30px rgba(32, 38, 44, 0.07);
+  --sans: "Manrope", "Microsoft YaHei", sans-serif;
+  --serif: "Newsreader", "Songti SC", "STSong", serif;
+  --reading: Arial, "Microsoft YaHei", sans-serif;
+}
+
+body {
+  color: var(--ink);
+  background: var(--canvas);
+}
+
+::selection {
+  background: rgba(238, 209, 122, 0.62);
+}
+
+.app-header {
+  border-bottom-color: #e4dfd7;
+  background: rgba(252, 251, 248, 0.98);
+}
+
+.brand-copy strong {
+  color: #202832;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 560;
+  letter-spacing: -0.025em;
+}
+
+.header-nav-link {
+  color: #5c6570;
+  font-weight: 600;
+}
+
+.header-nav-link:hover {
+  color: #5b6064;
+}
+
+.header-nav-link.is-active {
+  color: #5b6064;
+}
+
+.header-nav-link.is-active::after {
+  height: 2px;
+  background: #71857f;
+}
+
+.header-import,
+.header-auth {
+  border-color: #ddd8d0;
+  color: #4f5965;
+  background: #fffefa;
+}
+
+.header-import:hover,
+.header-auth:hover,
+.header-auth.is-signed-in {
+  color: #5e746d;
+  border-color: #bcc9d5;
+  background: #f5f5f1;
+}
+
+.header-chat {
+  color: #fff;
+  border-color: #5b6064;
+  background: #5b6064;
+}
+
+.header-chat:hover {
+  color: #fff;
+  border-color: #43474b;
+  background: #43474b;
+}
+
+.library-count {
+  color: #6c747e;
+}
+
+.reading-view.ielts-reader {
+  background: #f2f0ec;
+}
+
+.reader-progress-global {
+  height: 2px;
+  background: #e4dfd8;
+}
+
+.reader-progress-global span {
+  background: #b6c1bc;
+}
+
+.reader-test-label {
+  color: #6e7f78;
+}
+
+.reader-test-identity > button,
+.reader-tool-button {
+  border-color: #ddd8d1;
+  background: #fffefa;
+}
+
+.reader-study-bar {
+  border-color: #ddd8d1;
+  background: rgba(255, 253, 249, 0.98);
+  box-shadow: 0 8px 22px rgba(32, 38, 44, 0.06);
+}
+
+.study-bar-toggle {
+  border-color: #ddd8d1;
+  color: #636c76;
+  background: #fffefa;
+}
+
+.study-bar-toggle:hover {
+  color: #5c6165;
+  border-color: #b9c5d0;
+  background: #f5f5f1;
+}
+
+.study-tool-toggle {
+  color: #5b6570;
+}
+
+.study-tool-toggle.is-active {
+  color: #5e746d;
+  border-color: #c4d0da;
+  background: #eef3f6;
+}
+
+.study-switch {
+  background: #d9d6d0;
+}
+
+.study-tool-toggle.is-active .study-switch {
+  background: #70867f;
+}
+
+.study-shortcut {
+  border-color: #ddd8d1;
+  color: #7a828b;
+  background: #f8f6f2;
+}
+
+.reader-page-width-control {
+  border-color: #ddd8d1;
+  color: #626b75;
+  background: #fffefa;
+}
+
+.reader-page-width-control input {
+  accent-color: #70867f;
+}
+
+.study-reset-button {
+  border-color: #ddd8d1;
+  color: #656d76;
+  background: #fffefa;
+}
+
+.study-chat-button {
+  color: #5b6064;
+  border-color: #c4cfda;
+  background: #f5f8fa;
+}
+
+.study-ai-button {
+  border-color: #5b6064;
+  background: #5b6064;
+}
+
+.study-ai-button:hover {
+  background: #43474b;
+}
+
+.reader-sheet {
+  border-color: #e1ddd6;
+  background: #fffdfa;
+  box-shadow: none;
+}
+
+.reader-title {
+  font-family: var(--serif);
+  font-weight: 590;
+  letter-spacing: -0.025em;
+}
+
+.ielts-reader .reader-text {
+  color: #1a1e23;
+  font-family: var(--reading);
+  letter-spacing: 0;
+}
+
+.reader-level-switcher button {
+  border-color: #ddd8d1;
+  color: #555f6a;
+  background: #fffefa;
+}
+
+.reader-level-switcher button.is-active {
+  border-color: #5b6064;
+  background: #5b6064;
+}
+
+.reader-level-switcher small,
+.reader-study-help {
+  color: #606c66;
+}
+
+.ielts-reader.sentence-chunks-active .sentence-chunk:hover,
+.ielts-reader .sentence-chunk.is-active,
+.ielts-reader.word-help-active .word-token:hover,
+.ielts-reader.word-help-active .word-token.is-active {
+  background-color: #f6e7ad;
+  box-shadow: 0 0 0 2px rgba(238, 209, 122, 0.6);
+}
+
+.ielts-reader.sentence-chunks-active .sentence-chunk {
+  border-bottom-color: rgba(70, 92, 112, 0.32);
+}
+
+.explore-library,
+.modern-view,
+.magazines-view,
+.import-view,
+.wordbook-view,
+.me-view {
+  color: #1a1f25;
+}
+
+.explore-page-head h1 {
+  color: #171b20;
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 590;
+  letter-spacing: -0.035em;
+}
+
+.explore-page-head p {
+  color: #646d77;
+}
+
+.button-primary {
+  border: 1px solid #5b6064;
+  color: #fff;
+  background: #5b6064;
+}
+
+.button-primary:hover {
+  border-color: #43474b;
+  background: #43474b;
+}
+
+.button-secondary {
+  border-color: #ddd8d1;
+  color: #4c5763;
+  background: #fffefa;
+}
+
+.button-secondary:hover {
+  border-color: #b8c2cc;
+  background: #f5f7f8;
+}
+
+.explore-search {
+  border-color: #ddd8d1;
+  background: #fffefa;
+}
+
+.explore-filter-panel {
+  border-bottom-color: #e4dfd8;
+}
+
+.explore-filter-chip {
+  border-color: #ddd8d1;
+  color: #59626d;
+  background: #fffefa;
+}
+
+.explore-filter-chip:hover {
+  border-color: #aeb8c2;
+  color: #26323e;
+  background: #f8f7f3;
+}
+
+.explore-filter-chip.is-active {
+  color: #fff;
+  border-color: #252e37;
+  background: #252e37;
+}
+
+.explore-results-bar {
+  border-bottom-color: #e4dfd8;
+}
+
+.explore-book-card {
+  border-color: #e1ddd6;
+  background: #fffdfa;
+}
+
+.explore-book-card:hover {
+  border-color: #bfc6cc;
+  box-shadow: 0 6px 16px rgba(31, 38, 45, 0.055);
+}
+
+.explore-book-status.is-readable {
+  color: #657b73;
+  background: #edf3f6;
+}
+
+.explore-book-tags span {
+  border-color: #e4dfd8;
+  color: #68717b;
+  background: #faf8f4;
+}
+
+.explore-book-open {
+  color: #657b73;
+}
+
+.epub-shelf {
+  border-color: #e1ddd6;
+  background: #fffdfa;
+}
+
+.epub-shelf-sort {
+  border-color: #e2ddd6;
+  background: #f4f1ec;
+}
+
+.epub-shelf-sort button.is-active {
+  color: #27313c;
+  background: #fffefa;
+}
+
+.epub-import-button {
+  color: #fff;
+  background: #5b6064;
+}
+
+.epub-import-button:hover {
+  background: #43474b;
+}
+
+.epub-shelf-progress span {
+  background: #70867f;
+}
+
+.ai-analysis-panel,
+.deepseek-chat-panel {
+  border-left-color: #dcd7d0;
+  background: #fffdfa;
+}
+
+.ai-analysis-head,
+.deepseek-chat-head {
+  border-bottom-color: #e3ded7;
+  background: #fffdfa;
+}
+
+.ai-analysis-icon {
+  background: #5b6064;
+}
+
+.ai-analysis-content,
+.deepseek-chat-messages {
+  background: #f4f2ee;
+}
+
+.ai-analysis-head-actions button {
+  border-color: #ddd8d1;
+  color: #5d6670;
+  background: #fffefa;
+}
+
+.analysis-section,
+.analysis-sentence,
+.analysis-loading,
+.deepseek-chat-empty,
+.deepseek-message > div {
+  border-color: #e1ddd6;
+  background: #fffdfa;
+}
+
+.deepseek-message.is-user > div {
+  border-color: #5b6064;
+  background: #5b6064;
+}
+
+.deepseek-chat-composer {
+  border-top-color: #e1ddd6;
+  background: #fffdfa;
+}
+
+.auth-dialog {
+  border-color: #ddd8d1;
+  background: #fffdfa;
+  box-shadow: 0 26px 76px rgba(23, 28, 34, 0.2);
+}
+
+.auth-tabs {
+  border-color: #e1ddd6;
+  background: #f5f2ed;
+}
+
+.auth-tabs button.is-active {
+  color: #5c6165;
+  background: #fffdfa;
+}
+
+.auth-form input {
+  border-color: #ddd8d1;
+  background: #fffefa;
+}
+
+@media (max-width: 560px) {
+  .brand-copy {
+    display: block !important;
+  }
+
+  .brand-copy strong {
+    font-size: 17px;
+  }
+
+  .explore-page-head h1 {
+    font-size: 29px;
+  }
+}
+
+
+
+
+
+

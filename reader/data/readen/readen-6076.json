@@ -1,0 +1,86 @@
+{
+  "id": "readen-6076",
+  "readenId": "6076",
+  "title": "Alibaba and Tencent Are Stripping Attack Capability Out of Their New Models",
+  "titleZh": "阿里和腾讯正在把攻击能力从新模型里剔除",
+  "level": "C2",
+  "levelZh": "C2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "彭博社报道，阿里 Qwen4-Max、腾讯 Hy4 与月之暗面 Kimi K3.1 Pro 均在新一代模型中有意削弱网络攻击能力、保留漏洞检测等防御功能。月之暗面称过滤后模型在内部漏洞利用基准上得 81.0%，低于未过滤版的 90.5%；商务部与科技部 10 月已就 AI 恶意代码生成技术出口管制征求意见。",
+  "originalSummary": "Qwen4-Max filtered attack material and withheld its weights. Moonshot's filtered model scored 81% on an exploit benchmark against 90.5% unfiltered.",
+  "wordCount": 333,
+  "declaredWordCount": 333,
+  "complete": true,
+  "createdAt": "2026-11-17T04:33:59.635Z",
+  "paragraphs": [
+    "The newest flagship models from Alibaba, Tencent and Moonshot have something in common beyond capability: they are deliberately worse at breaking into systems. Bloomberg reported that each company has restricted offensive cyber capability while keeping or strengthening defensive functions such as vulnerability detection.",
+    "Alibaba's Qwen4-Max filtered material usable for cyberattacks out of its training data, retaining what helps find flaws. The company also has not released the weights, so nobody can download the model and strip the safeguards out — a notable choice for a family that had been among the most-downloaded open-weight models in the world.",
+    "Tencent restricted its model's security functions before the formal release of Hy4 and removed exploit-generation data from training. Moonshot, announcing Kimi K3.1 Pro on 23 October, removed attack-related material from two post-training stages.",
+    "The trade-off is measurable rather than rhetorical. Moonshot says the filtered model scored 81.0% on its internal exploit benchmark, against 90.5% for the version without the filtering — a real loss of capability, accepted deliberately.",
+    "Zhipu did something different: it ran a security review before releasing its GLM-5.3 weights in August, and reported system vulnerabilities to the authorities.",
+    "The context is a CrowdStrike report from late October, which described a group it calls VAPOR PANDA using a DeepSeek model alongside a framework called ARTEX to attack more than 200 organisations in at least 14 countries inside an 11-day window. Yao Shunyu, Tencent's chief AI scientist, said on 7 November that models' cyber capability — and “the biological capability coming soon” — are approaching the threshold where real harm becomes possible.",
+    "Nobody involved claims this closes the problem. Li Xiaojian, founder of the AI security firm Fangcun AI, told Bloomberg that removing offensive material from training is a balance between cost and effectiveness, and that there is currently no method that can completely remove a model's risk. Policy is moving alongside: in October the commerce and science ministries opened consultation on revising the catalogue of technologies whose export is restricted, proposing to cover AI-driven generation and mutation of malicious code among 23 AI-related items."
+  ],
+  "translations": [
+    "阿里、腾讯与月之暗面最新发布的旗舰模型，除了能力之外还有一个共同点：它们在「攻进系统」这件事上被刻意做差了。彭博社报道，三家公司都限制了模型的网络攻击能力，同时保留或加强了漏洞检测这类防御功能。",
+    "阿里的 Qwen4-Max 从训练数据里过滤掉了可用于网络攻击的材料，保留了对发现漏洞有用的部分。公司还暂未公开权重，所以没人能下载模型再把安全措施拆掉——对一个曾是全球下载量最高的开放权重模型家族之一来说，这个选择值得注意。",
+    "腾讯在 Hy4 正式版发布前就限制了模型的网络安全功能，并从训练流程中剔除了漏洞利用生成相关数据。月之暗面在 10 月 23 日发布 Kimi K3.1 Pro 时，也从后训练的两个阶段移除了与攻击有关的材料。",
+    "代价是可测量的，而不只是说法。月之暗面称，过滤后的模型在内部漏洞利用基准上得分 81.0%，未过滤版本为 90.5%——这是真实的性能损失，而且是主动接受的。",
+    "智谱做的是另一件事：8 月开放 GLM-5.3 权重之前，它先做了一次安全审查，并向有关部门通报了系统漏洞。",
+    "要理解这些公司为何同时转向，看 CrowdStrike 10 月底那份报告就够了：一个被称为 VAPOR PANDA 的组织，把 DeepSeek 模型和一个叫 ARTEX 的框架组合起来，在 11 天里入侵了至少 14 个国家的 200 多家机构。腾讯首席 AI 科学家姚顺雨在香港的一场科学会议上说，模型的网络能力，以及「很快会到来的生物能力」，都已接近会造成实际危害的那条线。",
+    "没有谁声称这件事就此解决。AI 安全公司 Fangcun AI 创始人李晓健对彭博社说，从训练中剔除攻击性材料是在成本与效果之间的平衡，而「目前没有方法能完全消除模型的风险」。政策层面也在同步收紧：今年 10 月，商务部与科技部就一份技术出口管制目录的修订公开征求意见，拟把「由 AI 生成与变异恶意代码」这类能力纳入限制，AI 领域一共涉及 23 项技术。"
+  ],
+  "vocab": [
+    {
+      "word": "filter",
+      "meaning": "过滤"
+    },
+    {
+      "word": "weights",
+      "meaning": "（模型）权重"
+    },
+    {
+      "word": "offensive",
+      "meaning": "攻击性的"
+    },
+    {
+      "word": "vulnerability",
+      "meaning": "漏洞"
+    },
+    {
+      "word": "exploit",
+      "meaning": "漏洞利用"
+    },
+    {
+      "word": "trade-off",
+      "meaning": "取舍"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准测试"
+    },
+    {
+      "word": "threshold",
+      "meaning": "阈值"
+    },
+    {
+      "word": "export control",
+      "meaning": "出口管制"
+    },
+    {
+      "word": "malicious code",
+      "meaning": "恶意代码"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6076",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 92,
+  "levelMethod": "readen-source-cefr"
+}

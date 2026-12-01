@@ -1,0 +1,84 @@
+{
+  "id": "readen-4489",
+  "readenId": "4489",
+  "title": "South Korea Approves Fines for Google and Apple Over In-App Payment Rules",
+  "titleZh": "韩国批准对谷歌和苹果处以罚款，指其强制应用内支付",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "韩国媒体监管机构批准对谷歌和苹果合计罚款 637 亿韩元，认定两家公司强制开发者使用其应用内支付系统。此事延续了 2023 年该机构前身依据相关法律作出的处罚决定。",
+  "originalSummary": "Korea's media regulator has approved a combined 63.7 billion won in penalties against Google and Apple for forcing developers onto their in-app payment systems. The action follows a 2023 announcement under a law that made Korea the first country to ban mandatory in-app billing.",
+  "wordCount": 467,
+  "declaredWordCount": 467,
+  "complete": true,
+  "createdAt": "2026-10-28T10:31:35.441Z",
+  "paragraphs": [
+    "South Korea's media regulator has approved corrective orders and fines against Google and Apple for pushing developers onto their own in-app payment systems, in a case that tests the country's pioneering law on app store billing. The Korea Media and Communications Commission, known as the KMCC, cleared penalties of 42.9 billion won for Google and 20.8 billion won for Apple, or 63.7 billion won in total, according to people familiar with the matter. Its plenary session endorsed the measures on the grounds that both companies violated the Telecommunications Business Act, and an official said the parties were not in disagreement.",
+    "The billing arrangements at issue are narrow in scope but lucrative in effect. Developers selling digital goods inside an app had to process the transaction through Apple's or Google's own payment system rather than one they operated themselves, and the two companies take a commission that can reach 30 percent depending on a developer's revenue. In practice, that left developers with no straightforward way to route a purchase through a checkout they ran. The charge has long drawn complaints from developers who argue the cost is too steep.",
+    "The legal foundation dates to 2021, when Korea amended the Telecommunications Business Act to outlaw forced in-app payment, becoming the first country to write such a ban into law. The statute gave the regulator power to fine an app store operator up to 3 percent of the revenue connected to the conduct, a ceiling that in principle scales with the size of the business rather than being fixed in advance.",
+    "Google later changed its policy to let developers offer third-party in-app payment, a concession that critics say has changed little in practice. Even when purchases are routed through an outside provider, developers still carry additional costs, including fees charged by Korean payment gateways, so the economics of selling inside an app remain largely the same. The dispute therefore turns less on whether Google offers an alternative than on what that alternative ultimately costs.",
+    "The penalty has been a long time coming. In October 2023 the Korea Communications Commission, the predecessor of the KMCC, said it would fine Google 42 billion won and Apple 21 billion won under the same law, and summoned representatives from both companies' headquarters to hear their views. The figures approved now are close to those earlier numbers but not identical: Google's has edged up, while Apple's has slipped slightly.",
+    "The decision is an early test of whether the law has teeth. The penalties are administrative fines rather than criminal sanctions, and their practical effect rests on the corrective orders issued alongside them, which tell the companies what they must change in how apps are sold. Whether the two treat those orders as a serious constraint, and whether the regulator presses for compliance, will shape how the world's first statute of its kind is judged."
+  ],
+  "translations": [
+    "韩国媒体监管机构已批准针对谷歌和苹果的整改命令与罚款，理由是两家公司强迫开发者使用其自家的应用内支付系统，这一案件也成为对韩国相关开创性法律的一次检验。韩国广播媒体通信委员会（KMCC）批准对谷歌罚款 429 亿韩元、对苹果罚款 208 亿韩元，合计 637 亿韩元，消息来自多名知情人士。该委员会全体会议以两家公司违反《电信事业法》为由通过了上述措施，一名官员表示各方对此没有分歧。",
+    "此次争议所涉的计费安排范围有限，收益却很可观。在应用内销售数字商品的开发者必须通过苹果或谷歌自己的支付系统完成交易，而不能使用自己运营的支付渠道；两家公司则按开发者收入情况抽取最高可达 30% 的佣金。这在实际上让开发者没有一条顺畅的路子把交易导到自己经营的结算环节。这项收费长期以来引发开发者不满，他们认为成本过高。",
+    "法律基础可追溯到 2021 年。当年韩国修订《电信事业法》，禁止强制使用应用内支付，成为全球首个将此类禁令写入法律的国家。该法赋予监管机构权力，可对应用商店运营商处以最高相当于相关收入 3% 的罚款，这一上限原则上随业务规模浮动，而非事先固定的数额。",
+    "此后谷歌修改政策，允许开发者接入第三方应用内支付，但批评人士认为这一让步在实际中收效甚微。即便交易经由外部服务商处理，开发者仍需承担额外成本，包括向韩国本土支付网关缴纳的费用，因此在应用内销售的经济账基本没有变化。争议的焦点因此不在于谷歌是否提供了替代方案，而在于这个替代方案最终要付出多少代价。",
+    "这项处罚由来已久。2023 年 10 月，作为 KMCC 前身的韩国广播通信委员会表示，将依据同一法律对谷歌罚款 420 亿韩元、对苹果罚款 210 亿韩元，并传唤两家公司总部代表听取意见。如今获批的金额与当时的数字接近但并不相同：谷歌的略有上升，苹果的则小幅下降。",
+    "这一决定是对该法律是否真正有力的一次早期检验。上述处罚属于行政罚款，而非刑事制裁，其实际效果取决于随罚款一同下达的整改命令，也就是要求两家公司改变应用销售方式的具体指令。两家公司是否把这些命令当作硬性约束，监管机构又是否会持续追责，将影响外界如何评价这部全球首部同类法律。"
+  ],
+  "vocab": [
+    {
+      "word": "corrective orders",
+      "meaning": "整改命令；纠正令"
+    },
+    {
+      "word": "plenary",
+      "meaning": "全体出席的；全体会议的"
+    },
+    {
+      "word": "commission",
+      "meaning": "佣金；抽成"
+    },
+    {
+      "word": "steep",
+      "meaning": "（价格）过高的"
+    },
+    {
+      "word": "outlaw",
+      "meaning": "宣布…非法；取缔"
+    },
+    {
+      "word": "statute",
+      "meaning": "法规；成文法"
+    },
+    {
+      "word": "concession",
+      "meaning": "让步；妥协"
+    },
+    {
+      "word": "gateway",
+      "meaning": "支付网关"
+    },
+    {
+      "word": "ceiling",
+      "meaning": "上限"
+    },
+    {
+      "word": "compliance",
+      "meaning": "合规；遵从"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4489",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.4,
+  "levelMethod": "readen-source-cefr"
+}

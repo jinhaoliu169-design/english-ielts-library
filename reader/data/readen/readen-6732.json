@@ -1,0 +1,84 @@
+{
+  "id": "readen-6732",
+  "readenId": "6732",
+  "title": "Geologists Found Asia's Oldest Rock in Hebei, 3.95 Billion Years Old",
+  "titleZh": "河北发现亚洲最古老岩石，39.5 亿年",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国地质科学院万渝生团队在《自然》发表成果：河北冀东发现 39.5 亿年奥长花岗质片麻岩，为我国乃至亚洲已知最古老岩石、全球第二古老。研究认为 39.5 亿年前或已存在俯冲构造活动，并为冥古宙地幔亏损提供直接证据；我国最古老岩石记录因此前推 1.5 亿年。",
+  "originalSummary": "It is the second oldest rock on Earth, 50 million years behind a Canadian sample. Its chemistry suggests surface water was being pulled deep underground.",
+  "wordCount": 326,
+  "declaredWordCount": 326,
+  "complete": true,
+  "createdAt": "2026-11-21T00:31:58.585Z",
+  "paragraphs": [
+    "Geologists in China have found a rock that formed 3.95 billion years ago, in the Jidong area of Hebei province. It is the oldest rock known in China and in Asia, and the second oldest found anywhere on Earth.",
+    "A team led by Wan Yusheng at the Institute of Geology, part of the Chinese Academy of Geological Sciences, published the work in Nature. The sample is a trondhjemitic gneiss from a newly described body of rock called the Shimen complex.",
+    "The Earth formed about 4.5 billion years ago, but very little of its first few hundred million years survives. Rocks that old have usually been recycled, melted or crushed. Finding a sample that still carries its original chemistry is rare, which is why this one matters. Until now the oldest known rock was the Acasta gneiss in Canada, at about four billion years.",
+    "The team dated the sample with the uranium-lead method on zircon crystals, which gives 3.95 billion years. That pushes China's oldest-rock record back by 150 million years and closes the gap with the Canadian sample to 50 million.",
+    "The chemistry answers two questions that have been open for a long time. The first is when plate movement of some kind began. Analysis of the rock suggests its source material had come into contact with surface water before being carried to a depth of about 50 kilometres, where it partly melted under high pressure and lower temperature. So 3.95 billion years ago, the planet already had a mechanism for pushing surface material into its interior — earlier than some researchers had argued.",
+    "The second is when the mantle and the crust went their separate ways. That question is hard to settle, because evidence of it is rarely preserved in the hafnium isotopes of zircon. This find indicates the mantle was already markedly depleted by 4.3 billion years ago. In plain terms, lighter material had begun floating up to form the crust, and heavier material had stayed below, earlier than many studies had assumed."
+  ],
+  "translations": [
+    "中国的地质学家在河北冀东地区发现了一块形成于 39.5 亿年前的岩石。这是中国乃至亚洲已知最古老的岩石，也是全球第二古老的一块。",
+    "中国地质科学院地质研究所万渝生研究员带领的团队把这项成果发表在《自然》上。样本是一块奥长花岗质片麻岩，来自一个新命名的岩体——石门杂岩。",
+    "地球大约形成于 45 亿年前，但它最初几亿年的记录极少能留到今天。那么古老的岩石通常已经被重新熔融或挤压。能找到一块仍保留原始化学特征的样本很罕见，这也是它的意义所在。此前的纪录保持者是加拿大的 Acasta 片麻岩，约 40 亿年。",
+    "团队用锆石的铀—铅法测定它的年龄，得到 39.5 亿年。这把中国最古老岩石的纪录往前推了 1.5 亿年，与那块加拿大样本的差距缩小到 5000 万年。",
+    "它的化学特征回答了两个长期悬而未决的问题。第一个是某种形式的板块运动何时开始。对这块岩石的分析表明，它的原始物质曾接触过地表水，随后被带到约 50 公里深处，在那里于高压、较低温度下发生部分熔融。也就是说，39.5 亿年前，这颗行星已经有了把地表物质送进内部的机制——比一些研究者原先认为的更早。",
+    "第二个是地幔与地壳何时分家。这个问题很难有定论，因为相关证据很少保留在锆石的铪同位素里。这次发现表明，早在 43 亿年前地幔就已明显亏损。用白话说：较轻的物质已经开始上浮形成地壳，较重的留在下面，而这一过程开始得比许多研究设想的更早。"
+  ],
+  "vocab": [
+    {
+      "word": "gneiss",
+      "meaning": "片麻岩"
+    },
+    {
+      "word": "sample",
+      "meaning": "样本"
+    },
+    {
+      "word": "date",
+      "meaning": "测定年代"
+    },
+    {
+      "word": "zircon",
+      "meaning": "锆石"
+    },
+    {
+      "word": "mantle",
+      "meaning": "地幔"
+    },
+    {
+      "word": "crust",
+      "meaning": "地壳"
+    },
+    {
+      "word": "subduction",
+      "meaning": "俯冲"
+    },
+    {
+      "word": "melt",
+      "meaning": "熔融"
+    },
+    {
+      "word": "preserve",
+      "meaning": "保存"
+    },
+    {
+      "word": "depleted",
+      "meaning": "亏损的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6732",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 38.2,
+  "levelMethod": "readen-source-cefr"
+}

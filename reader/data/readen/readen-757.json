@@ -1,0 +1,86 @@
+{
+  "id": "readen-757",
+  "readenId": "757",
+  "title": "Elvis Rights Holder Sues Anthropic Over Songs Used to Train Claude",
+  "titleZh": "猫王歌曲版权方起诉 Anthropic，指其用作品训练 Claude",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "管理“猫王”埃尔维斯·普雷斯利作品商业版权的正宗品牌集团起诉 Anthropic，指控其未经许可用 274 首歌曲训练模型，索赔约 4100 万美元。这起由艺人作品管理方直接提起的诉讼，可能为 AI 开发商能取用多少既有音乐定下基准。",
+  "originalSummary": "The company that manages the commercial rights to Elvis Presley's catalog has accused Anthropic of training its models on 274 of his songs without permission. The suit, which seeks about $41 million, may set a benchmark for how much existing music AI developers can absorb.",
+  "wordCount": 431,
+  "declaredWordCount": 431,
+  "complete": true,
+  "createdAt": "2026-10-26T00:30:30.870Z",
+  "paragraphs": [
+    "The company that controls the rights to Elvis Presley's music is suing Anthropic, accusing the AI developer of training its models on 274 of the singer's songs without permission. The suit, filed in court late last week, asks for $150,000 per track — about $41 million in total. It is one of the first major cases brought directly by the custodian of a famous artist's catalog rather than by record labels.",
+    "The plaintiff is Authentic Brands Group, which manages the commercial rights to Presley's recordings along with the licensing of his name and likeness. Its complaint targets Claude, Anthropic's family of AI models. Music has already drawn copyright suits from the Recording Industry Association of America and from Sony, Universal and Warner, but those came from the corporate side of the business. A case brought by the keeper of an artist's catalog is a different matter, and its outcome could set a benchmark for how much existing music AI developers may take in.",
+    "The complaint alleges that Claude could, from its inception, produce infringing material drawn from nearly every song in the catalogs available online. It names three Presley recordings among the 274 at issue: \"Can't Help Falling in Love,\" \"All Shook Up\" and \"A Little Less Conversation.\" The plaintiffs argue that such output is not incidental to the model but a direct consequence of training it on protected work.",
+    "Richard Busch, the lead lawyer for the plaintiffs, framed the case as a defense of property rights. The defendant's entire business model, he wrote in the complaint, rests on copyright infringement on an unprecedented scale.",
+    "The complaint also attacks Anthropic's safeguards. It says the company put filters in place to limit infringing musical output only after it had been caught, that those filters work poorly, and that the company knew they could not stop the model from producing such material. On that basis the plaintiffs describe the conduct as willful and continuing.",
+    "The technology behind AI music is simple in outline. Systems analyze enormous numbers of recordings to learn timbre, structure and style, then let users generate new tracks from text or voice prompts. That is exactly what worries musicians: their work and their voices becoming raw material without consent, and machine-made tracks crowding human songwriting out of the market.",
+    "Those fears are no longer hypothetical. Some AI bots already impersonate living singers on streaming services. Last week Spotify said it had removed about 50 million low-quality AI tracks from its recommendation feeds over the past year — a figure that suggests the volume problem has arrived already, whatever the courts eventually decide about the rights behind it."
+  ],
+  "translations": [
+    "控制“猫王”埃尔维斯·普雷斯利音乐版权的公司正在起诉 Anthropic，指控这家 AI 开发商未经许可就用 274 首普雷斯利的歌曲训练模型。诉状于上周晚些时候提交至法院，要求按每首歌 15 万美元赔偿，总额约 4100 万美元。这也是首批由某位知名艺人作品的管理方直接提起、而非由唱片公司发起的重大诉讼之一。",
+    "原告是正宗品牌集团（Authentic Brands Group），它既经营普雷斯利录音的商业权利，也负责其姓名与肖像的授权。诉状针对的是 Anthropic 旗下的 Claude 系列模型。音乐领域此前已经招来美国唱片业协会以及索尼、环球、华纳的版权诉讼，但那些案子出自产业的资本一侧；由一家艺人作品库的看护者提起的诉讼则是另一回事，判决结果可能为此后 AI 开发商能取用多少既有音乐划定基准。",
+    "诉状称，Claude 从诞生之初就能生成侵权内容，取材覆盖互联网上几乎每一座曲库中的作品。在涉案的 274 首歌曲中，诉状点出了三首普雷斯利的录音：《情不自禁爱上你》《神魂颠倒》和《少一点交谈》。原告主张，这类输出并非模型的偶然副作用，而是在受保护作品上训练的必然结果。",
+    "原告首席律师理查德·布施把这起案件定位为对财产权的捍卫。他在诉状中写道，被告的整套商业模式建立在规模空前的版权侵权之上。",
+    "诉状同时抨击了 Anthropic 的防护措施。它指出，公司是在被发现之后才设置拦截侵权音乐输出的过滤器，这些过滤器效果不佳，而公司明知它们无法阻止模型继续产出此类内容。据此，原告将这一行为定性为明知故犯且持续进行。",
+    "AI 音乐背后的技术在轮廓上并不复杂。系统分析海量录音，学习音色、结构与风格，再让用户通过文字或语音提示生成新曲目。这正是音乐人担忧之处：自己的作品与声音在未获同意的情况下成为原料，机器批量产出的曲目则把人类创作挤出市场。",
+    "这些担忧已不再是假设。一些 AI 机器人已经在流媒体平台上模仿在世的歌手。上周 Spotify 表示，过去一年里它已从推荐流中下架约 5000 万首低质 AI 曲目——这个数字说明，无论法院最终如何界定其背后的权利，数量上的冲击已经到来。"
+  ],
+  "vocab": [
+    {
+      "word": "catalog",
+      "meaning": "作品库；曲库"
+    },
+    {
+      "word": "likeness",
+      "meaning": "肖像；外貌形象"
+    },
+    {
+      "word": "complaint",
+      "meaning": "起诉状；控告"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准；衡量标准"
+    },
+    {
+      "word": "alleges",
+      "meaning": "（未经证实地）指控，声称"
+    },
+    {
+      "word": "infringing",
+      "meaning": "侵权的"
+    },
+    {
+      "word": "unprecedented",
+      "meaning": "史无前例的；空前的"
+    },
+    {
+      "word": "safeguards",
+      "meaning": "防护措施；保障机制"
+    },
+    {
+      "word": "willful",
+      "meaning": "故意的；明知故犯的"
+    },
+    {
+      "word": "impersonate",
+      "meaning": "冒充；模仿（他人的身份）"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/757",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.6,
+  "levelMethod": "readen-source-cefr"
+}

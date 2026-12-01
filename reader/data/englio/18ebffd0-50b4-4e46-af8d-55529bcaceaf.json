@@ -1,0 +1,24 @@
+{
+  "id": "18ebffd0-50b4-4e46-af8d-55529bcaceaf",
+  "title": "Experts Warn Attacking Iran's Nuclear Program Could Backfire",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "政治",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://englio.ai/article/18ebffd0-50b4-4e46-af8d-55529bcaceaf",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "本文探讨了美国前总统特朗普以伊朗核武器计划为借口攻击伊朗的合理性，并引述专家观点指出伊朗可能并未拥有结构化核武器计划，同时警告军事打击可能反而会刺激伊朗发展核武器。",
+  "wordCount": 102,
+  "declaredWordCount": 98,
+  "complete": true,
+  "createdAt": "2026-03-19T02:20:46.473504+00:00",
+  "paragraphs": [
+    "Among the many justifications Donald Trump has presented for the US and Israel attacking Iran has been the supposedly imminent threat posed by its nuclear weapons programme. But how close was the country really to developing an atomic weapon? Ian Sample hears from Kelsey Davenport, the director of non-proliferation policy at the Arms Control Association. She sets out why many experts don’t believe the country even had a structured nuclear weapons programme, and explains what she thinks the impact of the war could be on nuclear proliferation around the world.",
+    "Attacking Iran’s nuclear programme could drive it towards a bomb, experts warn"
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 24.73,
+  "levelMethod": "full-text-cefr-v1"
+}

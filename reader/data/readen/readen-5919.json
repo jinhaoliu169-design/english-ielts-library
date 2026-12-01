@@ -1,0 +1,84 @@
+{
+  "id": "readen-5919",
+  "readenId": "5919",
+  "title": "Rimac Built 71 Neveras, Well Short of 150, and Calls the Car a Success",
+  "titleZh": "Rimac 只造出 71 辆 Nevera、不到计划的一半，却称它成功了",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Rimac 宣布 Nevera 停产：2022 年交付至今共生产 71 辆（标准版 51 辆、Nevera R 20 辆），远低于 2018 年计划的 150 辆。创始人里马克称它已是全球销量最高的电动超跑，并催生了布加迪 Tourbillon 与自有工厂。",
+  "originalSummary": "It planned 150 and built 71. The founder says it is the best-selling electric supercar, and that without it there would be no Tourbillon and no factory.",
+  "wordCount": 280,
+  "declaredWordCount": 280,
+  "complete": true,
+  "createdAt": "2026-11-12T10:31:52.361Z",
+  "paragraphs": [
+    "Rimac is ending production of the Nevera, its electric hypercar. The final ten Nevera R cars are being built now and should reach their owners by the end of the year; after that, the line stops.",
+    "Mate Rimac, the company's founder and chief executive, said on Instagram that 71 cars have been made since deliveries began in 2022 — 51 of the standard Nevera and 20 of the more powerful R. When the concept that became the Nevera was shown in 2018, the plan was 150.",
+    "He does not treat the shortfall as a failure. It is, he said, still quite an achievement: the best-selling electric supercar in the world. Without it there would be no Tourbillon, the Bugatti the group now builds, and no factory. It has done its job.",
+    "The numbers it established were the point at the time. The 2018 C Two concept promised four electric motors, 1,914 horsepower and 0–60 mph in 1.85 seconds. The production Nevera, revealed in 2021, reached 258 mph (415 km/h) and covered the quarter mile in 9.1 seconds. The R raised output to 2,107 horsepower, cut 0–60 to 1.74 seconds, and quoted a quarter mile of 8.23.",
+    "The company has long since outgrown the car. Rimac Technology supplies electric vehicle components to other manufacturers; the group holds a significant stake in Bugatti Rimac, the 2021 joint venture whose Tourbillon pairs three electric motors with a naturally aspirated V16 and 1,800 horsepower; and it runs Verne, a robotaxi project launched in 2024 that began operating earlier this year.",
+    "Which is why the end of the Nevera reads less like a retreat than a graduation. A car built to prove that a small Croatian firm could out-engineer the industry did exactly that, in 71 units, and paid for the industrial base that came after it."
+  ],
+  "translations": [
+    "Rimac 即将结束旗下电动超跑 Nevera 的生产。最后十辆 Nevera R 正在制造，预计今年年底前交付车主；此后产线关闭。",
+    "公司创始人兼 CEO 马特·里马克在 Instagram 上说，自 2022 年开始交付以来共生产 71 辆——标准版 Nevera 51 辆，性能更强的 R 版 20 辆。而 2018 年那台后来演变成 Nevera 的概念车亮相时，计划是 150 辆。",
+    "他并不把这当成失败。他说，这仍是一项了不起的成就：全球销量最高的电动超跑。没有它，就没有今天这座工厂，也没有集团如今在造的布加迪 Tourbillon。它已经完成了自己的使命。",
+    "它当年立下的数字，本身才是重点。2018 年的 C Two 概念车承诺四台电机、1914 马力、0–60 英里/小时 1.85 秒。2021 年亮相的量产版 Nevera 极速达 258 英里/小时（415 公里/小时），四分之一英里 9.1 秒。R 版把功率提到 2107 马力，0–60 缩短到 1.74 秒，四分之一英里报出 8.23 秒。",
+    "公司早已不止于这一台车。Rimac Technology 向其他厂商供应电动车零部件；集团持有 2021 年成立的合资公司 Bugatti Rimac 的重要股权，其 Tourbillon 用三台电机配一台自然吸气 V16，综合输出 1800 马力；它还运营着 2024 年发布、今年早些时候开始运行的自动驾驶出租车项目 Verne。",
+    "所以 Nevera 的停产，读起来不像撤退，更像毕业。一台用来证明「一家克罗地亚小公司能比整个行业更会造车」的车，确实做到了——用 71 辆，并把后面那套工业基础的钱挣了出来。"
+  ],
+  "vocab": [
+    {
+      "word": "hypercar",
+      "meaning": "超级跑车"
+    },
+    {
+      "word": "shortfall",
+      "meaning": "缺口；未达标"
+    },
+    {
+      "word": "quarter mile",
+      "meaning": "四分之一英里（直线加速）"
+    },
+    {
+      "word": "naturally aspirated",
+      "meaning": "自然吸气的"
+    },
+    {
+      "word": "joint venture",
+      "meaning": "合资企业"
+    },
+    {
+      "word": "stake",
+      "meaning": "股份"
+    },
+    {
+      "word": "production line",
+      "meaning": "产线"
+    },
+    {
+      "word": "output",
+      "meaning": "输出功率"
+    },
+    {
+      "word": "outgrow",
+      "meaning": "超越；不再局限于"
+    },
+    {
+      "word": "graduation",
+      "meaning": "毕业；进阶"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5919",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 32.3,
+  "levelMethod": "readen-source-cefr"
+}

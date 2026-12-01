@@ -1,0 +1,118 @@
+{
+  "id": "readen-6012",
+  "readenId": "6012",
+  "title": "Ethnic minority groups in Wales four times more likely to be target of police facial scans",
+  "titleZh": "威尔士少数族裔被警方人脸扫描的可能性是白人的四倍",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/15/ethnic-minorities-wales-police-facial-scans-data",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "独家：南威尔士警方数据显示，2025 年被选中扫描的对象中有 24% 是 BAME（黑人、亚裔及其他少数族裔）人士，而该群体仅占总人口的 7%。",
+  "originalSummary": "Exclusive: South Wales police figures show BAME people accounted for 24% of selected scans in 2025, despite being 7% of population",
+  "wordCount": 934,
+  "declaredWordCount": 939,
+  "complete": true,
+  "createdAt": "2026-11-15T14:00:17.000Z",
+  "paragraphs": [
+    "Ethnic minority people are four times more likely than their white counterparts to be chosen for some police facial scans, according to official data, sparking warnings of racial bias.",
+    "Internal figures released by South Wales police revealed that 24% of people selected by police for facial recognition checks were from ethnic minorities, despite this group making up only 7% of the area’s total population.",
+    "The force polices Wales’s largest cities – Cardiff and Swansea – and has pioneered several versions of AI-enabled facial recognition technology. The latest figures relate to police officers capturing a person’s face with a smartphone and running the image through an algorithm called “Neoface” to match it against custody mugshots and other face databases. Most scans are made because people are suspected of crimes.",
+    "Civil liberties campaigners called the ethnicity figures “alarming”. The force said they raised “concerns about disproportionality” and that it was reviewing its approach.",
+    "The data relates to a full year of use in 2025 and was obtained under the Freedom of Information Act and shared with the Guardian. Even when compared with arrest data for the police area, in which 11% of people arrested are from ethnic minorities, the face-scan figures appear disproportionate.",
+    "South Wales is one of the first UK constabularies to routinely use this “officer-initiated facial recognition” (OIFR) technology, which aims to identify suspects, wanted criminals and missing people who decline to give their details when challenged as well as people who are found unconscious, uncommunicative or dead. A similar system is being trialled by the Metropolitan police in London and has also been tested in Liverpool.",
+    "Critics have called facial recognition tools “Orwellian” and there have been repeated concerns about algorithmic bias putting ethnic minorities at greater risk of wrongful arrest.",
+    "Last week, the police watchdog warned that innocent people, especially from ethnic minorities, remained at risk of wrongful arrest if police treated inaccurate retrospective facial recognition data as evidence.",
+    "But advocates – including the home secretary, Shabana Mahmood – believe facial recognition is the biggest breakthrough for catching criminals since fingerprints and DNA matching.",
+    "Other versions of the technology include live facial recognition cameras directed from marked vans and cameras fixed to lamp-posts, like those piloted in Croydon between October 2025 and March 2026, which led to 173 arrests, including of rape, kidnap and sexual assault suspects.",
+    "Related: Scanned, tackled, arrested: how live facial recognition was piloted on the streets of Croydon",
+    "“This data shows that intrusive biometric tools are being used to disproportionately target minority communities,” said Jake Hurfurt, the head of research and investigations at Big Brother Watch, a civil liberties campaign that obtained the figures.",
+    "“It is alarming that non-white people have been subject to face scans at a much higher rate than would be expected either by the region’s demography or the makeup of people arrested in the region.”",
+    "Aliya Mohammed, the chief executive of Race Equality First, a Cardiff-based anti-discrimination organisation, said the figures raised “serious concerns about racial disproportionality”.",
+    "“Facial recognition is not neutral because it uses AI,” she said. “If existing biases influence who is stopped and scanned, technology can reinforce and even amplify inequality.”",
+    "Alvi Choudhury, 26, who was arrested in February for a burglary in a city he had never visited after police face-scanning software confused him with another person of south Asian heritage on a custody database, said it was “very concerning” that ethnic minorities were being disproportionately scanned.",
+    "“The police are under pressure to solve crimes and they are over-reliant on these AI tools,” he said. “They shouldn’t be arresting people based on the AI tools alone.”",
+    "He remained worried AI systems were not trained on enough ethnic minority faces to ensure the number of false positives was no greater than for white people.",
+    "According to the data for 2025, South Wales police officers initiated face scans of 257 adults and 14 children, including two under-10s.",
+    "More than half were suspected of a crime, being unlawfully at large or breaching bail conditions. The next most common reasons were because officers believed the person posed a risk of harm to themselves or others – such as stalkers or sex offenders.",
+    "In about one in 10 cases, a scan was initiated for a suspected missing person while the technology was used to identify a dead person about once a fortnight.",
+    "In many of the cases, the scan failed to deliver a match or the subject agreed to share their identity. Where a match was made, arrests followed in 48% of cases and no further action resulted in a third of cases.",
+    "A spokesperson for South Wales police said: “We recognise the figures raise concerns about disproportionality. The number of OIFR searches remains relatively small, and the use of the technology is in its infancy.",
+    "“That said, each deployment is based on the individual circumstances that officers are dealing with at that time and is subject to supervisory and force-wide scrutiny.”",
+    "They said the force would “continue to review our approach through our established governance processes, which also include input from independent advisory groups and external scrutiny panels” and added: “Where opportunities for learning or improvement are identified, we will take appropriate action.”",
+    "Earlier this month, the Home Office announced a new facial recognition watchdog with the power to stop police forces using the technology if they fail to follow rules and new laws in the police reform bill, including a duty for the use of face scans to be intelligence-led and proportionate.",
+    "The Home Office said decisions on the operational use of facial recognition were matters for the police, but they must comply with equality, human rights and data protection laws and its use must be necessary, proportionate and fair."
+  ],
+  "translations": [
+    "官方数据显示，少数族裔被警方选中进行某些人脸扫描的可能性是白人的四倍，这引发了人们对种族偏见的警告。",
+    "南威尔士警方公布的内部数据显示，被警方选中进行人脸识别检查的人中有 24% 来自少数族裔，而该群体仅占该地区总人口的 7%。",
+    "该警队负责威尔士最大两座城市——Cardiff 和 Swansea——的治安，并率先试用了多个版本的人工智能人脸识别技术。最新数据涉及的是警员用智能手机拍摄人脸，再把图像输入一个名为“Neoface”的算法，与拘留所嫌犯照和其他面部数据库进行比对。大多数扫描是因为当事人涉嫌犯罪。",
+    "公民自由活动人士称这些族裔数据“令人震惊”。该警队表示，这些数据引发了对“比例失调”的担忧，警队正在审视自身做法。",
+    "这些数据涵盖 2025 年全年的使用情况，是依据《信息自由法》获取并提供给《卫报》的。即使与该警区的逮捕数据相比——被捕者中有 11% 来自少数族裔——人脸扫描的数字仍然显得比例失衡。",
+    "南威尔士是英国最早常规使用这种“警员发起式人脸识别”（OIFR）技术的警队之一。该技术旨在识别嫌疑人、通缉犯、被盘查时拒绝透露身份的失踪者，以及被发现时失去意识、无法交流或已经死亡的人。伦敦大都会警察局正在试用类似系统，Liverpool 也测试过。",
+    "批评者称人脸识别工具是“奥威尔式的”，外界也一再担忧算法偏见会让少数族裔面临更高的被错误逮捕风险。",
+    "上周，警方监督机构警告说，如果警方把不准确的追溯式人脸识别数据当作证据，无辜者——尤其是少数族裔——仍会面临被错误逮捕的风险。",
+    "但支持者——包括内政大臣 Shabana Mahmood——认为，人脸识别是自指纹和 DNA 比对以来在抓捕罪犯方面最大的突破。",
+    "该技术的其他版本包括由涂装警车操控的实时人脸识别摄像头，以及固定在路灯杆上的摄像头，例如 2025 年 10 月至 2026 年 3 月在 Croydon 试点的那些，共导致 173 人被捕，其中包括强奸、绑架和性侵嫌疑人。",
+    "相关报道：被扫描、被拦截、被逮捕：实时人脸识别如何在 Croydon 街头试点",
+    "“这些数据表明，侵入性的生物识别工具正被过度地用于针对少数族裔社区，”Big Brother Watch 的研究与调查主管 Jake Hurfurt 说。这个公民自由运动组织获取了上述数据。",
+    "“非白人族群遭受人脸扫描的比例，远高于按该地区人口结构或被捕者构成所能预期的水平，这令人震惊。”",
+    "总部位于 Cardiff 的反歧视组织 Race Equality First 首席执行官 Aliya Mohammed 表示，这些数据引发了对“种族比例失调的严重担忧”。",
+    "“人脸识别并不中立，因为它使用人工智能，”她说，“如果既有的偏见影响了谁被拦下、谁被扫描，技术就会强化甚至放大不平等。”",
+    "26 岁的 Alvi Choudhury 今年 2 月因一起发生在他从未去过的城市的入室盗窃案被捕，原因是警方的人脸扫描软件把他误认成了拘留数据库中另一名南亚裔人士。他说，少数族裔被过度扫描“非常令人担忧”。",
+    "“警方破案压力很大，于是过度依赖这些人工智能工具，”他说，“他们不该仅凭人工智能工具就抓人。”",
+    "他仍然担心，人工智能系统没有用足够多的少数族裔人脸进行训练，无法确保误报数量不高于白人。",
+    "根据 2025 年的数据，南威尔士警员对 257 名成年人和 14 名儿童发起了人脸扫描，其中包括两名 10 岁以下儿童。",
+    "其中超过一半的人涉嫌犯罪、非法在逃或违反保释条件。其次最常见的原因是，警员认为当事人对自己或他人构成伤害风险——例如跟踪狂或性犯罪者。",
+    "大约每 10 起案例中有 1 起是为疑似失踪者发起扫描，而该技术大约每两周被用于辨认一名死者。",
+    "在许多案例中，扫描未能匹配成功，或者当事人同意透露身份。在匹配成功的案例中，48% 随后实施了逮捕，三分之一的案例最终未采取进一步行动。",
+    "南威尔士警方的一位发言人说：“我们认识到这些数据引发了对比例失调的担忧。OIFR 检索的数量仍然相对较少，这项技术的使用还处于起步阶段。",
+    "“话虽如此，每一次使用都基于警员当时面对的具体情况，并接受上级和全警队的审查。”",
+    "他们说，警队将“通过既有的治理程序继续审视我们的做法，这些程序也包括独立咨询小组和外部监督委员会的意见”，并补充说：“一旦发现学习或改进的机会，我们会采取适当行动。”",
+    "本月早些时候，内政部宣布设立一个新的人脸识别监管机构。若警队不遵守相关规定以及警务改革法案中的新法律，该机构有权叫停其使用这项技术。这些新法律包括要求人脸扫描的使用必须以情报为导向并保持适度。",
+    "内政部表示，人脸识别的具体使用决定属于警方职权范围，但警方必须遵守平等、人权和数据保护方面的法律，且使用必须必要、适度且公平。"
+  ],
+  "vocab": [
+    {
+      "word": "counterpart",
+      "meaning": "对应者"
+    },
+    {
+      "word": "pioneer",
+      "meaning": "开创"
+    },
+    {
+      "word": "campaigner",
+      "meaning": "活动人士"
+    },
+    {
+      "word": "disproportionality",
+      "meaning": "比例失衡"
+    },
+    {
+      "word": "trial",
+      "meaning": "试用"
+    },
+    {
+      "word": "watchdog",
+      "meaning": "监管机构"
+    },
+    {
+      "word": "amplify",
+      "meaning": "放大"
+    },
+    {
+      "word": "infancy",
+      "meaning": "初期"
+    }
+  ],
+  "author": "Robert Booth UK technology editor",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/15/ethnic-minorities-wales-police-facial-scans-data",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6012",
+  "levelScore": 75.9,
+  "levelMethod": "readen-source-cefr"
+}

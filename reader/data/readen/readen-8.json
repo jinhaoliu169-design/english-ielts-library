@@ -1,0 +1,86 @@
+{
+  "id": "readen-8",
+  "readenId": "8",
+  "title": "Data Centers Nearly Double Wholesale Power Prices on America's Largest Grid",
+  "titleZh": "数据中心负荷推升美国最大电网批发电价近一倍",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国最大电网PJM的批发电价一年内从每兆瓦时77.78美元涨至136.53美元，独立市场监测机构将矛头指向数据中心用电需求，并警告对用户的冲击已难以逆转。",
+  "originalSummary": "Wholesale power prices on PJM's grid rose from $77.78 to $136.53 per megawatt-hour in a year, and the market's independent monitor blames data center demand, warning that the damage to consumers may already be irreversible.",
+  "wordCount": 414,
+  "declaredWordCount": 414,
+  "complete": true,
+  "createdAt": "2026-05-17T15:06:23.562Z",
+  "paragraphs": [
+    "Wholesale electricity prices on America's largest power grid nearly doubled over the past year, and the independent monitor that watches the market is blunt about the culprit: data centers.",
+    "In a report on PJM Interconnection, the regional grid organization that serves Pennsylvania, New Jersey and Maryland, Monitoring Analytics said the price of a megawatt-hour rose from $77.78 a year earlier to $136.53. The firm traced the increase to a surge in demand from data centers and to what it called PJM's failure to keep up.",
+    "The effects on ordinary customers are severe and, in the monitor's view, largely permanent. It warned that the higher bills have already inflicted damage that cannot be undone, and that prices will climb further in the near term unless the strain created by data center load is addressed.",
+    "The criticism is easy to understand. In 2022, just as the data center construction boom was gathering pace, PJM stopped accepting applications from new generation projects, citing a backlog that stretched back years. The queue has only recently reopened, while demand from data centers kept soaring. Northern Virginia, a region packed with large data centers, sits inside PJM's territory.",
+    "Beneath the price shock lies a deeper problem. The American grid was not built for the electricity demands of an artificial intelligence economy, and the gap between what the system can deliver and what industry wants to consume keeps widening. Without the extra load from data centers, Monitoring Analytics argued, the capacity market — the mechanism that pays generators to stay available — would not be nearly so tight. The report adds that PJM's generating capacity can no longer cover the needs of large data centers, and that the shortfall is unlikely to be closed in the foreseeable future.",
+    "The monitor also faulted PJM's governance, saying its decisions lack transparency and that a long-overdue software upgrade has still not been given a firm completion date despite years of delay.",
+    "The report landed shortly after PJM published a white paper laying out three possible paths for the grid's future. American Electric Power, a major utility in the region, rejected all three and has threatened to leave PJM altogether. Monitoring Analytics is equally skeptical, accusing PJM of using the crisis to overturn the rules that govern its electricity market. Those rules, it insists, remain sound; the failure lies with an operator that did not manage the demand surge. Any solution, the monitor says, has to start from the same uncomfortable fact: the root of the crisis is data centers."
+  ],
+  "translations": [
+    "过去一年，美国最大电网的批发电价近乎翻倍，而负责监测这一市场的独立机构对罪魁祸首毫不含糊：数据中心。",
+    "在针对PJM互联电网的一份报告中，市场监测机构Monitoring Analytics表示，每兆瓦时电价已从去年同期的77.78美元涨至136.53美元。PJM互联电网是服务宾夕法尼亚、新泽西和马里兰的区域电网组织。该机构将涨价归因于数据中心用电需求的激增，以及它所说的PJM未能跟上这一变化。",
+    "对普通用户而言，冲击是严重的，而且在监测机构看来，很大程度上不可逆。它警告说，更高的电费已经造成了无法挽回的损害；除非数据中心负荷带来的压力得到解决，短期内电价还将继续攀升。",
+    "这样的批评并不难理解。2022年，数据中心建设热潮刚刚起势，PJM便以积压多年的申请为由，停止受理新增发电项目的申请。直到最近，申请通道才重新开放，而数据中心的用电需求仍在持续飙升。北弗吉尼亚——一个大型数据中心密集的地区——正位于PJM的供电范围内。",
+    "电价冲击之下是一个更深层的问题。美国的电网从一开始就不是为人工智能经济的用电需求而建的，系统能够提供的电力与产业想要消耗的电力之间的缺口正不断扩大。Monitoring Analytics认为，如果没有数据中心带来的额外负荷，容量市场——即付费让发电机组保持可用的机制——绝不会像现在这样紧张。报告还指出，PJM的发电产能已无法满足大型数据中心的需求，且这一缺口在可预见的未来都难以填补。",
+    "该机构还批评了PJM的治理，称其决策缺乏透明度，一项拖延已久的软件升级尽管已延宕数年，至今仍没有确定的完成时间。",
+    "这份报告发布前不久，PJM刚公布了一份白皮书，为电网的未来规划了三条可能路径。区域内的大型公用事业公司美国电力公司对三条路径全部不予认可，甚至威胁要彻底退出PJM。Monitoring Analytics同样持怀疑态度，指责PJM借这场危机推翻支配其电力市场的规则。该机构坚持认为，这些规则依然稳健；问题出在运营方身上——它没能管住这波用电需求的激增。在监测机构看来，任何解决方案都必须从同一个令人不安的事实出发：这场危机的根源是数据中心。"
+  ],
+  "vocab": [
+    {
+      "word": "wholesale",
+      "meaning": "批发的"
+    },
+    {
+      "word": "culprit",
+      "meaning": "罪魁祸首；起因"
+    },
+    {
+      "word": "megawatt-hour",
+      "meaning": "兆瓦时"
+    },
+    {
+      "word": "surge",
+      "meaning": "激增；骤增"
+    },
+    {
+      "word": "backlog",
+      "meaning": "积压；积压未办的事项"
+    },
+    {
+      "word": "inflict",
+      "meaning": "造成（伤害、损失）"
+    },
+    {
+      "word": "capacity",
+      "meaning": "产能；装机容量"
+    },
+    {
+      "word": "transparency",
+      "meaning": "透明度"
+    },
+    {
+      "word": "foreseeable",
+      "meaning": "可预见的"
+    },
+    {
+      "word": "overturn",
+      "meaning": "推翻；撤销"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/8",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 64.3,
+  "levelMethod": "readen-source-cefr"
+}

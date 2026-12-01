@@ -1,0 +1,24 @@
+{
+  "id": "4be4423b-e4fa-41b4-8fc3-d8d14e19b4c2",
+  "title": "Why Most Ginger Cats Are Male",
+  "titleZh": "科学家发现猫科动物毛色遗传的秘密：X染色体上的基因突变导致80%的姜黄色猫为雄性，并探讨了毛色与性格关联的民间说法。",
+  "level": "A1",
+  "levelZh": "A1",
+  "topic": "科技",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/4be4423b-e4fa-41b4-8fc3-d8d14e19b4c2",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "科学家发现猫科动物毛色遗传的秘密：X染色体上的基因突变导致80%的姜黄色猫为雄性，并探讨了毛色与性格关联的民间说法。",
+  "wordCount": 151,
+  "declaredWordCount": 148,
+  "complete": true,
+  "createdAt": "2026-03-19T02:19:59.501105+00:00",
+  "paragraphs": [
+    "Scientists have solved a mystery about cats. A research team found out why eight out of ten ginger cats are male. The team said a mutation in the X chromosome is responsible for a previously unknown \"orange gene\". A professor said male animals have an X and Y chromosome. If the male cat's X chromosome has the gene, it will be ginger. A female cat has two X chromosomes. The gene needs to be present in both for the cat to be orange.",
+    "The research has been published in a journal. The researchers analysed the DNA of 18 cats, of which 10 had ginger fur. Only the ginger cats had the mutant gene. Many cat lovers link fur colour with personality traits. The professor said cat owners believe that different fur colours and patterns are linked with different personalities. He said there was no evidence for this, but it was an interesting idea."
+  ],
+  "levelOriginal": "A2",
+  "levelScore": 12.13,
+  "levelMethod": "full-text-cefr-v1"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "readen-5493",
+  "readenId": "5493",
+  "title": "Why one positive E. coli sample put a Pittsburgh-area community under a boil-water advisory",
+  "titleZh": "为什么一份大肠杆菌阳性样本，就让匹兹堡地区一个社区进入煮沸饮水状态",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "健康",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/why-one-positive-e-coli-sample-put-a-pittsburgh-area-community-under-a-boil-water-advisory-295827",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "比弗县（Beaver County）发布的煮沸饮水通知，让当地居民和学校不得不调整日常安排。水文研究者解释了自来水中出现大肠杆菌意味着什么，以及供水公司如何把水质恢复到安全水平。",
+  "originalSummary": "A boil-water advisory in Beaver County has residents and schools adjusting. Water researchers explain what E. coli in tap water means and how utilities make it safe.",
+  "wordCount": 709,
+  "declaredWordCount": 759,
+  "complete": true,
+  "createdAt": "2026-11-04T21:53:10.000Z",
+  "paragraphs": [
+    "A boil-water advisory was issued on Nov. 2, 2026, by officials in Center Township in Beaver County, 25 miles from Pittsburgh, after a routine sample tested positive for coliform bacteria, including E. coli, according to the township’s water authority.",
+    "The advisory stayed in place while the authority kept testing, and Central Valley School District students stayed out of school buildings and attended class remotely on Nov. 3-4 as a precaution. The authority lifted the advisory on Nov. 4.",
+    "A single positive sample of E. coli can upend daily routines for an entire community, from what people drink to how they wash dishes, and leave residents wondering how worried they should be.",
+    "Two environmental engineers, Sarah Fakhreddine and Marlee Shaffer, explain why E. coli in tap water is a red flag, how boiling kills harmful germs, and how utilities decide the water is safe again.",
+    "When E. coli is detected in a drinking-water system, it means the water may contain harmful bacteria, viruses or parasites. Most strains of E. coli don’t make people sick, but E. coli is a common bacterium that lives in the digestive systems of people and animals. That’s why scientists use it as an indicator: Its presence flags that water has been contaminated by human or animal waste, which can carry germs that do cause illness.",
+    "A drinking-water system treats water so it is safe for people to drink and delivers that clean water to customers’ taps. Water can become contaminated during treatment or delivery, as it moves through the system’s pipes.",
+    "If there’s a problem with the treatment process, harmful pathogens may not be fully removed from the water. Or treatment may be working well, but a pipe breaks somewhere in the system and pressure drops. That can allow contaminated water to enter the pipes that deliver water to homes and businesses.",
+    "The U.S. Environmental Protection Agency sets a goal of zero E. coli in drinking water. A single water sample is a snapshot of water quality at the time and place it was collected. Because drinking water systems are interconnected, with water flowing through them, a problem in one location might mean water elsewhere could also be contaminated.",
+    "How much of the system is affected depends on where and why the problem occurred. It can take time for a utility to find the problem, fix it and test more water samples. A boil-water advisory helps keep the public safe while the utility investigates and addresses the problem.",
+    "Boiling water kills harmful bacteria and protozoa and inactivates viruses that might be in the water. High temperatures damage key structural parts of these microorganisms, leaving them unable to multiply and cause infections.",
+    "Research shows that at the temperatures water reaches when it boils, most harmful microbes are killed in under a minute. It can also help to keep some bottled water on hand in case you are unable to boil water.",
+    "Water utilities must show the water is safe and get approval before lifting a boil-water advisory. They have to investigate what caused the E. coli contamination, fix the problem and then keep testing to make sure no more samples come back positive. They share this information with their state or federal regulatory agency, which decides whether the utility has met the requirements to lift the advisory.",
+    "In Pennsylvania, the state Department of Environmental Protection requires a utility to show two consecutive days of negative samples after addressing the problem.",
+    "In a school cafeteria, for example, an advisory affects not just drinking water but also the water used to wash fruits and vegetables, cook food and wash dishes. Meeting those requirements can be challenging, depending on the school’s size, its resources and whether it can get other sources of water, such as bottled water that has been transported in by truck.",
+    "Some schools may be able to stay open and comply with the advisory, while others may decide to close or switch to virtual learning to ensure safety. Children can be more vulnerable than healthy adults to waterborne illnesses, so compliance by schools is especially important.",
+    "The authors do not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and have disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "据该镇水务局通报，2026年11月2日，距匹兹堡25英里的比弗县（Beaver County）森特镇（Center Township）官员发布煮沸饮水通知，起因是一次常规水样检测出大肠菌群阳性，其中包含大肠杆菌（E. coli）。",
+    "在水务局持续检测期间，通知一直有效；作为预防措施，Central Valley 学区的学生在11月3日至4日不进入校舍，改为远程上课。11月4日，水务局解除了通知。",
+    "仅仅一份大肠杆菌阳性样本，就可能打乱整个社区的日常节奏——从喝什么水到怎么洗碗——也让居民忍不住琢磨：自己到底该多担心。",
+    "两位环境工程师 Sarah Fakhreddine 和 Marlee Shaffer 解释了为什么自来水中出现大肠杆菌是危险信号、煮沸为何能杀死有害病菌，以及供水公司如何判定水质重新安全。",
+    "在饮用水系统中检测到大肠杆菌，意味着水中可能含有有害细菌、病毒或寄生虫。大多数大肠杆菌菌株并不会让人生病，但大肠杆菌是一种常见细菌，栖息于人和动物的消化道中。正因如此，科学家把它当作指示菌：它的出现说明水源已被人或动物的排泄物污染，而这些排泄物可能携带真正致病的病原体。",
+    "饮用水系统负责把水处理到可安全饮用的程度，再把干净的水送到用户的水龙头。水在处理或输送过程中流经管网时，也可能受到污染。",
+    "如果处理环节出了问题，有害病原体可能没有被完全去除。也可能处理本身运行良好，但管网某处管道破裂、压力下降，这会让受污染的水渗入向住宅和商铺供水的管道。",
+    "美国国家环境保护局（EPA）设定的目标是饮用水中大肠杆菌为零。单份水样只是采样时间和地点那一刻的水质快照。由于饮用水系统彼此连通、水流其间，某一处出问题，可能意味着其他地方的水也已被污染。",
+    "受影响的范围有多大，取决于问题发生的位置和原因。供水公司要找到问题、修复问题并加测水样，都需要时间。在调查和处置期间，煮沸饮水通知有助于保障公众安全。",
+    "煮沸能杀死水中的有害细菌和原虫，并使可能存在的病毒失去活性。高温会破坏这些微生物的关键结构，使其无法繁殖并引发感染。",
+    "研究表明，在水沸腾时达到的温度下，大多数有害微生物会在不到一分钟内被杀灭。平时储备一些瓶装水也有用处，以备无法烧水时使用。",
+    "解除煮沸饮水通知前，供水公司必须证明水质安全并取得批准。他们需要查清大肠杆菌污染的成因、解决问题，然后持续检测，确保不再出现阳性样本。他们要把这些信息提交给州或联邦监管机构，由后者判定该供水公司是否满足解除通知的条件。",
+    "在宾夕法尼亚州，州环境保护部要求供水公司在解决问题后，提供连续两天检测结果为阴性的证明。",
+    "以学校食堂为例，通知影响的不只是饮用水，还有用来清洗果蔬、烹饪和洗碗的水。满足这些要求可能相当棘手，具体取决于学校规模、资源条件，以及能否获得其他水源，比如用卡车运来的瓶装水。",
+    "有些学校或许能在遵守通知要求的情况下照常开放，另一些则可能为保证安全而选择停课或转为线上教学。儿童比健康成年人更容易罹患水源性疾病，因此学校遵守通知尤为重要。",
+    "作者不为任何可能从本文获益的公司或组织工作、提供咨询、持有股份或接受资助，除学术任职外未披露其他相关利益关联。"
+  ],
+  "vocab": [
+    {
+      "word": "advisory",
+      "meaning": "通告"
+    },
+    {
+      "word": "routine",
+      "meaning": "常规的"
+    },
+    {
+      "word": "precaution",
+      "meaning": "预防措施"
+    },
+    {
+      "word": "upend",
+      "meaning": "打乱"
+    },
+    {
+      "word": "indicator",
+      "meaning": "指标"
+    },
+    {
+      "word": "contaminate",
+      "meaning": "污染"
+    },
+    {
+      "word": "vulnerable",
+      "meaning": "易受伤害的"
+    },
+    {
+      "word": "compliance",
+      "meaning": "遵守"
+    }
+  ],
+  "author": "Sarah Fakhreddine, Assistant Professor of Civil and Environmental Engineering, Carnegie Mellon University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/why-one-positive-e-coli-sample-put-a-pittsburgh-area-community-under-a-boil-water-advisory-295827",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5493",
+  "levelScore": 45.8,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-750",
+  "readenId": "750",
+  "title": "The Starry Night May Record a Real July Dawn, Astronomers Argue",
+  "titleZh": "梵高《星月夜》或绘真实黎明，研究重估创作时间",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一项形状分析研究把《星月夜》画中的五颗星与金牛座毕星团对应起来，再配上一弯蛾眉月，认为画作记录的可能是 1889 年 7 月 22 日前后的真实天空。也有天文学家认为这只是有趣的假设，而非定论。",
+  "originalSummary": "A shape-analysis study in Scientific Reports matches five stars in The Starry Night to the Hyades cluster and pairs them with a thin crescent moon, suggesting a real sky around 22 July 1889. Other astronomers treat the dating as a plausible hypothesis, not a settled answer.",
+  "wordCount": 531,
+  "declaredWordCount": 531,
+  "complete": true,
+  "createdAt": "2026-10-23T10:30:45.215Z",
+  "paragraphs": [
+    "For more than a century, the churning sky of Vincent van Gogh's The Starry Night has been read as pure invention — a vision assembled from memory, sketches and feeling in a studio at the Saint-Rémy asylum in southern France. A team of astronomers now argues that the arrangement of its stars and its thin moon is not imaginary at all, and that the canvas may record a real sky at dawn in July 1889 rather than the June date museums have used for decades.",
+    "The painting has traditionally been dated to June 1889, largely on the strength of a letter Van Gogh wrote to his brother Theo around 18 June, in which he mentioned a new study of the starry sky. Elijah Kim, the paper's lead author, a doctoral student at Kyung Hee University and chief executive of the South Korean space-science company SLLAB, points to a contradiction that earlier work tended to skip. In mid-June the moon over Saint-Rémy was a waning gibbous, an oval of light visibly skewed to one side. The moon on the canvas is a slender crescent.",
+    "To test the sky itself, the team fed the relative positions of five central stars into shape-analysis software called Procrustes, a tool designed to strip away size, color and other qualities an artist might adjust. The five stars lined up most closely with the Hyades, the V-shaped cluster that forms the face of Taurus, the bull. The fit was better than for Aries, which earlier researchers had proposed.",
+    "Once the moon and the cluster were considered together, the possible dates collapsed to a few mornings around 22 July 1889. At dawn in that window, a waning crescent moon, the planet Venus and the Hyades would all have sat inside the narrow slice of sky visible from the painter's window, in roughly the arrangement shown on the canvas. Weather records for those days describe clear nights, and Van Gogh's letters mention cicadas again and again; the insect's song implies heat, and July 1889 temperatures suit the painting better than June's.",
+    "The claim is far from settled. José Luis Aragon, a physicist at the National Autonomous University of Mexico who was not involved in the work, called the study careful and genuinely interdisciplinary, but said he still treats 22 July as an interesting hypothesis rather than a solved question. Van Gogh, he noted, painted in the asylum's studio from sketches and memory, and the sky on the canvas is very likely a composite of several nights — a caveat the authors themselves accept.",
+    "Don Olson, a professor emeritus at Texas State University, told Scientific American that Venus sits in the wrong place relative to the V of the Hyades. He also returned to the June letter and its explicit reference to a new study of the starry sky, arguing that overturning that statement would take strong evidence.",
+    "Yet even a skeptic can find something persuasive in the wider claim. For Aragon, the study's most convincing point is the simplest: the painting is not pure fantasy, and Van Gogh watched the sky with real care. The Starry Night has belonged to the Museum of Modern Art in New York since 1941, and its label still reads Saint-Rémy, June 1889."
+  ],
+  "translations": [
+    "一个多世纪以来，梵高《星月夜》中翻涌的夜空一直被当作纯粹的想象——是在法国南部圣雷米精神病院的画室里，由记忆、素描与情绪拼合出来的幻象。如今一组天文学家提出，画中星辰与那弯细月的排布并非凭空虚构，这幅画记录的可能是 1889 年 7 月某个黎明的真实天空，而不是博物馆沿用数十年的 6 月。",
+    "长期以来，这幅画被定在 1889 年 6 月，主要依据是梵高在 6 月 18 日前后写给弟弟提奥的一封信，信中提到了“一幅新的星空习作”。论文第一作者以利亚·金（Elijah Kim）是庆熙大学博士生，同时担任韩国空间科学公司 SLLAB 的首席执行官。他指出，早先研究往往回避了一个矛盾：1889 年 6 月中旬，圣雷米上空的月亮是亏凸月，光面呈明显偏向一侧的椭圆形；而画布上的月亮，却是一弯纤细的蛾眉月。",
+    "为了检验画中的天空本身，团队把五颗中心恒星的相对位置输入一款名为 Procrustes 的形状分析软件。这类工具会先剥离大小、颜色等艺术家可能主观调整的因素，再比较各星体的构型。结果显示，这五颗星与毕星团最为吻合——那是金牛座中呈 V 形排列、构成牛脸的星团，匹配度高于早前有人提出的白羊座。",
+    "把月亮与星团放在一起考虑后，可能的日期就收缩到 1889 年 7 月 22 日前后的几个清晨。在那段时间的黎明，下蛾眉月、金星与毕星团都会落在画家窗口所能看到的那一小片天空里，排布与画布上的大致相符。那几天的气象记录显示夜空清澈；梵高的信件还反复提到蝉，蝉鸣意味着天气炎热，而 1889 年 7 月的气温比 6 月更贴合这幅画。",
+    "这一结论远未成为定论。未参与该研究的墨西哥国立自治大学物理学家何塞·路易斯·阿拉贡认为，这项研究细致且真正跨学科，但他仍把 7 月 22 日视为一个有趣的假设，而非已经解决的问题。他提醒说，梵高是在精神病院的画室里依据素描与记忆作画，画布上的天空很可能是好几个夜晚的合成——论文作者本人也承认这一点。",
+    "得克萨斯州立大学荣休教授唐·奥尔森对《科学美国人》表示，金星相对毕星团 V 形的位置并不吻合。他还回到那封 6 月的信：信中明确提到“一幅新的星空习作”，要推翻这一表述需要强有力的证据。",
+    "不过，即便持怀疑态度的人，也能从更宽泛的结论中得到认同。在阿拉贡看来，这项研究最有说服力的地方恰恰最简单：这幅画不是纯粹的幻想，梵高非常仔细地观察过真实的天空。《星月夜》自 1941 年起归纽约现代艺术博物馆所有，展签上至今仍写着“圣雷米，1889 年 6 月”。"
+  ],
+  "vocab": [
+    {
+      "word": "churning",
+      "meaning": "翻涌的；旋转搅动的"
+    },
+    {
+      "word": "asylum",
+      "meaning": "精神病院；收容机构"
+    },
+    {
+      "word": "gibbous",
+      "meaning": "（月相）凸的；超过半圆的"
+    },
+    {
+      "word": "slender",
+      "meaning": "纤细的；细长的"
+    },
+    {
+      "word": "crescent",
+      "meaning": "蛾眉月；弯月形"
+    },
+    {
+      "word": "strip away",
+      "meaning": "剥离；去除"
+    },
+    {
+      "word": "cluster",
+      "meaning": "星团；（恒星）簇"
+    },
+    {
+      "word": "caveat",
+      "meaning": "保留意见；限制条件"
+    },
+    {
+      "word": "interdisciplinary",
+      "meaning": "跨学科的"
+    },
+    {
+      "word": "skeptic",
+      "meaning": "怀疑者；持怀疑态度的人"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/750",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 56.4,
+  "levelMethod": "readen-source-cefr"
+}

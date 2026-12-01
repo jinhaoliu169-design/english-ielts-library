@@ -1,0 +1,84 @@
+{
+  "id": "readen-746",
+  "readenId": "746",
+  "title": "Astronomers Identify the First Star That Would Look Green to the Eye",
+  "titleZh": "天文学家首次确认一颗肉眼看去呈绿色的恒星",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "英国华威大学团队通过分析白矮星光谱，首次确认一颗肉眼看去呈淡黄绿色的恒星，并把成因归于极高的密度，而非单纯的温度。",
+  "originalSummary": "Astrophysicists at the University of Warwick say a white dwarf 280 light-years away would look faintly yellow-green to human eyes, the first star found to do so. They put the colour down to the object's extreme density rather than temperature alone.",
+  "wordCount": 477,
+  "declaredWordCount": 477,
+  "complete": true,
+  "createdAt": "2026-10-22T00:30:45.055Z",
+  "paragraphs": [
+    "A team of astrophysicists at the University of Warwick has identified the first star that, by its own calculations, would appear green to the human eye. The object is a white dwarf catalogued as WD J1330+6435, roughly 280 light-years away in the constellation Draco. The work, published in the journal RAS Techniques and Instruments, starts from a rule of thumb that has long gone unquestioned: that a star's colour follows almost automatically from its temperature.",
+    "WD J1330+6435 is not a young, healthy star. It is a white dwarf — the compact core left behind when a star exhausts its fuel and sheds its outer layers, the last stage of stellar evolution. It packs about 165,000 times the mass of Earth into a body roughly the size of our planet, and that extreme compression leaves it with an exceptionally thick atmosphere. Because such remnants are small and faint, astronomers usually study them through their spectra rather than through direct images.",
+    "Green should not be part of the picture. Starlight is not a single colour but a continuous spectrum, a rainbow that runs from red through orange, yellow and green to blue and violet, its intensity rising and falling across the range. Producing pure green would demand a strong peak in the green band and deep troughs on either side, in orange and blue — a shape that a smooth thermal spectrum cannot deliver. That is why the hue of most stars, white dwarfs included, stays confined to orange, white and blue.",
+    "Nor is the green something a telescope photographed. The team derived it by feeding the star's spectral data into a model of human vision. Run those numbers and the result is a faint yellow-green; stand on a planet in orbit nearby and look up, the researchers calculate, and the sky itself would take on a green tint. The finding is therefore a prediction about perception as much as a measurement of the star.",
+    "Mark Hollands, the paper's lead author, noted that temperature accounts for the colour of the overwhelming majority of stars, and that the palette on offer is a narrow one. Most white dwarfs are no exception, he said, though a few display a strikingly varied range of colours. The Warwick group's explanation is that colour depends on density as well as on temperature: an atmosphere as dense as this one is thick enough to reshape the light escaping through it.",
+    "The group then applied the same method to 151 other white dwarfs within roughly 65 light-years of Earth. Most came out white; five showed unusual tints. One of those, WD J1011+2845, may be the reddest star yet observed — it lies only 48 light-years away, in the constellation Leo Minor. On the strength of that sample, the researchers estimate that about one white dwarf in thirty gives off light of an anomalous colour, which would make such oddities rare but far from unique."
+  ],
+  "translations": [
+    "英国华威大学的一支天体物理团队确认了首颗按其计算会在人眼中呈现绿色的恒星。这颗天体是一颗编号为 WD J1330+6435 的白矮星，位于天龙座方向，距地球约 280 光年。相关研究发表在国际期刊《RAS 技术与仪器》上，其出发点是一条长期被当作常识的经验法则：恒星的颜色几乎完全由温度决定。",
+    "WD J1330+6435 并不是一颗年轻而健康的恒星，而是一颗白矮星——恒星耗尽燃料、抛掉外层后留下的致密核心，也是恒星演化的最后阶段。它把约 16.5 万个地球的质量压缩进一个与地球体积相仿的天体里，这种极端的压缩使其大气层异常浓稠。由于这类恒星残骸个头小、亮度低，天文学家通常只能借助光谱而非直接成像来研究它们。",
+    "绿色本不该出现在这份色谱里。星光并非单一颜色，而是一条连续光谱，像一道从红、橙、黄、绿一直排到蓝、紫的彩虹，只是各波段的强弱不同。要产生纯粹的绿色，需要在绿光波段形成强峰，同时在两侧的橙光和蓝光处出现深谷——而平滑的热辐射光谱给不出这样的形状。正因如此，包括白矮星在内，绝大多数恒星的颜色都局限在橙、白、蓝之间。",
+    "这个“绿”也不是望远镜拍到的。研究团队把该恒星的光谱数据输入一套人类视觉模型，由此推算出颜色。按这套模型运算，结果是淡淡的黄绿色；研究者推算，若站在附近轨道上的行星上抬头仰望，天空本身也会染上一层绿意。因此，这一发现既是对恒星的测量，也是关于人眼所见的预判。",
+    "论文第一作者马克·霍兰兹指出，温度足以解释绝大多数恒星的颜色，可供挑选的色调范围相当狭窄。他说，多数白矮星也不例外，但少数白矮星会呈现出格外丰富的色彩。华威团队的解释是，颜色不仅取决于温度，也取决于密度：像这样浓稠的大气，足以改变从中透出的光的形态。",
+    "随后，团队把同样的方法用于距地球约 65 光年以内的另外 151 颗白矮星。大多数结果仍是白色，只有 5 颗呈现出不同寻常的色调。其中编号 WD J1011+2845 的一颗或许是有观测记录以来最红的恒星，它位于小狮座，距地球仅 48 光年。依据这一样本，研究者估计大约每 30 颗白矮星中就有一颗发出颜色异常的光，这类异色恒星因而罕见，却远非孤例。"
+  ],
+  "vocab": [
+    {
+      "word": "astrophysicist",
+      "meaning": "天体物理学家"
+    },
+    {
+      "word": "white dwarf",
+      "meaning": "白矮星"
+    },
+    {
+      "word": "constellation",
+      "meaning": "星座"
+    },
+    {
+      "word": "compact",
+      "meaning": "致密的；紧凑的"
+    },
+    {
+      "word": "compression",
+      "meaning": "压缩；挤压"
+    },
+    {
+      "word": "spectrum",
+      "meaning": "光谱"
+    },
+    {
+      "word": "intensity",
+      "meaning": "强度"
+    },
+    {
+      "word": "hue",
+      "meaning": "色调；色相"
+    },
+    {
+      "word": "confined",
+      "meaning": "被限制在……范围内"
+    },
+    {
+      "word": "anomalous",
+      "meaning": "异常的；反常的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/746",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 49.9,
+  "levelMethod": "readen-source-cefr"
+}

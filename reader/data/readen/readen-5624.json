@@ -1,0 +1,72 @@
+{
+  "id": "readen-5624",
+  "readenId": "5624",
+  "title": "The kindness of strangers: I was crying on a sofa in Ikea. Then a small gesture reminded me that love is possible",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/09/the-kindness-of-strangers-i-was-crying-on-a-sofa-in-ikea-then-a-small-gesture-reminded-me-that-love-is-possible",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Dating as a widow was awkward and I thought a shopping trip would distract me. What it really did was highlight all the couples making homes together",
+  "originalSummary": "Dating as a widow was awkward and I thought a shopping trip would distract me. What it really did was highlight all the couples making homes together",
+  "wordCount": 409,
+  "declaredWordCount": 431,
+  "complete": true,
+  "createdAt": "2026-11-08T14:00:43.000Z",
+  "paragraphs": [
+    "My wonderful husband passed away in 2010. My father died soon after that, and I remember saying to my mother: “We’re both in the same boat now, Mum – both widowed.” She didn’t agree.",
+    "“No, I’m in my 80s and you’ve still got half a life to live,” she responded. “Get out there and live it!”",
+    "So, two years after my husband’s death, I was emboldened by Mum to start dating again. But, as it turns out, dating after 30 years of marriage is really difficult. It was very awkward and felt sort of surreal. Things did not go well at the beginning.",
+    "Related: The kindness of strangers: After my wife died, a football club made an extraordinary gesture",
+    "One day, during this time, I went to Ikea. I thought I would go and buy an inexpensive treat to distract myself from my dating woes. In fact, what it really did for me was highlight all the couples making homes or families setting up kids’ bedrooms. It seemed like all those chapters had closed for me, and the impasse I was at suddenly felt overwhelming. I sat down on one of the display sofas and burst into tears.",
+    "A lady who was walking past stopped, opened her purse and handed me a packet of tissues. She put her hand on my shoulder and looked at me but didn’t say a word. She waited for a couple of moments and, when I nodded to suggest I was feeling better, she just smiled and walked off.",
+    "With my husband gone, my son out of home and my mother living overseas, I had been feeling very isolated. When that lady reached out with her packet of tissues, it was a reminder that I could make new human connections. Sure, maybe they wouldn’t all be great – but you’ve got to extend your hand to take the chance. I knew then that a relationship was possible, because there are good people in the world.",
+    "I am delighted to say that, since that day in Ikea, I’ve met a wonderful new man and we have been together for over a decade.",
+    "But I never go anywhere without carrying a travel pack of tissues in my purse, and have deployed them on four separate occasions when I’ve happened upon people crying in restaurants or bars. When I whip them out, I always get the same look of surprise and gratitude. I hope I gave it to my benefactor too."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "widowed",
+      "meaning": "丧偶的"
+    },
+    {
+      "word": "embolden",
+      "meaning": "鼓舞"
+    },
+    {
+      "word": "surreal",
+      "meaning": "超现实的"
+    },
+    {
+      "word": "woe",
+      "meaning": "烦恼"
+    },
+    {
+      "word": "impasse",
+      "meaning": "僵局"
+    },
+    {
+      "word": "overwhelming",
+      "meaning": "难以承受的"
+    },
+    {
+      "word": "isolated",
+      "meaning": "孤独的"
+    },
+    {
+      "word": "benefactor",
+      "meaning": "恩人"
+    }
+  ],
+  "author": "Hilary Williams as told to Katie Cunningham",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/09/the-kindness-of-strangers-i-was-crying-on-a-sofa-in-ikea-then-a-small-gesture-reminded-me-that-love-is-possible",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5624",
+  "levelScore": 17.9,
+  "levelMethod": "readen-source-cefr"
+}

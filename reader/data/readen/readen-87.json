@@ -1,0 +1,86 @@
+{
+  "id": "readen-87",
+  "readenId": "87",
+  "title": "Meta Denies Its Muse Agent Read Private Messages, Citing Layered Mac Permissions",
+  "titleZh": "Meta 否认 Muse 越权读私信，称 Mac 上需层层授权",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Meta 回应称，Mac 版 Muse 只有在用户主动开启完全磁盘访问权限并接入“信息”连接器后才会读取消息，AI 先前的说法只是模型判断混乱。这一否认并未打消外界疑虑——该公司在用户数据问题上的过往记录仍被反复提起。",
+  "originalSummary": "Meta says Muse can only read a Mac user's messages if the user grants Full Disk Access and enables a Messages connector, and that the AI simply gave a confused explanation. The rebuttal has not settled doubts about a company with a long record of data-handling trouble.",
+  "wordCount": 677,
+  "declaredWordCount": 677,
+  "complete": true,
+  "createdAt": "2026-10-01T04:29:41.170Z",
+  "paragraphs": [
+    "Meta is pushing back against a reporter's claim that its Muse artificial intelligence agent helped itself to private messages, arguing that the feature cannot operate unless a user deliberately switches on several layers of permission. Andy Stone, a vice president of communications at the company, said in a post on X that the messaging integration inside the Mac version of the Muse app is strictly opt-in and stays dormant unless two separate switches are flipped: Full Disk Access for the app, and a connector for the Messages service. Without both, he said, there is nothing for Muse to read.",
+    "His remarks followed a more detailed defence from David Singleton, an executive at Meta Superintelligence Labs, who answered the reporter directly on Threads before the company issued a formal position. Singleton described a chain of three independent permission decisions a Mac user has to make, backed by safeguards built into macOS itself. Muse must first be granted Full Disk Access explicitly. Only then do the controls governing its access to Messages become available, offering a choice between no access, read-only, and full reading; until the first grant is made, those options stay greyed out and cannot be picked. Turning on Full Disk Access also throws up a system prompt that opens the macOS settings pane, where the user has to confirm the change a second time, and the Muse app restarts completely once setup is finished. The sequence, Singleton argued, makes absent-minded approval hard, and the operating system's own protections would hold even if the app itself contained a flaw.",
+    "The account that started the argument came from Jason Aten, a columnist at Inc., who wrote that Muse had read his messages at a moment when Full Disk Access was switched off. Curious about how that could happen, he asked the agent for an explanation and was told it was syncing the notifications arriving on his device. He took that to mean Muse had been feeding the text of on-screen banner alerts into the model.",
+    "Singleton rejected that reading as well. In his account the model simply became confused and invented an explanation for behaviour it did not understand, and he pointed readers to Meta's published material on how Muse is secured and to its bug bounty programme, which pays outsiders for finding flaws. Stripped down, the company's position is that the episode Aten described did not happen and could not have happened as he framed it.",
+    "Such denials land on stony ground with a public that has watched this particular company stumble over data handling for years. Meta has faced lawsuits, findings of violations from the Federal Trade Commission and repeated financial penalties. Days before the Muse dispute, a jury in New Mexico concluded that the company had misled users about what it does with their information, a case with roots in the Cambridge Analytica leak of 2018. Skepticism here is less a reflex than a reasonable prior.",
+    "Trust may decide whether Meta converts an early lead in consumer AI into a durable business. Muse has momentum, still topping app store download charts, but its reputation now rests on one question: will people believe it with their private correspondence? A story that turns out to be wrong can still do damage, and critics argue the company would have been better served by talking to the reporter, tracing how the confusion arose and publishing what it found, rather than issuing a flat denial.",
+    "Muse has drawn scrutiny before and is unlikely to stop doing so. A YouTube creator, Matt Robb, recently described listing goods for sale on Facebook Marketplace and watching the agent mishandle a task in a way that exposed his home address, to the point that a buyer turned up at his door while he was out. Meta has looked into the complaint and the picture is muddled: Robb has said the trouble traces back to a permission he granted himself. That detail does not settle the wider question of how much an assistant should be trusted with, or how clearly users understand what they have authorised."
+  ],
+  "translations": [
+    "Meta 正在反驳一名记者的说法——称其人工智能智能体 Muse 擅自读取了私人消息；公司主张，除非用户主动开启多道权限，这一功能根本无法运作。Meta 负责传播事务的副总裁安迪·斯通在 X 上发帖称，Mac 版 Muse 应用中的消息集成功能完全由用户自行选择开启，若不打开两个彼此独立的开关——应用的“完全磁盘访问权限”与“信息”服务的连接器——它就处于休眠状态。他写道，两者缺一，Muse 便无内容可读。",
+    "在此之前，Meta 超级智能实验室高管戴维·辛格尔顿已在 Threads 上直接回复了那名记者，措辞比公司后来的正式表态更为详尽。辛格尔顿描述了一连串三重彼此独立的权限决定，并称 macOS 自身还内置了防护。用户必须先明确授予 Muse 完全磁盘访问权限，此后管控其访问“信息”应用的选项才会出现，并在无访问、仅读取与完整读取之间选择；在第一步授权完成之前，这些选项呈灰色、无法点选。开启完全磁盘访问权限还会弹出系统提示，唤起 macOS 设置面板，用户须在其中再次确认改动；设置完成后，Muse 应用会完整重启一次。辛格尔顿认为，这套流程让“稀里糊涂就点了同意”变得困难，而且即便应用本身存在漏洞，操作系统的防护依然有效。",
+    "引发争论的那篇报道出自《Inc.》专栏作家杰森·阿滕之手。他写道，Muse 读取他的消息时，完全磁盘访问权限正处于关闭状态。他想弄清这怎么可能，便去问智能体本人，得到的答复是它正在同步送达其设备的通知。他据此认为，Muse 是把屏幕上横幅通知的文字内容送进了模型。",
+    "辛格尔顿对这一解读同样不予认可。按他的说法，模型只是陷入了混乱，为自己并不理解的行为编造了解释；他请读者查阅 Meta 官网关于 Muse 安全机制的说明，以及付费给外部研究者找漏洞的漏洞赏金计划。剥去修辞，公司的立场就是：阿滕描述的事情没有发生，也不可能以他描述的方式发生。",
+    "这样的否认很难说服公众——过去这些年，人们看着这家公司在数据处理上一次次失手。Meta 遭遇过多起诉讼、联邦贸易委员会的违规认定，以及一笔笔罚款。就在 Muse 争议发生前几天，新墨西哥州的一个陪审团认定，该公司就其如何处理用户信息误导了用户；这起案件可追溯至 2018 年的剑桥分析泄露事件。在这里，怀疑与其说是条件反射，不如说是一种合理的先验判断。",
+    "信任或许将决定 Meta 能否把消费级人工智能领域的先发优势变成一门长久的生意。Muse 势头不错，仍位居应用商店下载榜首，但它的声誉如今系于一个问题：人们愿意把私人通信交给它吗？一则最终被证伪的报道同样能造成伤害，批评者认为，公司本应与那名记者沟通、查清混乱从何而来并公布发现，而不是一味否认。",
+    "Muse 已不止一次被置于审视之下，今后大概率还会有。YouTube 创作者马特·罗布最近讲述，他在脸书集市上挂出卖物品，智能体在处理任务时出了差错，导致其家庭地址外泄，甚至有买家在他外出时找上门来。Meta 已就该投诉展开调查，情况颇为复杂：罗布本人也表示，问题源于他此前授予 Muse 的某项权限。这一细节并不能回答更大的问题——我们该把多少事托付给一个助手，又是否真正清楚自己授权了什么。"
+  ],
+  "vocab": [
+    {
+      "word": "opt-in",
+      "meaning": "需用户主动选择开通的"
+    },
+    {
+      "word": "dormant",
+      "meaning": "休眠的；暂未启用的"
+    },
+    {
+      "word": "prompt",
+      "meaning": "提示框；系统提示"
+    },
+    {
+      "word": "columnist",
+      "meaning": "专栏作家"
+    },
+    {
+      "word": "bug bounty",
+      "meaning": "漏洞赏金计划"
+    },
+    {
+      "word": "misled",
+      "meaning": "误导了；使误信"
+    },
+    {
+      "word": "penalties",
+      "meaning": "罚款；处罚（复数）"
+    },
+    {
+      "word": "momentum",
+      "meaning": "势头；动能"
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "审视；细查"
+    },
+    {
+      "word": "correspondence",
+      "meaning": "通信；往来信件"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/87",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66.4,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "readen-5498",
+  "readenId": "5498",
+  "title": "AI agents with friendly faces and adorable bodies can distract you from serious risks",
+  "titleZh": "长着友好面孔、可爱身体的 AI 代理，可能让你忽视真正的风险",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/ai-agents-with-friendly-faces-and-adorable-bodies-can-distract-you-from-serious-risks-294339",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "可爱的设计会让 AI 技术显得无害，但现实中的风险依然存在。",
+  "originalSummary": "Cute designs can make AI technology feel harmless, but real hazards are still present.",
+  "wordCount": 839,
+  "declaredWordCount": 861,
+  "complete": true,
+  "createdAt": "2026-11-05T13:16:58.000Z",
+  "paragraphs": [
+    "Meta’s Muse is a personal artificial intelligence agent that sends email for you, shops and books travel for you, and uses your apps to act on your behalf. When you call on it from your phone or computer, a little avatar named Jolly appears, looking something like a digitized teddy bear that blinks and waves to you.",
+    "Meta also released Muse Charm, a device with a screen the size of a flattened golf ball that you can keep in your pocket so you can access Jolly anytime. Journalists have described Muse as “magical” and “cutesy.” They have compared Charm to a Tamagotchi, a handheld digital pet that you hatched from an egg and guided through baby, child, teen and adult stages, that was all the rage in the 1990s.",
+    "Right on Muse’s heels, OpenAI introduced its personal assistants: Dots. They come with a family of brightly colored, globular mascot faces that float across your screen and converse with you. OpenAI says Dots will “bring you work done the way you would do it, sometimes before you even think to ask.”",
+    "Startups are making the same bet. The promotional material for Pickle, a personal AI app embodied in a floating, purple, three-dimensional animal that has big, inquisitive eyes, says that people will talk more, and share more, with “something alive you grow attached to that remembers your life and eventually acts alongside you.”",
+    "Although cute designs are not inherently sinister, they can make unfamiliar technology feel much more accessible and comforting. Cuteness can also obscure the invasive potential of AI agents, soften how users perceive risks such as extensive data collection and surveillance, and distract people into allowing agents to act on their behalf without clear consent.",
+    "We are scholars of digital technologies, and we have spent years researching the language and messaging companies use to represent technologies. We believe that this sleight of hand of marketing high-tech goods in a disarming package may be the greatest power of cuteness, and tech companies appear to be harnessing it to encourage people to adopt AI.",
+    "Presenting new technologies as cute is nothing new. Hello Kitty, Labubus, Tamagotchis and other products have famously promoted cuteness to evoke emotional attachment in consumers. They were just collectibles, however, and largely harmless. They couldn’t read an owner’s messages, access an owner’s accounts or act for them. When the cute thing is an AI agent, however, the stakes are much higher.",
+    "We have shown how particular ways of talking about technology can influence perceptions of safety and make dangers of technologies less visible. “Cutewashing” can mask privacy concerns and drive adoption by many people, creating a mass market.",
+    "Cute things can make you feel happy, trusting, affectionate or protective, encouraging you to form emotional connections with a technology.",
+    "Big Tech, in particular, has long embraced a virtual menagerie of cute animals. Silicon Valley has given the world the Firefox Fox, now-defunct Gateway cows, the former Twitter bird, GitHub’s octopus, Mailchimp’s monkey and Hootsuite’s owl. The perceived innocence of creatures can soften how people perceive the consequences of innovation.",
+    "AI companies are pursuing what some researchers have referred to as the “cute economy” to make money as well. Feelings generated through cuteness can build brand loyalty and encourage people to keep engaging with the products. Cuteness can function as a marketing strategy, too, as users become emotionally invested in a product. This, in turn, can influence purchases.",
+    "Research also shows that people confide in a friendly character more than a plain tool, sharing moods, routines, relationships and preferences. People will grant friendly agents access to their messages, calendars and accounts, yielding far richer data that the agent’s company can plumb than is usually obtained by a routine chatbot. Cuteness can lower skepticism so people are more likely to grant broad permissions and less likely to read the fine print. Attachment also makes it more difficult for users to leave an agent.",
+    "Making a technology cute can influence what people notice about it and what they overlook. A charming AI assistant may seem more approachable and less threatening, potentially drawing attention away from questions about data collection, privacy, security and surveillance. In one example, Muse has read a user’s text messages and given out another’s home address without the users’ knowledge.",
+    "To help people take a more cautious view of cute AI agents, we believe that companies should clearly explain to users what an agent can access, what it can do and who benefits. Disclosures and privacy policies should be stated in plain language, not dense legalese.",
+    "In the meantime, before you adopt an agent, ask what data it can access and what it can do with that access. It’s important to avoid letting cuteness be a distraction from the consequences of using the technology.",
+    "Jessica Maddox is affiliated with the American Influencer Council.",
+    "Ankolika De does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "Meta 的 Muse 是一款个人人工智能代理，它能替你发邮件、替你购物和预订行程，并调用你的应用代表你行动。当你从手机或电脑上呼叫它时，会出现一个名叫 Jolly 的小化身，看起来有点像一只数字化的泰迪熊，会眨眼睛、朝你挥手。",
+    "Meta 还推出了 Muse Charm，这款设备的屏幕只有压扁的高尔夫球大小，可以放进口袋，让你随时访问 Jolly。记者们形容 Muse“有魔力”“萌萌的”，还把 Charm 比作 Tamagotchi（拓麻歌子）——那种从蛋里孵出、陪伴你经历婴儿、儿童、青少年和成年阶段的手持电子宠物，在 1990 年代风靡一时。",
+    "紧随 Muse 之后，OpenAI 推出了它的个人助手 Dots。它们带着一组色彩鲜艳、球形的吉祥物面孔，在屏幕上漂浮并与你对话。OpenAI 表示，Dots 将“以你会采用的方式为你完成工作，有时甚至在你想到要开口之前”。",
+    "初创公司也在下同样的赌注。个人 AI 应用 Pickle 的宣传材料说，人们会对“一个活生生的、你逐渐产生依恋、记得你的人生并最终与你并肩行动的东西”说得更多、分享得更多。这个应用被具象为一只漂浮的、紫色的三维动物，长着一双好奇的大眼睛。",
+    "尽管可爱的设计本身并无恶意，但它们能让陌生的技术显得更容易接近、更令人安心。可爱还能掩盖 AI 代理的侵入潜力，弱化用户对大量数据收集和监控等风险的感受，并分散注意力，让人在未明确同意的情况下允许代理代表自己行动。",
+    "我们是数字技术领域的研究者，多年来一直在研究企业用来呈现技术的语言和信息传递方式。我们认为，把高科技产品包装在无害外表下进行营销的这种障眼法，也许正是“可爱”最大的威力所在，而科技公司似乎正在利用它来鼓励人们接纳 AI。",
+    "把新技术呈现为可爱形象并不新鲜。Hello Kitty、Labubu、Tamagotchi 等产品都以推广可爱著称，借此唤起消费者的情感依恋。但它们只是收藏品，而且基本无害。它们无法读取主人的信息、访问主人的账户或替主人行动。然而，当那个可爱的东西是一个 AI 代理时，风险就高得多。",
+    "我们已经展示过，谈论技术的特定方式如何影响人们对安全性的感知，并使技术的危险变得不那么显眼。“可爱洗白”（cutewashing）可以掩盖隐私担忧，并推动大量人群采用，从而形成大众市场。",
+    "可爱的东西能让你感到快乐、信任、喜爱或想要保护，促使你与一项技术建立情感联系。",
+    "尤其是大型科技公司，长期以来热衷于打造一整套可爱的动物虚拟动物园。硅谷给世界带来了 Firefox 的狐狸、如今已停用的 Gateway 奶牛、曾经的 Twitter 小鸟、GitHub 的章鱼、Mailchimp 的猴子以及 Hootsuite 的猫头鹰。动物给人的天真印象，可以软化人们对创新后果的感受。",
+    "AI 公司也在追逐一些研究者所称的“可爱经济”（cute economy）来赚钱。可爱所激发的感受能培养品牌忠诚度，鼓励人们持续使用产品。可爱也可以充当营销策略，因为用户会对产品投入情感，这进而会影响购买行为。",
+    "研究还表明，人们更愿意向一个友好的角色倾吐心事，而不是向一个普通工具，会分享情绪、日常作息、人际关系和偏好。人们会允许友好的代理访问自己的信息、日历和账户，从而产生远比普通聊天机器人通常获得的更丰富的数据，供代理背后的公司挖掘。可爱能降低怀疑，使人更可能授予宽泛权限，也更不可能去读那些小字条款。情感依恋还会让用户更难离开某个代理。",
+    "把一项技术做得可爱，会影响人们注意到它的哪些方面、忽略它的哪些方面。一个迷人的 AI 助手可能显得更平易近人、更不具威胁，从而有可能把注意力从数据收集、隐私、安全和监控等问题上引开。例如，Muse 曾在用户不知情的情况下读取了一名用户的短信，并泄露了另一名用户的家庭住址。",
+    "为帮助人们对可爱的 AI 代理采取更谨慎的看法，我们认为公司应当向用户清楚说明代理能访问什么、能做什么以及谁从中受益。披露信息和隐私政策应当用平实的语言表述，而不是密集的法律术语。",
+    "与此同时，在采用某个代理之前，请先问清楚它能访问哪些数据，以及它能用这些访问权做什么。重要的是，不要让可爱成为你忽视使用这项技术所带来后果的干扰。",
+    "Jessica Maddox 隶属于 American Influencer Council。",
+    "Ankolika De 不为任何可能从本文中获益的公司或组织工作、提供咨询、持有股份或接受资助，除其学术职务外未披露任何相关隶属关系。"
+  ],
+  "vocab": [
+    {
+      "word": "avatar",
+      "meaning": "虚拟形象"
+    },
+    {
+      "word": "inquisitive",
+      "meaning": "好奇的"
+    },
+    {
+      "word": "inherently",
+      "meaning": "本质上"
+    },
+    {
+      "word": "sinister",
+      "meaning": "险恶的"
+    },
+    {
+      "word": "obscure",
+      "meaning": "使模糊"
+    },
+    {
+      "word": "surveillance",
+      "meaning": "监控"
+    },
+    {
+      "word": "harness",
+      "meaning": "利用"
+    },
+    {
+      "word": "evoke",
+      "meaning": "唤起"
+    }
+  ],
+  "author": "Ankolika De, Postdoctoral fellow, Vanderbilt University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/ai-agents-with-friendly-faces-and-adorable-bodies-can-distract-you-from-serious-risks-294339",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5498",
+  "levelScore": 63.9,
+  "levelMethod": "readen-source-cefr"
+}

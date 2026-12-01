@@ -1,0 +1,86 @@
+{
+  "id": "readen-4510",
+  "readenId": "4510",
+  "title": "Three Up, Two Down: China Details Its First Crewed Moon Landing",
+  "titleZh": "三人出征两人登月：中国披露首次载人登月方案",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国首次载人登月任务将搭载三名航天员，其中两人登陆月面，另一人留守月球轨道飞船。方案依托两枚长征十号火箭和月球轨道交会对接，计划在 2028 至 2030 年间实施。",
+  "originalSummary": "China's first crewed lunar landing will carry three astronauts and put two of them on the surface, according to a plan outlined in Beijing. The mission pairs two Long March 10 launches with a rendezvous in lunar orbit, with flights set for 2028 to 2030.",
+  "wordCount": 453,
+  "declaredWordCount": 453,
+  "complete": true,
+  "createdAt": "2026-10-31T04:31:24.460Z",
+  "paragraphs": [
+    "China's first crewed landing on the Moon will carry three astronauts, two of whom are to walk on the lunar surface, according to the mission profile set out at a spaceflight conference in Beijing. The third crew member stays behind in lunar orbit aboard the spacecraft that will eventually carry the team home.",
+    "The architecture rests on a rendezvous in lunar orbit and on two launches of the Long March 10, the heavy-lift vehicle tapped to lift both halves of the mission off Earth. The first launch sends the lander moonward. The second sends the crewed spacecraft, which catches up and docks with the lander; the astronauts then cross into the lander, separate from the ship and descend to the surface for a stretch of scientific exploration.",
+    "Coming home reverses the choreography. The crew must ascend from the surface in the lander, perform a second docking with the spacecraft waiting in lunar orbit, and transfer back aboard for the ride to Earth. Every handover happens in vacuum, far from any ground crew.",
+    "Those flights are to be crowded into a narrow window. Between 2028 and 2030, the Wenchang launch site is scheduled to host three uncrewed circumlunar verification missions and then the crewed landing itself. The shift is as much about reach as hardware: after years of operating in low Earth orbit, the program would be working in cislunar space, the corridor between Earth and the Moon.",
+    "Whoever walks on the surface will do so in a suit first shown publicly in September 2024, built to keep astronauts alive during moonwalks. It is meant to withstand vacuum, extremes of heat and cold, abrasive lunar dust and radiation while still leaving its wearer free to walk, climb, drive and conduct field research.",
+    "Those details were set out at the seventh Manned Space Academic Conference, which opened at Beihang University on 31 October and drew more than 800 researchers, engineers and academics. Wang Xiang, deputy chief designer of the human spaceflight program and chief designer of its lunar exploration effort, walked delegates through the sequence. The two-day meeting covers space station operations, lunar science and the digital tools being folded into mission design. Its sessions are split into three tracks — common technologies, near-Earth space station work and lunar exploration — across fifteen sub-forums; eleven academicians are among the speakers, 364 papers were submitted, and awards are to go to fifteen of their authors.",
+    "If the schedule holds, the surface team will be small and the margin thin: two people at the end of a long supply line, dependent on a second vehicle and a docking that has to work twice. For a program built around a station in low Earth orbit, that would be the first step into a much larger operating area."
+  ],
+  "translations": [
+    "中国首次载人登月任务将搭载三名航天员，其中两人将踏上月球表面。这一方案是在北京举行的一场航天学术会议上披露的；第三名航天员将留在月球轨道上的飞船里，等待把乘组送回地球。",
+    "整个方案依托月球轨道交会对接和两枚长征十号火箭的发射。长征十号是承担任务两部分入轨的重型运载火箭：第一次发射把着陆器送往月球，第二次发射把载人飞船送入太空，飞船追上着陆器后与之对接；随后航天员进入着陆器，与飞船分离并下降至月面，开展一段科学探测。",
+    "返回的过程正好相反。航天员必须乘着陆器从月面上升，在月球轨道上与等候的飞船完成第二次对接，再转移回飞船踏上归途。这些交接都发生在真空环境中，远离任何地面人员。",
+    "这些飞行被压缩在一个很短的窗口里。按照规划，2028 年至 2030 年间，文昌发射场将先后执行三次无人环月验证任务，随后实施载人登月。这既是硬件的跨越，也是到达范围的跨越：在近地轨道运行多年之后，工程将进入地月空间。",
+    "登月的航天员将穿着 2024 年 9 月首次公开的登月服，这套服装用于保障航天员在月面出舱时的生命安全。它要抵御真空、极端冷热、磨蚀性月尘和辐射，同时让穿着者仍能行走、攀爬、驾驶并进行野外考察。",
+    "上述细节在第七届载人航天学术大会上公布。大会于 10 月 31 日在北京航空航天大学开幕，吸引 800 余名研究人员、工程师与学者参加。中国载人航天工程副总设计师兼月球探测工程总设计师王翔向与会者介绍了任务流程。为期两天的会议覆盖空间站运行、月球科学与探测，以及正在融入任务设计的数字化工具，分会分为共性技术、近地载人空间站和月球探测工程三个专题、共十五个分论坛；十一位院士到会演讲，大会征集论文 364 篇，并将为其中 15 位作者颁奖。",
+    "如果进度如期，月面队伍将很小，余量也很薄：两个人身处漫长补给链的末端，依赖另一艘飞船和一次必须成功两次的对接。对于一个围绕近地轨道空间站建立起来的工程来说，那将是迈向更大活动范围的第一步。"
+  ],
+  "vocab": [
+    {
+      "word": "rendezvous",
+      "meaning": "（航天器）交会；会合"
+    },
+    {
+      "word": "descend",
+      "meaning": "下降；下行"
+    },
+    {
+      "word": "ascend",
+      "meaning": "上升；升空"
+    },
+    {
+      "word": "docking",
+      "meaning": "（航天器）对接"
+    },
+    {
+      "word": "uncrewed",
+      "meaning": "无人的；不载人的"
+    },
+    {
+      "word": "withstand",
+      "meaning": "承受；抵御"
+    },
+    {
+      "word": "abrasive",
+      "meaning": "磨蚀性的；有磨损作用的"
+    },
+    {
+      "word": "choreography",
+      "meaning": "编排；流程设计"
+    },
+    {
+      "word": "verification",
+      "meaning": "验证；核实"
+    },
+    {
+      "word": "profile",
+      "meaning": "概况；（任务）方案轮廓"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4510",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-7",
+  "readenId": "7",
+  "title": "Valve Turns a Botched Delivery Into Free Games, and Most Pick the Same Racer",
+  "titleZh": "包裹寄错国家后，Valve 送上免费游戏，多数玩家选了同一款赛车",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "物流商把一批新款 Steam 手柄误运至英国，Valve 致歉并让受影响用户任选一款标准版游戏。多数人把这份补偿用在了 5 月 19 日发售的《极限竞速：地平线 6》上。",
+  "originalSummary": "After a shipping partner sent a batch of Valve's new $99 Steam Controllers to the wrong country, the company apologised and offered every affected buyer a free standard-edition game. Most are spending it on Forza Horizon 6, a full-price release that arrives on May 19.",
+  "wordCount": 475,
+  "declaredWordCount": 475,
+  "complete": true,
+  "createdAt": "2026-05-17T02:43:48.494Z",
+  "paragraphs": [
+    "When a delivery goes wrong, most companies offer an apology and a tracking number. Valve offered a game instead. After a batch of its new Steam Controllers turned up in the wrong country, the company told affected buyers it would add any standard-edition title they wanted to their libraries, and the player base has answered, almost in unison, with Forza Horizon 6.",
+    "The mix-up was not of Valve's own making. According to the company and to buyers who shared the correspondence, European logistics firm GLS sent a shipment of the $99 controller to the United Kingdom rather than to addresses that included Hungary and Romania. In its note to customers, Valve said the carrier had confirmed that a small number of parcels had been misrouted to Britain and was working to send them on to the addresses originally supplied, and it asked buyers to sit tight.",
+    "The apology came with something more tangible. As a thank-you for their patience, Valve said it would place a game in each affected account and invited customers to name any standard edition sold in their region, then reply with their choice. The only stated limit was that the title had to be a standard edition available locally, a wide field for a goodwill gesture and one that left the decision almost entirely with the buyer.",
+    "In practice the field narrowed fast. The obvious magnet was Forza Horizon 6, the next instalment in a blockbuster open-world racing series, whose standard edition is scheduled to arrive on May 19 at 69.99 euros in Europe. For someone who had just paid $99 for a controller that had vanished into the wrong postal system, a brand-new full-price release was the closest thing to a clean trade. That it was not out yet may even have helped: it felt less like a consolation prize and more like a gift.",
+    "Players were candid about the arithmetic. In a Reddit thread, one buyer admitted to making the same choice, observing that the racer was not something they would have bought at that price for themselves and that it simply looked too good to pass up. Another replied that they had done exactly the same and guessed that most of the community was running the identical calculation.",
+    "The episode has been read as a case study in the familiar retail maxim that the customer is always right. One commenter argued that Valve seems to be among the few companies that understand the underlying logic: treat people with basic respect when something breaks, and the money lost on a giveaway buys a loyalty that tends to return as spending later. Whether that holds for every buyer is impossible to prove, but the cost of the gesture is easy to count, at one licence per delayed parcel. The alternative, a boilerplate apology and an indefinite wait, is the kind of story that outlives the refund."
+  ],
+  "translations": [
+    "大部分公司遇到物流出错，通常只会道歉并给一个查询单号。Valve 的做法是直接送游戏。一批新款 Steam 手柄被送到错误的国家后，这家公司告诉受影响买家，可以在游戏库里任选一款标准版游戏，而玩家群体的回答几乎如出一辙——《极限竞速：地平线 6》。",
+    "这次差错并非 Valve 自己造成。按公司说法以及分享来信的买家所述，欧洲物流商 GLS 把一批售价 99 美元的手柄运到了英国，而原定收件地址包括匈牙利和罗马尼亚等地。Valve 在致客户的通知中表示，承运方已确认有少量包裹被误转至英国，正在设法把它们转寄到原本提供的地址，并请买家耐心等待。",
+    "道歉之外还有更实在的东西。Valve 称，为感谢用户的耐心，会在每个受影响账户中放入一款游戏，并请客户挑选所在地区在售的任意标准版作品，回复告知选择即可。唯一的明确限制是必须为当地可购的标准版——对一个示好之举来说，这个范围相当宽，也把决定权几乎完全交给了买家。",
+    "实际选择很快收窄。最明显的引力中心是《极限竞速：地平线 6》：这部热门开放世界赛车系列的新作，标准版定于 5 月 19 日发售，欧洲定价 69.99 欧元。对于刚为一台寄错地方的手柄付了 99 美元的人来说，一款全新的全价新作最接近一笔干净的等价交换。它尚未发售或许反而加分：这让它更像礼物，而不是安慰奖。",
+    "玩家对这笔账算得很坦率。Reddit 上一位买家承认自己也做了同样的选择，说这个价位的赛车游戏自己本来不会买，而它看起来实在很难拒绝。另一位回帖说自己也一样，并猜测社区里大多数人都在做同一道算术题。",
+    "这起事件被看作那句老话的案例：顾客永远是对的。一位评论者认为，Valve 似乎是少数真正理解其中逻辑的公司之一——出了问题仍以最基本的尊重对待用户，送游戏花掉的钱会换来忠诚，而忠诚日后往往会变回消费。这一点是否适用于每位买家无从证明，但这份姿态的成本很好计算：每个延误包裹一款游戏授权。相比之下，一封模板化的道歉和无限期的等待，才是会活得比退款更久的那种故事。"
+  ],
+  "vocab": [
+    {
+      "word": "tracking number",
+      "meaning": "物流单号"
+    },
+    {
+      "word": "mix-up",
+      "meaning": "差错；混淆"
+    },
+    {
+      "word": "carrier",
+      "meaning": "承运方；运输公司"
+    },
+    {
+      "word": "sit tight",
+      "meaning": "耐心等待；按兵不动"
+    },
+    {
+      "word": "goodwill gesture",
+      "meaning": "示好之举；善意姿态"
+    },
+    {
+      "word": "instalment",
+      "meaning": "（系列作品的）新作、一部"
+    },
+    {
+      "word": "consolation prize",
+      "meaning": "安慰奖"
+    },
+    {
+      "word": "pass up",
+      "meaning": "放弃；错过（机会）"
+    },
+    {
+      "word": "candid",
+      "meaning": "坦率的；直言不讳的"
+    },
+    {
+      "word": "boilerplate",
+      "meaning": "模板化的；套话式的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/7",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 42.6,
+  "levelMethod": "readen-source-cefr"
+}

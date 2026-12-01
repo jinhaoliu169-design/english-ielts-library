@@ -1,0 +1,84 @@
+{
+  "id": "readen-731",
+  "readenId": "731",
+  "title": "Claude Traces NIST Elliptic-Curve Seeds to a 1990s Random-Number Generator",
+  "titleZh": "Claude 追溯 NIST 椭圆曲线种子，指向 1990 年代随机数生成器",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Anthropic 称，其内部研究用 Claude 不到半小时就查明了五条 NIST 椭圆曲线种子的来源：上世纪 90 年代的 C 标准库伪随机数生成器，加上 Unix 时间戳。",
+  "originalSummary": "Anthropic says an internal research version of Claude needed less than half an hour to pin down where the seeds for five NIST elliptic curves came from: a 1990s C library random-number generator fed with Unix timestamps.",
+  "wordCount": 517,
+  "declaredWordCount": 517,
+  "complete": true,
+  "createdAt": "2026-10-17T00:30:33.178Z",
+  "paragraphs": [
+    "A cryptographic puzzle that has lingered for about 26 years may now have a reproducible answer, and the work behind it took less than half an hour. Anthropic said an internal research version of its Claude model had traced where the \"seeds\" behind five elliptic curves standardized by the U.S. National Institute of Standards and Technology originally came from. The company described the finding in a blog post and released material that outside researchers can check for themselves.",
+    "The word seed has a narrow technical meaning here. It is the starting input fed into a fixed procedure that generates the parameters defining a curve: the same input, run through the same rules, produces the same numbers. Because the procedure is deterministic, publishing the seed lets anyone repeat the calculation and confirm that a set of parameters really was produced the way its authors said, rather than assembled by hand.",
+    "The mystery dates to a group of curves folded into the U.S. digital signature standard in 2000. The seeds were supplied by the National Security Agency, but the method used to derive them was never explained, a silence that fed long-running speculation that the parameters might conceal a deliberate backdoor. The curves are used in the Elliptic Curve Digital Signature Algorithm, or ECDSA, which underpins the verification of digital signatures and therefore much of the authenticity checking that secure communications rely on.",
+    "Rather than attack the curves, Claude went looking at the software landscape of the 1990s. According to Anthropic, the seeds turned out to come from lrand48, a pseudo-random number generator in the C standard library, initialized with Unix timestamps. The model spotted the characteristic bit patterns, recovered the internal state of the generator and ran the process backwards, dating the relevant runs to 1997 and 1998. Seeds for P-192, P-224, P-256, P-384 and P-521 could all be regenerated from timestamps in that window. The P-256 seed matches a run on 16 August 1997, in which it was the 1,842nd candidate produced. The team published code to reproduce the result.",
+    "Anthropic was careful about what the finding does and does not mean. It is not a break of ECDSA, and no new attack on the curves has been found. What the result does is weaken the case that the parameters were quietly engineered to hide a backdoor, and the company said users have no reason to change anything in response. Several loose ends remain: the origin of the seed behind B-163 is still unexplained, as is the way the base points of some curves were generated and the reasoning behind skipping certain usable candidates.",
+    "The episode cuts in two directions at once. It shows how much trust in cryptographic standards rests on a paper trail that is often presumed lost or was never written, and how quickly a capable model can rebuild that trail when the randomness underneath turns out, in hindsight, to be ordinary. It also marks the limits of such reconstruction: recovering a seed settles the question of how parameters were made, but not why particular choices were made, or what else in a standard's lineage remains unaccounted for."
+  ],
+  "translations": [
+    "一桩悬了约 26 年的密码学公案，如今可能有了可复现的答案，而支撑这个答案的工作只用了不到半小时。Anthropic 称，其内部研究用版本的 Claude 模型查明了美国国家标准与技术研究院（NIST）标准化的五条椭圆曲线，其背后的“种子”最初来自何处。公司在博文中介绍了这一发现，并公开了可供外部研究者自行核对的材料。",
+    "这里的“种子”是一个有严格定义的术语。它是投入一套固定程序的起始输入，而那套程序负责生成定义一条曲线的参数：同样的输入按同样的规则运算，就得到同样的数字。正因为这个过程是确定性的，公开种子之后，任何人都能重算一遍，确认某组参数确实是按作者所说的方式生成的，而不是手工拼凑出来的。",
+    "谜题要追溯到 2000 年被纳入美国数字签名标准的一组曲线。这些种子由美国国家安全局（NSA）提供，但推导它们所用的方法从未得到解释；这种沉默长期助长了“参数里或许藏着刻意植入的后门”的猜测。这类曲线用于椭圆曲线数字签名算法（ECDSA），该算法是数字签名验证的基础，而数字签名又支撑着安全通信所依赖的大部分真实性校验。",
+    "Claude 并没有去攻击这些曲线，而是把目光投向 1990 年代的软件环境。据 Anthropic 介绍，这些种子实际来自 C 标准库中的伪随机数生成器 lrand48，初始化输入是 Unix 时间戳。模型识别出特征性的比特模式，还原出生成器的内部状态，再反向推演，把相关运行定位到 1997 年至 1998 年。P-192、P-224、P-256、P-384 和 P-521 的种子，都可以由这一时间窗口内的时间戳重新生成。P-256 的种子对应 1997 年 8 月 16 日的一次运行，在那次运行中它是产出的第 1,842 个候选值。团队公开了复现该结果的代码。",
+    "Anthropic 对这项发现意味着什么、不意味着什么，态度相当谨慎。它并不构成对 ECDSA 的破解，也没有发现针对这些曲线的新攻击方式。这一结果真正的作用，是削弱了“参数被悄悄做了手脚、用来藏后门”的说法；公司同时表示，用户没有理由因此采取任何措施。仍有一些线索没有解开：B-163 的种子来自何处，部分曲线的基点是如何生成的，以及为何跳过了某些可用的候选曲线。",
+    "这件事同时指向两个方向。它说明，人们对密码学标准的信任在多大程度上依赖一份常常被认定已经失传、或从未被写下的书面记录；也说明当底层的随机性事后看来其实很平常时，一个足够强的模型能多快地把这份记录重建出来。它同时标出了这种复原的边界：找回种子只能回答参数是怎么来的，却回答不了为什么这样选，也说不清一套标准的来路中还有多少事情没有被交代。"
+  ],
+  "vocab": [
+    {
+      "word": "lingered",
+      "meaning": "（问题、疑虑等）持续存留，久拖不决"
+    },
+    {
+      "word": "reproducible",
+      "meaning": "可复现的，可重复得出的"
+    },
+    {
+      "word": "deterministic",
+      "meaning": "确定性的，输入固定则输出固定的"
+    },
+    {
+      "word": "speculation",
+      "meaning": "猜测，揣测"
+    },
+    {
+      "word": "conceal",
+      "meaning": "隐藏，掩盖"
+    },
+    {
+      "word": "underpins",
+      "meaning": "构成……的基础，支撑"
+    },
+    {
+      "word": "pseudo-random number generator",
+      "meaning": "伪随机数生成器"
+    },
+    {
+      "word": "recovered",
+      "meaning": "恢复，还原（出）"
+    },
+    {
+      "word": "candidate",
+      "meaning": "候选值，候选项"
+    },
+    {
+      "word": "paper trail",
+      "meaning": "书面记录，文字凭证链"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/731",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 58.6,
+  "levelMethod": "readen-source-cefr"
+}

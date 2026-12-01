@@ -1,0 +1,28 @@
+{
+  "id": "28dd6ca9-5b89-45fe-981a-214018d3989c",
+  "title": "NASA Delays Artemis II Moon Mission Due to Rocket Helium Issue",
+  "titleZh": "美国宇航局因火箭氦气泄漏问题，宣布推迟原定于3月6日的Artemis II登月任务发射计划，并将火箭撤回装配大楼进行维修。",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "Scientific American",
+  "reference": "Scientific American",
+  "sourceUrl": "https://englio.ai/article/28dd6ca9-5b89-45fe-981a-214018d3989c",
+  "sourceHome": "https://www.scientificamerican.com/",
+  "summary": "美国宇航局因火箭氦气泄漏问题，宣布推迟原定于3月6日的Artemis II登月任务发射计划，并将火箭撤回装配大楼进行维修。",
+  "wordCount": 373,
+  "declaredWordCount": 336,
+  "complete": true,
+  "createdAt": "2026-02-24T08:31:26.02989+00:00",
+  "paragraphs": [
+    "Just a day after NASA set a March 6 target date for its upcoming moon mission, the agency’s head announced it will roll back Artemis II’s rocket from the pad entirely. Just a day after NASA announced it was on track to launch its upcoming moon mission, Artemis II, as soon as March 6, the agency revealed a new problem with the mission’s rocket that “almost assuredly” scuttles that plan, according to a social media post by NASA administrator Jared Isaacman.",
+    "In a blog post on Saturday, NASA said that engineers had detected an interruption in the flow of helium in the upper stage of the Space Launch System (SLS) rocket. In his social media post, Isaacman confirmed the problem and said that the rocket will be removed from the launchpad and returned to the Vehicle Assembly Building for repair work.",
+    "“We will begin preparations for rollback, and this will take the March launch window out of consideration,” Isaacman wrote in a follow-up social media post. Engineers are deciding what do next, NASA said in its blog post.",
+    "The mission’s predecessor, Artemis I, also suffered from a helium problem, Isaacman wrote on social media. It is not yet clear if Artemis II’s issue is the same.",
+    "Artemis II has already been delayed numerous times, most recently because of its failed initial “wet dress rehearsal.” This key test involves loading the rocket with fuel, preparing the capsule that will house the Artemis II crew for the duration of the mission for launch and simulating a launch countdown. The first attempt was plagued by hydrogen fuel leaks and other problems. But the second attempt, which took place just days ago, was a success—that’s why NASA had been confident in a March launch date mere hours before this new problem arose.",
+    "When it does eventually launch, Artemis II will see four astronauts—NASA’s Christina Koch, Reid Wiseman, and Victor Glover and Canadian astronaut Jeremy Hansen—fly on a 10-day journey around the moon and back. Together, they will observe the moon’s elusive farside and perform critical tests that will help form the basis for Artemis III—NASA’s planned mission to, by 2028, return humans to the lunar surface for the first time in more than half a century."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 27.14,
+  "levelMethod": "full-text-cefr-v1"
+}

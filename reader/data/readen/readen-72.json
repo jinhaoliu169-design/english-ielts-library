@@ -1,0 +1,88 @@
+{
+  "id": "readen-72",
+  "readenId": "72",
+  "title": "IBM's Nighthawk Chip Samples a Million Quantum States in 19 Seconds",
+  "titleZh": "IBM夜鹰芯片：19秒完成百万次量子线路采样",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "BlueQubit团队利用IBM云端可访问的Nighthawk r2处理器，在19秒内从随机量子线路中取得100万个样本；他们估计，Frontier超算完成同样任务约需110年。",
+  "originalSummary": "A BlueQubit team used IBM's cloud-accessible Nighthawk r2 processor to draw a million samples from a random quantum circuit in 19 seconds — work it estimates would take the Frontier supercomputer about 110 years.",
+  "wordCount": 627,
+  "declaredWordCount": 627,
+  "complete": true,
+  "createdAt": "2026-09-30T10:29:39.668Z",
+  "paragraphs": [
+    "A million repetitions of a random quantum circuit, finished in 19 seconds: that is the result a team at BlueQubit, a US quantum software and cloud company, says it obtained on one of IBM's commercial processors. The group estimates that reproducing the same output on Frontier, the giant machine generally ranked as the most powerful classical supercomputer, would take roughly 110 years. The work was led by Tigran Sedrakyan, a theoretical condensed matter physicist at the company.",
+    "The chip in question is Nighthawk r2, a superconducting processor with 120 qubits that outside researchers can reach through IBM's cloud service. The team did not use all of them. It selected 61 qubits and ran random circuits of steadily rising complexity, going as far as 40 cycles before settling on a configuration of 36 cycles containing 918 two-qubit gates. Under those conditions, the machine produced its million samples in 19 seconds.",
+    "The point is not that the hardware can spit out zeros and ones quickly. Random circuit sampling, or RCS, is a standard stress test in which qubits are pushed through randomly chosen operations that entangle them, then measured again and again, yielding long strings of bits. As qubits and cycles accumulate, working out the probability distribution behind those strings becomes brutally expensive for a classical machine. What the experiment had to show was that its outputs actually followed the distribution the circuit should produce.",
+    "To estimate the classical cost, the researchers used a technique called tensor network contraction, which arrived at about 1.2 × 10²⁷ operations. Feeding that into sustained-performance assumptions for Frontier, whose peak throughput exceeds 10¹⁸ operations per second, produced the 110-year figure. The authors are careful with it: the number reflects one particular simulation method and its assumptions, not a hard ceiling on what classical hardware could achieve.",
+    "Checking the answer was a separate problem. One approach chopped the 61-qubit circuit into three or four smaller pieces that a classical computer could simulate exactly, then used those pieces to assess the full run. The other used mirror circuits: a sequence of operations followed immediately by its exact inverse, which should return the qubits to their starting state, with any drift exposing accumulated noise and error. Both methods gave broadly consistent results as the circuits grew deeper. At 36 cycles, the surviving quantum signal showed a fidelity of about 0.23% — a figure that should not be read as an accuracy score, since much of the quantum information is expected to wash out, and the question is whether a measurable trace of the ideal distribution remains.",
+    "Hardware design also shaped the timing. Nighthawk r2 includes a dedicated reset mechanism that actively drains energy from qubits, cutting the wait between consecutive runs to as little as about one microsecond, a change from IBM's previous Heron generation. IBM says the chip can execute more than 100,000 circuits per second, against roughly 4,000 for Heron, an advantage that matters when an experiment depends on vast numbers of repeats.",
+    "The team stops short of declaring classical supercomputers obsolete. Faster algorithms, reuse of intermediate results and other approximations could all shorten the classical estimate, and the field has been here before: Google's 2019 Sycamore experiment came with an estimated classical time of about 10,000 years, which later classical methods cut sharply. Quantum advantage, in other words, is a moving target rather than a fixed milestone.",
+    "What makes this run notable is where it happened. The test ran on a commercial processor available through a cloud platform rather than a bespoke machine confined to a laboratory, and the researchers released the circuits, samples and analysis code so others can attempt a reproduction. It is worth keeping the exercise in perspective, however: random circuit sampling is a benchmark, not a workload with a practical use, and the study currently exists as an arXiv preprint that has not yet been through peer review."
+  ],
+  "translations": [
+    "在19秒内完成对一条随机量子线路的100万次重复——这是美国量子软件与云服务公司BlueQubit的一个团队声称在IBM一款商用处理器上取得的结果。该团队估计，要在Frontier——通常被视为最强经典超级计算机的庞然大物——上复现同样的输出，大约需要110年。这项工作由该公司理论凝聚态物理学家Tigran Sedrakyan领导。",
+    "所涉及的芯片是Nighthawk r2，一枚拥有120个量子比特的超导处理器，外部研究人员可通过IBM的云服务访问它。团队并未使用全部量子比特，而是选取了61个，并运行复杂度逐步上升的随机线路，最高达到40个周期，最终选定一种包含918个双量子比特门、由36个周期构成的配置。在这些条件下，该机器用19秒生成了一百万个样本。",
+    "重点不在于硬件能快速吐出一串串0和1。随机线路采样（RCS）是一种标准压力测试：让量子比特经历随机选择的、使其纠缠的操作，然后反复测量，产生长串比特。随着量子比特和周期数增加，经典计算机要算出这些比特串背后的概率分布会变得极其昂贵。实验必须证明的是，其输出确实遵循该线路本应产生的分布。",
+    "为估算经典计算成本，研究人员使用了一种名为张量网络收缩的技术，得出约1.2×10²⁷次运算。把这个数字代入对Frontier持续性能的假设——其峰值吞吐量超过每秒10¹⁸次运算——便得到了110年这一结果。作者对此持谨慎态度：该数字反映的是一种特定模拟方法及其假设，而不是经典硬件所能达到的上限。",
+    "验证答案则是另一个问题。一种方法把61个量子比特的线路切成三到四个较小的部分，使经典计算机能够精确模拟，再用这些部分评估整个运行过程。另一种方法使用镜像线路：先执行一串操作，紧接着执行其精确的逆操作，这应让量子比特回到初始状态；任何漂移都会暴露出累积的噪声和误差。随着线路变得更深，两种方法给出的结果总体一致。在36个周期时，残存的量子信号显示保真度约为0.23%——这个数字不应被理解为准确率分数，因为大量量子信息预计会消散，真正的问题是理想分布的痕迹是否仍可测量地保留下来。",
+    "硬件设计也影响了计时表现。Nighthawk r2包含一种专用重置机制，可主动排出量子比特中的能量，把连续运行之间的等待时间缩短到最短约一微秒，这与IBM上一代Heron不同。IBM表示，该芯片每秒可执行超过10万条线路，而Heron约为4000条；当实验依赖大量重复时，这一优势十分重要。",
+    "团队并未声称经典超级计算机已经过时。更快的算法、中间结果的复用以及其他近似方法都可能缩短经典估算，而且这个领域此前也出现过类似情况：谷歌2019年的Sycamore实验曾估计经典计算需要约1万年，后来的经典方法大幅缩短了这一时间。换句话说，量子优势是一个不断移动的目标，而不是一个固定的里程碑。",
+    "这次运行之所以值得注意，在于它发生的地方。测试是在一款可通过云平台获取的商用处理器上进行的，而不是局限于实验室里的定制机器；研究人员还公开了线路、样本和分析代码，以便其他人尝试复现。不过，也有必要客观看待这项实验：随机线路采样是一种基准测试，并不是具有实际用途的工作负载；而且该研究目前仍是尚未经过同行评审的arXiv预印本。"
+  ],
+  "vocab": [
+    {
+      "word": "reproduction",
+      "meaning": "复现；再现"
+    },
+    {
+      "word": "entangle",
+      "meaning": "使（量子比特）纠缠"
+    },
+    {
+      "word": "accumulate",
+      "meaning": "累积；积累"
+    },
+    {
+      "word": "brutally",
+      "meaning": "极其；严酷地"
+    },
+    {
+      "word": "throughput",
+      "meaning": "吞吐量；处理速率"
+    },
+    {
+      "word": "fidelity",
+      "meaning": "保真度；保真性"
+    },
+    {
+      "word": "drift",
+      "meaning": "漂移；偏移"
+    },
+    {
+      "word": "bespoke",
+      "meaning": "定制的；专门打造的"
+    },
+    {
+      "word": "obsolete",
+      "meaning": "过时的；淘汰的"
+    },
+    {
+      "word": "milestone",
+      "meaning": "里程碑"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/72",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 71.2,
+  "levelMethod": "readen-source-cefr"
+}

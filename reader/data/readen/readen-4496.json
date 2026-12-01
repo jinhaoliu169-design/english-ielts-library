@@ -1,0 +1,84 @@
+{
+  "id": "readen-4496",
+  "readenId": "4496",
+  "title": "South Korea Plans Criminal Charges for AI Glasses Cheating and Three-Year Bans",
+  "titleZh": "韩国拟追究 AI 眼镜作弊刑责，禁考最长三年",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "韩国教育部公布新方案，把 AI 眼镜作弊视为对国家考试的蓄意干扰，拟追究刑事责任，禁考期由一年延长至三年。从今年考试起，每个考点将设专人辨识智能眼镜。",
+  "originalSummary": "South Korea is set to treat cheating with AI smart glasses at its national university entrance exam as a criminal matter, with bans of up to three years and prosecution in serious cases. Every test center will get a dedicated eyewear spotter from this year's sitting.",
+  "wordCount": 444,
+  "declaredWordCount": 444,
+  "complete": true,
+  "createdAt": "2026-10-29T10:31:39.690Z",
+  "paragraphs": [
+    "South Korea is preparing to treat cheating with AI-enabled smart glasses at its national university entrance exam as a criminal matter rather than a scoring problem alone. Under a package announced by the education ministry on 29 October, candidates caught wearing or operating the devices would be barred from the exam for up to three years, and the most serious cases could be referred for prosecution. The ministry presented the plan as a response to a string of glasses-related cheating cases at exam sites around the country, which has pushed the government to harden penalties and tighten supervision.",
+    "The centerpiece is an amendment to the Higher Education Act that would stretch the disqualification period from one year to three. Existing rules already cancel the score of anyone who wears or uses smart glasses and block that candidate from the following year's exam; refusing an inspector's request to check the eyewear brings the same penalty. Carrying the glasses into a test center without ever switching them on is enough to invalidate a paper.",
+    "Criminal exposure is the sharper edge of the plan. The ministry treats glasses-assisted cheating as a deliberate, premeditated interference with a state examination, and intends to pursue charges or request investigations on grounds such as obstruction of official duties and obstruction of business. It cites a 2005 case in which a candidate caught in a group scheme that relayed answers by mobile phone received eight months in prison, suspended for two years. Universities have been urged to apply the same standard to their own admissions tests from this year onward.",
+    "Detection is being reorganised too. From this year's sitting, every test center will have one staff member whose only job is to identify smart eyewear. When an invigilator spots something suspicious, that specialist makes the first call; harder cases can escalate to local education offices, the ministry and an emergency command center run by the national curriculum and evaluation agency. The same specialist will patrol the rooms and assist invigilators as needed.",
+    "Invigilators, meanwhile, are getting more cover. All of them will be insured against liability this year, with a wider scope and a longer window for claims; payouts will cover not only damages but lawyers' and court fees. From the 2028 academic year, the ministry also intends to adjust their pay to a more reasonable level.",
+    "Technology is the last piece. A specialist body is developing signal-detection equipment for exam halls, and the ministry will assess it before deciding whether to deploy any units next year. An official said the government would keep rolling out measures that give candidates a fair and stable environment while easing the burden on the people who supervise them."
+  ],
+  "translations": [
+    "韩国正准备把在全国大学入学统考中使用人工智能智能眼镜作弊的行为当作刑事案件处理，而不再只是成绩作废的问题。根据教育部 10 月 29 日公布的方案，被发现佩戴或操作这类设备的考生将被禁考最长三年，情节最严重的还可能被移送起诉。教育部称，出台这套方案是因为全国各地考点接连出现与智能眼镜有关的作弊案件，政府因此加大惩处力度、收紧考场监管。",
+    "方案的核心是修改《高等教育法》，把禁考期限从目前的一年延长至三年。现行规定已经明确，佩戴或使用智能眼镜者成绩作废，且次年不得参加考试；拒绝检查人员查看眼镜的，同样按此处理。即便只是把眼镜带进考点、从未开机，也足以让考卷被判无效。",
+    "刑事责任是这套方案更锋利的一面。教育部把借助眼镜作弊视为对国家考试的蓄意、有预谋的干扰，计划以妨碍公务、妨碍业务等罪名提出控告或申请调查。该部援引 2005 年的一起案件：一名考生卷入用手机传递答案的集体作弊，最终被判处八个月有期徒刑、缓刑两年。教育部还建议各高校从今年起，在校内自主招生考试中执行同样的标准。",
+    "考场的辨识流程也在调整。从今年的考试开始，每个考点将配备一名专职人员，唯一职责就是辨识智能眼镜。监考人员发现可疑情况后，由这名专人先作判断；较难的个案可上报地方教育厅、教育部以及由国立课程评价机构运行的应急指挥中心。这名专人还会在考场内巡逻，按需协助监考人员。",
+    "监考人员这边则多了一层保障。今年所有监考人员都将投保责任险，保障范围更广、理赔期限更长，赔付不只覆盖损失赔偿，还包括律师费与诉讼费。从 2028 学年起，教育部还打算把他们的酬劳调整到更合理的水平。",
+    "技术手段是最后一块拼图。一家专业机构正在研发适用于考场的信号探测设备，教育部将先行评估，再决定明年是否投放使用。一名官员表示，政府会持续推出举措，为考生营造公平稳定的考试环境，同时减轻监考人员的负担。"
+  ],
+  "vocab": [
+    {
+      "word": "invigilator",
+      "meaning": "监考人员"
+    },
+    {
+      "word": "premeditated",
+      "meaning": "蓄意的；有预谋的"
+    },
+    {
+      "word": "obstruction",
+      "meaning": "妨碍；阻挠"
+    },
+    {
+      "word": "eyewear",
+      "meaning": "眼镜；眼部佩戴物"
+    },
+    {
+      "word": "disqualification",
+      "meaning": "取消资格；禁考"
+    },
+    {
+      "word": "supervision",
+      "meaning": "监督；监管"
+    },
+    {
+      "word": "liability",
+      "meaning": "法律责任；赔偿责任"
+    },
+    {
+      "word": "escalate",
+      "meaning": "上报；逐级提交"
+    },
+    {
+      "word": "deploy",
+      "meaning": "部署；投放使用"
+    },
+    {
+      "word": "sitting",
+      "meaning": "（考试的）场次；一届考试"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4496",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 58.9,
+  "levelMethod": "readen-source-cefr"
+}

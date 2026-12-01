@@ -1,0 +1,84 @@
+{
+  "id": "readen-4506",
+  "readenId": "4506",
+  "title": "World's Largest Liquid-Air Energy Store Starts Sending Power to the Grid",
+  "titleZh": "全球最大液态空气储能电站开始向电网送电",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "青海格尔木一座 60 兆瓦电站成为全球规模最大的液态空气储能并网项目，主要设备全部国产。它把富余的风光电以超低温液态空气的形式存起来，在用电高峰时再释放发电。",
+  "originalSummary": "A 60-megawatt plant in Qinghai has become the world's largest liquid-air energy storage facility to reach the grid, and every major piece of its equipment is Chinese. It banks surplus wind and solar power as super-chilled liquid air, then releases it when demand peaks.",
+  "wordCount": 480,
+  "declaredWordCount": 480,
+  "complete": true,
+  "createdAt": "2026-10-31T00:31:21.105Z",
+  "paragraphs": [
+    "The world's largest liquid-air energy storage plant has begun feeding electricity into the grid at Golmud, in northwest China's Qinghai province, a project its backers present as the moment the technology moved from laboratory concept to commercial engineering. The facility is rated at 60 megawatts, every major piece of equipment was made domestically, and its chief engineer says both its power output and its storage capacity now rank first worldwide.",
+    "The annual arithmetic is where the scale begins to show. The plant is designed to absorb around 600,000 kilowatt-hours of surplus clean electricity each day and to deliver roughly 180 million kilowatt-hours over a year, enough by the developer's estimate to cover the annual demand of 30,000 households. That is a steady, multi-hour flow of energy rather than a short burst, which is exactly what a grid fed by wind and solar needs.",
+    "The principle is elegantly simple. When wind and solar farms produce more than the grid can take, or demand sags overnight, the spare power drives a refrigeration cycle that chills air to minus 194 degrees Celsius, cold enough to turn it liquid. The liquid air then sits in insulated tanks at ordinary pressure. When demand peaks it is drawn out, warmed and allowed to expand through turbines that spin generators. Energy goes in at the trough and comes back at the crest, carried across periods of plenty to periods of scarcity.",
+    "Getting there required machinery that had not existed before. The team built what it describes as the world's largest horizontally split centrifugal compressor and the largest single-unit-flow liquid expander, among other first-of-a-kind machines, and stitched together a supply chain running from individual components through systems integration to construction on site. A single control system coordinates the whole sequence — compression, liquefaction, storage and generation — while balancing four interacting energy streams: cold, heat, electricity and gas.",
+    "Air itself is the working fluid, which brings practical advantages. A leak releases nothing harmful, the process emits no pollutants, and there is no chemical cell to wear out. Nor does the plant need a salt cavern or an abandoned mine, freeing it from the geology that constrains older forms of bulk storage; it can be built close to the renewable bases and load centers it serves. Equipment cycles for decades, and because the medium is simply air, the safety profile is unusually benign.",
+    "That mix of long duration, flexible siting and long service life is why liquid air is being taken seriously as a complement to lithium-ion batteries, which are cheap and fast but costly to scale for shifting power across many hours. Beyond soaking up renewable output the grid cannot use, the technology is seen as a fit for deep peak-shaving at coal plants and for recovering the cold released when liquefied natural gas is regasified. For a grid that must absorb ever more intermittent generation, it adds one more route to the same destination."
+  ],
+  "translations": [
+    "全球最大的液态空气储能电站已在青海省格尔木市并网发电。项目建设方把它视为这项技术从实验室概念走向商业工程的节点：电站装机 60 兆瓦，主要设备均为国产，总工程师称其储能功率与容量目前均居世界第一。",
+    "规模体现在年度账本上。电站设计为每天消纳约 60 万千瓦时富余清洁电力，全年输电量约 1.8 亿千瓦时；按建设方测算，这足以满足 3 万户家庭一年的用电需求。它提供的是持续数小时的能量流，而不是短促的脉冲，这正是风、光供电的电网所需要的。",
+    "原理并不复杂。当风电与光伏场站发出的电超过电网可接纳的量，或夜间负荷下滑时，富余电力驱动制冷循环，把空气冷却到零下 194 摄氏度，冷到足以液化。液态空气随后存放在常压的绝热储罐里。用电高峰到来时，它被引出、升温，送入膨胀机推动发电机组。能量在低谷存入、在高峰取回，从供给充裕的时段搬运到供给紧张的时段。",
+    "走到这一步，需要此前并不存在的装备。团队研制出据其表述为全球最大的水平剖分式离心压缩机、单台流量最大的液体膨胀机等一批首台套设备，并打通了从单个核心部件、系统集成到现场施工的整条供应链。一套控制系统统一调度整个流程——压缩、液化、存储与发电——同时平衡冷、热、电、气四股相互作用的能源流。",
+    "以空气本身作为工质带来了实际好处：泄漏不会释放有害物质，运行过程不排放污染物，也没有会老化的化学电芯。电站不需要盐穴或废弃矿洞，因而不受制约传统大规模储能的地址条件束缚，可以建在所服务的新能源基地与负荷中心附近。设备可循环使用数十年，而介质只是空气，安全裕度格外高。",
+    "正是长时长、选址灵活与长寿命的组合，让液态空气被认真视作锂离子电池的补充——后者便宜、响应快，但要承担跨越多小时的电力转移则成本高昂。除了消纳电网用不掉的富余新能源，这项技术还适合火电深度调峰，以及回收液化天然气气化时释放的冷能。对于必须吸纳越来越多间歇性电源的电网而言，这又多了一条通往同一目标的路径。"
+  ],
+  "vocab": [
+    {
+      "word": "surplus",
+      "meaning": "盈余；剩余（量）"
+    },
+    {
+      "word": "intermittent",
+      "meaning": "间歇性的；时断时续的"
+    },
+    {
+      "word": "liquefaction",
+      "meaning": "液化"
+    },
+    {
+      "word": "compressor",
+      "meaning": "压缩机"
+    },
+    {
+      "word": "centrifugal",
+      "meaning": "离心的"
+    },
+    {
+      "word": "insulated",
+      "meaning": "隔热的；保温的"
+    },
+    {
+      "word": "peak-shaving",
+      "meaning": "削峰；调峰"
+    },
+    {
+      "word": "working fluid",
+      "meaning": "工质；工作介质"
+    },
+    {
+      "word": "trough",
+      "meaning": "低谷"
+    },
+    {
+      "word": "siting",
+      "meaning": "选址"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4506",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 62.7,
+  "levelMethod": "readen-source-cefr"
+}

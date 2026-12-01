@@ -1,0 +1,30 @@
+{
+  "id": "4a3c1fec-685d-453f-a7e5-5e4c5d26c7ef",
+  "title": "Greenland's Ice Churns Like Boiling Pasta Due to Thermal Convection",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "Scientific American",
+  "reference": "Scientific American",
+  "sourceUrl": "https://englio.ai/article/4a3c1fec-685d-453f-a7e5-5e4c5d26c7ef",
+  "sourceHome": "https://www.scientificamerican.com/",
+  "summary": "一项新研究发现，格陵兰冰盖下存在类似“沸腾意大利面”的热对流现象，这可能影响冰盖融化速度和海平面上升预测。科学家通过热对流过程解释了冰盖内部“羽状结构”的形成机制。",
+  "wordCount": 298,
+  "declaredWordCount": 278,
+  "complete": true,
+  "createdAt": "2026-02-24T08:30:28.214207+00:00",
+  "paragraphs": [
+    "Below the surface, Greenland’s ice appears to be churning up, a process one scientist described as akin to a “boiling pot of pasta”.",
+    "Hidden underneath the surface of Greenland’s ice, there are strange, vast structures known as “plumes.” But for years, scientists didn’t know how these curious forms came to be—until now.",
+    "A new study published in the journal Cryosphere reveals that the structures may have been caused by thermal convection in a process similar to the churning of the hot rock in Earth’s mantle.",
+    "Convection is caused by temperature differences within a material. Hot material rises, and cool material falls—driving a cycling, or convection. The same phenomenon appears to occur in ice, too, indicating that parts of the ice sheet may be softer than scientists realized.",
+    "That’s important for one crucial reason: we know that Greenland’s ice sheet is rapidly melting. And as the climate warms, scientists are racing to understand how exactly it will melt and how fast.",
+    "“We typically think of ice as a solid material, so the discovery that parts of the Greenland ice sheet actually undergo thermal convection, resembling a boiling pot of pasta, is as wild as it is fascinating,” said Andreas Born, a professor of Earth science at the University of Bergen in Norway, in a statement.",
+    "Although the findings do not necessarily mean that the ice sheet will melt faster, they could offer clues as to how it may melt. And that knowledge is critical—the sheet is more than 650,000 square miles in size; by one estimate, if all of it melts, it will raise the planet’s sea levels by a whopping 24 feet.",
+    "“Our discovery could be key to reducing uncertainties in models of future ice sheet mass balance and sea-level rise,” Born said in the same statement."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 24.52,
+  "levelMethod": "full-text-cefr-v1"
+}

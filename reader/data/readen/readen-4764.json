@@ -1,0 +1,32 @@
+{
+  "id": "readen-4764",
+  "readenId": "4764",
+  "title": "Why We Blink Less When Listening in Noisy Environments",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "健康",
+  "source": "Breaking News English",
+  "reference": "Breaking News English",
+  "sourceUrl": "",
+  "sourceHome": "https://breakingnewsenglish.com/",
+  "summary": "加拿大康考迪亚大学的研究发现，人们在听别人说话时会减少眨眼次数，尤其是在有背景噪音的情况下，这有助于大脑集中注意力处理重要信息。",
+  "originalSummary": "加拿大康考迪亚大学的研究发现，人们在听别人说话时会减少眨眼次数，尤其是在有背景噪音的情况下，这有助于大脑集中注意力处理重要信息。",
+  "wordCount": 181,
+  "declaredWordCount": 182,
+  "complete": true,
+  "createdAt": "2026-02-24T04:00:00.000Z",
+  "paragraphs": [
+    "We all blink 15–20 times a minute, automatically, without thinking. There are several reasons why we blink. One is to stop our eyes from becoming dry. This helps us see. Another reason is to protect our eyes from dust and insect attacks. Scientists think they have found a further reason. Researchers from Concordia University in Canada found that we blink less when we are listening to someone speak. This happens more when there is background noise. The lead researcher said blinking less gives our brain more energy. This allows us to focus on what someone is saying.",
+    "The researchers carried out two experiments on 49 participants. The participants listened to sentences being read aloud. In one experiment, there was no background noise. In the other, there was background noise. The people in the test with background noise blinked a lot less. When the background noise increased, blink rates dropped even more. Another researcher said we blink less \"when important information is coming\". The lead researcher agreed. She said: \"We don't just blink randomly. In fact, we blink…less when important information is presented.\""
+  ],
+  "translations": [],
+  "vocab": [],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/4764",
+  "levelScore": 22.5,
+  "levelMethod": "readen-source-cefr"
+}

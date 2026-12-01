@@ -1,0 +1,88 @@
+{
+  "id": "readen-5854",
+  "readenId": "5854",
+  "title": "Dinosaurs May Have Eaten Fruit the Size of Grapes",
+  "titleZh": "恐龙可能吃过葡萄大小的果子",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "《科学》发表新墨西哥州 7400 万年前古森林化石研究：果实已接近现代葡萄大小，挑战「大型果实与动物传播主要在恐龙灭绝后才演化」的观点，暗示大型恐龙可能早已参与种子传播。",
+  "originalSummary": "A fossil forest buried 74 million years ago holds fruits far larger than expected for the Cretaceous — which pushes seed dispersal by animals back before the extinction.",
+  "wordCount": 382,
+  "declaredWordCount": 382,
+  "complete": true,
+  "createdAt": "2026-11-10T10:32:13.012Z",
+  "paragraphs": [
+    "A fossil forest in New Mexico, buried in volcanic ash about 74 million years ago, has produced fruits close to the size of modern grapes — several million years before the asteroid impact that ended the age of the dinosaurs.",
+    "The finding, published in Science, challenges a long-standing view: that large fruits, and the more elaborate seed-dispersal strategies built around them, evolved mainly after the extinction at the end of the Cretaceous, 66 million years ago.",
+    "The site sits near Truth or Consequences, New Mexico. Ash from an eruption buried the forest and hardened into tuff; the layer runs for more than a kilometre and preserves plants largely where they grew and died. James Saulsbury, a postdoctoral researcher at the University of Kansas, adopts his co-author's phrase for it: the botanical Pompeii — a snapshot of a forest, including the arrangement of its plants in space.",
+    "Flowering plants first appeared around 136 million years ago, but for most of the Cretaceous they were thought to have reproduced simply. They were small, weedy things that did not dominate the canopy, and their seeds were reckoned to be dust- or poppy-seed-sized, spread by wind rather than by animals. Large fleshy fruits were believed to be a later invention.",
+    "The New Mexico fossils disagree. The team sorted hundreds of seed and fruit fossils into morphotypes — categories defined by shape and structure rather than species, because the fossils rarely carry enough features to identify one. The assemblage is unusually diverse, and its largest fruits approach the size of a grape.",
+    "Saulsbury's point is not that a grape is impressive by modern standards, but that it is startling for that period. Nor does he think the site is merely a freak of preservation. “It does seem to represent a genuinely different kind of forest ecosystem,” he said.",
+    "Fruit size is a signal about dispersal, because fleshy fruit exists to be eaten: an animal swallows it and carries the seed away from the parent plant. If large fruits were already present in Cretaceous forests, the animals doing that work were not only the mammals that diversified afterwards. Large dinosaurs were available, and probably involved.",
+    "The finding complicates a tidy story — that mammals filled the niches left empty, and plants responded by making bigger fruit. On this evidence, the opportunity was already being taken."
+  ],
+  "translations": [
+    "美国新墨西哥州一片约 7400 万年前被火山灰掩埋的森林，出土了接近现代葡萄大小的果实——这比终结恐龙时代的那次小行星撞击还要早好几百万年。",
+    "这项发表在《科学》上的发现，挑战了一个长期观点：大型果实以及围绕它形成的更复杂的种子传播策略，主要是在 6600 万年前白垩纪末大灭绝之后才演化出来的。",
+    "遗址位于新墨西哥州「真相或后果市」附近。一次喷发的火山灰掩埋了这片森林，并最终硬化成凝灰岩；这一层延伸超过一公里，把植物大体保存在它们生长和死亡的位置上。堪萨斯大学博士后研究员詹姆斯·索尔斯伯里借用合著者的说法，称之为「植物学界的庞贝古城」——一张森林的快照，连植物在空间中的分布都留着。",
+    "开花植物约在 1.36 亿年前出现，但在白垩纪的大部分时间里，人们认为它们的繁殖方式很简单。它们矮小、像杂草，不占据森林冠层，种子被认为只有灰尘或罂粟籽那么大，靠风而不是靠动物传播。大型肉质果实则被视为后来的发明。",
+    "新墨西哥的化石不同意这个说法。团队把数百颗种子与果实化石分进不同的形态型——按形状与结构分类，而非按物种，因为化石很少带有足以定种的特征。这批材料多样得出奇，其中最大的果实已接近葡萄大小。",
+    "索尔斯伯里想说的不是「葡萄在今天看来有多大」，而是「在那个时期这有多反常」。他也不认为这只是保存条件的偶然：「它确实像代表了一种完全不同的森林生态系统。」",
+    "果实大小是传播方式的信号，因为肉质果实存在的意义就是被吃掉：动物吞下它，把种子带离母株。如果白垩纪的森林里已经有大型果实，那么干这件事的动物就不只是灭绝之后才繁盛起来的哺乳动物——当时还有大型恐龙，而且它们很可能参与其中。",
+    "这让一个原本干净的解释变复杂了：哺乳动物填补了空缺的生态位，植物随之做出更大的果实。以这批化石来看，那个机会早就有人在用了。"
+  ],
+  "vocab": [
+    {
+      "word": "tuff",
+      "meaning": "凝灰岩"
+    },
+    {
+      "word": "canopy",
+      "meaning": "（森林）冠层"
+    },
+    {
+      "word": "dispersal",
+      "meaning": "传播；散布"
+    },
+    {
+      "word": "extinction",
+      "meaning": "灭绝"
+    },
+    {
+      "word": "weedy",
+      "meaning": "像杂草一样的"
+    },
+    {
+      "word": "morphotype",
+      "meaning": "形态型"
+    },
+    {
+      "word": "assemblage",
+      "meaning": "化石组合"
+    },
+    {
+      "word": "fleshy",
+      "meaning": "肉质的"
+    },
+    {
+      "word": "niche",
+      "meaning": "生态位"
+    },
+    {
+      "word": "snapshot",
+      "meaning": "快照"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5854",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 73,
+  "levelMethod": "readen-source-cefr"
+}

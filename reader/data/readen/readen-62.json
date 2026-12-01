@@ -1,0 +1,84 @@
+{
+  "id": "readen-62",
+  "readenId": "62",
+  "title": "Google's new speech model translates 70+ languages live, keeping the speaker's tone",
+  "titleZh": "谷歌新语音模型可实时翻译70多种语言并保留说话者语气",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "谷歌发布Gemini 3.5 Live Translate，可实时翻译70多种语言，并保留说话者语调、语速和音高，已接入安卓和iOS版谷歌翻译应用。",
+  "originalSummary": "Google's Gemini 3.5 Live Translate produces natural spoken translations in more than 70 languages just seconds behind the speaker, and is rolling out to the Google Translate app on Android and iOS.",
+  "wordCount": 404,
+  "declaredWordCount": 404,
+  "complete": true,
+  "createdAt": "2026-06-09T15:42:14.129Z",
+  "paragraphs": [
+    "Google has unveiled a speech model that translates spoken language almost as fast as people speak it, and it is heading straight into the company's consumer translation app. Gemini 3.5 Live Translate, announced on 9 June, recognises more than 70 languages on its own and produces translated audio that preserves the speaker's intonation, pace and pitch — the details that make a voice sound like a person rather than a machine. Google frames the release as the next step in live translation.",
+    "Most interpreting software works in turns: it waits for the speaker to finish, translates, then hands the floor back. That is accurate but slow, and it breaks the rhythm of a conversation. The new model generates speech continuously instead, weighing how much context it should gather for a better rendering against how quickly it must keep up with the speaker. Google says the audio stays only a few seconds behind and runs without awkward silences.",
+    "Because the model works on the audio stream as it arrives, it can identify and move between languages without the user touching any settings. Google also says it holds up in noisy, cluttered and unpredictable surroundings — the conditions of a street, an airport or a packed conference hall rather than a quiet studio. That resilience is what makes the system usable outside a demo.",
+    "Availability is staggered. Developers can try a public preview through the Gemini Live API and Google AI Studio, while corporate customers get a private preview inside Google Meet from this month. Ordinary users reach the model through the Google Translate app on Android and iOS, rolling out worldwide. With any pair of headphones connected, they can hold a conversation across more than 70 languages and hear a translated voice that echoes the original speaker's tone.",
+    "Android users will also receive a new listening mode. Instead of holding the phone up to the room, they can raise it to their ear as though taking a call and follow the translation through the earpiece. It is a small design decision with obvious uses: no headphones at hand, and a conversation the user would rather bystanders did not hear.",
+    "Google is pitching the technology at multilingual calls, meetings, classes, livestreams and broadcasts — settings where a human interpreter would otherwise sit out of shot. The shift is less about any single feature than about delivery: simultaneous interpretation, long a specialised service booked in advance, is turning into a switch inside everyday software."
+  ],
+  "translations": [
+    "谷歌发布了一款语音模型，翻译口语的速度几乎与人们说话的速度一样快，并将直接进入该公司的消费级翻译应用。6月9日发布的Gemini 3.5 Live Translate可自行识别70多种语言，并生成保留说话者语调、语速和音高的翻译音频——这些细节让声音听起来像真人而非机器。谷歌称此次发布是实时翻译的下一步。",
+    "大多数口译软件按轮次工作：等待说话者说完，进行翻译，再把话语权交回。这很准确，但速度慢，而且会打断对话节奏。新模型则连续生成语音，在收集多少上下文以获得更好译文与必须多快跟上说话者之间进行权衡。谷歌表示，音频仅滞后几秒钟，且运行时不出现尴尬的沉默。",
+    "由于该模型在音频流到达时即进行处理，它无需用户改动任何设置就能识别语言并在语言之间切换。谷歌还表示，它在嘈杂、杂乱且不可预测的环境中也能保持稳定——这是街道、机场或拥挤会议厅而非安静录音棚里的条件。正是这种适应能力使系统能在演示之外使用。",
+    "可用性分阶段推进。开发者可以通过 Gemini Live API 和 Google AI Studio 试用公开预览版，而企业客户从本月起可在 Google Meet 中获得私密预览。普通用户则通过安卓和 iOS 上的谷歌翻译应用使用该模型，该功能正在全球推出。连接任意耳机后，他们就能用70多种语言进行对话，并听到再现原说话者语调的翻译声音。",
+    "安卓用户还将获得一种新的聆听模式。他们不必再把手机举向房间，而可以像接电话一样把手机举到耳边，通过听筒听翻译。这是一个小小的设计决定，却有显而易见的用途：手边没有耳机，而用户又不想让旁人听到对话。",
+    "谷歌将该技术瞄准多语言通话、会议、课堂、直播和广播——在这些场景中，否则就得让人类口译员坐在镜头之外。这一转变与其说关乎某个单一功能，不如说关乎交付方式：同声传译长期以来是需要提前预约的专业服务，如今正变成日常软件里的一个开关。"
+  ],
+  "vocab": [
+    {
+      "word": "unveiled",
+      "meaning": "发布；揭晓"
+    },
+    {
+      "word": "intonation",
+      "meaning": "语调"
+    },
+    {
+      "word": "interpreting",
+      "meaning": "口译"
+    },
+    {
+      "word": "continuously",
+      "meaning": "连续地"
+    },
+    {
+      "word": "context",
+      "meaning": "上下文；语境"
+    },
+    {
+      "word": "awkward",
+      "meaning": "令人尴尬的；不自然的"
+    },
+    {
+      "word": "cluttered",
+      "meaning": "杂乱的；堆满东西的"
+    },
+    {
+      "word": "resilience",
+      "meaning": "适应力；韧性"
+    },
+    {
+      "word": "staggered",
+      "meaning": "分阶段的；错开的"
+    },
+    {
+      "word": "simultaneous interpretation",
+      "meaning": "同声传译"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/62",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 55.6,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-16",
+  "readenId": "16",
+  "title": "Huawei Pitches 'Tao Law' as a Route Around Moore's Law",
+  "titleZh": "华为提出“韬定律”：绕开摩尔定律的芯片演进新路线",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "华为发布“韬定律”，主张以降低信号时延取代几何缩微，并称按此路线到 2031 年高端芯片的晶体管密度可达 1.4 纳米制程水平。",
+  "originalSummary": "Huawei has unveiled the Tao law, a design framework that replaces shrinking transistor geometry with a push to cut signal delays, and says chips built on it will reach the density of a 1.4-nanometer process by 2031.",
+  "wordCount": 402,
+  "declaredWordCount": 402,
+  "complete": true,
+  "createdAt": "2026-05-25T02:17:23.840Z",
+  "paragraphs": [
+    "Huawei has put forward a new design principle for semiconductors that it says can keep chips getting denser even as the industry's long-standing habit of shrinking transistors runs out of room. He Tingbo, the Huawei board member who heads its semiconductor business, introduced the idea, which the company calls the Tao law, in a keynote at an international symposium on circuits and systems in Shanghai on May 25. Huawei presents it as the first guiding principle for industry development to be proposed from China in the global semiconductor field.",
+    "The proposal swaps geometric scaling for what it calls time scaling. Rather than chasing ever-smaller features, engineers would aim to cut the time constant, the delay that governs how quickly signals move through a circuit, and so compress propagation delay across a chip. A technique Huawei calls logic folding is central to the effort: by rearranging logic so that signals travel shorter distances, the company argues, more transistors can be packed into the same area without waiting for a finer manufacturing process.",
+    "Huawei says the approach is already bearing fruit. Over the past six years the company has designed and mass-produced 381 chips built on the principle, and this autumn it plans to launch a new Kirin mobile processor that adopts logic folding throughout its design, a step expected to bring a marked gain in performance.",
+    "The hunt for an alternative has become urgent. Moore's Law, the decades-old observation that transistor counts double at a regular cadence, is running into physical limits and economic ones at once. As geometric shrinking slows, the cost benefits that once came with each new generation are fading, while demand for computing power keeps rising at an exponential rate. That combination has left the global industry looking for a sustainable route forward.",
+    "The Tao law is presented as a multi-level framework spanning devices, circuits, chips and entire systems, so that progress at one layer reinforces progress at another. Huawei projects that by 2031 high-end chips designed this way will reach a transistor density comparable to that of a 1.4-nanometer process, a measure of how tightly transistors are packed rather than a literal manufacturing node.",
+    "He Tingbo cast the effort as one that cannot be pursued alone. The future, she said, belongs to open cooperation, and under the Tao law Huawei hopes to work closely with scientists, engineers and industry partners around the world to keep both semiconductors and electronics moving forward."
+  ],
+  "translations": [
+    "华为提出了一项新的半导体设计原则，称即便业界长期依赖的晶体管缩小路线逐渐走到尽头，这一原则仍能让芯片密度持续提升。在 5 月 25 日于上海举行的一场国际电路与系统研讨会上，华为董事、半导体业务负责人何庭波在主题演讲中介绍了这一被公司称为“韬定律”的思路。华为将其称为中国在全球半导体领域首次提出的产业发展指导原则。",
+    "该主张以“时间缩微”取代“几何缩微”。工程师不再一味追求更小的特征尺寸，而是设法降低时间常数——也就是决定信号在电路中传输快慢的时延——从而压缩整颗芯片上的信号传播延迟。华为所说的“逻辑折叠”技术是其中的关键：通过重新排布逻辑、让信号走更短的距离，公司认为，在不必等待更精细制程的情况下，同一面积内就能容纳更多晶体管。",
+    "华为表示，这条路线已经见到成效。过去六年里，公司基于该原则设计并量产了 381 款芯片；今年秋季，华为计划推出一款新的麒麟手机芯片，其设计全面采用逻辑折叠技术，预计将带来明显的性能提升。",
+    "寻找替代路线已经变得紧迫。摩尔定律这一沿用数十年的观察认为晶体管数量会按固定节奏翻倍，而它如今同时撞上物理极限与经济极限。随着几何缩微放缓，过去每一代新工艺带来的成本红利正在消退，而对算力的需求仍以指数级的速度攀升。这一组合让全球产业界不得不寻找一条可持续的前进道路。",
+    "“韬定律”被描述为一个贯穿器件、电路、芯片与整个系统的多层级框架，使某一层的进展能够强化另一层的进展。华为预计，到 2031 年，按此思路设计的高端芯片将达到与 1.4 纳米制程相当的晶体管密度——这是衡量晶体管排布紧密程度的指标，而非字面意义上的制造节点。",
+    "何庭波把这项工作形容为无法单打独斗完成。她表示，未来属于开放合作；在“韬定律”的路径下，华为希望与全球的科学家、工程师和产业伙伴紧密合作，推动半导体与电子产业继续向前。"
+  ],
+  "vocab": [
+    {
+      "word": "semiconductor",
+      "meaning": "半导体"
+    },
+    {
+      "word": "scaling",
+      "meaning": "缩微；按比例缩放"
+    },
+    {
+      "word": "transistor",
+      "meaning": "晶体管"
+    },
+    {
+      "word": "density",
+      "meaning": "密度"
+    },
+    {
+      "word": "propagation",
+      "meaning": "传播；传输"
+    },
+    {
+      "word": "exponential",
+      "meaning": "指数的；指数级的"
+    },
+    {
+      "word": "time constant",
+      "meaning": "时间常数"
+    },
+    {
+      "word": "mass-produced",
+      "meaning": "量产；批量生产"
+    },
+    {
+      "word": "framework",
+      "meaning": "框架"
+    },
+    {
+      "word": "cooperation",
+      "meaning": "合作"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/16",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 61.5,
+  "levelMethod": "readen-source-cefr"
+}

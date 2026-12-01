@@ -1,0 +1,86 @@
+{
+  "id": "readen-98",
+  "readenId": "98",
+  "title": "An Analyst Tried Meta's Muse for Ten Days, Then Sold All His Airbnb Shares",
+  "titleZh": "一位分析师试用 Meta 的 Muse 十天后，卖光了手里的爱彼迎股票",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一位知名独立分析师在体验 Meta 的智能体 Muse 十天后，清空了爱彼迎持仓、转投 Meta。他认为，能自己上网比价并完成下单的智能体，会削弱旅游与电商平台对交易的把控。",
+  "originalSummary": "An independent analyst sold his entire Airbnb stake and bought more Meta stock after ten days with Muse, the company's web-browsing AI agent. He argues that agents able to search, compare and book on a user's behalf threaten the platform economy, with or without ads.",
+  "wordCount": 625,
+  "declaredWordCount": 625,
+  "complete": true,
+  "createdAt": "2026-10-03T01:30:36.152Z",
+  "paragraphs": [
+    "Airbnb's competitive moat has long looked wide and deep: a two-sided marketplace with scale, habit and a stock of rooms that no rival could easily replicate. Then an independent analyst spent ten days with an AI agent and concluded that the moat may be shallower than it appears. He sold his entire Airbnb stake and put the proceeds into Meta, betting that the next layer of the travel business will be an agent, not an app.",
+    "The investor writes under the pen name Mostly Borrowed Ideas, or MBI, and is known for deep, cross-industry research on listed companies as well as for talking about his own positions in public; his real name is Abdullah Al Rezwan. What he saw in Muse, he said in a recent interview, was not a smarter chatbot but a general-purpose agent that opens websites, fills in forms and completes purchases on a user's behalf. That capability, he argues, could reduce today's booking platforms to interchangeable suppliers of inventory.",
+    "What struck him was how ordinary the behaviour looked. Asked to plan a trip, Muse opened Airbnb in a browser, entered a destination and a party size, scrolled through the results and came back with recommendations. It can also compare prices across sources and, when it finds a cheaper route, bypass the platform altogether. In one test the analyst asked it to find a farmhouse; Muse traced the property to its owner and found that booking direct would cost roughly 60% less than going through Airbnb. With a payment method already on file, the transaction was left waiting for a single confirmation from the user.",
+    "The edge is not only automation but context. Muse can draw on a user's earlier Airbnb stays and reviews, then cross-reference them with travel Reels saved or watched on Instagram, to propose somewhere within a two-hour drive of home. No single marketplace can assemble that picture, because each one sees only its own slice of a person's life. An assistant that spans services can.",
+    "From this the analyst builds a broader thesis he calls proactive commerce. Shopping today splits into two modes: search driven by a clear intent, and discovery while scrolling a feed. Agents add a third: unprompted intervention. Muse has, for instance, told a user that a piece of software they were paying for had a close equivalent available for much less. Preferences also need to be stated only once: say that quality comes first, price second and delivery speed third, and every later purchase, booking or takeaway order is screened against that ranking. Decision friction falls sharply.",
+    "The present version is far from polished. Its browser-style operation is slow: comparing five hotels took 14 minutes. Early results can arrive as plain text, with no photographs, guest reviews or maps. The analyst is candid that this is a prototype of a future mode of shopping, and possibly the worst one it will ever be. Capability, cost and speed should all improve from there.",
+    "That improvement is what makes the strategic question urgent. In a follow-up piece arguing that Muse may never need to run ads, the analyst contends that Meta can still extract advertising value from the agent even if its interface stays clean. What people ask Muse, search for and browse through amounts to a stream of intent data, the kind of signal that sharpens ad targeting and measurement across Facebook and Instagram and that ordinary in-app advertising could not buy. Whether or not Muse ever sells a slot, it can make the rest of Meta's ad business work better. The wider implication is that AI is moving from a tool that answers questions to a personal agent that browses, compares, recommends and transacts, putting the business models of travel, delivery and e-commerce platforms on notice."
+  ],
+  "translations": [
+    "爱彼迎的竞争护城河长期以来显得又宽又深：双边市场、规模、用户习惯，还有一批竞争对手难以轻易复制的房源。后来，一位独立分析师用十天的体验得出了一个结论：这道护城河也许比看上去要浅。他清空了爱彼迎的全部持仓，把资金转投 Meta，押注旅游业的下一层是智能体，而不是应用。",
+    "这位投资者以“Mostly Borrowed Ideas”（简称 MBI）的笔名发表研究，以对上市公司的跨行业深度研究，以及公开谈论自己的持仓而为人所知，本名是 Abdullah Al Rezwan。他在近期的一次访谈中说，自己在 Muse 身上看到的不是更聪明的聊天机器人，而是一个能打开网页、填写表单、替用户完成下单的通用智能体。他认为，这种能力可能让今天的预订平台沦为可替换的房源供应方。",
+    "让他印象最深的是，这种行为看起来有多平常。让它规划一次旅行，Muse 会在浏览器里打开爱彼迎，输入目的地和人数，滚动浏览搜索结果，然后给出推荐。它还能跨来源比价，一旦找到更便宜的路径，就干脆绕过平台。在一次测试中，分析师让它找一处农舍，Muse 顺藤摸瓜找到了房东本人，发现直接预订比走爱彼迎便宜约 60%。由于支付方式事先已经绑定，这笔交易只等用户确认一次。",
+    "它的优势不只在自动化，还在于语境。Muse 能调取用户过去的住宿记录和评价，再与 Instagram 上收藏或看过的旅行短视频交叉比对，推荐离家两小时车程以内的去处。任何单一平台都拼不出这幅图景，因为它们各自只看到一个人生活的一小块。而横跨多种服务的助手可以做到。",
+    "由此，这位分析师提出了一个更大的判断，他称之为“主动式电商”。如今的购物分成两类：带着明确意图去搜索，以及刷信息流时的发现式购买。智能体带来第三种：不经提示的主动介入。比如，Muse 曾主动告诉一位用户，他正在付费的某款软件有功能接近、价格低得多的替代品。偏好也只需要说一次：质量优先，其次价格，再考虑配送速度——此后每一次购物、订房或点餐都会按这套排序筛选。决策摩擦因此大幅下降。",
+    "目前的版本远谈不上完善。它那套浏览器式的操作很慢，仅仅比较五家酒店就花了 14 分钟；早期结果有时只有文字，没有图片、住客评价，也没有地图。分析师坦言，这是某种未来购物模式的原型，而且很可能是它最差的一版。能力、成本和速度都只会从这个起点往上走。",
+    "正是这种改进空间让战略问题变得紧迫。在一篇主张 Muse 或许永远不需要投放广告的后续文章里，他认为即使界面保持干净，Meta 依然能从这款智能体身上获取广告价值。人们向 Muse 提的问题、发起的搜索和浏览的轨迹，汇成一股意图数据。这类信号能让 Facebook 和 Instagram 上的广告定向与效果衡量更精准，而常规的应用内广告买不到这种数据。无论 Muse 将来是否卖出一个广告位，它都能让 Meta 其余广告业务运转得更好。更广的含义在于，AI 正从回答问题的工具，变成能浏览、比较、推荐并完成交易的个人智能体，旅游、外卖和电商平台的商业模式因此被推到被审视的位置。"
+  ],
+  "vocab": [
+    {
+      "word": "moat",
+      "meaning": "护城河（喻指持久的竞争优势）"
+    },
+    {
+      "word": "interchangeable",
+      "meaning": "可互换的；无差别的"
+    },
+    {
+      "word": "inventory",
+      "meaning": "库存；可售房源或商品"
+    },
+    {
+      "word": "cross-reference",
+      "meaning": "交叉比对；相互参照"
+    },
+    {
+      "word": "unprompted",
+      "meaning": "未经提示的；主动的"
+    },
+    {
+      "word": "friction",
+      "meaning": "摩擦；阻力"
+    },
+    {
+      "word": "candid",
+      "meaning": "坦诚的；直率的"
+    },
+    {
+      "word": "prototype",
+      "meaning": "原型；雏形"
+    },
+    {
+      "word": "targeting",
+      "meaning": "（广告）定向投放"
+    },
+    {
+      "word": "thesis",
+      "meaning": "论点；核心主张"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/98",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 42.3,
+  "levelMethod": "readen-source-cefr"
+}

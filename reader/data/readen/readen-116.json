@@ -1,0 +1,84 @@
+{
+  "id": "readen-116",
+  "readenId": "116",
+  "title": "AI Is Cracking Famous Problems Faster Than Mathematics Can Digest Them",
+  "titleZh": "AI 破解著名难题的速度，已超过数学界的消化能力",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "OpenAI 十月公布的 719 份 AI 数学手稿，与其顾问小组提出的透明度标准仍有不小距离。陶哲轩认为，更深层的问题在于数学界消化成果的速度赶不上机器生产成果的速度。",
+  "originalSummary": "OpenAI's October release of 719 AI-written proofs fell some way short of the transparency standards its own advisers had set. Terence Tao argues that the deeper problem is a field that cannot absorb results as fast as machines can produce them.",
+  "wordCount": 694,
+  "declaredWordCount": 694,
+  "complete": true,
+  "createdAt": "2026-10-09T04:30:31.837Z",
+  "paragraphs": [
+    "A Fields Medalist has a diagnosis for what happens when machines outrun the mathematicians meant to check them. Terence Tao, who won the award in 2006, teaches at the University of California, Los Angeles and is sometimes called the Mozart of mathematics, is not opposed to artificial intelligence doing mathematics; by his own account he has been an enthusiastic user of AI-assisted research. What he objects to is the ambition behind a recent wave of releases: using AI to storm famous open problems and then presenting the results as a demonstration of what a model can do. In a post on the social network mathstodon on 7 October, he argued that this framing damages the understanding, teaching, collaboration and open-ended exploration on which the discipline depends.",
+    "The immediate occasion was a publication by OpenAI in October of 719 mathematical manuscripts, said to span 372 families of results and to touch on hundreds of open research problems. The company had originally posted 722 of them on GitHub on 6 October; three were withdrawn the following day, after a notation error and its knock-on effects. OpenAI has said that it consulted the Advisory Group on Mathematics and AI, a body convened by the Institute for Advanced Study in Princeton, and that it followed the group's published advice. Measured against that advice, however, the release appears to fall some way short.",
+    "The advisory group had asked frontier laboratories to stop testing difficult mathematics on proprietary models that outsiders cannot inspect, and to disclose the model's identity, the prompts used, the reasoning trace, the time taken and the computing cost. OpenAI's models remain closed to outside review, and only ten of the manuscripts come with any record of the model's reasoning. The group also stressed that machine-generated proofs should be legible enough for mathematicians to review and to learn from. By the accounts available, about 42 per cent of the published proofs were not formalised in a machine-checkable system, and no machine-readable metadata was supplied that would let a reader tie a natural-language argument to a formal counterpart. The group has been explicit that its advisory role implies no endorsement of the results themselves: that judgement, it says, belongs to the mathematical community.",
+    "Tao's argument is about process rather than purity. In ordinary mathematics, to settle a long-standing conjecture is not simply to obtain an answer. The author travels to give talks, sits in seminars, submits to questioning and watches the argument being simplified, explained and absorbed into textbooks, from which new questions, new collaborators and new directions grow. When a prompt sets an autonomous system to work and the problem comes back marked solved, almost none of that follows. The people who published the result may be in no position to explain the machine's output, answer questions about it, or take part in the specialist conversation around it.",
+    "His name for the condition is proof indigestion. AI can generate propositions, proofs and counterexamples far faster than anyone can verify, understand, write up, teach or absorb them, and the surplus does not disappear; it accumulates as a body of results that nobody can digest. He is especially troubled by the use of Millennium Prize problems, the Navier–Stokes equations among them, as a benchmark of what a model can do. That choice, he suggests, quietly substitutes a count of problems solved, and the speed of solving them, for a measure of understanding or insight, and the two are not the same thing.",
+    "There is also the question of irreversibility. Once a problem has been publicly declared solved, it cannot easily be returned to the unsolved column. A mathematician who later wants a different route to the result, or who hopes to extract a new method from the attempt, knows that an answer exists, and that knowledge contaminates the search. Tao's conclusion is that treating open problems as a resource to be consumed in bulk, harvested at scale, will leave the field less fertile than more conventional ways of working would. The dispute is likely to outlast this particular release, because it turns on whether the value of a proof lies in the answer it delivers or in everything a community does with that answer afterwards."
+  ],
+  "translations": [
+    "一位菲尔兹奖得主为“机器跑得比负责核验它的数学家更快”这种局面给出了一个诊断。陶哲轩 2006 年获得菲尔兹奖，现任教于加州大学洛杉矶分校，有时被称为“数学界的莫扎特”；他并不反对让人工智能做数学——按他自己的说法，他一直是 AI 辅助研究的积极使用者。他反对的是近来一批发布背后的那种企图：用 AI 猛攻著名的未解难题，再把结果当作模型能力的展示。10 月 7 日，他在社交网络 mathstodon 上发帖指出，这种取向会损害数学这门学科赖以运转的理解、教学、合作与开放式探索。",
+    "事情的直接起因是 OpenAI 在 10 月公布的一批数学手稿，共 719 份，据称覆盖 372 个结果族，涉及数百项开放研究问题。该公司最初于 10 月 6 日在 GitHub 上发布了 722 份，次日因一处符号错误及其连锁影响撤回了 3 份。OpenAI 表示曾咨询由普林斯顿高等研究院召集的“数学与人工智能顾问小组”，并遵循了该小组公开提出的建议。但对照这些建议来看，这次发布显然还有不小的距离。",
+    "该顾问小组曾要求前沿实验室停止在外部无法检视的专有模型上测试高难度数学问题，并披露模型名称、所用提示词、推理链、耗时与计算成本。OpenAI 的模型仍未向外界开放，而 719 份手稿中只有 10 份附有模型推理记录。小组还强调，机器生成的证明应当清晰可读，以便数学家审查并从中有所收获。从现有公开说法看，已发布的证明中约 42% 未经过机器可检验系统的形式化处理，也没有提供任何机器可读的元数据，让读者能把自然语言论证与对应的形式化产物关联起来。小组已明确表示，其顾问角色并不意味着为这些成果背书：这一判断权属于数学界本身。",
+    "陶哲轩的论述关乎过程，而非纯粹性。在通常的数学工作中，解决一个长期悬而未决的猜想并不只是拿到一个答案。作者会外出作报告、参加讨论班、接受追问，看着论证被简化、被解释、被写进教材，新的问题、新的合作者和新的研究方向由此生长出来。而当一段提示词让自主系统开始工作、问题回来时已被标为“已解决”，上述过程几乎都不会发生。发布成果的人，可能根本无力解释机器的输出、回答相关提问，或参与围绕它的专业讨论。",
+    "他把这种状况称为“证明消化不良”。AI 生成命题、证明和反例的速度，远快于任何人核验、理解、写成文章、讲授和吸收的速度，多出来的部分不会自行消失，而是堆积成一批无人能消化的成果。他尤其不安的是把千禧年难题——其中包括纳维–斯托克斯方程——当作衡量模型能力的基准。他认为，这种选择悄悄地把“解出多少题、解得多快”换成了“理解与洞见”的标尺，而两者并不是一回事。",
+    "还有不可逆的问题。一个问题一旦被公开宣布解决，就很难再被放回“未解决”那一栏。后来想另寻路径、或希望从这次尝试中提炼新方法的数学家，都知道答案已经存在，而这种知情本身就污染了探索过程。陶哲轩的结论是：把开放问题当作可以成批消耗的资源、大规模地“收割”，会让这个领域不如按更传统的方式工作那样肥沃。这场争论很可能比这一次发布持续得更久，因为它最终问的是：证明的价值究竟在于它给出的答案，还是在于一个共同体此后围绕这个答案所做的一切。"
+  ],
+  "vocab": [
+    {
+      "word": "indigestion",
+      "meaning": "消化不良；此处喻指无法消化吸收"
+    },
+    {
+      "word": "conjecture",
+      "meaning": "猜想；推测"
+    },
+    {
+      "word": "proprietary",
+      "meaning": "专有的；私有的"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露；公开"
+    },
+    {
+      "word": "legible",
+      "meaning": "清晰可读的；易于理解的"
+    },
+    {
+      "word": "autonomous",
+      "meaning": "自主的；自主运行的"
+    },
+    {
+      "word": "surplus",
+      "meaning": "剩余；过剩部分"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准；衡量标准"
+    },
+    {
+      "word": "harvested",
+      "meaning": "收割；成批获取"
+    },
+    {
+      "word": "fertile",
+      "meaning": "肥沃的；富有创造力的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/116",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66.2,
+  "levelMethod": "readen-source-cefr"
+}

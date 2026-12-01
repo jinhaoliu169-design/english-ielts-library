@@ -1,0 +1,88 @@
+{
+  "id": "readen-6676",
+  "readenId": "6676",
+  "title": "Rockstar Staff Who Built GTA 6 Still Fear Layoffs and Want a Union",
+  "titleZh": "做出《GTA 6》的人，仍在担心被裁员",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "社会",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "《GTA 6》商业与口碑双丰收，但参与开发的不少 Rockstar 员工仍担心被裁员。动画程序员内斯托尔·乌里亚特在《卫报》撰文支持本月英国员工的工会认证投票，称行业已习惯「发售前高强度加班、发售后大规模裁员」；过去两年全球游戏业约裁撤 2.4 万个岗位。",
+  "originalSummary": "One programmer wrote to The Guardian backing a union vote. About 24,000 game industry jobs have gone worldwide in two years.",
+  "wordCount": 304,
+  "declaredWordCount": 304,
+  "complete": true,
+  "createdAt": "2026-11-19T10:32:11.713Z",
+  "paragraphs": [
+    "Grand Theft Auto 6 is a hit by any measure. It is expected to beat the commercial record set by the previous game, and it sits level with The Legend of Zelda: Ocarina of Time as the highest-rated game on Metacritic.",
+    "Many of the people who made it are worried about losing their jobs anyway.",
+    "Nestor Uriart, an animation programmer at Rockstar, wrote in The Guardian this month backing a union recognition vote by the company's UK staff. He argues that a union is the main safeguard for jobs.",
+    "The industry has shown the pattern repeatedly. Battlefield 6 sold well and layoffs followed anyway. For a studio owned by a public company, shareholder interest tends to weigh more than sales figures or review scores when the decision is whether to cut staff.",
+    "Working on one of the largest games ever made ought to bring some security. At Rockstar it evidently does not. Uriart described the sequence the industry has learned to expect: intense overtime before a launch, then large layoffs after it.",
+    "He said a strong union could stop that pattern returning. The company has begun paying for some overtime, and he wants that to go further, so that every hour worked is paid.",
+    "Nothing suggests that layoffs are coming at Rockstar soon, he added, but staff find it hard not to worry about where the company is heading. Roughly 24,000 jobs have been cut across game studios worldwide in the past two years.",
+    "GTA 6 has only just launched, so its final commercial performance is unknown. It is already the most pre-ordered game in the history of the PlayStation and Xbox stores. As the work shifts from building the game to supporting it, concern about a smaller team is not unreasonable. Making a record-breaking game, it turns out, is not the same as holding a steady job."
+  ],
+  "translations": [
+    "无论用什么标准衡量，《GTA 6》都是一款成功作品。它预计会打破上一代游戏创下的商业纪录，在 Metacritic 上也与《塞尔达传说：时之笛》并列历史最高分。",
+    "做出这款游戏的很多人，却依然担心丢掉工作。",
+    "Rockstar 的动画程序员内斯托尔·乌里亚特本月在《卫报》撰文，支持该公司英国员工发起的工会认证投票。他认为工会是保住岗位的主要手段。",
+    "这个行业已经反复展示了同一种模式。《战地 6》卖得很好，裁员照样跟着来。对一家由上市公司拥有的工作室来说，在决定要不要减人时，股东利益往往比销量或评分更有分量。",
+    "参与制作史上最大的游戏之一，本该带来一些安全感。在 Rockstar 这里显然不是。乌里亚特描述了业界已经习惯的顺序：发售前高强度加班，发售后大规模裁员。",
+    "他说，一个强大的工会能阻止这种模式回来。公司已经开始为部分加班付钱，他希望走得更远——每一个工作小时都要有报酬。",
+    "他补充说，目前没有任何迹象显示 Rockstar 近期会裁员，但员工很难不去想公司要往哪里走。过去两年，全球游戏工作室大约裁掉了 2.4 万个岗位。",
+    "《GTA 6》才刚刚发售，最终的商业成绩还是未知数。它已经是 PlayStation 与 Xbox 商店历史上预购量最高的游戏。随着工作从开发转向维护，担心团队变小并非没有道理——事实证明，做出破纪录的游戏，和拥有一份稳定的工作，不是一回事。"
+  ],
+  "vocab": [
+    {
+      "word": "layoff",
+      "meaning": "裁员"
+    },
+    {
+      "word": "union",
+      "meaning": "工会"
+    },
+    {
+      "word": "safeguard",
+      "meaning": "保障"
+    },
+    {
+      "word": "shareholder",
+      "meaning": "股东"
+    },
+    {
+      "word": "overtime",
+      "meaning": "加班"
+    },
+    {
+      "word": "launch",
+      "meaning": "发售"
+    },
+    {
+      "word": "pre-order",
+      "meaning": "预购"
+    },
+    {
+      "word": "studio",
+      "meaning": "工作室"
+    },
+    {
+      "word": "steady",
+      "meaning": "稳定的"
+    },
+    {
+      "word": "record-breaking",
+      "meaning": "破纪录的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6676",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 26.9,
+  "levelMethod": "readen-source-cefr"
+}

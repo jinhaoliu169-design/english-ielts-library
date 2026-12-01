@@ -1,0 +1,84 @@
+{
+  "id": "readen-75",
+  "readenId": "75",
+  "title": "Meta Casts AI Data Centers as Experiments to Claim Billions in Tax Breaks",
+  "titleZh": "Meta将AI数据中心归为实验，以争取数十亿美元税收减免",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Meta将其大型AI数据中心归类为实验原型，以申请研发税收抵免，去年节省近40亿美元；公司自己也警告，美国国税局可能质疑这一策略。",
+  "originalSummary": "Meta has classified its massive AI data centers as experimental prototypes to claim R&D tax credits, saving nearly $4 billion last year. The company itself warns the IRS could challenge the strategy.",
+  "wordCount": 545,
+  "declaredWordCount": 545,
+  "complete": true,
+  "createdAt": "2026-09-30T12:29:39.251Z",
+  "paragraphs": [
+    "Meta told the Internal Revenue Service that its enormous AI data centers are essentially experimental prototypes, a position that helped the company save nearly $4 billion in taxes last year and made it the biggest beneficiary of a federal research tax credit among U.S.-listed companies. The claim sits awkwardly beside the image Meta presents to investors, where artificial intelligence is no speculative side project but the engine behind its core businesses. Mark Zuckerberg has said the company's AI spending is accelerating every major part of its operations and that both its own momentum and broader industry trends confirm the wisdom of the investment.",
+    "The tax credit at the center of the strategy dates to the 1980s and was designed to encourage innovation. It allows companies to recover tax on materials consumed in experimental research and development, provided those materials are not used in ordinary commercial operations. In its filings, Meta has classified its multi-billion-dollar data centers as trial models. It then argues that the costly AI computing chips it buys from suppliers such as Nvidia form part of that experimentation—and that the public purse should therefore help pay for them.",
+    "That interpretation is a stretch, according to Andre Shevchuck, a partner at the advisory firm BPM who focuses on R&D tax credits. He described the maneuver as an unusually bold attempt to fit commercial infrastructure into a credit meant for genuine experimentation. Meta's own finance staff appear to recognize the weakness. In the fine print of its securities filings, the company acknowledges uncertainty around its research tax credits and warns that the IRS could overturn a large portion of the billions of dollars in savings.",
+    "The IRS has repeatedly pushed back when companies try to include routine material purchases in the research credit. Thousands of businesses, including other technology giants, claim the credit, but most of their benefit comes from the salaries of researchers and engineers—the people actually doing innovative work—rather than from large hardware purchases. Meta began including data center spending in its research credit calculations two years ago. Its tax benefits climbed sharply after that, reaching nearly $4 billion last year alone, according to public securities filings. Those filings show that Meta is now the largest beneficiary of this credit among all U.S.-listed companies.",
+    "The company's history with the credit adds to the scrutiny. Meta previously became embroiled in a large tax dispute with the IRS over its use of the research credit to offset its chief executive's compensation. Court documents show that in 2013 the company argued that Zuckerberg's exercise of $4.1 billion in stock options counted as research spending because he helped lead development of core software, including the News Feed. The IRS is now pursuing $355 million in tax that Meta avoided through that position.",
+    "The current fight matters beyond one company's tax bill. AI infrastructure now consumes vast sums, and the rules governing research credits were written for an era when innovation was more often measured in laboratory work and engineering salaries than in warehouses full of specialized chips. By treating commercial data centers as experiments, Meta is testing how far those rules can stretch. The IRS's response—and any court challenge—could shape how technology companies claim tax benefits for the physical backbone of AI."
+  ],
+  "translations": [
+    "Meta向美国国税局表示，其庞大的AI数据中心本质上是实验性原型。这一立场帮助该公司去年节省近40亿美元税款，并使其成为美国上市公司中联邦研究税收抵免的最大受益者。这一说法与Meta向投资者展示的形象并不协调：在投资者眼中，人工智能并非投机性的副业，而是其核心业务背后的引擎。马克·扎克伯格曾表示，公司的AI支出正在加速其运营的每一个主要环节，而且公司自身的发展势头以及更广泛的行业趋势都印证了这项投资的明智。",
+    "这项策略核心的税收抵免可追溯至20世纪80年代，旨在鼓励创新。它允许企业就实验性研发中消耗的材料抵扣税款，前提是这些材料不用于普通商业运营。Meta在申报文件中将其耗资数十亿美元的数据中心归类为试验模型。随后它主张，从英伟达等供应商那里购买的昂贵AI计算芯片属于这种实验的一部分——因此公共财政应当帮助支付这些芯片的费用。",
+    "BPM咨询公司专注于研发税收抵免的合伙人安德烈·舍夫丘克认为，这种解释有些牵强。他形容此举是一次异常大胆的尝试，试图把商业基础设施塞进一项本为真正实验而设的抵免政策中。Meta自己的财务人员似乎也意识到这一弱点。在公司证券申报文件的细则中，Meta承认其研究税收抵免存在不确定性，并警告美国国税局可能推翻数十亿美元节税中的很大一部分。",
+    "当企业试图将常规材料采购纳入研究抵免时，美国国税局已多次予以反对。包括其他科技巨头在内的数千家企业都在申请这项抵免，但它们的大部分优惠来自研究人员和工程师——真正从事创新工作的人——的工资，而不是大额硬件采购。Meta在两年前开始将数据中心支出纳入研究抵免的计算。根据公开证券申报文件，此后其税收优惠大幅攀升，仅去年就达到近40亿美元。这些文件显示，Meta现在是所有美国上市公司中这项抵免的最大受益者。",
+    "该公司在使用这项抵免方面的过往记录也招致更多审视。Meta此前曾卷入一场与美国国税局的大规模税务纠纷，涉及利用研究抵免来抵消首席执行官的薪酬。法院文件显示，2013年该公司主张，扎克伯格行使价值41亿美元的股票期权应算作研究支出，因为他帮助领导了核心软件的开发，包括News Feed动态消息。美国国税局目前正追缴Meta通过这一立场规避的3.55亿美元税款。",
+    "当前的争议影响的不只是一家公司的税单。AI基础设施如今消耗巨额资金，而研究抵免规则是在另一个时代制定的：当时衡量创新，更多看实验室工作和工程人员薪资，而不是装满专用芯片的仓库。通过将商业数据中心视为实验，Meta正在试探这些规则能被拉伸到何种程度。美国国税局的回应——以及任何法院挑战——都可能影响科技公司如何为AI的实体基础架构申请税收优惠。"
+  ],
+  "vocab": [
+    {
+      "word": "beneficiary",
+      "meaning": "受益者；受益人"
+    },
+    {
+      "word": "speculative",
+      "meaning": "推测性的；投机性的"
+    },
+    {
+      "word": "offset",
+      "meaning": "抵消；弥补"
+    },
+    {
+      "word": "maneuver",
+      "meaning": "策略；手段"
+    },
+    {
+      "word": "genuine",
+      "meaning": "真正的；真实的"
+    },
+    {
+      "word": "uncertainty",
+      "meaning": "不确定性"
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "审视；详细审查"
+    },
+    {
+      "word": "embroiled",
+      "meaning": "卷入的；陷入纠纷的"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施"
+    },
+    {
+      "word": "commercial",
+      "meaning": "商业的；商业化的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/75",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 61.8,
+  "levelMethod": "readen-source-cefr"
+}

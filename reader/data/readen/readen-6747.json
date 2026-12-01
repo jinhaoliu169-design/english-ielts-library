@@ -1,0 +1,86 @@
+{
+  "id": "readen-6747",
+  "readenId": "6747",
+  "title": "A 1967 Porsche 912 Got an Electric Motor and Better Balance",
+  "titleZh": "1967 年的保时捷 912 换上了电动机，反而更平衡",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "改装厂 Inverted 把一辆 1967 款保时捷 912 改成电动车：62kWh 电池拆成两部分，分别放在原发动机舱与前行李舱，前后配重反而比原车更合理。后置电机 304 马力、4 秒破百，续航约 400 公里；内饰保留复古设计，转速表改为功率百分比表。",
+  "originalSummary": "The pack is split between the old engine bay and the front trunk, which fixes a weight problem the original car had.",
+  "wordCount": 265,
+  "declaredWordCount": 265,
+  "complete": true,
+  "createdAt": "2026-11-22T00:31:16.739Z",
+  "paragraphs": [
+    "A tuning firm called Inverted has turned a 1967 Porsche 912 into an electric car. From the outside it looks exactly as it did, because the body was left alone. It drives like a modern electric vehicle.",
+    "The clever part is where the battery went. The car is light, so a 62kWh pack gives it a long range. But putting all that weight over the rear axle would overload the back of a small, old car.",
+    "Air-cooled Porsches of this age already tend to swing their tail out when the driver lifts off the accelerator. Adding weight at the back would make that worse. So Inverted split the pack in two: half sits where the engine used to be, and half went into the front trunk.",
+    "The result is a car that is better balanced than the original. Range is about 400 kilometres, with 75kW DC fast charging. That is not impressive by the standards of a new electric car, but it is enough for what this one is.",
+    "The rear motor produces 304 horsepower, well beyond the roughly 91 horsepower of the original four-cylinder engine. It reaches 97 km/h in four seconds; the original took about 13.",
+    "The work went further than the powertrain. The interior was completely renewed, and it keeps the old Porsche look. The dials still match the period, but they now report on the electric drive.",
+    "The rev counter in the middle, for instance, has become a gauge for power output as a percentage. The fuel gauge is now an analogue battery meter. The inside feels like an old Porsche while working like an electric car."
+  ],
+  "translations": [
+    "一家叫 Inverted 的改装厂把一辆 1967 款保时捷 912 变成了电动车。从外面看，它和原来一模一样，因为车身没有动过。开起来则是一辆当代电动车。",
+    "巧妙的地方在于电池放在哪里。这辆车很轻，所以 62kWh 的电池组能带来相当长的续航。但把这么多重量全压在后轴上，会让一辆小巧的老车车尾负担过重。",
+    "这个年代的风冷保时捷本来就在收油时容易甩尾，再给后部加重量只会更糟。于是 Inverted 把电池组拆成两半：一半放在原来发动机的位置，一半放进了前面的行李舱。",
+    "结果这辆车的前后配重比原车更好。续航约 400 公里，支持 75kW 直流快充。按现在新电动车的标准这不算突出，但对这辆车来说够用了。",
+    "后置电机输出 304 马力，远超原厂四缸发动机约 91 马力的水平。它 4 秒就能加速到 97 公里/小时，而原厂车要大约 13 秒。",
+    "改动不止动力系统。内饰被彻底翻新，同时保留了老保时捷的样子。仪表还是那个年代的样式，但显示的内容改成了电驱系统的信息。",
+    "比如中央的转速表变成了功率输出百分比表，油表变成了指针式电量表。坐在里面像一辆老保时捷，用起来像一辆电动车。"
+  ],
+  "vocab": [
+    {
+      "word": "electric car",
+      "meaning": "电动车"
+    },
+    {
+      "word": "battery pack",
+      "meaning": "电池组"
+    },
+    {
+      "word": "rear axle",
+      "meaning": "后轴"
+    },
+    {
+      "word": "trunk",
+      "meaning": "行李舱"
+    },
+    {
+      "word": "range",
+      "meaning": "续航"
+    },
+    {
+      "word": "horsepower",
+      "meaning": "马力"
+    },
+    {
+      "word": "oversteer",
+      "meaning": "转向过度"
+    },
+    {
+      "word": "balance",
+      "meaning": "配重"
+    },
+    {
+      "word": "gauge",
+      "meaning": "仪表"
+    },
+    {
+      "word": "interior",
+      "meaning": "内饰"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6747",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 17.7,
+  "levelMethod": "readen-source-cefr"
+}

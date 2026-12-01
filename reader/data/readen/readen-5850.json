@@ -1,0 +1,84 @@
+{
+  "id": "readen-5850",
+  "readenId": "5850",
+  "title": "Making Batteries in Europe Would Add About €2,100 to an Electric Car",
+  "titleZh": "欧洲要本土造电池，代价是每辆车贵 2100 欧元",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "布鲁盖尔报告：若强制使用欧盟本土电芯，每千瓦时成本将从约 50 欧元升至 85 欧元，60kWh 电池组的车成本增加约 2100 欧元；低碳钢要求再加约 200 欧元，而简化型式认证每车仅省 61 欧元。",
+  "originalSummary": "Cells would cost €85 instead of €50 per kWh, while the deregulation on offer saves €61 a car. Bruegel asks who pays, and the answer looks like the buyer.",
+  "wordCount": 269,
+  "declaredWordCount": 269,
+  "complete": true,
+  "createdAt": "2026-11-10T00:32:14.416Z",
+  "paragraphs": [
+    "European policymakers want electric car batteries made in Europe. A report from Bruegel, the Brussels think tank, points out the obvious consequence: European cells cost more, and somebody has to pay the difference.",
+    "The numbers are not subtle. If rules require EU-made cells, the cost per kilowatt-hour rises from about €50 to about €85. In a car with a 60 kWh pack, that adds roughly €2,100 to the battery alone. A proposed low-carbon steel requirement would add perhaps €200 more.",
+    "Set against that, the deregulation on offer is small. Simplifying vehicle type approval is estimated to save manufacturers €61 a car — under three per cent of the battery penalty.",
+    "The report was published in September, and the context is a shrinking industry. EU car production is down 19% from 2019 and new car sales in 2025 were 2.2 million lower, even as the sector still supports some 14 million jobs. Brussels is not wrong that the decline needs an answer; the question is whether localisation is that answer or a levy on the transition.",
+    "Parts of the underlying picture are better than the headline. Battery and EV plants still attract about €3 billion of investment each quarter, and exports have not stopped. Bruegel's worry is narrower: Europe is losing the technology, the suppliers and the overseas customers, a piece at a time.",
+    "The Paris motor show this year made the competitive gap visible. Chinese brands arrived with strong software, tech-heavy interiors and advanced charging; European brands leaned on heritage and design. The BMW iX3 and the electric Mercedes GLC show that European carmakers can still compete on product. What they can no longer count on is the badge doing the selling."
+  ],
+  "translations": [
+    "欧洲政策制定者希望电动车电池在本土制造。布鲁塞尔智库布鲁盖尔的报告指出了显而易见的后果：欧洲产的电芯更贵，而差额总得有人来付。",
+    "数字并不含糊。如果规则要求使用欧盟制造的电芯，每千瓦时成本会从约 50 欧元升至约 85 欧元。对于一块 60 千瓦时的电池包，仅电池一项就增加约 2100 欧元；拟议中的低碳钢要求还会再加约 200 欧元。",
+    "相比之下，能拿出的松绑很小。简化车辆型式认证估计可为厂商每辆车节省 61 欧元——不到电池代价的 3%。",
+    "报告发表于 9 月，背景是一个正在萎缩的产业。欧盟汽车产量较 2019 年下降 19%，2025 年新车销量少了 220 万辆，而该行业仍支撑约 1400 万个就业岗位。布鲁塞尔认为下滑需要答案，这并没有错；问题在于本土化究竟是那个答案，还是对转型本身征的一笔税。",
+    "底层图景的一部分比标题好看。电池与电动车工厂每季度仍能吸引约 30 亿欧元投资，出口也没有停止。布鲁盖尔的担忧更具体：欧洲正在一点一点地失去技术、供应商与海外客户。",
+    "今年的巴黎车展让竞争差距变得可见。中国品牌带来了过硬的软件、科技感十足的内饰和先进的充电技术；欧洲品牌则更多倚重历史与设计。宝马 iX3 与纯电奔驰 GLC 说明欧洲车企在产品上仍有竞争力，但它们已不能再指望车标自己把车卖掉。"
+  ],
+  "vocab": [
+    {
+      "word": "cell",
+      "meaning": "电芯"
+    },
+    {
+      "word": "kilowatt-hour",
+      "meaning": "千瓦时"
+    },
+    {
+      "word": "pack",
+      "meaning": "（电池）包"
+    },
+    {
+      "word": "type approval",
+      "meaning": "型式认证"
+    },
+    {
+      "word": "localisation",
+      "meaning": "本土化"
+    },
+    {
+      "word": "levy",
+      "meaning": "征收的费用"
+    },
+    {
+      "word": "penalty",
+      "meaning": "代价；罚金"
+    },
+    {
+      "word": "heritage",
+      "meaning": "传承；历史积淀"
+    },
+    {
+      "word": "badge",
+      "meaning": "车标"
+    },
+    {
+      "word": "transition",
+      "meaning": "转型；过渡"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5850",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 33.9,
+  "levelMethod": "readen-source-cefr"
+}

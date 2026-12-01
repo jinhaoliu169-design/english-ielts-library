@@ -1,0 +1,84 @@
+{
+  "id": "readen-4481",
+  "readenId": "4481",
+  "title": "Microsoft Opens Buyout Window to 60,000 Staff as AI Reshapes Roles",
+  "titleZh": "微软向六万员工开放买断窗口，应对 AI 重塑岗位",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软向约 6 万名员工提供自愿离职买断，意在削减成本、为人工智能时代调整人员结构。方案覆盖美加印英四国部分团队中副总裁及以下员工。",
+  "originalSummary": "Microsoft is offering voluntary buyouts to about 60,000 employees, part of a push to cut costs and reshape its workforce around artificial intelligence. The program covers vice presidents and below in selected teams across four countries.",
+  "wordCount": 432,
+  "declaredWordCount": 432,
+  "complete": true,
+  "createdAt": "2026-10-27T00:30:32.131Z",
+  "paragraphs": [
+    "Microsoft will offer voluntary buyouts to about 60,000 employees, the company confirmed on Monday, the latest step in an effort to cut costs and reshape its workforce around artificial intelligence. The program reaches a substantial portion of the software maker's global headcount and is designed to reduce staff numbers without the kind of mass layoffs that draw public backlash.",
+    "Eligibility is drawn along job level, geography and business line. Vice presidents and the ranks below them qualify in selected teams in the United States, Canada, India and Britain, according to an internal notice that Microsoft also published on its corporate website. According to Bloomberg, the divisions taking part include Xbox, Windows, Copilot and finance, while parts of data centre operations, sales and marketing sit outside its scope.",
+    "The notice was sent to staff by Amy Coleman, Microsoft's chief people officer. It frames the buyout as part of a different way of making changes: more flexibility for the business, and more of a say for employees over the next stage of their careers. For people who have already been thinking about leaving, it says, the offer provides a supported path out.",
+    "Eligible staff were told to expect an email on Monday with a link to the details. The terms are close to Microsoft's standard severance package, and the company describes the exercise as a new approach whose lessons it expects to absorb. It also says it will keep helping staff concentrate on priority work, pick up new skills and, where the timing is right, look for roles elsewhere inside the company, adding that no single template fits every team.",
+    "Buyouts give Microsoft a quieter way to shrink: headcount falls as people choose to leave, and the company sidesteps the morale damage and public scrutiny that enforced cuts tend to bring. In practice, a buyout pays people to go on their own terms, which tends to be less disruptive than picking employees for redundancy. The approach is not new to the company. Earlier this year it offered buyouts to employees who had reached retirement age, and more than 30 per cent of the roughly 8,750 people who qualified took the offer.",
+    "The buyouts land as Microsoft, like its peers, redirects spending toward data centres and AI infrastructure and asks managers to run leaner teams. The company employed 223,000 people at the end of June, so the eligible pool is large enough to change its shape materially, depending on how many accept. For a company of that size, even a modest acceptance rate would mean thousands of departures, so the effect will become clear only over the coming months."
+  ],
+  "translations": [
+    "微软本周一证实，公司将向约 6 万名员工提供自愿离职买断方案。这是微软为削减成本、围绕人工智能重塑人员结构所采取的最新举措。方案覆盖其全球员工的相当一部分，用意是在不引发大规模裁员舆论反弹的前提下缩减团队规模。",
+    "申请资格按职级、地区和业务线划分。微软内部通知显示，美国、加拿大、印度和英国部分团队中，副总裁及以下级别的员工符合条件；这份通知同时发布在微软官网。据彭博社报道，参与买断的部门包括 Xbox、Windows、Copilot 以及财务部门，数据中心运维与销售、市场营销的部分岗位不在范围内。",
+    "这份通知由微软首席人力官埃米·科尔曼发给员工。通知把买断描述为公司调整变革方式的一环：让业务更灵活，也让员工在规划下一阶段职业道路时拥有更多选择权；对于已经在考虑离开的人来说，它提供的是一条有公司支持的过渡路径。",
+    "符合条件的员工周一收到邮件，里面附有方案详情链接。买断条款与微软标准离职补偿方案接近。微软在通知中把这次尝试称为新做法，表示会从中总结经验，并强调公司会继续帮助员工聚焦核心工作、学习新技能，在时机合适时协助他们在微软内部寻找新岗位——没有一套方案能适用于所有团队。",
+    "买断给了微软一种更安静的方式收缩规模：人数随着员工自愿离开而下降，公司也避开了强制裁员常带来的士气损伤与舆论审视。实际上，买断相当于付钱让员工按自己的意愿离开，通常比指定裁员对象对团队的冲击更小。这种做法对微软并不陌生。今年早些时候，它就向达到退休年龄的员工提供过买断，当时约 8750 名符合条件者中，超过三成选择接受。",
+    "与此同时，微软和同行一样，正把支出转向数据中心与人工智能基础设施，并要求管理者以更精简的团队运转。截至六月底，微软员工总数为 22.3 万人，因此合格人群足以实质性改变公司的人员构成——当然，最终还要看有多少人愿意接受。对这样体量的公司而言，即便接受比例不高，也意味着数千人离开，成效要过几个月才能看清。"
+  ],
+  "vocab": [
+    {
+      "word": "buyouts",
+      "meaning": "买断（补偿）；自愿离职补偿方案"
+    },
+    {
+      "word": "voluntary",
+      "meaning": "自愿的；主动的"
+    },
+    {
+      "word": "headcount",
+      "meaning": "员工总数；人员编制"
+    },
+    {
+      "word": "eligibility",
+      "meaning": "资格；符合条件"
+    },
+    {
+      "word": "severance",
+      "meaning": "离职补偿金"
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "审视；审查"
+    },
+    {
+      "word": "reshape",
+      "meaning": "重塑；重新调整"
+    },
+    {
+      "word": "qualify",
+      "meaning": "符合条件；取得资格"
+    },
+    {
+      "word": "materially",
+      "meaning": "实质性地；显著地"
+    },
+    {
+      "word": "redirects",
+      "meaning": "重新调配；转向"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4481",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 43.2,
+  "levelMethod": "readen-source-cefr"
+}

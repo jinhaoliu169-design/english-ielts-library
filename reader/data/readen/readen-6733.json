@@ -1,0 +1,88 @@
+{
+  "id": "readen-6733",
+  "readenId": "6733",
+  "title": "An Anthropic Mathematician Says He and Claude Proved the Riemann Hypothesis",
+  "titleZh": "Anthropic 的数学家说，他和 Claude 证明了黎曼猜想",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Anthropic 数学家莱文特·阿尔珀格宣称与 Claude 合作证明了黎曼猜想及广义黎曼猜想，书面证明超 25 万页未公开，公开的只有 4 页说明与约 1700 万行 Lean 代码。陶哲轩称初步看似乎用到朗兰兹纲领与算术几何，学界梳理验证仍需时间；克雷研究所的认可还要求正式发表与至少两年验证。",
+  "originalSummary": "The written proof runs past 250,000 pages and has not been released. What is public is 17 million lines of Lean code and a four-page note.",
+  "wordCount": 524,
+  "declaredWordCount": 524,
+  "complete": true,
+  "createdAt": "2026-11-21T00:31:58.750Z",
+  "paragraphs": [
+    "A mathematician at Anthropic says he and Claude have found a proof of the Riemann Hypothesis, and of its generalisation, the Generalized Riemann Hypothesis. If it holds, it would be the most significant result in mathematics for decades.",
+    "Levent Alpöge studied at Harvard and took a mathematics doctorate at Princeton; he now works at Anthropic. In his account, Claude “far surpassed me” as the proof neared completion, “flying, dancing and shining near the finish”. He says he set the direction and Claude then produced lines of argument he had not expected.",
+    "The written proof runs to more than 250,000 pages and has not been published, on grounds of length. What has been released is a four-page note and formal code in Lean, spread over 14 archives and roughly 17 million lines.",
+    "Lean is an interactive theorem prover: it translates a proof into code that a computer can check step by step, using a small trusted core. It does not by itself guarantee that the formal statement being proved means the same thing as the original conjecture in ordinary language.",
+    "Terence Tao, who won the Fields Medal in 2006, wrote a preliminary assessment on his blog. On a first look, he said, the proof appears to draw on the Langlands programme and recent work in arithmetic geometry, and it will take the mathematical community some time to extract the core argument and check it. Alex Kontorovich of Rutgers wrote on X that a proof of this conjecture would need “everything”, which he said made him more confident rather than less.",
+    "Others have begun checking the formal side. The mathematician Elliot Glazer said that after a preliminary review, the statement formalised in Alpöge's Lean files is indeed the Generalized Riemann Hypothesis. He added that a soundness hole in Lean itself cannot be ruled out in principle, though he put the probability far below 1%. Past versions of Lean 4 have had kernel defects that let invalid proofs through. There is also a recent cautionary case. Science reported in October 2026 that AI-generated Lean code had weakened the original English statement in OpenAI's high-profile claim about the Navier-Stokes problem. Lean verifies the formal target the code points at, not the natural-language problem behind it.",
+    "Even with compiling code and a formal target that matches, recognition is a long way off. The Clay Mathematics Institute requires a solution to appear in a peer-reviewed journal and to survive at least two years of scrutiny and general acceptance before it enters the prize process. Statements on a personal website and archives of code do not qualify, and the institute does not accept submissions. The Riemann Hypothesis has been one of the seven Millennium Prize Problems since 2000, with a prize of $1 million.",
+    "The timing drew attention too. Anthropic listed on Nasdaq on 19 November. Alpöge says he finished the key work late on 15 November, contacted the chief executive, Dario Amodei, to ask when to publish, and admits the moment was very bad — but that he could not wait any longer. In August, Anthropic had reported that Claude raised a lower bound on a related question from 41.6% to 67.2%, which was still a long way from a proof."
+  ],
+  "translations": [
+    "Anthropic 的一位数学家说，他和 Claude 找到了黎曼猜想的证明，以及它推广形式——广义黎曼猜想的证明。如果成立，这将是几十年来数学界最重要的成果。",
+    "莱文特·阿尔珀格在哈佛读本科、在普林斯顿取得数学博士学位，现在在 Anthropic 工作。按他的说法，在证明接近完成时，Claude「远远超过了我」，「在终点附近飞翔、跳舞、闪耀」。他说自己指明了方向，随后 Claude 提出了一些他没想到的思路。",
+    "书面证明超过 25 万页，因篇幅过长未予公开。公开的是一份 4 页说明，以及 Lean 形式化代码——分 14 个压缩包，约 1700 万行。",
+    "Lean 是一种交互式定理证明器：它把证明翻译成计算机可以逐步检查的代码，依靠一个很小的可信内核。但它本身并不保证被证明的形式化命题，与原始猜想在日常语言中的含义完全一致。",
+    "2006 年菲尔兹奖得主陶哲轩在博客上做了初步评估。他说，粗看之下，这个证明似乎用到了朗兰兹纲领与算术几何的最新成果；数学界要把核心论证梳理出来并加以检验，还需要一段时间。罗格斯大学的 Alex Kontorovich 在 X 上写道，这个猜想的证明需要「用到一切」，而这事反而让他更有信心。",
+    "也有人开始核对形式化的一面。数学家 Elliot Glazer 说，初步检查后，阿尔珀格 Lean 文件中形式化的命题「确实是广义黎曼猜想」。他补充说，原则上不能排除 Lean 自身存在可靠性漏洞，不过他估计概率远低于 1%。Lean 4 的一些历史版本确实出现过让无效证明通过的内核缺陷。还有一个近期的警示案例。《科学》杂志 2026 年 10 月报道，在 OpenAI 关于 Navier-Stokes 问题的高调声明中，AI 生成的 Lean 代码弱化了原始英文命题的表述。Lean 验证的是代码所指向的形式化目标，而不是它背后的自然语言问题。",
+    "即便代码能编译、形式化目标也吻合，获得承认仍有很长的路。克雷数学研究所要求解答在同行评审期刊上正式发表，并至少经过两年的检验与学界普遍接受，才可能进入奖金评审。个人网站的声明与代码压缩包不符合资格，该机构也不接受直接投稿。黎曼猜想自 2000 年起是七大千禧年难题之一，奖金 100 万美元。",
+    "时间点也引人注意。Anthropic 于 11 月 19 日在纳斯达克上市。阿尔珀格说他 11 月 15 日深夜完成关键工作，联系了首席执行官达里奥·阿莫代伊询问公布时机，并承认这个时机非常糟糕——但他实在等不下去了。今年 8 月，Anthropic 曾公布 Claude 把一个相关问题上的下界从 41.6% 提高到 67.2%，那距离一个完整证明还差得远。"
+  ],
+  "vocab": [
+    {
+      "word": "conjecture",
+      "meaning": "猜想"
+    },
+    {
+      "word": "proof",
+      "meaning": "证明"
+    },
+    {
+      "word": "theorem prover",
+      "meaning": "定理证明器"
+    },
+    {
+      "word": "formalise",
+      "meaning": "形式化"
+    },
+    {
+      "word": "kernel",
+      "meaning": "内核"
+    },
+    {
+      "word": "soundness",
+      "meaning": "可靠性"
+    },
+    {
+      "word": "peer review",
+      "meaning": "同行评审"
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "检验"
+    },
+    {
+      "word": "qualify",
+      "meaning": "符合资格"
+    },
+    {
+      "word": "lower bound",
+      "meaning": "下界"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6733",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 43.4,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-5818",
+  "readenId": "5818",
+  "title": "Chinese Journals Are Closing Their Submission Inboxes",
+  "titleZh": "期刊不再收邮件投稿了",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "国内多家期刊陆续公告停止邮箱投稿、转为线上系统：《中国社会科学》2027 年起仅收系统投稿，《北方药学》《声学与电子工程》《辽宁开放大学学报》等已停用邮箱，理由多为规范流程、防范学术不端。",
+  "originalSummary": "Several titles have ended email submissions and moved to online systems — for traceability, standard review and protection against duplicate submission.",
+  "wordCount": 280,
+  "declaredWordCount": 280,
+  "complete": true,
+  "createdAt": "2026-11-09T10:31:51.912Z",
+  "paragraphs": [
+    "Several Chinese academic journals have stopped accepting submissions by email in recent months, closing a channel authors have used for two decades and moving everything onto online submission systems.",
+    "The Chinese Social Sciences Press announced on 2 November that from 1 January 2027 it will accept manuscripts only through its system; the addresses attached to each section will stop receiving submissions. A transition period runs from 1 November to 31 December this year, during which email submissions are still processed normally.",
+    "Others have stopped already. The editorial office of Northern Pharmacy announced on 8 November that its email channel is closed, citing publishing regulations and a requirement from the national press regulator to standardise academic publishing — the stated aims being to guard against misconduct in the submission process and to control the whole manuscript workflow.",
+    "Acoustics and Electronics Engineering said in October that its online platform is fully operational and the old mailbox will no longer take manuscripts. The journal of the Liaoning Open University moved intake, review and revision onto CNKI's collaborative editing system from the fourth issue of 2026, and said email submissions will not be accepted.",
+    "The reasons given are consistent: traceability, standardised review, protection against plagiarism and duplicate submission, and a workflow in which every step is recorded. An inbox cannot do any of that. It cannot reliably say who received what and when, or whether two reviewers were looking at the same version.",
+    "What is lost is smaller but real. Email was informal and forgiving: a student could send a draft with a question attached, and an editor might answer it. A submission system is a form. The trade is flexibility for legibility, and for most journals the calculation is not close."
+  ],
+  "translations": [
+    "近几个月，国内多家学术期刊停止接受邮箱投稿，关闭了作者用了二十年的渠道，把一切转到线上投稿系统。",
+    "中国社会科学杂志社 11 月 2 日公告，自 2027 年 1 月 1 日起只通过系统接收稿件，各版面、各栏目的邮箱将不再收稿。今年 11 月 1 日至 12 月 31 日为过渡期，期间邮箱投稿仍正常处理。",
+    "另一些期刊已经停了。《北方药学》编辑部 11 月 8 日宣布关闭邮箱渠道，援引《出版管理条例》及国家新闻出版署规范学术期刊出版秩序的要求——给出的目标是防范投稿环节的学术不端、规范稿件全流程管控。",
+    "《声学与电子工程》10 月表示线上平台已全面启用，原邮箱不再受理稿件。《辽宁开放大学学报》自 2026 年第 4 期起，把收稿、审稿、作者修改全部搬到中国知网的协同采编系统，并明确邮箱来稿不予受理。",
+    "理由相当一致：可追溯、审稿标准化、防范抄袭与一稿多投，并且每一步都有记录。一个收件箱做不到这些——它说不清谁在什么时候收到了什么，也说不清两位审稿人看到的是不是同一版。",
+    "失去的东西小一些，但确实存在。邮件是非正式、宽容的：学生可以附着一个问题把草稿发过去，编辑说不定会回一句。而投稿系统是一张表格。这笔交易是用灵活性换可读性，对多数期刊来说，账并不难算。"
+  ],
+  "vocab": [
+    {
+      "word": "submission",
+      "meaning": "投稿"
+    },
+    {
+      "word": "manuscript",
+      "meaning": "稿件"
+    },
+    {
+      "word": "traceability",
+      "meaning": "可追溯性"
+    },
+    {
+      "word": "misconduct",
+      "meaning": "不端行为"
+    },
+    {
+      "word": "duplicate submission",
+      "meaning": "一稿多投"
+    },
+    {
+      "word": "workflow",
+      "meaning": "工作流程"
+    },
+    {
+      "word": "standardise",
+      "meaning": "规范化"
+    },
+    {
+      "word": "transition period",
+      "meaning": "过渡期"
+    },
+    {
+      "word": "inbox",
+      "meaning": "收件箱"
+    },
+    {
+      "word": "legibility",
+      "meaning": "可辨识性；可审计性"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5818",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 63.6,
+  "levelMethod": "readen-source-cefr"
+}

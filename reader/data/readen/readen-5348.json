@@ -1,0 +1,86 @@
+{
+  "id": "readen-5348",
+  "readenId": "5348",
+  "title": "Samsung Sets 2030 Deadline to Quit 8-Inch Foundry Work and Bet on 12-Inch",
+  "titleZh": "三星把退出 8 英寸代工的最后期限定在 2030 年",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "三星电子已通知客户，将在 2030 年底前关停全部 8 英寸晶圆代工产线，首次给出明确退出时间表，相关人力与设备将转向 12 英寸先进制程。",
+  "originalSummary": "Samsung Electronics has told customers it will close all of its 8-inch foundry lines by the end of 2030, the first firm deadline for a retreat it had previously described only as a gradual reduction. Staff and equipment will be redirected to advanced 12-inch production.",
+  "wordCount": 583,
+  "declaredWordCount": 583,
+  "complete": true,
+  "createdAt": "2026-11-02T10:31:29.871Z",
+  "paragraphs": [
+    "Samsung Electronics has notified customers that it will quit 8-inch wafer foundry work altogether, shutting every related production line by the end of 2030. It is the first time the company has attached a fixed date to the retreat; until now it would say only that 200-millimeter capacity would be trimmed gradually. The staff and tooling freed up by the closure will be redirected to advanced 12-inch manufacturing.",
+    "The business being given up is built on mature nodes. Samsung's 200mm fabs run 65, 70, 90, 130 and 180-nanometer processes, turning out display driver chips, power management semiconductors, microcontrollers and image sensors, the unglamorous silicon that sits inside cars, industrial machinery and consumer gadgets. The company began mass production at 180 nanometers in 2000, added 130 nanometers in 2002, 90 nanometers in 2006 and 70 nanometers in 2011. Eight-inch wafers, 200 millimeters across, are the traditional home of nodes at 90 nanometers and above.",
+    "All of Samsung's third-party 8-inch capacity sits at its Giheung complex in Korea, on three lines known as S6, S7 and S8. S7, which can handle about 50,000 wafers a month, was already slated to close in the second half of 2026, with its orders passed to the other two. S6 covers processes from 0.13 to 0.35 micrometers and supports BCD, power devices and image sensors, while S8 spans 0.18 to 0.5 micrometers and specializes in optoelectronic sensors, high-voltage analog circuits and discrete components.",
+    "The exit is the endpoint of a contraction already underway. Early in 2026 the company said it would speed up the restructuring of its foundry lines and press ahead with the S7 closure, a step that takes monthly 8-inch capacity from roughly 250,000 wafers to below 200,000. Utilization across the 8-inch fleet is running at about 70 percent. As CMOS image sensors and display drivers migrate to 12-inch production, the older lines are losing orders while carrying heavy maintenance costs and a narrow customer base.",
+    "The customers most exposed are Korea's fabless chip designers, which have long relied on Samsung for volume production and now must find somewhere else to build. DB HiTek, the country's domestic pure-play 8-inch foundry, is seen as one obvious candidate; its lines were at one point completely full, with order backlogs piling up. The company began multi-project wafer runs on silicon carbide and gallium nitride in December 2025, aims to enter volume production in 2027, and is expanding cleanroom space at its site in North Chungcheong to raise monthly capacity from 154,000 to 190,000 8-inch wafers.",
+    "Samsung is not the only supplier retreating. TSMC has been cutting 8-inch capacity since 2023, and some of its plants are expected to leave the market in stages. TrendForce expects global 8-inch capacity to fall 2.4 percent year on year in 2026. Demand, however, has not fallen with it. AI servers are pulling through power management ICs, analog chips and power devices, and the research firm forecasts average utilization across the world's 8-inch fabs climbing to 85 to 90 percent in 2026, with some foundries preparing price increases of 5 to 20 percent. Mature-node utilization worldwide reached 91 percent in the third quarter of 2026, and the industry expects 8-inch and 12-inch mature-node pricing to rise a further 4 to 8 percent quarter on quarter in the first three months of 2027.",
+    "For Samsung, the wager is that the money lies at the leading edge rather than in commodity capacity. Its advanced 12-inch lines are concentrated in Hwaseong and Pyeongtaek and cover 7, 4 and 3-nanometer production, plus a 2-nanometer gate-all-around process that is still ramping. Analysts estimate the company's non-memory business will narrow its annual operating loss from 6.74 trillion won in 2025 to about 3.92 trillion won in 2026, helped by HBM4 demand lifting utilization of nodes at 8 nanometers and below."
+  ],
+  "translations": [
+    "三星电子已通知客户，将彻底退出 8 英寸晶圆代工业务，并在 2030 年底前关停全部相关产线。这是该公司首次为这一退出给出明确日期——此前它只表示会逐步削减 200 毫米产能。相关人力与设备将转向 12 英寸先进制程。",
+    "被放弃的这块业务建立在成熟制程之上。三星的 200 毫米晶圆厂运行 65、70、90、130 和 180 纳米工艺，生产显示驱动芯片、电源管理半导体、微控制器和图像传感器——这些不起眼的硅片就装在汽车、工业设备和消费电子产品里。公司 2000 年实现 180 纳米量产，2002 年推出 130 纳米，2006 年推出 90 纳米，2011 年推出 70 纳米。8 英寸晶圆直径 200 毫米，历来是 90 纳米及以上制程的主场。",
+    "三星对外的 8 英寸产能全部位于韩国器兴园区，分布在 S6、S7、S8 三条产线上。其中 S7 月产能约 5 万片，此前已排定在 2026 年下半年关停，订单转交给另外两条线。S6 覆盖 0.13 至 0.35 微米工艺，支持 BCD、功率器件与图像传感器制造；S8 的工艺区间为 0.18 至 0.5 微米，擅长光电传感器、高压模拟电路与分立器件。",
+    "这次退出是一场已经在进行的收缩的终点。2026 年初，公司表示会加快代工产线结构调整，并推进 S7 关停，这一步会把 8 英寸月产能从约 25 万片拉低到 20 万片以下。目前 8 英寸产线的整体开工率约为 70%。随着 CMOS 图像传感器和显示驱动芯片向 12 英寸产线迁移，这些老产线在订单流失的同时，还背负着高昂的维护成本和有限的客户基础。",
+    "受影响最大的是韩国本土的无晶圆厂设计企业，它们长期依靠三星做量产，如今必须另找地方投片。韩国本土的 8 英寸纯晶圆代工厂 DB HiTek 被视为显而易见的候选之一；它的产能一度完全饱和，订单积压明显。该公司已于 2025 年 12 月启动碳化硅与氮化镓的多项目晶圆流片，目标是 2027 年进入规模化量产，同时在忠清北道上隅园区扩建无尘室，把月产能从 15.4 万片提升到 19 万片 8 英寸晶圆。",
+    "收缩产能的不止三星。台积电自 2023 年起就在削减 8 英寸产能，旗下部分工厂预计将陆续退出市场。TrendForce 预计，2026 年全球 8 英寸产能将同比下降 2.4%。但需求并没有随之下滑。AI 服务器正在拉动电源管理芯片、模拟芯片和功率器件，这家研究机构预测 2026 年全球 8 英寸晶圆厂的平均开工率将升至 85% 至 90%，部分代工厂正准备提价 5% 至 20%。2026 年第三季度，全球成熟制程产能利用率达到 91%，业内预计 2027 年第一季度 8 英寸与 12 英寸成熟制程价格将环比再涨 4% 至 8%。",
+    "对三星而言，这场赌注在于利润位于先进制程，而不在大宗产能。它的 12 英寸先进产线集中在华城和平泽，覆盖 7 纳米、4 纳米和 3 纳米生产，以及仍在爬坡的 2 纳米全环绕栅极工艺。分析人士估计，该公司的非存储业务年度营业亏损将从 2025 年的 6.74 万亿韩元收窄至 2026 年的约 3.92 万亿韩元，HBM4 需求推高 8 纳米及以下制程的稼动率是原因之一。"
+  ],
+  "vocab": [
+    {
+      "word": "foundry",
+      "meaning": "晶圆代工厂；代工"
+    },
+    {
+      "word": "mature nodes",
+      "meaning": "成熟制程"
+    },
+    {
+      "word": "exit",
+      "meaning": "退出"
+    },
+    {
+      "word": "utilization",
+      "meaning": "利用率；开工率"
+    },
+    {
+      "word": "slated",
+      "meaning": "已排定的；计划中的"
+    },
+    {
+      "word": "contraction",
+      "meaning": "收缩；萎缩"
+    },
+    {
+      "word": "migrate",
+      "meaning": "迁移；转移"
+    },
+    {
+      "word": "exposed",
+      "meaning": "受影响的；暴露在风险中的"
+    },
+    {
+      "word": "backlogs",
+      "meaning": "积压的订单"
+    },
+    {
+      "word": "narrow",
+      "meaning": "狭窄的；有限的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5348",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 68.1,
+  "levelMethod": "readen-source-cefr"
+}

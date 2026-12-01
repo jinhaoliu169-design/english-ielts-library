@@ -1,0 +1,86 @@
+{
+  "id": "readen-732",
+  "readenId": "732",
+  "title": "Banks Slam the Door on AI Agents That Shop for Better Deposit Rates",
+  "titleZh": "美国大行封堵 AI 智能体，防止存款被自动搬走",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "花旗与美国银行已限制第三方 AI 智能体接入客户账户，担心这类工具自动把闲置资金搬去收益更高的产品。摩根大通同样收紧权限，银行业正向监管机构示警低成本存款流失的风险。",
+  "originalSummary": "Citigroup and Bank of America have blocked outside AI agents from customer accounts, fearing the software will shift idle cash into higher-yielding products. JPMorgan has taken a similar step as lenders warn regulators that cheap deposits are at risk.",
+  "wordCount": 644,
+  "declaredWordCount": 644,
+  "complete": true,
+  "createdAt": "2026-10-17T04:30:38.484Z",
+  "paragraphs": [
+    "Citigroup and Bank of America have moved to bar outside AI agents from customer accounts, as lenders grow alarmed that autonomous assistants could shift idle cash into higher-yielding products and erode the cheap deposits that underpin their lending. The bans target software built by other companies, which banks have so far declined to let loose inside their core systems — a decision that now carries real commercial weight, because the agents are being marketed precisely as tools that will hunt down better returns for their users.",
+    "At Citigroup, the rule is explicit. Third-party AI agents and assistants may not sign in to customer accounts, and may not execute transactions directly through the bank's digital platform. The bank presents the block as a safeguard for account security and personal data. A narrow exception survives: customers can still authorize certain open banking providers to retrieve account information on a read-only basis, within a limited scope.",
+    "Bank of America has drawn a similar line around personal deposits. Chief executive Brian Moynihan said the bank had curbed agent access and was now drafting rules to settle who is ultimately accountable when an AI system initiates a payment. In his account, money leaving an account should always require human approval, and the bank is telling agent developers as much: no customer wants to find that funds have vanished, with no explanation of how or where they went, only to learn that an assistant was behind it. A person familiar with the matter confirmed that the restrictions are in force.",
+    "The worry has been building for months. AI companies are racing to release tools and chatbots that manage consumers' finances, and Meta's Muse assistant, launched in September, sharpened the fear that agents will handle rate-shopping on their own. Torsten Slok, chief economist at Apollo Global Management, put numbers to that fear in a report: an assistant could pull household cash out of checking accounts, which pay a national average of roughly 0.1%, and park it in accounts yielding 3.3% to 5%.",
+    "For the largest lenders the arithmetic is uncomfortable. JPMorgan Chase, Bank of America and Wells Fargo hold $1.6 trillion in deposits that pay no interest, equal to 16% of their combined liabilities. Paying 3% on that money would cost $47 billion a year, close to half of the three banks' combined annual profit. Raising deposit rates to keep customers from leaving would compress margins; standing pat risks losing the funding altogether. Slok warned that if every household used an agent to squeeze more out of its cash, banks could surrender a large slice of the low-cost deposits they rely on to make loans, creating problems for the financial system as a whole.",
+    "JPMorgan has reached much the same conclusion. Jamie Dimon, its chief executive, said the bank would restrict agent access, explaining that it had no wish to preside over thousands of agents running out of control. JPMorgan is building tools to manage the risk properly, he said, but until they are ready no external agent will be allowed to roam its systems, because the exposure is too great for customers and for the bank. Wall Street executives have also raised the matter with Federal Reserve supervisors, pointing to consumers' growing use of agents to carry out financial transactions.",
+    "Supervisors have privately welcomed the banks' stance, while conceding that the law may need to spell out how a consumer authorizes an agent to act and who bears the loss when a transaction goes wrong. For the banks, blocking agents buys time rather than a solution. Christoph Stegmaier, a senior partner at the consultancy Simon-Kucher, argues that lenders must give customers reasons to keep their money in place, for instance by deepening loyalty programs and using them to offer differentiated rates on loans. The harder truth is that rate-shopping, once a chore, is turning automatic, and a deposit base defended mainly by customer inertia is a fragile thing."
+  ],
+  "translations": [
+    "花旗集团与美国银行已出手，禁止第三方 AI 智能体接入客户账户。银行的担忧很直接：这类能自主行动的助手可能把闲置资金搬去收益更高的产品，从而侵蚀支撑其放贷业务的低成本存款。受限的是其他公司开发的软件，而银行至今不愿让它们在核心系统里自由活动——这一决定如今有了实实在在的商业分量，因为这类智能体恰恰是以“替用户寻找更高收益”为卖点推向市场的。",
+    "花旗的规定相当明确：第三方 AI 智能体或助手不得登录客户账户，也不得直接通过该行数字银行平台发起交易。花旗将这一禁令解释为保护账户安全与个人信息的举措。但仍留有一道窄门：客户仍可授权部分开放银行服务商，在有限范围内以只读方式获取账户信息。",
+    "美国银行则在个人存款上划了类似的线。该行首席执行官布莱恩·莫伊尼汉表示，银行已限制智能体的访问权限，并正在制定规则，明确当 AI 系统发起支付时责任最终由谁承担。在他看来，资金转出账户必须经过人工批准，银行也正这样告知智能体开发商：没有哪位客户愿意发现账户里的钱不翼而飞，既不知道原因也不知道去向，最后才得知是某个助手干的。一名知情人士证实，相关限制已经生效。",
+    "这种担忧已积累数月。AI 公司正竞相推出管理个人财务的工具与聊天机器人，Meta 于 9 月推出的 Muse 助手更让银行担心智能体会自行完成比价。阿波罗全球管理公司首席经济学家托尔斯滕·斯洛克在一份报告中把这种担忧量化：助手可以把家庭资金从支票账户——全国平均利率约为 0.1%——转出，存入收益率 3.3% 至 5% 的账户。",
+    "对最大的几家银行来说，这笔账并不好算。摩根大通、美国银行与富国银行合计持有 1.6 万亿美元无息存款，相当于三家负债总额的 16%。若按 3% 付息，一年就是 470 亿美元，接近三家全年利润总和的一半。提高存款利率留住客户会压缩利差，按兵不动则可能连这笔资金都留不住。斯洛克警告，如果每个家庭都用智能体去榨取现金收益，银行可能失去很大一部分用于放贷的低成本存款，进而给整个金融体系带来问题。",
+    "摩根大通得出了几乎相同的结论。其首席执行官杰米·戴蒙表示，银行将限制智能体访问，因为不愿看到成千上万个失控的智能体。他说，摩根大通正在开发妥善管理风险的工具，但在工具就绪之前，不会允许任何外部智能体在其系统中游走，因为这对客户和银行而言风险都太大。华尔街高管还就消费者越来越多地用智能体完成金融交易一事，向美联储监管人员提出了关切。",
+    "监管官员私下对银行的立场表示欢迎，但也承认法律或许需要明确：消费者应如何授权智能体代为行动，以及交易出问题时损失由谁承担。对银行而言，封堵智能体只是争取时间，而非解决问题。咨询公司西蒙顾和的高级合伙人克里斯托夫·施特格迈尔认为，银行必须给客户留住资金的理由，例如深化忠诚度计划，并借助这些计划提供差异化的贷款利率。更棘手的事实是，比价正从一件苦差事变成自动完成，而主要靠客户惰性维系的存款基础，并不牢靠。"
+  ],
+  "vocab": [
+    {
+      "word": "bar",
+      "meaning": "禁止；阻止"
+    },
+    {
+      "word": "idle",
+      "meaning": "闲置的；未被使用的"
+    },
+    {
+      "word": "erode",
+      "meaning": "侵蚀；逐步削弱"
+    },
+    {
+      "word": "underpin",
+      "meaning": "支撑；构成……的基础"
+    },
+    {
+      "word": "authorize",
+      "meaning": "授权；批准"
+    },
+    {
+      "word": "liabilities",
+      "meaning": "负债"
+    },
+    {
+      "word": "margins",
+      "meaning": "利润率；利差"
+    },
+    {
+      "word": "safeguard",
+      "meaning": "保障措施；防护"
+    },
+    {
+      "word": "roam",
+      "meaning": "游走；漫游"
+    },
+    {
+      "word": "inertia",
+      "meaning": "惰性；惯性"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/732",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 58.2,
+  "levelMethod": "readen-source-cefr"
+}

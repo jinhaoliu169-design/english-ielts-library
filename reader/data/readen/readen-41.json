@@ -1,0 +1,84 @@
+{
+  "id": "readen-41",
+  "readenId": "41",
+  "title": "Hot Weather Blunts Animal Thinking, With Consequences for Ecosystems",
+  "titleZh": "高温让动物思维变钝，影响可能波及整个生态系统",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "越来越多研究显示，高温会扰乱动物的判断与学习能力，使它们更难觅食和躲避天敌。随着气候变化让热浪更频繁，这种认知损伤可能沿生态系统扩散，威胁本就脆弱的物种。",
+  "originalSummary": "A growing body of research shows that heat waves impair animals' thinking, from birds that fail a simple detour to dogs that bite more often. With climate change bringing more hot spells, researchers warn the damage could spread through whole ecosystems.",
+  "wordCount": 344,
+  "declaredWordCount": 344,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.545Z",
+  "paragraphs": [
+    "Heat waves do more than make animals uncomfortable: they seem to make thinking harder. A growing body of research links high temperatures to muddled judgment across the animal kingdom, from birds that cannot solve a simple puzzle to dogs that bite more often. For wild animals, a dulled mind can be a matter of life and death.",
+    "Consider the southern pied babbler, a medium-sized black-and-white bird of South Africa. In one experiment, birds faced a clear plastic barrier with mealworms within reach on the far side. On cool days they worked out in short order how to make the detour. On scorching days they kept jabbing at the plastic, returning to a barrier that would not give way.",
+    "Other species show the same pattern. Hot spells have been tied to slower learning in birds, more frequent biting in dogs and fighting among goat-like chamois. Such failures matter beyond the animals themselves: an animal that cannot stay alert enough to find food or spot a predator is in trouble, says Amanda Ridley, a behavioral ecologist at the University of Western Australia and a co-author of the study.",
+    "The stakes grow with scale. Climate change is making heat waves more common, and widespread cognitive impairment could ripple through entire ecosystems, leaving already fragile species more exposed. Pollinators that lose track of which flowers reward them may leave crops and wild plants short of pollen. Birds that struggle to find food may fail to raise their young.",
+    "There is no easy escape. Animals cannot simply will themselves cool, and for many the practical answer is to change what they do and where they go. That makes memory a survival tool. Ridley argues that in a shifting climate the ability to adapt behaviorally counts for more, not less.",
+    "The experiment captures the problem in miniature: a simple puzzle, a stubborn bird and a heat wave. The consequences run from a missed meal to a nest that fails. As hot spells pile up, the question is no longer whether heat dulls animal minds, but what the dulling will cost."
+  ],
+  "translations": [
+    "高温带来的不只是身体上的难受：它似乎还会让思考变得更困难。越来越多研究把高温与整个动物界的判断力下降联系起来——从解不开一道简单题目的鸟，到咬人更频繁的狗。对野生动物来说，脑子变钝可能意味着生死之别。",
+    "以南非的斑鸫鹛为例，这是一种中等体型的黑白小鸟。在一项实验中，它们面对的是一块透明塑料板，板子另一侧的面包虫近在眼前。凉爽的日子里，它们很快就能想明白：绕过去就行。而在酷热的日子里，它们只是不停地啄那块塑料，一次次回到那道越不过去的屏障前。",
+    "其他物种也有类似表现。高温天气还与鸟类学习变慢、狗咬人增多，以及形似山羊的岩羚羊之间的争斗联系在一起。这类失灵的影响不止于动物自身。西澳大利亚大学行为生态学家、这项研究的共同作者阿曼达·里德利说，一只动物如果无法保持足够的警觉去觅食或发现捕食者，它就处境不妙。",
+    "问题规模越大，代价越高。气候变化正让热浪变得更加频繁，而大范围的认知损伤可能在整个生态系统中引发连锁反应，使本就脆弱的物种承受更大风险。传粉动物如果记不清哪些花能带来回报，农作物和野生植物就可能得不到足够的花粉。连觅食都变得更困难的鸟，也可能养不活自己的幼鸟。",
+    "出路并不轻松。动物无法单凭意愿让自己凉下来；对许多物种来说，现实的做法是改变自己在什么时候、去什么地方活动。于是，可靠的工作记忆成了一种生存工具。里德利认为，在气候不断变化的情况下，行为上的适应能力只会更加重要，而不是相反。",
+    "这项实验把这个问题浓缩在很小的场景里：一道简单的难题、一只固执的鸟、一场热浪。代价可以从错过一顿美餐，一直延伸到一窝幼鸟的夭折。随着热浪不断累积，问题已不再是高温是否会让动物变笨，而是这种迟钝最终要付出多大的代价。"
+  ],
+  "vocab": [
+    {
+      "word": "scorching",
+      "meaning": "酷热的，灼热的"
+    },
+    {
+      "word": "detour",
+      "meaning": "绕行，迂回路线"
+    },
+    {
+      "word": "muddled",
+      "meaning": "混乱的，糊涂的"
+    },
+    {
+      "word": "cognitive",
+      "meaning": "认知的"
+    },
+    {
+      "word": "impairment",
+      "meaning": "损伤，功能受损"
+    },
+    {
+      "word": "alert",
+      "meaning": "警觉的，机敏的"
+    },
+    {
+      "word": "predator",
+      "meaning": "捕食者，天敌"
+    },
+    {
+      "word": "pollinator",
+      "meaning": "传粉动物，传粉者"
+    },
+    {
+      "word": "fragile",
+      "meaning": "脆弱的，易受伤害的"
+    },
+    {
+      "word": "ripple",
+      "meaning": "扩散，产生连锁影响"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/41",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 45.6,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "readen-5480",
+  "readenId": "5480",
+  "title": "Bluetooth Triples Its Low-Energy Speed, and Lossless Audio Is the Point",
+  "titleZh": "蓝牙把低功耗速率提到 7.5 Mbps，为无损音频铺路",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "蓝牙技术联盟采纳「高数据吞吐量」技术并纳入核心规范 7.0 的可选功能：低功耗峰值比特率从 2 Mbps 提升到 7.5 Mbps（+275%），主要用于无损与高解析度音频；但 7.5 Mbps 是物理层峰值，现有设备无法靠软件升级获得。",
+  "originalSummary": "A new radio layer lifts the low-energy peak from 2 to 7.5 Mbps. That figure is a ceiling, not a user speed, and existing devices cannot get it by updating software.",
+  "wordCount": 279,
+  "declaredWordCount": 279,
+  "complete": true,
+  "createdAt": "2026-11-05T00:31:31.809Z",
+  "paragraphs": [
+    "The Bluetooth SIG has adopted a High Data Throughput feature that lifts the peak bit rate of its low-energy radio from 2 Mbps to 7.5 Mbps, an increase of 275%. It becomes an optional part of Bluetooth Core 7.0.",
+    "The gain comes from a new physical layer rather than from better compression: the radio itself sends more bits per second down the same link. The SIG describes the result as more capacity, better energy efficiency — a faster transfer lets the radio go back to sleep sooner — and more resilience in crowded environments.",
+    "The headline number needs a caveat. 7.5 Mbps is the peak of the physical layer, not what a user will see. Real throughput depends on distance, interference, the antenna and radio in each device, protocol overhead and how the connection is configured, so the gap between the two figures is usually wide.",
+    "The first flagship use case is high-end wireless audio, where the extra capacity is meant to carry lossless and high-resolution streams, and to leave room for spatial and multi-channel sound. The SIG also points to low-latency data for XR headsets, larger exchanges of model, sensor and context data between AI devices at the edge, industrial monitoring, and faster file transfers and firmware updates for wearables and smart-home gear.",
+    "For ordinary buyers the visible effects will be mundane: headphones that can carry lossless music, watches that update faster, files that sync sooner. The SIG expects the first devices around early 2027, with phones, laptops and XR hardware following.",
+    "One limitation is worth knowing before waiting for it. HDT is optional, and existing devices generally cannot gain it through a software update — the new physical layer has to be in the radio itself."
+  ],
+  "translations": [
+    "蓝牙技术联盟采纳了「高数据吞吐量」（HDT）特性，把低功耗蓝牙的峰值比特率从 2 Mbps 提升到 7.5 Mbps，提高 275%。它成为蓝牙核心规范 7.0 中的一个可选功能。",
+    "这一提升来自新的物理层，而不是更好的压缩：无线电本身在同一条链路上每秒传送更多比特。联盟把结果描述为容量更大、能效更好——传输更快意味着射频可以更早回到休眠状态——以及在拥挤环境中更稳健。",
+    "这个亮眼数字需要加个注脚。7.5 Mbps 是物理层的峰值，不是用户实际能看到的速率。真实吞吐取决于距离、干扰、各设备的射频与天线能力、协议开销以及连接配置，所以这两个数字之间通常差得很远。",
+    "首个旗舰场景是高端无线音频：多出来的容量用来承载无损与高解析度音频流，并为空间音频和多声道留出余地。联盟还提到 XR 头显的低延迟数据、边缘 AI 设备之间更大规模的模型与传感器数据交换、工业监测，以及可穿戴与智能家居设备的更快文件传输和固件升级。",
+    "对普通消费者来说，可见的变化会很平常：耳机能放无损音乐，手表升级更快，文件同步更早完成。联盟预计首批设备将在 2027 年初前后出现，随后是手机、笔记本和 XR 硬件。",
+    "有一个限制值得在期待之前先知道：HDT 是可选功能，现有设备通常无法通过软件升级获得——新物理层必须在射频硬件里。"
+  ],
+  "vocab": [
+    {
+      "word": "throughput",
+      "meaning": "吞吐量"
+    },
+    {
+      "word": "physical layer",
+      "meaning": "物理层"
+    },
+    {
+      "word": "bit rate",
+      "meaning": "比特率"
+    },
+    {
+      "word": "interference",
+      "meaning": "干扰"
+    },
+    {
+      "word": "overhead",
+      "meaning": "开销"
+    },
+    {
+      "word": "resilience",
+      "meaning": "稳健性；韧性"
+    },
+    {
+      "word": "lossless",
+      "meaning": "无损的"
+    },
+    {
+      "word": "firmware",
+      "meaning": "固件"
+    },
+    {
+      "word": "optional",
+      "meaning": "可选的"
+    },
+    {
+      "word": "caveat",
+      "meaning": "限定说明；注脚"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5480",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 56.5,
+  "levelMethod": "readen-source-cefr"
+}

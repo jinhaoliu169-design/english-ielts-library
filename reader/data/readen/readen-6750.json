@@ -1,0 +1,84 @@
+{
+  "id": "readen-6750",
+  "readenId": "6750",
+  "title": "Carmakers Are Warning Owners About Fake Recall Payout Messages",
+  "titleZh": "车企提醒车主：打着「召回领赔偿」的短信都是骗局",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "不法分子冒用车企名义群发「召回领赔偿」虚假通知，诱导车主访问网站、扫码、联系所谓「在线客服」登记个人信息。小鹏列出官方渠道与四条防范要点，并说明受骗后先联系银行与平台、保留证据报警；市场监管总局本月亦提醒，汽车召回一律免费。",
+  "originalSummary": "The messages offer money for a recall and ask owners to register details through a website or a chat agent. Recalls never cost an owner anything.",
+  "wordCount": 294,
+  "declaredWordCount": 294,
+  "complete": true,
+  "createdAt": "2026-11-22T04:31:47.195Z",
+  "paragraphs": [
+    "Several carmakers have had to warn owners about fake recall notices going round in their names. The messages tell people they can claim compensation because their car has been recalled, and push them to a website or a QR code, where a supposed online agent takes down personal and vehicle details.",
+    "XPeng published a list of warnings on its official account. The company said it will never send a “recall payout” notice through an unknown text message, an unfamiliar link or a QR code it has not issued.",
+    "It also named the channels that are really its own: the XPeng app, its official community account, its customer service hotline and owners' groups, and its physical service centres. An account that calls itself XPeng customer service but is not verified is not XPeng staff, the company said.",
+    "The advice comes down to four points. Do not click unfamiliar links, scan unfamiliar QR codes or pass the message on. Do not give out personal details, vehicle details, bank details or the verification codes sent to your phone, and do not transfer money or install an app because someone on the line asks you to.",
+    "If you are unsure, do nothing and check through an official channel instead. If you have already been caught, contact your bank and payment platform to protect the account, then keep the chat records, links and transfer receipts, and report to the police.",
+    "There is a simple rule underneath all of this. A real recall is free. The market regulator said as much on 17 November, reminding owners that manufacturers carry out recalls at no cost and never charge for them. Anyone asking an owner to pay, or to hand over bank details in order to receive money, is not running a recall."
+  ],
+  "translations": [
+    "多家车企不得不提醒车主，有人在冒用它们的名义散布虚假召回通知。这些信息告诉车主因为车辆被召回可以领取赔偿，并把他们引向一个网站或二维码，那里有所谓的在线客服来登记个人信息与车辆信息。",
+    "小鹏在其官方账号上发布了一系列提醒。公司表示，绝不会通过陌生短信、陌生链接或它没有发出的二维码推送「召回领赔偿」通知。",
+    "它也列出了真正属于自己的渠道：小鹏汽车 App、官方社区账号、客服热线与车主服务群，以及线下服务中心。公司说，一个自称小鹏客服却没有经过认证的账号，就不是小鹏的工作人员。",
+    "建议可以归为四点。不要点陌生链接、不要扫陌生二维码、不要转发扩散。不要提供个人信息、车辆信息、银行卡信息或手机收到的验证码；也不要因为对方要求就转账或下载指定 App。",
+    "如果不确定，就什么都不要做，改从官方渠道核实。如果已经被骗，先联系银行与支付平台保护账户，然后保留聊天记录、链接与转账凭证，并报警。",
+    "这一切底下有一条简单的规则：真正的召回是免费的。市场监管部门 11 月 17 日就说过这一点，提醒车主生产企业实施召回不收取任何费用。任何人要求车主付钱，或要求交出银行信息才能领钱，都不是在办召回。"
+  ],
+  "vocab": [
+    {
+      "word": "recall",
+      "meaning": "召回"
+    },
+    {
+      "word": "scam",
+      "meaning": "骗局"
+    },
+    {
+      "word": "compensation",
+      "meaning": "赔偿"
+    },
+    {
+      "word": "QR code",
+      "meaning": "二维码"
+    },
+    {
+      "word": "verification code",
+      "meaning": "验证码"
+    },
+    {
+      "word": "official channel",
+      "meaning": "官方渠道"
+    },
+    {
+      "word": "transfer",
+      "meaning": "转账"
+    },
+    {
+      "word": "receipt",
+      "meaning": "凭证"
+    },
+    {
+      "word": "regulator",
+      "meaning": "监管机构"
+    },
+    {
+      "word": "click",
+      "meaning": "点击"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6750",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 35.5,
+  "levelMethod": "readen-source-cefr"
+}

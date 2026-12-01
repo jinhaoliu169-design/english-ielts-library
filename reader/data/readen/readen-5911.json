@@ -1,0 +1,86 @@
+{
+  "id": "readen-5911",
+  "readenId": "5911",
+  "title": "AlphaGenome 2 Predicts How Different Cells Read the Same DNA",
+  "titleZh": "AlphaGenome 2 能预测同一段 DNA 在不同细胞里被怎么读",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "DeepMind 发布 AlphaGenome 2：把预测颗粒度从组织级细化到单细胞类型与状态，采用条件式架构，基于逾 1 亿个单细胞图谱训练。识别因果变异比例从 16% 提升至 30%，效应方向准确率从 23% 升至 43%，并复现了 ETS2 与炎症性肠病的因果发现。",
+  "originalSummary": "It predicts variant effects one cell type at a time, and doubled the rate at which it finds causal variants — from 16% to 30%. Direction accuracy is 43%.",
+  "wordCount": 481,
+  "declaredWordCount": 481,
+  "complete": true,
+  "createdAt": "2026-11-12T00:32:15.508Z",
+  "paragraphs": [
+    "Google DeepMind has released AlphaGenome 2, a DNA sequence model that predicts how a stretch of DNA — and the single-letter variations within it — affect particular human cell types. The previous version worked at the level of whole tissues; this one narrows to individual cells and cell states.",
+    "The problem it addresses is a familiar one in genetics. Every cell in a body carries the same DNA, but a heart cell and an immune cell read different parts of it. Cell atlases have mapped gene expression across millions of cells, yet predicting how a subtle variant changes expression in a specific cell remains largely unsolved — and that is where most disease-relevant effects hide.",
+    "The architecture changed to make that possible. Version one read a million letters at once and predicted many tissues and thousands of experiments in parallel: efficient, but it spread the model's capacity thin and blurred the differences between closely related cell types. Version two is conditional — it predicts for one condition at a time, whether a tissue, a cell type or a cell state, and receives that biological context as an input at every stage, so it can learn how the same DNA is read differently.",
+    "The training set covers more than 100 million single-cell profiles across 68 tissue classes, from human and mouse. On a benchmark of 28 primary immune cell types, the model identified causal variants 30% of the time against 16% for its predecessor, and got the direction of the effect right 43% of the time against 23%. In absolute terms that is still close to a coin flip on direction, which is worth keeping in view.",
+    "One validation is more convincing than a benchmark. A landmark study had shown that a variant in a distant regulatory sequence over-activates the ETS2 gene in intestinal macrophages, driving inflammatory bowel disease. AlphaGenome 2 reproduced the result computationally, localising the causal variant and showing that it raises ETS2 activity in gut macrophages while barely touching other cell types and genes.",
+    "The model can also generalise to cell states it was not trained on. Given a snapshot of gene activity from a few dozen cells, it compresses them into a state representation and predicts as if it had been trained on that data. In an unseen single-cell dataset from COVID mRNA vaccine studies, it separated activated from resting T cells and found variants linked to severe disease that interfere more strongly in the activated state — an effect invisible in resting cells.",
+    "Two precomputed sets are part of the release: enhancer-to-gene maps extended into primary human cells such as brain astrocytes, and variant scores for GWAS loci in traits including height and type 2 diabetes. The model is available through an API for non-commercial research, with commercial use in private preview. Google is explicit that neither version has been validated or approved for clinical or diagnostic use — the right caveat, and the one most likely to be dropped in the retelling."
+  ],
+  "translations": [
+    "谷歌 DeepMind 发布了 AlphaGenome 2，这是一个 DNA 序列模型，用来预测一段 DNA——以及其中单个字母的变异——会如何影响特定的人体细胞类型。上一版工作在整块组织的层面；这一版细化到单个细胞与细胞状态。",
+    "它要解决的问题在遗传学里很常见。人体每个细胞都携带同一份 DNA，但心脏细胞和免疫细胞读的是其中不同的部分。细胞图谱已经绘制了数百万细胞的基因表达，可要预测一个细微变异在特定细胞里如何改变表达，仍未解决——而大部分与疾病相关的效应恰恰藏在那里。",
+    "为了让这件事成为可能，架构改了。第一版一次读入百万个字母，并行预测多种组织和数千项实验：效率高，但把模型的容量摊薄了，也让近缘细胞类型之间的差异变得模糊。第二版是条件式的——一次只针对一种条件（组织、细胞类型或细胞状态）预测，并在架构的每一层把这个生物学条件作为输入，从而学会同一段 DNA 在不同细胞里被读出的差异。",
+    "训练数据覆盖人类与小鼠、68 类组织、逾 1 亿个单细胞图谱。在 28 类原代免疫细胞的基准测试中，模型识别因果变异的比例为 30%（上一代为 16%），判断效应方向正确的比例为 43%（上一代为 23%）。就绝对值而言，方向判断仍接近抛硬币，这一点值得记住。",
+    "有一项验证比基准测试更有说服力。此前一项里程碑式研究发现，一段远端调控序列上的变异会过度激活肠道巨噬细胞中的 ETS2 基因，诱发炎症性肠病。AlphaGenome 2 在计算层面复现了这一结论：定位到该因果变异，并显示它只在肠道巨噬细胞中抬高 ETS2 活性，几乎不影响其他细胞类型和基因。",
+    "模型还能泛化到它没训练过的细胞状态。只要给它几十个细胞的基因活性快照，它就能把这些数据压缩成一个状态表征，然后像训练过一样做出预测。在一份未见过的、来自新冠 mRNA 疫苗研究的单细胞数据中，它区分了被激活的 T 细胞与静息 T 细胞，并发现与重症相关的变异在激活状态下干扰更强——这种效应在静息细胞里完全看不到。",
+    "随发布一起提供两组预计算结果：把增强子—基因映射扩展到人脑星形胶质细胞等原代人体细胞；以及身高、2 型糖尿病等性状的 GWAS 位点变异评分。模型通过 API 面向非商业研究开放，商业用途处于私密预览。谷歌明确说明，两个版本都尚未经过临床或诊断用途的验证与审批——这是正确的保留，也是最容易在转述中被丢掉的那一句。"
+  ],
+  "vocab": [
+    {
+      "word": "variant",
+      "meaning": "变异"
+    },
+    {
+      "word": "expression",
+      "meaning": "（基因）表达"
+    },
+    {
+      "word": "conditional",
+      "meaning": "条件式的"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准测试"
+    },
+    {
+      "word": "causal",
+      "meaning": "因果的"
+    },
+    {
+      "word": "enhancer",
+      "meaning": "增强子"
+    },
+    {
+      "word": "astrocyte",
+      "meaning": "星形胶质细胞"
+    },
+    {
+      "word": "generalise",
+      "meaning": "泛化"
+    },
+    {
+      "word": "imputation",
+      "meaning": "插补；缺失值补全"
+    },
+    {
+      "word": "validate",
+      "meaning": "验证"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5911",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 70.7,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-751",
+  "readenId": "751",
+  "title": "Magma May Have Carried Oxygen From the Deep Mantle to the Early Atmosphere",
+  "titleZh": "岩浆或曾把深部地幔的氧气送往早期大气",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "高压实验显示，硅酸盐熔体能容纳远超化学计量预期的额外氧，并在岩浆上升、压力下降时将其释放。这条深部路径或有助于解释约 25 亿至 20 亿年前的第一次大气增氧。",
+  "originalSummary": "High-pressure experiments show that silicate melts can hold several percent of their weight in oxygen that textbook chemistry does not account for, then give it up as the magma rises. That deep reservoir could help explain the first great rise in atmospheric oxygen.",
+  "wordCount": 669,
+  "declaredWordCount": 669,
+  "complete": true,
+  "createdAt": "2026-10-24T00:30:36.532Z",
+  "paragraphs": [
+    "Molten rock may have served as a major courier of oxygen through Earth's history. New high-pressure experiments show that silicate melts can dissolve several percent of their own weight in oxygen that classical chemistry says should not be there, and that they surrender this surplus as they rise toward the surface and decompress. The result points to a deep, previously uncounted route by which the planet's early atmosphere could have been oxygenated.",
+    "Textbooks credit photosynthesis for nearly all of the oxygen in the air. The new study, published in National Science Review, does not dispute that. It asks instead how oxygen behaves inside magma, and finds the answer far less constrained than assumed. Geoscientists normally calculate a melt's oxygen content from the abundance and oxidation state of major elements such as silicon, magnesium and iron. Oxygen accounts for more than half the atoms in the silicate mantle, yet almost all of it is bound up in chemical bonds, and its quantity is treated as fixed by the recipe of those cations. Unlike water and carbon dioxide, oxygen itself has not been regarded as a volatile that dissolves independently in magma.",
+    "A team led by Lin Yanhao and Mao Ho-kwang of the Center for High Pressure Science and Technology Advanced Research in Beijing, working with Niu Haiyang of Northwestern Polytechnical University and Wim van Westrenen of Vrije Universiteit Amsterdam, put that assumption to a direct test. The researchers synthesized mid-ocean ridge basalt and melted it at 1,200 to 1,800 degrees Celsius, at pressures from one atmosphere to 7 gigapascals, about a million pounds per square inch and close to conditions in parts of the upper mantle. Some samples were doped with platinum oxide to create an oxygen-rich environment. The melts were then quenched into glass and analyzed for elemental composition, water and carbon dioxide. Subtracting the oxygen required by stoichiometry and the oxygen locked in volatiles left a residue the authors call extra oxygen.",
+    "The pressure dependence was unambiguous. At one atmosphere the residue was essentially nil. At 7 gigapascals it reached 5.2 ± 0.2 percent of the sample's weight. Control experiments run at the same temperatures and pressures without platinum oxide yielded only 0.2 to 0.5 percent, far less than the doped runs.",
+    "Whether the surplus sits inside the melt's structure or merely in trapped bubbles is a separate question. Raman spectroscopy found no sign of gaseous oxygen in the glass, indicating that the silicate network can incorporate the extra oxygen rather than trap it in bubbles. Simulations by Niu's group, built on a deep neural network interatomic potential, offer an explanation: as oxygen content rises, the charge distribution around oxygen atoms broadens, and a small fraction of them link to one another in peroxide-type bonds. The simplified magnesium-silicon-oxygen system held less oxygen in absolute terms than the basalt experiments did, but reproduced the same upward trend with pressure. Because some oxygen may escape during quenching, 5 percent is probably a lower bound.",
+    "If something like this operates in nature, it would act as a geological pump. Magma formed in relatively oxidized regions of the mantle could load up on oxygen at depth. As it ascends and pressure falls, the melt's capacity to store the surplus shrinks, and the excess is released into the shallow mantle, the crust and eventually the atmosphere. The authors point to an overlap in timing: atmospheric oxygen climbed steeply during the Great Oxidation Event, roughly 2.5 billion to 2.0 billion years ago, and some of the largest igneous provinces, the vast lava outpourings that mark the biggest volcanic episodes, erupted within a similar window.",
+    "A rough calculation suggests the scale is plausible. If the magmas erupted in that period had released just 0.27 percent of their weight as extra oxygen, the total would match all the oxygen in today's atmosphere, a modest fraction next to the 5 percent the experiments measured at 7 gigapascals. The authors are careful with that figure: it is an order-of-magnitude estimate for global magmatism, not a measurement of any single eruption, and how closely it matches the real geological record remains to be tested."
+  ],
+  "translations": [
+    "在地球历史上，岩浆或许一直是氧的重要搬运者。新的高压实验显示，硅酸盐熔体能够溶解相当于自身重量百分之几的氧，而按照经典化学，这些氧本不该存在；当岩浆向地表上升、压力降低时，这部分多出来的氧又被释放出来。这一结果指向一条此前未被计入的深部路径，地球早期大气可能正是经由它获得氧。",
+    "教科书把空气中的氧几乎全部归功于光合作用。这项发表在《国家科学评论》上的新研究并不否认这一点，它追问的是氧在岩浆内部如何表现，而答案远比人们设想的更不确定。地球科学家通常依据硅、镁、铁等主要元素的丰度和氧化态来推算熔体的含氧量。氧占硅酸盐地幔原子总数的一半以上，但几乎所有氧都被化学键固定，其数量被认为由这些阳离子的“配方”决定。与水、二氧化碳不同，氧本身一直不被视为可独立溶于岩浆的挥发分。",
+    "由北京高压科学研究中心的林彦好与毛河光领衔，联合西北工业大学牛海洋和阿姆斯特丹自由大学 Wim van Westrenen 组成的团队，对这一假设做了直接检验。研究人员合成洋中脊玄武岩，在 1200 至 1800 摄氏度、1 个大气压至 7 吉帕斯卡的压力下将其熔化。7 吉帕斯卡约合每平方英寸 100 万磅，接近上地幔部分区域的条件。部分样品掺入氧化铂以营造富氧环境。熔体随后被快速冷却成玻璃，并测定其元素组成、水含量与二氧化碳含量。扣除化学计量所需的氧以及赋存于挥发分中的氧之后，余下的部分被作者称为“额外氧”。",
+    "压强的影响十分明确。在 1 个大气压下，这一余量基本为零；到 7 吉帕斯卡时，它达到样品重量的 5.2 ± 0.2%。在相同温压下未掺氧化铂的对照实验，额外氧只有 0.2% 至 0.5%，远低于掺铂的样品。",
+    "这些氧究竟进入熔体结构，还是仅仅被封在气泡里，是另一个问题。拉曼光谱未在玻璃中发现气态氧的信号，说明硅酸盐网络能够把这些多出的氧纳入其中，而不是将它们困在气泡内。牛海洋团队基于深度神经网络原子间势的模拟给出了一种解释：随着氧含量升高，氧原子周围的电荷分布变宽，其中一小部分氧彼此形成过氧化物型键。他们所用的简化镁-硅-氧体系在绝对含氧量上低于玄武岩实验，却同样复现了随压力上升的趋势。由于部分氧可能在淬火过程中逃逸，5% 很可能只是下限。",
+    "如果类似过程在自然界中运作，它就像一台地质泵。在氧化性较强的地幔区域形成的岩浆，可以在深处装载大量氧。随着它上升、压力下降，熔体储存这些额外氧的能力减弱，多余的氧被释放到浅部地幔、地壳，最终进入大气。作者注意到时间上的重叠：大气氧含量在约 25 亿至 20 亿年前的大氧化事件中急剧上升，而一些规模最大的大火成岩省——那些标志着最大规模火山活动的巨量熔岩喷发——也出现在相近的时间窗口。",
+    "一个粗略估算表明，这样的量级是可能的。如果那个时期喷发的岩浆只释放出自身重量 0.27% 的额外氧，总量就足以与今天大气中的全部氧气相当；与实验在 7 吉帕斯卡下测得的 5% 相比，这个比例并不高。作者对这一数字保持谨慎：它是针对全球岩浆活动的量级估计，而非对某一次喷发的实测，它与真实地质记录的吻合程度仍有待检验。"
+  ],
+  "vocab": [
+    {
+      "word": "silicate",
+      "meaning": "硅酸盐"
+    },
+    {
+      "word": "courier",
+      "meaning": "传递者；信使"
+    },
+    {
+      "word": "surplus",
+      "meaning": "多余部分；过剩量"
+    },
+    {
+      "word": "assumption",
+      "meaning": "假设；假定"
+    },
+    {
+      "word": "stoichiometry",
+      "meaning": "化学计量；化学计量学"
+    },
+    {
+      "word": "volatile",
+      "meaning": "挥发分；挥发性物质"
+    },
+    {
+      "word": "quenching",
+      "meaning": "淬火；急冷"
+    },
+    {
+      "word": "residue",
+      "meaning": "残余物；剩余部分"
+    },
+    {
+      "word": "incorporate",
+      "meaning": "并入；纳入"
+    },
+    {
+      "word": "decompress",
+      "meaning": "减压；卸压"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/751",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 76,
+  "levelMethod": "readen-source-cefr"
+}

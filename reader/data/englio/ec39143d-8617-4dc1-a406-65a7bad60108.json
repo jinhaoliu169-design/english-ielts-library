@@ -1,0 +1,24 @@
+{
+  "id": "ec39143d-8617-4dc1-a406-65a7bad60108",
+  "title": "Space Images Improve Volcano Eruption Predictions",
+  "titleZh": "美国科学家通过太空图像监测火山附近树叶颜色变化，发现二氧化碳排放增加可预测火山喷发，为社区提供更好的预警保护。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/ec39143d-8617-4dc1-a406-65a7bad60108",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "美国科学家通过太空图像监测火山附近树叶颜色变化，发现二氧化碳排放增加可预测火山喷发，为社区提供更好的预警保护。",
+  "wordCount": 141,
+  "declaredWordCount": 150,
+  "complete": true,
+  "createdAt": "2026-03-19T02:19:57.761386+00:00",
+  "paragraphs": [
+    "For centuries, scientists have been predicting when volcanoes will erupt. This has been pretty unreliable. However, a study from scientists in the USA say they are a step closer to more accurate forecasts. They used images from space to detect changes in the colour of leaves near volcanoes. The scientists found an increase in carbon dioxide levels emitted by two active volcanoes in Costa Rica. This changed the colour of trees in the surrounding areas.",
+    "Current methods of predicting eruptions include checking seismic activity and carbon dioxide emissions. Monitoring the colour of leaves from space could give better predictions. The science is easy to understand. As magma moves up through Earth's crust, it releases carbon dioxide. Trees absorb this and their leaves become greener. A website said: \"These signs can help to protect communities against the worst effects of volcanic blasts.\""
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 18.83,
+  "levelMethod": "full-text-cefr-v1"
+}

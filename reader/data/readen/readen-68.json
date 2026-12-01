@@ -1,0 +1,84 @@
+{
+  "id": "readen-68",
+  "readenId": "68",
+  "title": "Silicon Valley Lawmaker Proposes Human Control Over Advanced AI",
+  "titleZh": "硅谷议员提议立法：先进AI须受人类控制",
+  "level": "C2",
+  "levelZh": "C2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "硅谷众议员罗·卡纳拟提出《人类控制AI法案》，要求在联邦保障到位前禁止AI递归自我改进，并引入许可、审计、芯片监控和严重失职刑责。",
+  "originalSummary": "Democratic congressman Ro Khanna is preparing the Human Control Over AI Act, which would bar recursive self-improvement until federal safeguards are in place and add licensing, audits, chip monitoring and criminal penalties for serious failures.",
+  "wordCount": 463,
+  "declaredWordCount": 463,
+  "complete": true,
+  "createdAt": "2026-09-30T08:21:51.033Z",
+  "paragraphs": [
+    "A Silicon Valley Democratic congressman is preparing legislation that would stop advanced artificial intelligence systems from repeatedly rewriting their own capabilities or core objectives until the federal government has built credible safeguards. The bill, called the Human Control Over AI Act, is being developed by Representative Ro Khanna. It would also introduce a strict liability standard, making companies answerable for certain harms without requiring proof of negligence. The proposal arrives as lawmakers and technologists struggle with how to govern models whose abilities are advancing faster than the rules meant to contain them.",
+    "Khanna has framed the issue in stark terms. He said there is a risk of the extinction of civilization, driven both by systems slipping out of control and by deliberate misuse, and that both dangers deserve serious attention. Under his plan, AI models could not engage in recursive self-improvement—a process in which they repeatedly redesign their own capabilities—until a federal regulator has set safeguards and approved the activity. Models would also be barred from autonomously altering their core goals, containment mechanisms or shutdown controls.",
+    "To enforce those limits, the bill would create a new federal agency for AI safety. It would write safety rules, license model training and deployment, audit frontier models—the most advanced systems at the edge of the field—and set standards to ensure models are continually tested and remain under effective human control. Every frontier AI laboratory would need independent auditors who report directly to the new agency, rather than to the company.",
+    "The agency would also set standards for sandbox testing environments, physical isolation that disconnects test systems from the internet, emergency kill switches, and controls meant to stop a model from running on the internet after leaving a lab. Advanced chips used by frontier labs would fall under the regulator’s remit too, including mechanisms to monitor or control how those chips are used.",
+    "The bill would add criminal exposure. If deploying an AI model led to the devastation of a civilian population, the conduct would be treated as a crime against humanity and prosecuted criminally. Employees at AI companies could also face charges for disabling safeguards, emergency shutdown switches, logging or containment systems, or for knowingly deploying a system without authorization. Companies would need broad liability insurance before releasing a model.",
+    "Khanna has described the proposal as the broadest AI safety legislation put forward so far. He said it was shaped mainly by conversations with independent nonprofit AI safety groups, not by executives at large AI companies, and he wants it to serve as a template. His aim is to give safety specialists a stronger voice in a debate he believes has unfairly dismissed them as science-fiction alarmists. The discussion, he argues, should be led by those experts rather than by frontier-lab executives."
+  ],
+  "translations": [
+    "一位来自硅谷的民主党众议员正在准备立法，拟在联邦政府建立可信的保障机制之前，阻止先进人工智能系统反复改写自身能力或核心目标。这项名为《人类控制AI法案》的议案由众议员罗·卡纳（Ro Khanna）牵头制定。它还将引入严格责任标准，使公司在某些损害中无需证明过失也须承担责任。该提案出台之际，立法者和技术专家正难以应对如何治理这些模型：它们的能力进步快于旨在约束它们的规则。",
+    "卡纳以严峻措辞描述这一问题。他说，存在文明灭绝的风险，既可能由系统失控导致，也可能由蓄意滥用导致，这两种危险都值得认真对待。按照他的计划，在联邦监管机构制定保障措施并批准相关活动之前，AI模型不得进行递归自我改进——即反复重新设计自身能力的过程。模型也将被禁止自主改变其核心目标、遏制机制或关机控制。",
+    "为执行这些限制，该法案将设立一个新的联邦AI安全机构。该机构将制定安全规则，为模型训练和部署发放许可，审计前沿模型——即处于该领域最前沿的最先进系统——并设定标准，确保模型持续接受测试并始终处于有效的人类控制之下。每个前沿AI实验室都需要独立审计员，他们直接向新机构报告，而不是向公司报告。",
+    "该机构还将为沙盒测试环境、将测试系统与互联网断开的物理隔离、紧急关闭开关，以及旨在阻止模型离开实验室后在互联网上运行的控制措施制定标准。前沿实验室使用的先进芯片也将归监管机构管辖，包括监控或控制这些芯片使用方式的机制。",
+    "该法案还将增加刑事责任。如果部署AI模型导致平民群体遭受毁灭性打击，相关行为将被视为危害人类罪并受到刑事起诉。AI公司的员工也可能因禁用保障措施、紧急关机开关、日志记录或遏制系统，或未经授权故意部署系统而面临指控。公司在发布模型前需要购买广泛的責任保险。",
+    "卡纳称该提案是迄今提出的最全面的AI安全立法。他说，该提案主要在与独立的非营利AI安全组织对话后形成，而非大型AI公司高管，并希望它能成为模板。他的目标是让安全专家在这场辩论中拥有更强声音；他认为，这些专家此前被不公平地斥为科幻式的危言耸听者。他主张，讨论应由这些专家而非前沿实验室高管主导。"
+  ],
+  "vocab": [
+    {
+      "word": "recursive self-improvement",
+      "meaning": "递归自我改进"
+    },
+    {
+      "word": "credible safeguards",
+      "meaning": "可信的保障措施"
+    },
+    {
+      "word": "strict liability standard",
+      "meaning": "严格责任标准"
+    },
+    {
+      "word": "negligence",
+      "meaning": "过失"
+    },
+    {
+      "word": "containment mechanisms",
+      "meaning": "遏制机制"
+    },
+    {
+      "word": "frontier models",
+      "meaning": "前沿模型"
+    },
+    {
+      "word": "sandbox testing environments",
+      "meaning": "沙盒测试环境"
+    },
+    {
+      "word": "kill switches",
+      "meaning": "紧急关闭开关"
+    },
+    {
+      "word": "devastation",
+      "meaning": "毁灭性破坏"
+    },
+    {
+      "word": "alarmists",
+      "meaning": "危言耸听者"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/68",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 87.1,
+  "levelMethod": "readen-source-cefr"
+}

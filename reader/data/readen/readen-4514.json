@@ -1,0 +1,84 @@
+{
+  "id": "readen-4514",
+  "readenId": "4514",
+  "title": "Huawei clears China's highest device tier with a continuous glucose monitor",
+  "titleZh": "华为拿下最高等级器械认证，连续血糖监测迈向临床",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "国家药监局已将华为终端的一款持续葡萄糖监测系统按三类医疗器械批准，与心脏支架同级。这标志着华为从健康监测跨入临床级连续监测，但产品名称、价格与上市时间仍未公布。",
+  "originalSummary": "China's device regulator has cleared a continuous glucose monitor from Huawei's device unit as a Class III device, the same tier as heart stents. It moves Huawei from wellness tracking to clinical-grade monitoring, though no name, price or launch date has been announced.",
+  "wordCount": 583,
+  "declaredWordCount": 583,
+  "complete": true,
+  "createdAt": "2026-10-31T10:32:39.828Z",
+  "paragraphs": [
+    "China's medical device regulator has cleared a continuous glucose monitoring system made by Huawei Device Co., Ltd., putting the company's health hardware into the country's most tightly controlled product category. The approval appeared in a registration notice published on October 30, listing the product simply as a continuous glucose monitoring system under certificate 20263072228. Class III is the highest tier in China's three-level device framework, the bracket that also holds heart stents and artificial joints. For Huawei, it is the first time one of its products has reached that level; the health features it had previously brought to market were cleared as Class II devices.",
+    "That record maps out a cautious path. A wrist-worn ambulatory blood pressure recorder won a Class II clearance, as did software that screens for sleep apnea and algorithms that flag atrial fibrillation and premature beats from pulse waves. They were useful, but they informed people rather than diagnosing them. Class III demands more: clinical evidence, tighter manufacturing controls and performance measured against established medical references. The CGM approval is therefore a change in kind, not just in degree, moving Huawei from consumer health monitoring toward clinical-grade continuous monitoring.",
+    "The appeal of CGM is that it does not chase a single number. Rather than a pinprick reading taken once in a while, a sensor samples glucose in interstitial fluid, the liquid between cells, and turns those samples into a continuous curve that shows how levels rise after a meal, fall overnight and swing through the day. Accuracy is usually expressed as MARD, the mean absolute relative difference between sensor readings and a venous blood reference. The lower the deviation, the closer the sensor sits to the laboratory standard. Industry consensus treats a MARD of 10% or below as high precision, good enough to support clinical decisions, and Chinese reviewers ask for agreement with venous blood of at least 95% with errors held within plus or minus 15%.",
+    "Huawei's consumer products have circled glucose for years. In 2023 its Watch 4 series estimated the risk of high blood sugar by combining pulse-wave readings, blood-vessel elasticity and sleep data, but the output was a probability attached to a trend, not a glucose value. That distinction matters. Risk screening can prompt someone to see a doctor; it cannot tell them what their glucose level actually is, let alone guide treatment. A device that clears the Class III bar is supposed to do the latter.",
+    "The medical work behind the new certificate has been running longer. He Gang, chief executive of Huawei's device business group, said in September 2026 that the company had spent four years developing glucose-sensing hardware, aiming for a solution that was both acceptable to users and feasible to manufacture at scale. Yu Chengdong, a senior Huawei executive, had also hinted that a standalone glucose-measuring medical device would reach the market before the end of the year, without saying whether it would take the form of a CGM patch or something else.",
+    "What Huawei has yet to disclose is the product itself. There is no name, no price and no launch date, and the company has not said whether the system will appear as a standalone patch or in some other form. A certificate establishes that a device may be marketed, not that it will be. Even so, the approval gives Huawei a regulatory foothold where consumer electronics and clinical medicine meet, and a claim on a category that rewards patience: sensor hardware, software and clinical validation all have to line up before a reading can be trusted."
+  ],
+  "translations": [
+    "中国医疗器械监管部门已批准华为终端有限公司的一款持续葡萄糖监测系统，使该公司的健康硬件进入国内管控最严的产品类别。批准信息出现在 10 月 30 日公示的一份注册公告中，产品名称就是“持续葡萄糖监测系统”，注册证编号为 20263072228。三类是中国三级医疗器械体系中的最高等级，心脏支架与人工关节同样属于这一档。对华为来说，这是其产品首次达到该级别；此前推向市场的健康功能均按二类器械获批。",
+    "这份记录勾勒出一条谨慎的路径。腕式动态血压记录仪拿到了二类证，筛查睡眠呼吸暂停的软件、以及通过脉搏波提示房颤与早搏的算法同样如此。它们都有用，但作用在于告知使用者，而不是作出诊断。三类的要求更高：需要临床证据、更严格的制造控制，以及对照成熟医学参考标准的性能表现。因此，CGM 获批是性质上的变化，而不只是程度上的提升，意味着华为从消费级健康监测走向临床级连续监测。",
+    "CGM 的吸引力在于它不追逐单一数值。它不需要偶尔扎一次手指取一个读数，而是由传感器采样组织间液——细胞之间的液体——中的葡萄糖，把这些样本连成一条连续曲线，呈现血糖在餐后如何上升、夜间如何回落、一天之中如何波动。精度通常用 MARD 表示，即传感器读数与静脉血参考值之间的平均绝对相对误差。偏差越小，传感器就越接近实验室标准。业界共识是把 10% 及以下的 MARD 视为高精度，足以支持临床决策；中国审评则要求与静脉血的一致性至少达到 95%，误差控制在正负 15% 以内。",
+    "华为的消费级产品围绕血糖已经摸索多年。2023 年，其 Watch 4 系列通过脉搏波读数、血管弹性与睡眠数据估算高血糖风险，但输出的是附着在趋势上的概率，而不是血糖数值。这一区别很关键。风险筛查可以促使人去看医生，却无法告诉他们血糖究竟是多少，更谈不上指导治疗。而跨过三类门槛的设备，理应做到后者。",
+    "新证书背后的医学研发其实持续更久。华为终端业务集团首席执行官何刚在 2026 年 9 月表示，公司研发血糖检测硬件已有四年，目标是拿出既能为用户接受、又能规模化量产的方案。华为高管余承东也曾预告，一款独立的血糖测量医疗器械会在年内上市，但没有说明它会以 CGM 贴片还是其他形态出现。",
+    "华为尚未披露的是产品本身。没有名称，没有价格，也没有上市时间，公司也没有说明该系统会以独立贴片还是其他形态出现。注册证只说明设备可以上市，并不等于它一定会上市。即便如此，这项批准仍让华为在消费电子与临床医学交汇之处获得了一个监管立足点，也让它在一个需要耐心的品类中占住位置：传感器硬件、软件与临床验证必须全部对齐，一个读数才值得信任。"
+  ],
+  "vocab": [
+    {
+      "word": "clearance",
+      "meaning": "批准；上市许可"
+    },
+    {
+      "word": "tier",
+      "meaning": "层级；等级"
+    },
+    {
+      "word": "interstitial",
+      "meaning": "组织间隙的"
+    },
+    {
+      "word": "ambulatory",
+      "meaning": "动态的；日常活动状态下使用的"
+    },
+    {
+      "word": "premature",
+      "meaning": "提前的；早发的"
+    },
+    {
+      "word": "consensus",
+      "meaning": "共识"
+    },
+    {
+      "word": "deviation",
+      "meaning": "偏差；误差"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露；公布"
+    },
+    {
+      "word": "screening",
+      "meaning": "筛查"
+    },
+    {
+      "word": "feasible",
+      "meaning": "可行的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4514",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 54.1,
+  "levelMethod": "readen-source-cefr"
+}

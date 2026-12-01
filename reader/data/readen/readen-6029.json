@@ -1,0 +1,88 @@
+{
+  "id": "readen-6029",
+  "readenId": "6029",
+  "title": "The Cactus Is Running Out of Water",
+  "titleZh": "仙人掌也缺水",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "《自然》新研究把干旱纳入模型后发现，近 1000 种仙人掌中大多数适宜栖息地将缩小，到 2100 年逾四分之一可能失去至少 80% 的现有栖息地。研究借 iNaturalist 约 65 万条观测记录校正预测，并指出干旱可能不致死却抑制开花结果，令种群缓慢衰退。",
+  "originalSummary": "Including drought in the models changes the forecast: over a quarter of nearly 1,000 cactus species could lose at least 80% of their habitat by 2100.",
+  "wordCount": 547,
+  "declaredWordCount": 547,
+  "complete": true,
+  "createdAt": "2026-11-16T01:46:52.743Z",
+  "paragraphs": [
+    "The cactus is the standard symbol of resilience: it survives where rain barely falls, shelters birds, feeds pollinators, and appears to need nothing. A study published in Nature finds that this reputation is partly the problem.",
+    "The research modelled the effects of future climate on nearly 1,000 cactus species, and included drought rather than temperature alone. Most species are projected to lose suitable habitat. By 2100, more than a quarter could lose at least 80% of the range they occupy today.",
+    "\"The public tends to think cacti are extremely drought tolerant and will pull through whatever happens,\" said Michiel Pillet, a conservation ecologist at the University of South Florida and the paper's first author. \"But cacti are not fundamentally different from other plants.\" They still need water. In the deserts of the south-western United States, for instance, they depend on seasonal monsoon rain that peaks in July or August; their wax coatings and thick stems are adaptations for holding onto what falls, not replacements for it.",
+    "\"Like other plants, cacti evolved under conditions they know,\" Pillet said. Move them out of those conditions and they may not adapt. His analogy is a hospital patient who is both overheating and dehydrated — the two stresses arrive together, and treating one does not fix the other.",
+    "To make the projections less abstract, the team did not rely on climate models alone. They drew on iNaturalist, where members of the public upload photographs of plants and animals, and assembled roughly 650,000 observations of wild cacti to establish where each species actually lives now.",
+    "The damage is also subtler than a plant withering. Drought may hit different life stages differently — adult plants or seedlings — and it may not kill at all: a cactus that cannot flower will not set fruit, so the population declines without any visible die-off. In the Sonoran Desert, the saguaro is already reproducing less often during long droughts, partly because it does not flower every year.",
+    "Desert ecosystems look tough and are not. \"Once a desert ecosystem is damaged or degraded, it is very hard to recover quickly, because water is scarce and temperatures are high,\" said Marcos Robles, chief scientist in Arizona for the Nature Conservancy, who was not involved in the study. Recovery can take decades, and sometimes never happens. Nor is drought the only direction of failure: too much water is fatal too. The Key Largo tree cactus has gone locally extinct in Florida, the first known plant extinction in the United States attributed to sea-level rise. Warmer nights cause a separate problem, since cacti open their pores at night to take in carbon dioxide while losing less water — and when nights are too hot that process fails.",
+    "Some species may persist by shifting their range, as plants are already doing in the Arctic, though individual plants cannot move; populations spread over generations. The practical purpose of the work is to help conservationists choose where to act: moving plants into botanic gardens as an insurance policy, and in some cases reintroducing them later. \"Hope this wakes more people up,\" said Rod Haenni, president of the Cactus and Succulent Society of America. \"The problem is that a lot of governments do not care. There are plenty of people there who are not indifferent — they just do not hold decision-making power.\""
+  ],
+  "translations": [
+    "仙人掌是「顽强」的标准象征：在几乎不下雨的地方活下去，给鸟类提供栖息，为传粉动物提供食物，看上去什么都不需要。一篇发表在《自然》上的研究认为，这个名声本身就是问题的一部分。",
+    "研究模拟了未来气候对近 1000 种仙人掌的影响，并且把干旱而不仅是升温纳入了模型。多数物种的适宜栖息地预计都会缩小。到 2100 年，超过四分之一的物种可能失去现有分布区至少 80% 的面积。",
+    "「公众往往认为仙人掌极其耐旱，不管发生什么都能挺过去，」论文第一作者、南佛罗里达大学保护生态学家米希尔·皮莱特说，「但仙人掌与其他植物并没有本质区别。」它们同样需要水。比如在美国西南部的沙漠里，它们依赖 7 月或 8 月达到高峰的季节性季风降雨；蜡质表层和粗壮的茎是为了留住落下来的水，而不是替代水。",
+    "「和其他植物一样，仙人掌是在自己熟悉的条件里演化出来的，」皮莱特说。把它们移出这些条件，它们可能就无法适应。他打的比方是一个同时中暑又脱水的病人——两种压力一起来，解决其中一个并不等于解决另一个。",
+    "为了让预测不那么抽象，团队没有只用气候模型。他们借助 iNaturalist——一个让公众上传动植物照片的平台——汇集了约 65 万条野生仙人掌观测记录，用它们确定每个物种如今究竟分布在哪里。",
+    "损害也比「枯萎」更微妙。干旱可能对不同生长阶段影响不同——成年植株还是幼苗——而且它未必直接致死：一株开不了花的仙人掌结不出果实，种群就这样在没有任何可见死亡的情况下逐年减少。在索诺兰沙漠，巨柱仙人掌在长期干旱期间的繁殖频率已经在下降，部分原因就是它并非每年都开花。",
+    "沙漠生态系统看着强悍，其实不是。「沙漠生态系统一旦受损或退化，就很难迅速恢复，因为水稀缺、气温又高，」未参与该研究的美国自然保护协会亚利桑那州首席科学家马科斯·罗布尔斯说。恢复可能要几十年，有时永远不会发生。失败的也不只是「缺水」一个方向：水太多同样致命。佛罗里达的基拉戈岛树仙人掌已在当地灭绝，这是美国已知首例归因于海平面上升的植物局部灭绝。夜间变暖则是另一个问题——仙人掌在夜里张开气孔吸收二氧化碳以减少失水，夜晚太热时这个过程就失效了。",
+    "有些物种或许能靠转移分布区存活，就像北极的植物已经在做的那样，尽管单株植物不会移动，是整个种群在世代之间扩散。这项工作的实际意义是帮保护工作者决定在哪里动手：把植物迁入植物园作为保险，某些情况下日后重新引入野外。「希望这项研究能让更多人警醒，」美国仙人掌与多肉植物协会主席罗德·海尼说，「问题在于很多政府根本不在意。当地有很多人并不冷漠——只是他们不掌握决策权。」"
+  ],
+  "vocab": [
+    {
+      "word": "resilience",
+      "meaning": "韧性"
+    },
+    {
+      "word": "habitat",
+      "meaning": "栖息地"
+    },
+    {
+      "word": "drought",
+      "meaning": "干旱"
+    },
+    {
+      "word": "monsoon",
+      "meaning": "季风"
+    },
+    {
+      "word": "waxy",
+      "meaning": "蜡质的"
+    },
+    {
+      "word": "seedling",
+      "meaning": "幼苗"
+    },
+    {
+      "word": "reproduce",
+      "meaning": "繁殖"
+    },
+    {
+      "word": "degrade",
+      "meaning": "退化"
+    },
+    {
+      "word": "local extinction",
+      "meaning": "局部灭绝"
+    },
+    {
+      "word": "ex situ",
+      "meaning": "迁地（保护）"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6029",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 58,
+  "levelMethod": "readen-source-cefr"
+}

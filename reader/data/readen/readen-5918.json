@@ -1,0 +1,84 @@
+{
+  "id": "readen-5918",
+  "readenId": "5918",
+  "title": "Qantas Cut 850 Jobs and Blamed AI. The Union Says It Moved Work Offshore",
+  "titleZh": "澳航裁员 850 人、理由是 AI，工会说是把工作挪去了海外",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "澳航宣布与埃森哲合作推进 AI 转型，裁减 850 个岗位并把部分职能外包海外。工会指责这是「AI 洗白」——以 AI 为名掩盖把岗位转移到低成本地区。澳航未回应质疑，仅称将协助转岗。",
+  "originalSummary": "Qantas announced an AI programme with Accenture and 850 redundancies. The unions call it AI washing: automation named as the cause, offshore hiring being the purpose.",
+  "wordCount": 326,
+  "declaredWordCount": 326,
+  "complete": true,
+  "createdAt": "2026-11-12T10:31:52.181Z",
+  "paragraphs": [
+    "Qantas will cut 850 jobs and outsource some corporate functions overseas as part of an AI programme with the consultancy Accenture. The union response was immediate: the airline is using AI as cover.",
+    "The term in circulation is “AI washing” — announcing that automation is the reason for redundancies when the main purpose is cost: moving work offshore, to lower-paid staff, and describing the saving as a technological one.",
+    "Qantas is not alone in Australia. WiseTech and Atlassian have both attributed job cuts to AI this year. Telstra has been reducing roles inside an AI joint venture with Accenture while shifting work to India. Other firms are shrinking local headcount and expanding in India, the Philippines and Vietnam without mentioning AI at all.",
+    "The unions' argument is specific and testable. Australian workers, they say, are not losing jobs because a model took them over, but because the company hired cheaper staff elsewhere. Melissa Donnelly, secretary of the Australian Council of Trade Unions, framed it as an accountability problem: firms may be using AI as an excuse to cut Australian jobs without having to answer for it, and decisions about people's work should be transparent and genuinely consulted on.",
+    "Qantas said it will keep consulting and focus on redeploying affected staff, and did not answer the question about AI washing. The Prime Minister, asked about the cuts while announcing the government's response to a separate incident in which an OpenAI agent breached a government website, said AI brings both great opportunity and a serious economic problem.",
+    "The evidence is not yet dramatic in either direction. The Reserve Bank said this week that AI has not caused mass unemployment, but that the labour market shows early signs of adjustment: hiring demand has weakened in occupations more exposed to AI and held up better in those less exposed. That is consistent with both stories at once — which means the difference between them will be settled by disclosure, not by the technology."
+  ],
+  "translations": [
+    "澳航将裁减 850 个岗位，并把部分职能外包到海外，这是它与咨询公司埃森哲 AI 合作计划的一部分。工会的回应很直接：这家航空公司在拿 AI 当挡箭牌。",
+    "流传的说法叫「AI 洗白」——宣布自动化的裁员原因，而真正的目的是成本：把工作移到海外、交给薪水更低的人，然后把省下的钱说成技术进步。",
+    "在澳大利亚，这么做的并不只澳航。WiseTech 与 Atlassian 今年都把裁员归因于 AI；澳洲电讯在与埃森哲的 AI 合资企业里削减岗位，同时把业务迁往印度；还有企业干脆不提 AI，一边削减本地员工，一边在印度、菲律宾和越南扩张。",
+    "工会的论点很具体，也可检验。他们说，澳大利亚员工失去工作，不是因为某个模型取代了他们，而是因为公司在别处雇了更便宜的人。澳大利亚工会理事会秘书长梅利莎·唐纳利把它归结为问责问题：企业可能正拿 AI 当借口裁掉澳大利亚的岗位，却无需为此作出解释；而涉及员工生计的决定，应当透明，并经过真正的协商。",
+    "澳航表示会继续协商，重点帮助受影响员工转岗，但没有回应关于「AI 洗白」的质疑。总理在公布政府对另一起事件（一个 OpenAI 智能体入侵政府网站）的应对措施时被问及此事，他说 AI 既带来巨大机遇，也是一个重大的经济问题。",
+    "目前两边的证据都还不算激烈。澳大利亚央行本周表示，AI 尚未引发大规模失业，但劳动力市场出现了「初步调整迹象」：受 AI 影响较大的职业招聘需求走弱，受影响较小的岗位则保持得更好。这与两种说法都相符——也就是说，最终区分它们的不会是技术，而是披露。"
+  ],
+  "vocab": [
+    {
+      "word": "outsource",
+      "meaning": "外包"
+    },
+    {
+      "word": "redundancy",
+      "meaning": "裁员"
+    },
+    {
+      "word": "attribute",
+      "meaning": "归因于"
+    },
+    {
+      "word": "accountability",
+      "meaning": "问责"
+    },
+    {
+      "word": "consult",
+      "meaning": "协商"
+    },
+    {
+      "word": "redeploy",
+      "meaning": "转岗"
+    },
+    {
+      "word": "headcount",
+      "meaning": "员工人数"
+    },
+    {
+      "word": "exposure",
+      "meaning": "受影响程度"
+    },
+    {
+      "word": "adjustment",
+      "meaning": "调整"
+    },
+    {
+      "word": "cover",
+      "meaning": "挡箭牌；掩护"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5918",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 73.5,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "f281c5c5-e059-4db4-b3c6-8aa80e8ed8a6",
+  "title": "HIV Vaccine Development Threatened by US Policy Changes",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "健康",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "https://englio.ai/article/f281c5c5-e059-4db4-b3c6-8aa80e8ed8a6",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "本文讨论了撒哈拉以南非洲地区HIV感染和死亡情况，以及一项创新疫苗研发会议因美国新行政命令冻结对外援助而面临中断，直到南非研究人员提出新计划。",
+  "wordCount": 98,
+  "declaredWordCount": 149,
+  "complete": true,
+  "createdAt": "2026-02-24T03:36:30.962682+00:00",
+  "paragraphs": [
+    "HIV continues to infect and kill people disproportionately in sub-Saharan Africa.",
+    "Early last year, a hundred researchers, clinicians and other experts on HIV discussed the development of an innovative vaccine that could prevent the disease.",
+    "But just as the meeting was about to wrap up, the mood darkened.",
+    "A new executive order signed by President Trump on the day of his inauguration, Jan. 20, 2025, had frozen all foreign aid pending a review. Soon, DOGE would begin its decimation of USAID — and with it, this vaccine trial. That is – until the South African researchers came up with a new plan."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 16.82,
+  "levelMethod": "full-text-cefr-v1"
+}

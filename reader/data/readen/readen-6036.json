@@ -1,0 +1,86 @@
+{
+  "id": "readen-6036",
+  "readenId": "6036",
+  "title": "Japan's Paiza Left 900,000 Users' Data Reachable for 13 Years",
+  "titleZh": "日本求职平台 Paiza 让 90 万用户信息暴露了 13 年",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "日本 IT 求职平台 Paiza 通报：开发测试环境约 90 万条个人信息可被包括离职员工在内的第三方长期访问，漏洞存在约 13 年。测试环境用固定字符串作密码、基础认证凭据长期未更换，部分时期部分字段未脱敏。公司称尚未确认数据外泄。",
+  "originalSummary": "The test copy of production data had a fixed password and credentials that were never rotated. Some fields were never masked at all.",
+  "wordCount": 357,
+  "declaredWordCount": 357,
+  "complete": true,
+  "createdAt": "2026-11-16T10:32:35.127Z",
+  "paragraphs": [
+    "Paiza, a Japanese job platform for IT engineers, disclosed on 13 November that a development and testing environment had a vulnerability, and that roughly 900,000 personal records stored in it had been reachable by third parties — former employees among them — for about 13 years.",
+    "The test environment was built from copied production data, with names, addresses and other personal information masked. But in some periods some fields were not masked at all and contained real data. The environment also used a fixed string as its password, and its basic-authentication credentials were never rotated, so getting in was not difficult.",
+    "The records that could have been exposed include date of birth, gender, work history, education, prefecture of residence, nickname, blog URL, job applications, desired role conditions, user ID, and skills-test and learning records. In some periods, trainee email and backup addresses, GitHub IDs and student numbers were also included.",
+    "The company's timeline began with a query from a Japanese administrative authority on 17 July, which prompted an investigation and revealed the authentication problems. Emergency measures began on 10 August, were executed on 12 August, and on 13 August access to the environment was cut and access controls tightened. The internal security manual was revised on 4 September, and by 5 November the emergency response was complete and reported to the authority.",
+    "On departing staff, Paiza says it has them sign confidentiality undertakings, and that it will keep monitoring the situation and analysing system logs. It says it has not confirmed that any data left the company.",
+    "What it says it will do next is a standard list, and the notable thing is that all of it should already have been true: revoke access when people leave, re-examine the masking standards applied to test data, revise the security manual, and commission outside vulnerability testing on a regular schedule. Affected users whose contact details can be confirmed are being emailed individually.",
+    "Thirteen years is a long time to leave a fixed password on a copy of your production database — and the detail that makes this more than an ordinary leak notice is that the copy was made for testing, which is exactly the environment most likely to be forgotten."
+  ],
+  "translations": [
+    "面向 IT 工程师的日本求职平台 Paiza 于 11 月 13 日通报：其开发测试环境存在漏洞，其中存储的约 90 万条个人信息在约 13 年间可被包括离职员工在内的第三方访问。",
+    "该测试环境用从生产环境复制的数据搭建，姓名、住址等个人信息经过脱敏处理。但在部分时期，部分字段根本没有脱敏，存的就是真实数据。这个环境还把固定字符串当作密码，基础认证凭据长期没有更换，所以进去并不难。",
+    "可能暴露的信息包括出生日期、性别、工作经历、学历、居住地都道府县、昵称、博客地址、求职申请记录、期望职位条件、用户 ID，以及技能测试与学习记录。部分时期还包括学员邮箱与备用邮箱、GitHub ID 和学籍编号。",
+    "公司的时间线始于 7 月 17 日日本一家行政机构的问询，随后启动调查，发现了认证管理上的问题。8 月 10 日启动紧急措施，12 日执行处置，13 日切断该环境访问并加强访问控制。9 月 4 日修订了内部安全管理手册；到 11 月 5 日，紧急应对完成并已向该机构提交报告。",
+    "关于离职员工，Paiza 表示会要求签署保密承诺书，并将持续监控情况、分析系统日志。公司称尚未确认有任何数据流出到外部。",
+    "它接下来要做的事是一份标准清单，而值得注意的是，这些本来就该做到：员工离职时撤销权限、重新审视测试数据的脱敏标准、修订安全管理手册、定期委托外部机构做漏洞检测。能确认联系方式的受影响用户，正在逐个收到邮件通知。",
+    "十三年，把生产数据库的一份拷贝配上固定密码放了这么久——而这件事之所以不只是一则普通的泄露通告，是因为那份拷贝是为测试而做的，而测试环境恰恰是最容易被遗忘的那一个。"
+  ],
+  "vocab": [
+    {
+      "word": "test environment",
+      "meaning": "测试环境"
+    },
+    {
+      "word": "mask",
+      "meaning": "脱敏；遮盖"
+    },
+    {
+      "word": "credentials",
+      "meaning": "凭据"
+    },
+    {
+      "word": "rotate",
+      "meaning": "轮换"
+    },
+    {
+      "word": "basic authentication",
+      "meaning": "基础认证"
+    },
+    {
+      "word": "disclose",
+      "meaning": "披露；通报"
+    },
+    {
+      "word": "revoke",
+      "meaning": "撤销"
+    },
+    {
+      "word": "exfiltration",
+      "meaning": "数据外泄"
+    },
+    {
+      "word": "prefecture",
+      "meaning": "都道府县"
+    },
+    {
+      "word": "undertaking",
+      "meaning": "承诺（书）"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6036",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 63,
+  "levelMethod": "readen-source-cefr"
+}

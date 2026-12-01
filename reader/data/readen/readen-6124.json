@@ -1,0 +1,88 @@
+{
+  "id": "readen-6124",
+  "readenId": "6124",
+  "title": "LibreOffice's Foundation Asks Governments to Audit Their Microsoft Dependency",
+  "titleZh": "LibreOffice 的基金会请各国政府审计自己的微软依赖",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软 365 于 11 月 12 日发生近 24 小时的大规模中断，波及至少 70 个国家和地区，议会、法院、警方、医院等公共机构受影响。LibreOffice 维护方文档基金会随后公开询问各国政府：哪些业务受阻、是否评估过单一供应商全面停摆的风险、有无演练过的应急预案与退出方案。",
+  "originalSummary": "After a nearly 24-hour Microsoft 365 failure across 70+ countries, the Document Foundation wants ministers to count what it cost them, and to publish exit plans.",
+  "wordCount": 359,
+  "declaredWordCount": 359,
+  "complete": true,
+  "createdAt": "2026-11-18T10:34:01.355Z",
+  "paragraphs": [
+    "After the largest Microsoft outage of the year, the foundation that maintains LibreOffice has sent governments a set of questions they would probably rather not answer in public.",
+    "Microsoft 365 failed on 12 November, taking Exchange Online, Outlook, Teams and Copilot with it. The disruption covered at least 70 countries and lasted close to 24 hours. Microsoft said the cause was a network capacity upgrade rather than an attack. Among the affected organisations were parliaments, courts, police forces, schools, local government and health services.",
+    "The Document Foundation's open inquiry asks what those bodies lost: which services were blocked, which medical appointments, hearings, administrative processes or parliamentary sessions were postponed or cancelled.",
+    "Then it asks for something more demanding — a public audit of vendor dependency, with a completion date, a named owner and a budget line.",
+    "The foundation's argument is that governments should reduce their reliance on a small number of foreign suppliers and move to open-source software and open document formats, on the grounds of digital sovereignty, control over data and resilience.",
+    "The sharper questions are the ones about preparation. Did the government assess the risk of a total shutdown by that supplier before choosing it? Were contingency plans written for email, calendars, document access and identity, and are they rehearsed, and will they be published? When Outlook stopped working, which channels did agencies switch to, who approved that, and who was accountable for the personal and confidential data that moved across them?",
+    "And the money. Over the past five years, how much public funding went to Microsoft licences and cloud services, and how much went to open-source and open-standard alternatives? Do procurement rules require data portability, open formats and a tested exit plan? Do the contracts carry compensation or penalties for outages — and if they do, has anyone filed a claim?",
+    "None of these questions is new; what is new is the timing. A single 24-hour failure is a weak argument for tearing out a working estate, and the foundation knows it. But a government that cannot answer the questions after the failure has no way of knowing whether it is prepared for the next one, which is the point being made."
+  ],
+  "translations": [
+    "在今年最大的一次微软故障之后，维护 LibreOffice 的基金会向各国政府送去了一组问题——而这些问题，政府大概并不想在公开场合回答。",
+    "11 月 12 日，Microsoft 365 发生故障，Exchange Online、Outlook、Teams 与 Copilot 一同受影响。中断覆盖至少 70 个国家和地区，持续近 24 小时。微软称原因是网络容量升级，而不是攻击。受影响的机构里包括议会、法院、警队、学校、地方政府与医疗服务。",
+    "文档基金会的公开询问先问这些机构失去了什么：哪些服务被阻断，哪些医疗预约、庭审、行政流程或议会会议被推迟或取消。",
+    "接着它要求一件更费力的事——一次公开的供应商依赖审计，并且要有完成期限、明确的责任人和专项预算。",
+    "基金会的论点是：政府应当减少对少数外国供应商的依赖，转向开源软件与开放的文档格式，理由是数字主权、数据可控性与系统韧性。",
+    "更尖锐的是关于「准备」的那几个问题。在选定这家供应商之前，政府是否评估过它全面停摆的风险？针对邮件、日历、文档访问与身份认证，有没有写下应急预案？这些预案演练过吗？会公开吗？当 Outlook 不能用时，各机构切换到了哪些渠道，是谁批准的，谁又对其中流动的个人与机密数据负责？",
+    "还有钱的问题。过去五年，公共资金有多少流向了微软的许可证与云服务，又有多少投给了开源与开放标准的替代方案？采购规则是否要求数据可携带、开放格式，以及经过测试的退出方案？合同里有没有针对中断的赔偿或罚则——如果有，有谁提过索赔？",
+    "这些问题本身都不新；新的是时机。一次 24 小时的故障，并不足以构成拆掉一套可用系统的理由，基金会也知道这一点。但一个在故障之后答不出这些问题的政府，也就无从知道自己是否为下一次做好了准备——这正是它要说的。"
+  ],
+  "vocab": [
+    {
+      "word": "outage",
+      "meaning": "服务中断"
+    },
+    {
+      "word": "vendor",
+      "meaning": "供应商"
+    },
+    {
+      "word": "dependency",
+      "meaning": "依赖"
+    },
+    {
+      "word": "contingency plan",
+      "meaning": "应急预案"
+    },
+    {
+      "word": "rehearse",
+      "meaning": "演练"
+    },
+    {
+      "word": "portability",
+      "meaning": "可携带性"
+    },
+    {
+      "word": "open standard",
+      "meaning": "开放标准"
+    },
+    {
+      "word": "sovereignty",
+      "meaning": "主权"
+    },
+    {
+      "word": "procurement",
+      "meaning": "采购"
+    },
+    {
+      "word": "penalty",
+      "meaning": "罚则"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6124",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 43.3,
+  "levelMethod": "readen-source-cefr"
+}

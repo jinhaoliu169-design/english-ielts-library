@@ -1,0 +1,96 @@
+{
+  "id": "readen-6051",
+  "readenId": "6051",
+  "title": "Ministers to end Palantir’s contract with NHS in England in 2029",
+  "titleZh": "英国大臣将于 2029 年终止 Palantir 与英格兰 NHS 的合同",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "社会",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/society/2026/nov/16/ministers-to-end-palantir-contract-nhs-england-2029",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "卫生与社会保障部将把这家美国科技公司的合同再延长两年，以便有时间安排英国公司接替",
+  "originalSummary": "DHSC to extend US tech firm’s contract for two more years to allow time to line up British companies to replace it",
+  "wordCount": 595,
+  "declaredWordCount": 605,
+  "complete": true,
+  "createdAt": "2026-11-16T19:59:31.000Z",
+  "paragraphs": [
+    "Ministers will end the NHS’s contract with the controversial tech firm Palantir – but not until 2029, to allow time to line up British companies to replace it.",
+    "The Department of Health and Social Care (DHSC) has decided to extend Palantir’s contract to provide the federated data platform (FDP) – the software that links different healthcare providers – for two more years rather than exercise a break clause that would have let them axe it next spring.",
+    "Ministers have come under growing pressure to end the NHS in England’s relationship with Palantir, which is run by the Donald Trump-supporting US tech billionaire Peter Thiel.",
+    "James Frith, a health minister, said Palantir’s role would end in 2029 to boost public trust in NHS tech, end its “over-dependence” on one supplier and let UK companies start providing crucial digital infrastructure. The DHSC will in the meantime select UK tech firms to replace it.",
+    "However, Labour and Liberal Democrat MPs criticised Palantir being given a further two years.",
+    "“My committee has repeatedly called on the government to exercise the 2027 break clause in Palantir’s federated data platform contract with the NHS,” said Chi Onwurah, the chair of the Commons science and technology select committee.",
+    "“It’s deeply disappointing to hear that it won’t do so and is instead choosing to extend the contract for two years, during which time it says it will procure a UK-based supplier.",
+    "Martin Wrigley, a Liberal Democrat MP, said: “After months of campaigning by the Liberal Democrats, the government has finally admitted that the Palantir contract has to end.",
+    "“However, ministers have kicked the can down the road to March 2029. That leaves a company co-founded by Trump ally Peter Thiel, and criticised by human rights groups over its work with ICE [the US Immigration and Customs Enforcement agency], holding the keys to our health data for years to come.”",
+    "Campaign groups such as Amnesty International and Just Treatment have been urging ministers to activate the break clause in February in the contract that NHS England agreed with Palantir in 2023.",
+    "Many NHS care trusts have declined to use the FDP, amid widespread doubts in the service that it is as good as Palantir insists. NHS England last week deleted a claim from its website that 137 trusts were benefiting from the FDP after the Guardian disclosed that 29 were using it never or rarely.",
+    "“The current contract will remain for two years, before coming to an end,” Frith told MPs. The DHSC will soon invite British tech outfits to bid to be part of whoever replaces Palantir. “A process this important must command public trust as well as clinical confidence,” Frith added in a tacit admission that many hospital bosses and doctors are sceptical about Palantir’s claimed benefits.",
+    "Ben Coleman, a Labour member of the Commons health select committee, who last week urged ministers to replace Palantir with a group of British firms, said: “I’m glad the government is ending reliance on a single supplier and shaking off the Palantir albatross. This must be done without disrupting patient care or creating new dependence [on a new single supplier]”.",
+    "Amnesty International said the decision was “a victory for healthcare workers, patients and campaigners who refused to give up”.",
+    "“Doctors and nurses … should never have to work in a health service that partners with a company supporting a military committing genocide.",
+    "“Palantir has openly acknowledged supporting Israel’s military in ‘war-related missions’, while Israel is committing genocide against Palestinians in Gaza. ‘First, do no harm’ should apply not just to NHS staff, but to the companies the NHS contracts with,” said Tom Guha, its crisis campaigner."
+  ],
+  "translations": [
+    "英国政府大臣将终止 NHS 与备受争议的科技公司 Palantir 的合同——但要等到 2029 年，以便留出时间安排英国公司来接替它。",
+    "卫生与社会保障部（DHSC）已决定把 Palantir 提供联邦数据平台（federated data platform，FDP）——一套连接不同医疗服务提供方的软件——的合同延长两年，而不是行使中止条款。该条款本可让他们在明年春季就终止合同。",
+    "要求终止英格兰 NHS 与 Palantir 合作关系的大臣承受着越来越大的压力。Palantir 由支持 Donald Trump 的美国科技亿万富翁 Peter Thiel 执掌。",
+    "卫生事务大臣 James Frith 表示，Palantir 的角色将于 2029 年结束，以提升公众对 NHS 技术的信任，终结其对一个供应商的“过度依赖”，并让英国公司开始提供关键的数字基础设施。DHSC 将在此期间遴选英国科技公司来替代它。",
+    "然而，工党和自由民主党议员批评给 Palantir 又加了两年。",
+    "“我的委员会已多次呼吁政府行使 Palantir 与 NHS 联邦数据平台合同中的 2027 年中止条款，”下议院科学技术特别委员会主席 Chi Onwurah 说。",
+    "“听到政府不会这样做，而是选择把合同延长两年、并称将在这段时间采购一家英国供应商，令人深感失望。",
+    "自由民主党议员 Martin Wrigley 说：“在自由民主党数月的奔走呼吁之后，政府终于承认 Palantir 的合同必须终止。",
+    "“然而，大臣们却把这个难题一路踢到了 2029 年 3 月。这样一来，一家由 Trump 盟友 Peter Thiel 共同创办、并因与美国移民及海关执法局（ICE）合作而被人权组织批评的公司，将在未来数年继续掌握我们健康数据的钥匙。”",
+    "国际特赦组织（Amnesty International）和 Just Treatment 等活动团体一直在敦促大臣们在 2 月启动英格兰 NHS 于 2023 年与 Palantir 签订的合同中的中止条款。",
+    "许多 NHS 医疗信托机构拒绝使用 FDP，因为医疗系统内普遍怀疑它并不像 Palantir 坚称的那样好用。在《卫报》披露有 29 家信托机构从未或极少使用 FDP 之后，英格兰 NHS 上周从其网站上删除了“137 家信托机构正受益于 FDP”的说法。",
+    "“现有合同将继续两年，然后终止，”Frith 对议员们说。DHSC 很快将邀请英国科技企业投标，参与最终替代 Palantir 的方案。“如此重要的流程必须赢得公众信任，也要赢得临床信心，”Frith 补充道，这无异于默认许多医院管理者和医生对 Palantir 声称的好处持怀疑态度。",
+    "工党议员、下议院卫生特别委员会成员 Ben Coleman 上周敦促大臣们用一个英国企业联合体取代 Palantir。他说：“我很高兴政府正在结束对单一供应商的依赖，甩掉 Palantir 这个沉重包袱。但必须在不打乱患者照护、也不制造（对新的单一供应商的）新依赖的前提下完成。”",
+    "国际特赦组织表示，这一决定是“医护人员、患者以及那些拒绝放弃的倡导者的胜利”。",
+    "“医生和护士……本不该在一个与支持实施种族灭绝的军队的公司合作的医疗体系中工作。",
+    "“Palantir 已公开承认在‘与战争相关的任务’中支持以色列军方，而以色列正在加沙对巴勒斯坦人实施种族灭绝。‘首先，不造成伤害’不应只适用于 NHS 员工，也应适用于与 NHS 签约的公司，”该组织的危机事务运动人士 Tom Guha 说。"
+  ],
+  "vocab": [
+    {
+      "word": "controversial",
+      "meaning": "有争议的"
+    },
+    {
+      "word": "axe",
+      "meaning": "砍掉"
+    },
+    {
+      "word": "over-dependence",
+      "meaning": "过度依赖"
+    },
+    {
+      "word": "criticised",
+      "meaning": "批评"
+    },
+    {
+      "word": "declined",
+      "meaning": "拒绝"
+    },
+    {
+      "word": "bid",
+      "meaning": "竞标"
+    },
+    {
+      "word": "sceptical",
+      "meaning": "怀疑的"
+    },
+    {
+      "word": "reliance",
+      "meaning": "依赖"
+    }
+  ],
+  "author": "Denis Campbell Health policy editor",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/society/2026/nov/16/ministers-to-end-palantir-contract-nhs-england-2029",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6051",
+  "levelScore": 64.7,
+  "levelMethod": "readen-source-cefr"
+}

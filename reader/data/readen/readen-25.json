@@ -1,0 +1,86 @@
+{
+  "id": "readen-25",
+  "readenId": "25",
+  "title": "The Village I Keep Failing to Put on Paper",
+  "titleZh": "一次次没能写下的村庄",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "文化",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中年男人回到藕池河东岸的老家，重走一遍村庄：门口拄拐的母亲、儿时的伙伴、菊娭的坟、老屋旧址和河边。夜里坐到电脑前，他发现自己依然写不下这些。",
+  "originalSummary": "A middle-aged man returns to the village on the Ouchi River where he grew up and walks it once more: his mother in the doorway, a childhood friend, a neighbor's grave, the old house, the river where he fished. Back at his desk that night, he still cannot write any of it down.",
+  "wordCount": 744,
+  "declaredWordCount": 744,
+  "complete": true,
+  "createdAt": "2026-05-28T08:07:46.193Z",
+  "paragraphs": [
+    "A thin crescent moon slipped through my window tonight and settled on the desk, where the cursor blinks on an empty page. More times than I can count I have picked up the pen to write about my hometown and put it down. Two days ago I went back. The page is still empty.",
+    "I left the village on the east bank of the Ouchi River the summer after the college entrance exam, and in a sense I have been leaving ever since: university in Changsha, then work in Guangzhou, each move pulling another root out of the ground. Yet I went back whenever I could, for two or three days, on trains so packed the ride took over ten hours. My mother was there.",
+    "Two days ago I stepped off the bus into July: rice turning gold, flowers on the air, magpies scolding in the trees. I stood at the village entrance, a middle-aged man bent under the weight of a job and a household, as stolid as a water buffalo coming in from the fields. Then I saw my mother at the door, leaning on her cane, peering down the road. Her white hair, dry as straw on a haystack, seemed all at once to catch fire. I ran to her, choked out her name, and knelt, sinking as if to the bottom of deep water, where only that old feeling was left. As a child I thought her a mountain that could never fall; the years have carved their miles into her face and left a wound in me that will not close.",
+    "That afternoon I walked the village again, and a voice behind me used the name only my family calls me by, saying I was back. It was Liu Weixing, a friend from childhood, and we laughed in the road about what we had done before we knew better. We had run barefoot along those winding paths, soft earth under our feet, the wind carrying nothing but the carelessness of youth. We dug wild vegetables, chased butterflies, watched the wheat push up joint by joint; we slipped through the ditches like loaches. Time is water: it has rippled across our faces and cut them into gorges.",
+    "At the south end of the village I came to Ju Ai's grave. She had been the kindest of neighbors: always smiling, always speaking softly. She sat on the threshing ground stitching soles, and when I passed she would set her work down and ask after me. Before I started middle school, when my mother was at her wit's end over wood for a desk, Ju Ai sent me to her stack of fir to take what I liked. When I left for high school she bought me a dinner set. Now there is no more small talk with her, and at the grave my nose stung.",
+    "From there I drifted to the old house, where bricks, stones and shards of porcelain are all that remain. Touch one and an afternoon comes back: smoke at the chimney, rice cooked over wood, the family laughing around the stove. The millstone has not moved, as though it had been waiting for me. At festivals neighbors brought their grain, and the turning stone sounded like an old song, the adults talking, the children underfoot. The mill has left the stage, and the laughter went with it.",
+    "I walked down to the Ouchi River, where in summer the water came surging from upstream thick with fish. At midday I would take a basket and a net, and within an hour have half a pail of small fry. I tethered the buffalo to a bush and lay on my back watching the clouds unroll, until my mother's voice came down the road calling me in to eat. The river is still there, rocking away, but it cannot show me the boy who fished it. Then I went home and sat at the computer, the thin moon at the window, half its face turned away, shy of me after the years apart. When I was a boy the moon walked when I walked and stopped when I stopped. On summer nights my mother would carry me in from the pond, sit on the bed and fan me, humming a nursery rhyme that went on after I had fallen asleep. Tonight I wept. I still dare not write about my hometown; I can only look at it, again and again."
+  ],
+  "translations": [
+    "今晚，一弯细细的月牙从窗口溜进来，落在书桌上，光标在一片空白里闪。我无数次提起笔想写故乡，又一次次放下。两天前我才回去过。页面还是空的。",
+    "高考后的那个夏天，我离开了藕池河东岸的村子；某种意义上，从那以后我一直在离开：先去长沙读大学，再到广州工作，每走一步都从土里拔出一截根。可只要有机会我就回去，哪怕只能待两三天，哪怕火车挤得走上十多个小时。母亲在那里。",
+    "两天前，我从车上下来，一脚踏进七月：稻子转黄，空气里有花香，喜鹊在树上聒噪。我站在村口，一个被工作和家庭压弯了腰的中年人，像从田里归来的水牛一样沉实。然后我看见母亲在门口，拄着拐杖往路上张望。她那一头白发，干得像草垛上的枯草，忽然就烧了起来。我跑过去，喊了一声妈，跪下来，像沉到深水底下，只剩下那点旧日的情感。小时候我以为她是一座永远不会塌的山；如今岁月把里程刻满了她的脸，也在我心里留下一道合不拢的伤口。",
+    "那天下午我又在村里走了一圈，身后有个声音用只有家里人才叫的名字唤我，说我回来了。是刘卫星，小时候的伙伴，我们站在路上笑起从前那些不懂事的勾当。我们曾赤着脚在那条弯弯的土路上跑，脚下是松软的泥，风里只有年少的不管不顾。我们挖野菜、追蝴蝶，看麦苗一节一节往上长；我们像泥鳅一样在沟渠里钻进钻出。光阴如水：它在我们脸上荡出波纹，把脸刻成了沟壑。",
+    "走到村南头，我来到菊娭的坟前。她曾是最和善的邻居：总在笑，说话总是轻声细语。她坐在晒谷场上纳鞋底，我从旁经过，她就放下手里的活儿问我过得怎样。我上初中前，母亲为做课桌的木料一筹莫展，菊娭叫我去她家那堆杉木里随便挑。我上高中离开时，她给我买了一套餐具。如今再没有一句家常可说了，站在坟前，我的鼻子发酸。",
+    "从那里我不知不觉走到老屋的旧址，剩下的只有砖头、石块和碎瓷片。随便碰一下，一整个下午就回来了：烟囱里的烟，木柴烧饭的气味，一家人围着炉子笑。那盘石磨没有挪过地方，像是等着我来。逢年过节，邻居们把粮食挑到我们家，石磨转动的声音像一首老歌，大人说着话，孩子钻来钻去。石磨早已退场，笑声也跟着走了。",
+    "我走到藕池河边，夏天水从上游涌下来，鱼虾很厚。中午我会拿上鱼篓和网，一个钟头就能捞上半桶小鱼。我把水牛拴在灌木上，仰面躺下看云舒展开来，直到母亲的声音从路那头传来，长长短短地喊我回家吃饭。河还在，水晃啊晃，却照不出那个捞鱼放牛的少年了。后来我回到家，坐到电脑前，细细的月牙挂在窗口，半张脸偏过去，分开太久，它跟我生分了。小时候，我走它也走，我停它也停。夏夜，母亲把我从池塘边抱回屋，坐在床沿给我打扇，哼一支童谣，歌声在我睡着以后还在继续。今晚我哭了。我终究还是不敢写故乡；我只能一遍遍地望着它。"
+  ],
+  "vocab": [
+    {
+      "word": "crescent",
+      "meaning": "新月；月牙"
+    },
+    {
+      "word": "stolid",
+      "meaning": "沉实的；不动声色的"
+    },
+    {
+      "word": "wit's end",
+      "meaning": "一筹莫展；无计可施"
+    },
+    {
+      "word": "shards",
+      "meaning": "碎片；瓷片"
+    },
+    {
+      "word": "porcelain",
+      "meaning": "瓷器"
+    },
+    {
+      "word": "millstone",
+      "meaning": "磨盘；石磨"
+    },
+    {
+      "word": "tethered",
+      "meaning": "拴住"
+    },
+    {
+      "word": "surging",
+      "meaning": "奔涌；涌来"
+    },
+    {
+      "word": "unroll",
+      "meaning": "铺展开来；展开"
+    },
+    {
+      "word": "peering",
+      "meaning": "眯眼张望；凝视"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/25",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 29.6,
+  "levelMethod": "readen-source-cefr"
+}

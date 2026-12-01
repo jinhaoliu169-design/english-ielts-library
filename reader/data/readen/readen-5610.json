@@ -1,0 +1,86 @@
+{
+  "id": "readen-5610",
+  "readenId": "5610",
+  "title": "Ask the Earth a Question: Planet Turns Satellite Imagery Into Chat",
+  "titleZh": "用一句话问地球：Planet 把卫星影像做成了聊天",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Planet 推出 Planet AI，用自然语言检索十余年全球卫星影像：可搜索地物、回溯变化、委派智能体做深度分析。所有 AI 结论都必须附上可查看的原始影像，以降低「AI 幻觉」误判。",
+  "originalSummary": "Type “find new construction here” and the model locates it in ten years of imagery. Every answer has to rest on a picture the user can open and check.",
+  "wordCount": 343,
+  "declaredWordCount": 343,
+  "complete": true,
+  "createdAt": "2026-11-07T00:31:39.053Z",
+  "paragraphs": [
+    "Planet, a satellite imaging company, has released an app that lets you search the Earth in ordinary language. Instead of learning a geographic information system, a user types something like “find new construction in this area” or “track changes in this forest”, and the model locates the place, pulls the relevant imagery and shows the result.",
+    "The product is free at ai.planet.com with a Planet Insights account, with more advanced features planned. It draws on more than a decade of the company's global imagery.",
+    "There are three capabilities. The first is search: understanding what a visual feature looks like and finding it across a wide area. The second is change: going back through ten years of archive, identifying when something changed, and producing a side-by-side comparison or a time-lapse. The third is analysis: handing a more complex task to an agent, with uploads of images or CSV files, scheduled trend tracking and recurring reports.",
+    "The design decision worth noting is the insistence that every answer be traceable. Planet says all AI conclusions rest on imagery the user can open and inspect, a deliberate hedge against the failure mode that has undermined similar tools — a confident sentence with nothing behind it.",
+    "Early testers have used it for conservation, land management and environmental compliance. A conservation team can watch a habitat, spot illegal encroachment or fire risk, and check a deforestation alert before sending rangers out. A compliance team can filter, in minutes, the industrial sites that need inspection because they sit near a waterway — work that used to take days of manual GIS analysis.",
+    "Planet files this under a strategy it calls “planetary intelligence”: pairing daily satellite observation with AI so that changes on the ground are understood close to real time.",
+    "The broader shift is from remote sensing as a specialist skill to something closer to a public tool. That depends on three things holding up — coverage, refresh rate, and whether results can be explained — and if they do, the obvious customers are agriculture, disaster response, city government, insurance and infrastructure."
+  ],
+  "translations": [
+    "卫星影像公司 Planet 发布了一款应用，让你用日常语言搜索地球。用户不必先学会地理信息系统，只要输入类似「找出这个区域的新增建筑」或「追踪这片森林的变化」，模型就会定位地点、调出相关影像并呈现结果。",
+    "该产品在 ai.planet.com 上凭 Planet Insights 账号即可免费使用，更多高级功能在规划中。它依托的是公司十余年的全球影像档案。",
+    "能力分三块。第一是搜索：理解某种地物的视觉特征，并在大范围内找到它。第二是变化：回溯十年档案，判断变化发生的时间，并生成并排对比或延时影像。第三是分析：把更复杂的任务交给智能体，支持上传图像或 CSV 文件，还能设置趋势追踪与定期报告。",
+    "值得注意的设计取舍，是坚持每个结论都可追溯。Planet 表示所有 AI 结论都建立在用户能自己打开查看的影像之上——这是对同类工具常见失败模式的刻意防范：一句语气笃定、背后却什么都没有的话。",
+    "早期测试者把它用在生态保护、土地管理和环境合规上。保护团队可以盯住一片栖息地，发现非法侵占或火灾风险，并在派出巡护人员前先核实毁林警报；合规团队则能在几分钟内筛出因靠近水道而需要检查的工业场所——这类工作过去要花上数天的人工 GIS 分析。",
+    "Planet 把这套能力归入其「行星智能」战略：把每日卫星观测与 AI 结合，让地表变化能被近乎实时地理解。",
+    "更大的转变在于，遥感正从一项专业技能变成接近公共工具的东西。这取决于三件事是否站得住——覆盖范围、更新频率，以及结果能否被解释清楚；如果站得住，农业、灾害响应、城市治理、保险和基础设施都是显而易见的客户。"
+  ],
+  "vocab": [
+    {
+      "word": "archive",
+      "meaning": "档案库"
+    },
+    {
+      "word": "encroachment",
+      "meaning": "侵占"
+    },
+    {
+      "word": "compliance",
+      "meaning": "合规"
+    },
+    {
+      "word": "time-lapse",
+      "meaning": "延时影像"
+    },
+    {
+      "word": "traceable",
+      "meaning": "可追溯的"
+    },
+    {
+      "word": "hedge",
+      "meaning": "防范；对冲"
+    },
+    {
+      "word": "remote sensing",
+      "meaning": "遥感"
+    },
+    {
+      "word": "coverage",
+      "meaning": "覆盖范围"
+    },
+    {
+      "word": "refresh rate",
+      "meaning": "更新频率"
+    },
+    {
+      "word": "agent",
+      "meaning": "智能体"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5610",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 50.6,
+  "levelMethod": "readen-source-cefr"
+}

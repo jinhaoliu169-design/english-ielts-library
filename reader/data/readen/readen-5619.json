@@ -1,0 +1,84 @@
+{
+  "id": "readen-5619",
+  "readenId": "5619",
+  "title": "A Lab That Runs Its Own Molecular Biology Experiments",
+  "titleZh": "一台自己会做分子生物学实验的机器",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "上海交大团队在《自然》发表 AutoDNA（思源一号）：以「模型—实验—仪器」协同设计的 AI 原生架构，把实验拆给多个智能体，并把仪器能力抽象成「原子服务」，实现微米级定位、微升级加样的自主分子生物学实验。",
+  "originalSummary": "AutoDNA decomposes a protocol into agents for search, reagent choice, code and analysis, then drives real instruments at micron precision. Published in Nature.",
+  "wordCount": 363,
+  "declaredWordCount": 363,
+  "complete": true,
+  "createdAt": "2026-11-09T01:28:58.524Z",
+  "paragraphs": [
+    "A team at Shanghai Jiao Tong University has built a laboratory system that runs molecular biology experiments on its own, and published the work in Nature, where it was featured on the journal's homepage.",
+    "The system, called AutoDNA, is an attempt to fix something specific about existing “self-driving labs”. Most of them are bolt-on: experts configure the instruments in advance, write the protocol in advance and set the optimisation rules in advance, and then AI is attached to one part of the loop — searching the literature, drafting a plan, analysing the results. That works when the workflow is simple and the instruments are few. Molecular biology is neither.",
+    "AutoDNA's answer is to let the model span the whole loop through co-design of model, experiment and instrument. A task is broken into stages — literature search, reagent selection, protocol design, code generation, hardware execution, result analysis, iterative refinement — and each is handled by a specialist agent. The agents coordinate as the experiment proceeds, so a failed run changes the next plan rather than just being recorded.",
+    "The second problem is hardware heterogeneity. Instruments differ by manufacturer and interface, and a model cannot be expected to learn each one. The team distilled what every device can do into what they call atomic services: a natural-language description plus a unified code interface, telling the model what the instrument does and how to call it. The abstraction hides the differences underneath and lets the model compose capabilities, generate cross-device control code, and check and repair it.",
+    "The third problem is physical. Pipetting a microlitre and positioning a plate to a micron is not a reasoning task, so the platform pairs high-precision automation with a scheduling layer that checks programs, tracks instrument state and allocates resources, keeping several experiments running within their timing and handling constraints. The control terminal runs OpenHarmony.",
+    "The group demonstrated the system on nucleic acid testing, enzymatic DNA synthesis and cancer detection. The significance is less the individual assays than the architecture: if a model can drive instruments it has never seen, through a description rather than bespoke integration, then the bottleneck for autonomous science moves from engineering to the quality of the questions asked."
+  ],
+  "translations": [
+    "上海交通大学的一个团队造出了一套能自行完成分子生物学实验的实验室系统，成果发表在《自然》上，并获得该刊官网首页重点报道。",
+    "这套名为 AutoDNA 的系统，试图解决现有「自主实验室」的一个具体问题。它们大多是外挂式的：专家预先配置仪器、预先写好流程、预先设定优化规则，然后把 AI 接到循环中的某一段——检索文献、起草方案、分析结果。当流程简单、仪器不多时，这行得通；而分子生物学两样都不是。",
+    "AutoDNA 的答案，是让模型通过「模型—实验—仪器」的协同设计贯穿整个循环。任务被拆成若干阶段——文献检索、试剂选择、方案设计、代码生成、硬件执行、结果分析、迭代优化——每段交给一个专业智能体。这些智能体会随实验推进协同工作，于是一次失败的运行会改变下一版方案，而不只是被记录下来。",
+    "第二个问题是硬件的异构性。仪器因厂商和接口而异，不可能指望模型去逐一学习。团队把每台设备能做的事提炼成所谓的「原子服务」：一段自然语言说明，加一套统一的代码接口，告诉模型这台仪器能做什么、该怎么调用。这层抽象把底下的差异藏了起来，让模型可以组合能力、生成跨设备控制代码，并自行检查与修复。",
+    "第三个问题是物理层面的。移取一微升液体、把板子定位到微米级，这不是推理任务，所以平台把高精度自动化与一个调度层配对：调度层负责检查程序、跟踪仪器状态、分配资源，让多个实验在满足时序与操作约束的前提下同时运行。控制终端运行的是 OpenHarmony。",
+    "团队在核酸检测、酶促 DNA 合成与癌症检测上做了验证。真正有意义的与其说是这几项检测，不如说是这套架构：如果一个模型能靠一段描述、而不是逐一适配，去驱动它从未见过的仪器，那么自主科学的瓶颈就从工程转移到了「问题问得好不好」上。"
+  ],
+  "vocab": [
+    {
+      "word": "autonomous",
+      "meaning": "自主的"
+    },
+    {
+      "word": "bolt-on",
+      "meaning": "外挂式的"
+    },
+    {
+      "word": "co-design",
+      "meaning": "协同设计"
+    },
+    {
+      "word": "reagent",
+      "meaning": "试剂"
+    },
+    {
+      "word": "microlitre",
+      "meaning": "微升"
+    },
+    {
+      "word": "micron",
+      "meaning": "微米"
+    },
+    {
+      "word": "distil",
+      "meaning": "提炼"
+    },
+    {
+      "word": "abstraction",
+      "meaning": "抽象层"
+    },
+    {
+      "word": "heterogeneous",
+      "meaning": "异构的"
+    },
+    {
+      "word": "iterative",
+      "meaning": "迭代的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5619",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 62.4,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-56",
+  "readenId": "56",
+  "title": "Washington defunded the outbreak network. Congo's Ebola crisis is unfolding without it",
+  "titleZh": "华盛顿砍掉疫情网络经费，刚果埃博拉危机在它缺席时上演",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国为及早发现病毒疫情而建的科研网络去年被切断经费。刚果埃博拉疫情蔓延之际，网络中的科学家只能从加州远程旁观。",
+  "originalSummary": "A US network built to catch viral outbreaks early lost its NIH funding last year. As Ebola spreads through eastern Congo, its scientists can only watch from California.",
+  "wordCount": 649,
+  "declaredWordCount": 649,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.685Z",
+  "paragraphs": [
+    "The Ebola epidemic in the Democratic Republic of Congo has moved past the point where anyone can hope to contain it quietly. At least 1,000 people are suspected of infection in Ituri Province, and 238 suspected deaths have been recorded. Across the border, Uganda has confirmed seven cases, one of them fatal. Every new figure sharpens the same question: a research network assembled for exactly this kind of emergency is sitting on the sidelines, and nobody in it can say when that will change.",
+    "That network is CREID, a set of centers for research on emerging infectious diseases that the National Institutes of Health created in 2020 to study pathogens crossing from wildlife into people. Ebola's filovirus family was among the targets. So was hantavirus, which turned up recently in a rare cluster aboard a cruise ship. Ten field sites, spread across Central and East Africa and other regions where such jumps are likeliest, gave the program its reach. Washington had promised roughly $82 million over five years, with renewal due in 2025.",
+    "Renewal never came. Last June the centers were served a stop-work order saying their research had been judged unsafe for Americans and a poor use of taxpayer money, and that the agency's focus had shifted elsewhere. Kristian Andersen, a virologist at Scripps Research who studies how viruses evolve and ran one of the network's two West African centers, is unpersuaded. The center worked on Ebola and Lassa viruses, and the skills it kept sharp — building diagnostic tests, sequencing genomes from past outbreaks to trace how the virus changed and travelled — are, he argues, the heart of pandemic readiness. The grant that paid for them is gone.",
+    "So Andersen tracks the outbreak from afar. He exchanges messages with colleagues in Congo and studies the data as it arrives, but cannot send them tests or run sequences on their samples. From his desk in La Jolla, north of San Diego, all he can do is watch. Robert Garry, who shared leadership of the center and teaches immunology and microbiology at Tulane Medical School, is blunt about what the money would have bought: had the grant survived, the entire network could have mobilized.",
+    "The shortage on the ground is concrete. Reagents and diagnostic kits are scarce in Congo, and the assays at hand were calibrated for the Zaire strain, which drove earlier outbreaks there. This one is caused by Bundibugyo virus. Cases therefore slipped through early, when surveillance matters most — precisely the gap CREID's local partnerships were meant to close.",
+    "The program's political vulnerability had little to do with virology. Its ties to the notion that COVID-19 leaked from a laboratory — a claim promoted by President Donald Trump and Republicans in Congress — were tangential, but they were enough. One of the founding centers had been run by EcoHealth Alliance, a former American research nonprofit that worked with the Wuhan Institute of Virology and became a lightning rod in arguments about where the coronavirus came from. In January 2025 HHS barred it permanently from federal money, and the White House cited those Wuhan ties when it dissolved USAID, the government's overseas aid agency. Neither HHS nor the White House answered questions about the cuts.",
+    "Uganda's 2022 outbreak shows what the network could do. A CREID site in Nairobi, Kenya, normally concerned with other diseases, joined that response; fast case detection, steady surveillance and contact tracing let the country declare the emergency over four months after it began. The final toll was 164 infections and 55 deaths. Washington State University virologist M. Kariuki Njenga, who ran the network's center for Eastern and Central Africa, said his teams had active studies across the region and would have been sent again, drawing on findings from other sites. Congo has no such backup now. Tedros Adhanom Ghebreyesus, who heads the World Health Organization, told an African Union meeting this week that agencies were expanding operations urgently, yet the epidemic was still outpacing them."
+  ],
+  "translations": [
+    "刚果民主共和国的埃博拉疫情已经越过了还能指望悄悄控制住的那道线。伊图里省至少已有 1000 人被怀疑感染，记录了 238 例疑似死亡。边境另一侧的乌干达确诊 7 例，其中 1 例死亡。每一个新数字都在加重同一个疑问：一个专为这类紧急情况组建的研究网络正靠边站着，而网络里的人谁都说不准这种局面何时才会改变。",
+    "这个网络叫 CREID，是美国国立卫生研究院 2020 年组建的一批研究中心，专门研究新发传染病，任务之一是研究从野生动物跨到人身上的病原体。埃博拉所属的丝状病毒科就是目标之一。不久前在一艘邮轮上以罕见聚集性病例现身的汉坦病毒也是。十个实地站点分布在中非、东非以及其他最可能出现这类跨物种传播的地区，让项目有了覆盖面。华盛顿曾承诺五年提供约 8200 万美元，资助本应在 2025 年到期续签。",
+    "续签始终没有来。去年六月，各中心收到一纸停工令，称其研究被判定为对美国人不安全、也不是纳税人的钱的好用处，还说机构的工作重点已经挪到了别处。斯克里普斯研究所的病毒学家克里斯蒂安·安德森研究病毒如何演化，并管理着该网络西非两个中心之一，他并不买账。这个中心研究埃博拉和拉沙病毒；在他看来，它一直保持的那些本事——开发诊断检测、对以往疫情的基因组测序，以追查病毒如何变异、如何移动——正是防疫准备的核心。而供养这些的经费已经没有了。",
+    "于是安德森只能远远追踪疫情。他与刚果同行互发消息，数据一到就研究，却没法给他们寄检测试剂，也没法替他们做测序。在圣迭戈以北的拉霍亚，他坐在办公桌前，能做的只有看着。罗伯特·加里曾与安德森共同领导这个中心，如今在杜兰医学院教授免疫学与微生物学。他说得很直白：这笔钱若还在，整个网络本可以立刻动员起来。",
+    "当地的缺口很具体。刚果的试剂和诊断试剂盒都很紧张，手头能用的检测方法是按扎伊尔型病毒校准的，而扎伊尔型正是当地早先几轮疫情的元凶。这一轮由本迪布焦型病毒引起。病例因此在最需要监测的早期就漏了过去——这恰恰是 CREID 与本地伙伴的合作本该补上的缺口。",
+    "这个项目在政治上的脆弱，与病毒学关系不大。它与“新冠病毒由实验室泄漏”的论调有牵连——这套说法由特朗普总统和国会共和党人推动——但那只是外围的牵连，却已经足够。其创始中心之一曾由生态健康联盟运营。这是一家曾经的美国研究型非营利机构，与武汉病毒研究所合作过，并在关于新冠病毒来源的争论中成了众矢之的。2025 年 1 月，美国卫生与公众服务部（HHS）永久禁止它获得联邦资金；白宫在解散美国国际开发署（USAID）这家政府对外援助机构时，也把那些武汉关联列为例由。HHS 与白宫都没有回应有关削减经费的提问。",
+    "乌干达 2022 年的那轮疫情，正好说明这张网络能做什么。肯尼亚内罗毕的一个 CREID 站点平日研究其他疾病，那次也加入了应对；快速的病例发现、持续的监测和密接追踪，让该国在疫情开始四个月后就宣布紧急状态结束。最终的代价是 164 人感染、55 人死亡。负责该网络中东非中心的华盛顿州立大学病毒学家 M·卡里乌基·恩金加说，团队当时在整个地区都有在研项目，这一次本会再被派去，并借助其他站点的研究成果。如今刚果没有这样的后援。世界卫生组织总干事谭德塞本周在非洲联盟的一次会议上说，各机构正在紧急扩大行动，可疫情仍在跑赢他们。"
+  ],
+  "vocab": [
+    {
+      "word": "filovirus",
+      "meaning": "丝状病毒"
+    },
+    {
+      "word": "pathogens",
+      "meaning": "病原体"
+    },
+    {
+      "word": "assays",
+      "meaning": "检测方法；化验"
+    },
+    {
+      "word": "reagents",
+      "meaning": "试剂"
+    },
+    {
+      "word": "calibrated",
+      "meaning": "校准；标定"
+    },
+    {
+      "word": "surveillance",
+      "meaning": "监测"
+    },
+    {
+      "word": "tangential",
+      "meaning": "外围的；牵强的"
+    },
+    {
+      "word": "lightning rod",
+      "meaning": "众矢之的；避雷针"
+    },
+    {
+      "word": "mobilized",
+      "meaning": "动员；调集"
+    },
+    {
+      "word": "outpacing",
+      "meaning": "超过；跑赢"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/56",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60.9,
+  "levelMethod": "readen-source-cefr"
+}

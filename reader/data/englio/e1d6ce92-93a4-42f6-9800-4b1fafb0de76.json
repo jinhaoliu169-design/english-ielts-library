@@ -1,0 +1,25 @@
+{
+  "id": "e1d6ce92-93a4-42f6-9800-4b1fafb0de76",
+  "title": "China's Clean Energy Strategy Amid Middle East Conflict",
+  "titleZh": "中东冲突导致能源价格飙升，凸显能源依赖的风险。作为伊朗原油的主要进口国，中国在过去十年大力投资清洁能源，其战略可能影响全球能源格局。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "经济",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://englio.ai/article/e1d6ce92-93a4-42f6-9800-4b1fafb0de76",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "中东冲突导致能源价格飙升，凸显能源依赖的风险。作为伊朗原油的主要进口国，中国在过去十年大力投资清洁能源，其战略可能影响全球能源格局。",
+  "wordCount": 97,
+  "declaredWordCount": 96,
+  "complete": true,
+  "createdAt": "2026-03-19T02:20:50.111581+00:00",
+  "paragraphs": [
+    "The conflict in the Middle East has sent energy prices soaring, and for countries that import a high proportion of their fuel, it’s a reminder of the perils of energy dependence. As the recipient of almost 90% of Iran’s crude oil, China knows this only too well. Which partly explains why the country spent the last decade heavily investing in clean power.",
+    "To find out what else could be driving the strategy, Madeleine Finlay speaks to senior China correspondent Amy Hawkins.",
+    "And energy correspondent Jillian Ambrose reflects on how China’s ambitions could affect the rest of the world"
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 22.9,
+  "levelMethod": "full-text-cefr-v1"
+}

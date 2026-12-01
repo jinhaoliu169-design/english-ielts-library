@@ -1,0 +1,86 @@
+{
+  "id": "readen-735",
+  "readenId": "735",
+  "title": "Earmuffs in the Operating Room Cut Post-Surgical Nausea, Trial Finds",
+  "titleZh": "手术室里的一副耳罩，让术后恶心呕吐明显减少",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一项 192 人的随机试验显示，全麻期间全程佩戴隔音耳罩的患者术后恶心呕吐更少：耳罩组为 35%，未佩戴组为 52%。研究结果还提示，失去意识的大脑仍在处理声音。",
+  "originalSummary": "In a 192-patient randomized trial, wearing sound-blocking earmuffs throughout general anesthesia was linked to less postoperative nausea and vomiting: 35% of wearers were affected, versus 52% of those without. The results also suggest the unconscious brain still processes sound.",
+  "wordCount": 475,
+  "declaredWordCount": 475,
+  "complete": true,
+  "createdAt": "2026-10-18T04:30:28.809Z",
+  "paragraphs": [
+    "Wearing sound-blocking earmuffs during an operation appears to reduce postoperative nausea and vomiting, according to a randomized trial of 192 patients. Among those who kept the earmuffs on from the start of general anesthesia until the end of surgery, 35 percent felt nauseous or vomited within 48 hours, compared with 52 percent of those who did not. The results, presented at an anesthesiology meeting in San Diego, also offer a glimpse of how the unconscious brain handles sound.",
+    "Nausea and vomiting are among the most familiar complaints after surgery, a common side effect of the drugs that keep patients asleep. Hospitals normally give preventive medication as a matter of routine, so Liu Huayue, a researcher at the First Affiliated Hospital of Soochow University in Suzhou, China, and his colleagues set out to test whether a non-drug measure could help further. Their answer was strikingly low-tech: ear protection.",
+    "The team recruited 192 patients scheduled for laparoscopic gynecological surgery under general anesthesia and assigned them at random to two groups. Half wore sound-blocking earmuffs for the entire procedure; the others did not. Everyone received the same standard anesthetic regimen and anti-nausea drugs, which meant that differences between the groups could not be traced to variations in medication.",
+    "The gap was striking. Within the first 48 hours, 35 percent of the earmuff group reported nausea or vomiting, against 52 percent of the control group. Severity differed as well: patients whose ears had been shielded vomited less often and said their symptoms interfered less with daily life. In other words, blocking the noise seemed to blunt the problem rather than merely make it rarer.",
+    "Why noise should matter at all is not settled. Operating rooms are hardly quiet places; Liu's team measured an average sound level of 66 decibels, roughly the volume of ordinary conversation. Loud surroundings are thought to provoke a stress response, rousing the autonomic nervous system, the network that governs heartbeat and other functions we cannot consciously control. That system in turn interacts with brainstem circuits involved in nausea and vomiting, giving noise a plausible route to the stomach.",
+    "Vigi Katlowitz of Baylor College of Medicine in Houston described the data as encouraging and in line with decades of research suggesting that anesthesia is not simply a switch that turns the brain off. Liu is more cautious about the mechanism. The trial did not examine why the earmuffs helped, he stressed, and the idea that dampening sound suppresses the stress response remains a hypothesis rather than a demonstrated cause.",
+    "What the study does support is a subtler picture of the anesthetized brain. Liu argues that general anesthesia may remove consciousness without fully shutting down the neural processing of sound, a reading the data make harder to dismiss. His next step is a larger, multicenter trial that measures patients' noise exposure alongside their neural activity, which could show whether the link holds and how it works."
+  ],
+  "translations": [
+    "一项针对 192 名患者的随机试验显示，手术过程中佩戴隔音耳罩似乎能够减少术后恶心与呕吐。在从麻醉开始到手术结束全程佩戴耳罩的患者中，术后 48 小时内出现恶心或呕吐的比例为 35%，而未佩戴者为 52%。这一结果在圣迭戈举行的一场麻醉学会议上公布，也让人得以一窥失去意识的大脑如何处理声音。",
+    "恶心和呕吐是术后最常见的抱怨之一，也是让患者保持沉睡的麻醉药物的常见副作用。医院通常会常规给予预防性药物，因此，中国苏州大学附属第一医院的研究者刘华跃及其同事希望检验一种非药物手段能否带来更多帮助。他们的答案出奇地简单：做好耳朵的防护。",
+    "研究团队招募了 192 名接受全麻腹腔镜妇科手术的患者，并将他们随机分为两组。其中一半在整台手术中佩戴隔音耳罩，另一半则不佩戴。所有人都接受了相同的标准麻醉方案与止吐药物，因此两组之间的差异无法归因于用药的不同。",
+    "两组差距相当明显。术后 48 小时内，耳罩组有 35% 的人报告恶心或呕吐，对照组这一比例为 52%。严重程度也有所不同：耳朵受到保护的患者呕吐次数更少，并表示症状对日常生活的影响更小。换言之，隔绝噪声似乎让这一问题变得更轻，而不只是变得更少见。",
+    "声音为何会起作用，目前尚无定论。手术室很难称得上安静：刘华跃团队测得的平均噪声为 66 分贝，大致相当于日常交谈的音量。人们认为，嘈杂的环境会诱发应激反应，激活自主神经系统——这一系统负责调节心率等我们无法有意识控制的机能。而该系统又与脑干中参与恶心、呕吐的神经通路相互作用，这为噪声影响胃部提供了一条看似合理的路径。",
+    "休斯顿贝勒医学院的维吉・卡特洛维茨称这些数据令人鼓舞，并与数十年来认为麻醉并非简单“开关”的研究结论相一致。刘华跃对机制的判断则更为谨慎。他强调，该试验并未探究耳罩为何有效，“隔绝声音抑制应激反应”目前仍只是一种假说，而非已被证实的成因。",
+    "这项研究真正支持的，是一幅关于麻醉状态下大脑的更细腻图景。刘华跃认为，全身麻醉或许只是让意识消失，却未必会完全阻断大脑对声音的神经处理——有了这些数据，这种解读更难被轻易否定。他的下一步是开展一项更大规模的多中心试验，同时测量患者的噪声暴露水平与神经活动，从而检验这一关联是否成立、又是如何发生的。"
+  ],
+  "vocab": [
+    {
+      "word": "anesthesia",
+      "meaning": "麻醉"
+    },
+    {
+      "word": "postoperative",
+      "meaning": "术后的"
+    },
+    {
+      "word": "nausea",
+      "meaning": "恶心"
+    },
+    {
+      "word": "randomized",
+      "meaning": "随机的"
+    },
+    {
+      "word": "regimen",
+      "meaning": "方案；疗程"
+    },
+    {
+      "word": "provoke",
+      "meaning": "引发；激起"
+    },
+    {
+      "word": "autonomic",
+      "meaning": "自主的（指自主神经系统）"
+    },
+    {
+      "word": "brainstem",
+      "meaning": "脑干"
+    },
+    {
+      "word": "hypothesis",
+      "meaning": "假说；假设"
+    },
+    {
+      "word": "blunt",
+      "meaning": "减弱；使变轻"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/735",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 71.8,
+  "levelMethod": "readen-source-cefr"
+}

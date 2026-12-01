@@ -1,0 +1,86 @@
+{
+  "id": "readen-728",
+  "readenId": "728",
+  "title": "Google Cultivates Near-Perfect Quantum States Straight From Noise",
+  "titleZh": "谷歌从噪声中直接“培育”出近乎完美的量子态",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "谷歌称，“魔态培育”技术让 Willow 芯片的错误率降低约 40 倍，所制备逻辑态的保真度达 99.99%，成果已发表于《科学》期刊。团队表示，该方案仍需在更大规模的系统上验证。",
+  "originalSummary": "Google says a technique called magic state cultivation pushed error rates on its Willow chip roughly forty times lower than before, with a prepared logical state reaching 99.99% fidelity. The results appear in Science, though the method needs testing at larger scale.",
+  "wordCount": 463,
+  "declaredWordCount": 463,
+  "complete": true,
+  "createdAt": "2026-10-16T00:30:47.635Z",
+  "paragraphs": [
+    "Google's quantum computing team says it has cleared one of the field's most stubborn bottlenecks — not by improving the hardware alone, but by growing reliable states out of unreliable ones. In a paper published in the journal Science, the company reports that a technique called magic state cultivation, tested on its Willow chip, pushed error rates roughly forty times lower than the same hardware achieved without it.",
+    "The finding matters because error correction is the gatekeeper of useful quantum computing. To run practical programs, a machine has to perform a defined set of quantum operations while continuously repairing the mistakes that creep into its hardware. One route to that capability is to prepare, in advance, special resource states known as magic states. They earn the name because they supply the operations that let a quantum computer go beyond what a classical machine can efficiently simulate.",
+    "Preparing them well, however, is ruinously expensive. Producing magic states at high quality and with error correction can swallow the overwhelming majority of a machine's capacity; some estimates put the share as high as 95 percent, leaving little room for the computation a user actually wants to run. And each state is consumed the moment it is used, so the supply has to be replenished constantly.",
+    "The idea of growing magic states through a process of cultivation, rather than producing them in a single attempt, took shape in 2024, when Google Quantum AI researchers Craig Gidney, Noah Shutty and Cody Jones built on earlier academic work and turned it into a practical protocol.",
+    "The mechanism behaves something like a filter. A noisy quantum state is injected into a small region of the chip, where a tightly choreographed sequence of measurements looks for faults and discards failed attempts. Over repeated rounds the surviving state is refined into something far purer, and it can be adapted as it goes to fit the larger, error-corrected codes a working machine would use. According to the team, the process can grow states of very high fidelity while using far fewer resources than conventional preparation.",
+    "On Willow, that produced the headline figure: error rates about forty times lower than those of uncultivated states. The logical state the team prepared — a so-called T state — reached a fidelity of 99.99 percent, which Google calls a record for quantum metrology, the exacting science of measurement at the scale of individual quantum systems.",
+    "Google presents the work as a milestone rather than a finished solution. The company says magic state cultivation still has to prove itself on larger systems, and that a long list of engineering and technical problems remains. If it holds up, though, it points to a way of making error-corrected quantum computing cheaper — by turning one of the field's most wasteful chores into a far less costly step."
+  ],
+  "translations": [
+    "谷歌量子计算团队表示，他们已经攻克了该领域最难缠的瓶颈之一——靠的不是单纯改进硬件，而是从不可靠的量子态里“培育”出可靠的量子态。该公司在《科学》期刊发表的论文中称，一种名为“魔态培育”的技术在其 Willow 芯片上经过测试，使错误率比同一硬件在不使用该技术时降低了约四十倍。",
+    "这一发现之所以重要，是因为纠错是实用量子计算的门槛。要让机器运行实际程序，它必须执行一组既定的量子操作，同时不断修复硬件中悄然出现的错误。实现这一能力的一条路径，是预先制备被称为“魔态”的特殊资源态。它们之所以得名，是因为能提供让量子计算机超越经典计算机高效模拟范围的运算。",
+    "然而，把魔态制备好代价极高。以高质量并带纠错的方式生产魔态，可能吞掉一台机器绝大部分算力；一些估算认为这一比例高达 95%，留给用户真正想跑的计算的空间所剩无几。而且每个态一经使用即被消耗，供给必须不断补充。",
+    "通过“培育”逐步得到魔态、而非一次成型的想法成形于 2024 年，当时谷歌量子人工智能的研究人员 Craig Gidney、Noah Shutty 与 Cody Jones 在前人学术工作的基础上将其发展为一种可实践的方案。",
+    "其机制有点像过滤器。一个带噪声的量子态被注入芯片的一小块区域，随后一串配合紧密的测量会查找错误、剔除失败的尝试。经过反复多轮，存活下来的态被提纯得多，并能随之调整以适配实际机器会用到的大规模纠错编码。研究团队称，这一过程可以培育出保真度极高的态，而所用资源远少于常规制备方式。",
+    "在 Willow 上，这带来了那个标志性的数字：错误率比未经培育的态低约四十倍。团队制备的逻辑态——即所谓的 T 态——保真度达到 99.99%，谷歌称这创下了量子计量学的纪录；量子计量学是在单个量子系统尺度上进行精密测量的学问。",
+    "谷歌把这项工作定位为一个里程碑，而不是已经完成的解决方案。公司表示，“魔态培育”仍需在更大规模的系统上得到验证，还有一长串工程与技术难题待解。不过，如果它经得起检验，这就意味着一种让纠错量子计算更便宜的路径——把这个领域最费资源的苦差事变成代价低得多的一步。"
+  ],
+  "vocab": [
+    {
+      "word": "bottlenecks",
+      "meaning": "瓶颈；卡住进展的关键障碍"
+    },
+    {
+      "word": "error correction",
+      "meaning": "纠错；纠错机制"
+    },
+    {
+      "word": "choreographed",
+      "meaning": "精心编排的；协同精确的"
+    },
+    {
+      "word": "fidelity",
+      "meaning": "保真度；逼真度"
+    },
+    {
+      "word": "replenished",
+      "meaning": "补充；重新备足"
+    },
+    {
+      "word": "capacity",
+      "meaning": "容量；算力"
+    },
+    {
+      "word": "simulate",
+      "meaning": "模拟"
+    },
+    {
+      "word": "protocol",
+      "meaning": "协议；规程"
+    },
+    {
+      "word": "wasteful",
+      "meaning": "浪费的；耗费过大的"
+    },
+    {
+      "word": "milestone",
+      "meaning": "里程碑"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/728",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 61.9,
+  "levelMethod": "readen-source-cefr"
+}

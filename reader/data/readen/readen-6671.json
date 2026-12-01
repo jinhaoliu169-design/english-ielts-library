@@ -1,0 +1,86 @@
+{
+  "id": "readen-6671",
+  "readenId": "6671",
+  "title": "A Pennsylvania School Dropped Its AI Weapon Detector After Too Many False Alarms",
+  "titleZh": "宾州一所高中停用了 AI 武器探测系统：误报太多",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国宾州亨普菲尔德地区高中停用 AI 武器探测系统 Wi-AI：该系统通过 Wi-Fi 信号反射探测武器，试点期间持续误报，无法区分枪支与活页夹、金属水瓶、移动电源。校方原希望准确率达 95%，学区总监称「远远达不到」，设备款项将被退回。",
+  "originalSummary": "The system reads Wi-Fi reflections to spot guns. It could not reliably tell a weapon from a metal water bottle, a binder or a power bank.",
+  "wordCount": 351,
+  "declaredWordCount": 351,
+  "complete": true,
+  "createdAt": "2026-11-19T00:33:02.063Z",
+  "paragraphs": [
+    "A high school in Hempfield, Pennsylvania, has stopped using an AI weapon detection system after it repeatedly flagged ordinary objects as potential threats.",
+    "The school was one of several training the Wi-AI system, developed by CurvePoint, a spinout from Carnegie Mellon. It does not use cameras. Instead it monitors how people and the objects they carry reflect radio waves, using small sensors called SensePods near the entrances, and when a signal matches the profile of a weapon it alerts staff by text message, email or a management dashboard. The company says the system can track movement and count people without storing identifying information.",
+    "During the pilot the system kept collecting training data after students had entered the building, and never became reliable at telling a weapon from a binder, a metal water bottle or a power bank. The false alarms were frequent.",
+    "The district had hoped to reach 95% accuracy, high enough for the system to serve as a primary security device. \"I can tell you definitively that the accuracy is nowhere near 95%,\" superintendent Mark Holtzman told the television station WTAE.",
+    "CurvePoint's co-founder and chief executive, Skip Smith, said Hempfield was a site for testing and evaluating the technology rather than a live deployment. The company, he said, is still developing and assessing it, is not offering formal deployment, and has no date to announce. He believes environmental factors affected the system's reliability and the consistency of its results.",
+    "Because the project never went fully live, the district will be refunded what it paid for the detection equipment.",
+    "The episode is a small, specific version of a large argument. A sensing system that works well in a laboratory meets, in a school corridor, students carrying metal bottles, ring binders and battery packs — objects whose radio signatures are not all that different from what it is looking for. Ninety-five percent accuracy sounds like a success criterion; in a building with a thousand people passing a sensor every morning, five percent error is fifty alerts a day, and a security system that cries wolf that often gets switched off, which is precisely what happened."
+  ],
+  "translations": [
+    "美国宾夕法尼亚州亨普菲尔德地区的一所高中，在系统反复把普通物品标记为潜在威胁之后，停用了一套 AI 武器探测系统。",
+    "这所学校是参与训练 Wi-AI 系统的多所学校之一。该系统由卡内基梅隆大学的衍生公司 CurvePoint 开发，不用摄像头，而是通过入口附近名为 SensePods 的小型传感器，监测人与随身物品如何反射无线电波；一旦信号符合武器特征，就通过短信、邮件或管理界面通知工作人员。公司称系统能在不存储身份信息的前提下追踪走动、统计人数。",
+    "试点期间，系统在学生进入教学楼后仍持续收集训练数据，却始终没能可靠地把武器与活页夹、金属水瓶或移动电源区分开。误报很频繁。",
+    "学区本希望达到 95% 的准确率，高到足以让系统充当主要安防设备。「我可以明确告诉你，准确率远远达不到 95%，」学区总监马克·霍尔茨曼对 WTAE 电视台说。",
+    "CurvePoint 联合创始人兼首席执行官斯基普·史密斯说，亨普菲尔德只是测试与评估这套技术的地点，并非正式部署。他说公司仍在开发与评估，暂不提供正式部署，也没有可宣布的时间表；他认为环境因素影响了系统的可靠性与结果的一致性。",
+    "由于项目从未全面启用，学区购买探测设备的款项将被退回。",
+    "这件事是一个大争论的小而具体的版本。一套在实验室里表现良好的感知系统，到了学校走廊上，遇到的是随身带着金属水瓶、圆环活页夹和电池组的学生——这些东西的无线电特征，与它要找的目标差得并没有那么多。「95% 准确率」听起来像个成功标准；但在一栋每天早上有一千人经过传感器的楼里，5% 的误差就是一天五十次报警，而一个老是喊狼来了的安防系统会被关掉——这正是发生的事。"
+  ],
+  "vocab": [
+    {
+      "word": "false alarm",
+      "meaning": "误报"
+    },
+    {
+      "word": "spinout",
+      "meaning": "衍生公司"
+    },
+    {
+      "word": "sensor",
+      "meaning": "传感器"
+    },
+    {
+      "word": "reflect",
+      "meaning": "反射"
+    },
+    {
+      "word": "pilot",
+      "meaning": "试点"
+    },
+    {
+      "word": "superintendent",
+      "meaning": "学区总监"
+    },
+    {
+      "word": "deployment",
+      "meaning": "部署"
+    },
+    {
+      "word": "accuracy",
+      "meaning": "准确率"
+    },
+    {
+      "word": "refund",
+      "meaning": "退款"
+    },
+    {
+      "word": "cry wolf",
+      "meaning": "喊狼来了；虚报警"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6671",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60.4,
+  "levelMethod": "readen-source-cefr"
+}

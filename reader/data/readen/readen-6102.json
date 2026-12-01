@@ -1,0 +1,72 @@
+{
+  "id": "readen-6102",
+  "readenId": "6102",
+  "title": "Have yourself a stress-free Christmas | Letters",
+  "titleZh": "",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/17/have-yourself-a-stress-free-christmas",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Letters: Tara Padfield will be buying her marmalade and leaving the trees in the woods; Jen Arnall-Culliford says cooking in advance is key. Plus a letter from Alan Ravenscroft",
+  "originalSummary": "Letters: Tara Padfield will be buying her marmalade and leaving the trees in the woods; Jen Arnall-Culliford says cooking in advance is key. Plus a letter from Alan Ravenscroft",
+  "wordCount": 432,
+  "declaredWordCount": 436,
+  "complete": true,
+  "createdAt": "2026-11-17T17:52:41.000Z",
+  "paragraphs": [
+    "I read Ammar Kalia’s article (Christmas is all in the preparation! Chefs on eight easy things to do now – so you can relax on the big day, 12 November) with a mixture of disbelief and mounting despair.",
+    "Apparently, the secret to a stress-free Christmas involves roasting a kilogram of chicken wings and simmering stock for hours, making marmalade from scratch, infusing gin with Sichuan peppercorns and, should we have a spare afternoon, heading into the woods to forage for Douglas fir needles. I had naively imagined that time-saving tips might actually save time.",
+    "Instead, we are encouraged to embark on an elaborate programme of culinary projects, requiring specialist ingredients, considerable effort and a seemingly inexhaustible supply of enthusiasm.",
+    "There is a fundamental difference between making Christmas easier and creating several weeks of additional work. I shall be buying my marmalade and enjoying Christmas without a jar of homemade mushroom oil in sight. Tara Padfield Ventnor, Isle of Wight",
+    "• Every year we have a Christmas dinner that is cooked in advance and frozen. In our house that is usually chilli con carne, but we have done curries and other dishes. The main aim is to be able to do the bulk of the cooking on a weekend in late November or early December.",
+    "Then, on Christmas Eve, I simply get the tub out of the freezer and let it defrost, and I warm it up on the hob 30 minutes before lunch. We can then add lots of dips, toppings, nachos or whatever other tasty bits we fancy, but the effort is absolutely minimal. Instead of spending the day trying to create some idealised Christmas, we play a game, hang out and appreciate each other.",
+    "So yes, Christmas is all in the preparation, but making a special day doesn’t need to involve spice rubs or cocktails or whatever. It can also be manageable and affordable. Jen Arnall-Culliford Frome, Somerset",
+    "• Jamie Oliver contends that gravy is the most important ingredient to ensure a first-class Christmas lunch (How I Christmas shop with Jamie Oliver: ‘The most important thing? Gravy’, 10 November). I feel he has ignored the two real heroes of the Christmas table: Christmas pudding is really just an excuse for serving lashings of brandy butter, and the turkey merely an excuse to serve a brimming bowl of that other Christmas stalwart, bread sauce (both delicious cold too, by the way). Let’s keep gravy in its place. Alan Ravenscroft London",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "despair",
+      "meaning": "绝望"
+    },
+    {
+      "word": "simmer",
+      "meaning": "慢炖"
+    },
+    {
+      "word": "forage",
+      "meaning": "觅食"
+    },
+    {
+      "word": "naively",
+      "meaning": "天真地"
+    },
+    {
+      "word": "elaborate",
+      "meaning": "复杂精细"
+    },
+    {
+      "word": "inexhaustible",
+      "meaning": "无穷的"
+    },
+    {
+      "word": "defrost",
+      "meaning": "解冻"
+    },
+    {
+      "word": "idealised",
+      "meaning": "理想化"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/17/have-yourself-a-stress-free-christmas",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6102",
+  "levelScore": 71.7,
+  "levelMethod": "readen-source-cefr"
+}

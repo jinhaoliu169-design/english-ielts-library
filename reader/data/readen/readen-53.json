@@ -1,0 +1,84 @@
+{
+  "id": "readen-53",
+  "readenId": "53",
+  "title": "Cut Loose From Its Body, Sea Cucumber Tissue Simply Keeps Living",
+  "titleZh": "从海参身上切下的组织，竟能自行继续存活",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "研究人员发现，从一种冷水海参身上切下的组织能在普通海水中无限期存活，既不需要无菌环境，也不需要富含生长因子的培养基。该研究第一作者称之为「天然发生的组织永生」。",
+  "originalSummary": "Researchers found that tissue cut from a cold-water sea cucumber can survive indefinitely in plain seawater, with no sterile chamber or growth-factor medium. The study's lead author calls it naturally occurring tissue immortality.",
+  "wordCount": 311,
+  "declaredWordCount": 311,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.664Z",
+  "paragraphs": [
+    "Slice a piece of tissue from a certain sea cucumber, drop it into an ordinary container of seawater, and it does not rot. That is the striking result from a study of Psolus fabricii, a cold-water species whose severed appendages appear able to survive indefinitely without the sterile chambers and growth-factor cocktails normally needed to keep living tissue alive outside a body.",
+    "The finding unsettles a long-standing assumption. Detached organs, limbs and other complex tissues usually break down quickly once they lose the support of the organism that produced them. Biologists can keep some tissue alive in the laboratory, and organ transplantation depends on that skill, but the methods demand germ-free conditions and nutrient-rich media laced with growth factors. In this case, plain seawater was enough.",
+    "Sara Jobson, a researcher at Memorial University of Newfoundland and the study's lead author, called the phenomenon naturally occurring tissue immortality. Tissue that survives so easily is unheard of, she said, adding that nothing comparable had been observed before.",
+    "Psolus fabricii lives in the cold waters of the Atlantic and Arctic oceans. It crawls on a soft underside, known as a sole, that is ringed by a band of tube feet used to grip rock. Anchored in place, it extends branching tentacles into the current and feeds on particles suspended in the water.",
+    "Those tentacles and feet take a beating. In the harsh environments the species inhabits, injuries and losses are frequent, and evolution has equipped the sites where they occur with an unusually strong capacity for regeneration. The new observations hint that the same machinery may do more than rebuild a missing part.",
+    "It may also allow a fragment separated from the animal to keep going on its own. Why the tissue persists without a host, and whether other marine animals have been quietly doing the same thing, are questions the work leaves open."
+  ],
+  "translations": [
+    "从一种海参身上切下一小块组织，丢进普通盛着海水的容器里，它竟然不会腐烂。这是研究人员在观察一种名为 Psolus fabricii 的冷水海参时得到的惊人结果：它被切下的附肢似乎能在没有无菌箱、也没有生长因子培养液的情况下无限期存活，而这些通常是让活体组织在体外活下去的必需品。",
+    "这一发现动摇了长期以来的一个预设。被切离的器官、肢体以及其他复杂组织，一旦失去产生它们的机体的支撑，通常会迅速崩解。生物学家可以在实验室里让部分组织存活，器官移植也依赖这项本领，但这些方法都需要无菌条件和富含生长因子的营养培养基。而在这项研究里，普通海水就够了。",
+    "该研究第一作者、纽芬兰纪念大学的研究员萨拉·乔布森把这一现象称为「天然发生的组织永生」。她说，组织能如此轻易地存活下来闻所未闻，此前从未观察到类似情况。",
+    "Psolus fabricii 生活在寒冷的大西洋与北冰洋水域。它靠柔软的身体腹面移动，这个部位称为「足底」，四周环绕着一圈管足，用来抓住岩石。一旦固定下来，它就把分枝状的触手伸进水流中，以悬浮在水里的颗粒为食。",
+    "这些触手和管足常常受损。在这种海参栖息的严酷环境里，受伤和断失十分频繁，进化因此赋予了这些部位异常强的再生能力。新的观察提示，同一套机制的作用可能不止于重建缺失的部分。",
+    "它或许还能让与母体分离的组织碎片自行存续下去。组织为何在没有宿主的情况下仍能存活，其他海洋动物是否也一直在悄悄做着同样的事，都是这项研究留下的问题。"
+  ],
+  "vocab": [
+    {
+      "word": "appendages",
+      "meaning": "附肢；附属器官"
+    },
+    {
+      "word": "indefinitely",
+      "meaning": "无限期地；不限时间地"
+    },
+    {
+      "word": "sterile",
+      "meaning": "无菌的；消过毒的"
+    },
+    {
+      "word": "nutrient-rich",
+      "meaning": "营养丰富的；富含养分的"
+    },
+    {
+      "word": "regeneration",
+      "meaning": "再生；再生能力"
+    },
+    {
+      "word": "suspended",
+      "meaning": "悬浮的；漂浮在水中的"
+    },
+    {
+      "word": "tentacles",
+      "meaning": "触手；触须"
+    },
+    {
+      "word": "capacity",
+      "meaning": "能力；容量"
+    },
+    {
+      "word": "fragment",
+      "meaning": "碎片；片段"
+    },
+    {
+      "word": "persists",
+      "meaning": "持续存在；存续"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/53",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 64.4,
+  "levelMethod": "readen-source-cefr"
+}

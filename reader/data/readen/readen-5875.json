@@ -1,0 +1,76 @@
+{
+  "id": "readen-5875",
+  "readenId": "5875",
+  "title": "Is it fair to give EU students discounted university fees in the UK? | Letters",
+  "titleZh": "在英国给欧盟学生大学学费折扣，公平吗？| 读者来信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "教育",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/education/2026/nov/10/is-it-fair-to-give-eu-students-discounted-university-fees-in-the-uk",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信：Vicky Wolmuth 说这项补贴对英国学生不公平，但 Moira Hankinson 写道，这将让雇主得到视野更开阔的学生",
+  "originalSummary": "Letters: Vicky Wolmuth says the subsidy is unfair to British students, but Moira Hankinson writes that it would offer employers students with a wider outlook",
+  "wordCount": 298,
+  "declaredWordCount": 307,
+  "complete": true,
+  "createdAt": "2026-11-10T17:52:47.000Z",
+  "paragraphs": [
+    "I was appalled to read that the government is planning to subsidise EU students studying at UK universities (UK willing to spend £450m a year on EU students if it can join Made in Europe scheme, 1 November).",
+    "My daughters are both on Plan 2 student loan repayment schemes, with their crippling accumulative 9% interest rates deducted at source from their salaries. The student Plan 2 loan scheme has become a financial burden for those graduates for the next 30 years. Getting a foot on the housing ladder in London, with the high cost of living coupled with ludicrous rents without rent controls and student loan repayments, is virtually impossible.",
+    "Subsidising EU students to the tune of £450m in order to give the UK access to the Made in Europe industrial programme is a slap in the face to graduates. How extraordinary that the government can suddenly magic up such a sum, to be so blatantly misused, particularly in light of the apparently “difficult” financial budget decisions John Healey was forced to make. Vicky Wolmuth London",
+    "• The UK’s offer of discounted university fees for EU students would also benefit UK nationals who are resident in the EU. My two granddaughters are resident in France at present. If they wanted to study in English in their own country, they would currently be faced with paying international fees, which are unaffordable for ordinary families.",
+    "Qualifying for “home fee status” would benefit them directly. But it would also give our universities, and potential UK employers, the benefit of fully bilingual students with experience of living and working in the UK and the EU. Moira Hankinson Henley on Thames, Oxfordshire",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "读到政府计划补贴在英国大学就读的欧盟学生，我感到震惊（《英国愿每年为欧盟学生支出 4.5 亿英镑，以换取加入“欧洲制造”计划》，11 月 1 日）。",
+    "我的两个女儿都参加了 Plan 2 学生贷款还款计划，高达 9% 的累计利率直接从她们的工资中扣除，压得人喘不过气。Plan 2 学生贷款计划已成为这些毕业生未来 30 年的财务负担。在伦敦买房安家几乎不可能——生活成本高昂，再加上没有租金管制的荒唐房租和学生贷款还款，简直难如登天。",
+    "为了让英国加入“欧洲制造”工业计划而补贴欧盟学生 4.5 亿英镑，这是对毕业生的公然侮辱。政府竟能突然变出这样一笔钱，还如此明目张胆地滥用，实在令人匪夷所思，尤其是考虑到 John Healey 被迫做出的那些显然“艰难”的财政预算决定。Vicky Wolmuth 伦敦",
+    "• 英国为欧盟学生提供折扣大学学费的提议，也会让居住在欧盟的英国公民受益。我的两个孙女目前住在法国。如果她们想在自己的国家用英语学习，目前将面临支付国际学生学费，这对普通家庭来说难以负担。",
+    "获得“本地学费资格”将直接惠及她们。但这也会让我们的大学以及潜在的英国雇主受益，获得在英国和欧盟都有生活和工作经验的、完全双语的学生。Moira Hankinson 泰晤士河畔亨利，牛津郡",
+    "• 对今天在《卫报》上读到的任何内容有看法？请把您的来信发给我们，我们将考虑在读者来信版块刊发。"
+  ],
+  "vocab": [
+    {
+      "word": "appal",
+      "meaning": "使震惊"
+    },
+    {
+      "word": "subsidise",
+      "meaning": "补贴"
+    },
+    {
+      "word": "crippling",
+      "meaning": "极重的"
+    },
+    {
+      "word": "accumulative",
+      "meaning": "累积的"
+    },
+    {
+      "word": "deduct",
+      "meaning": "扣除"
+    },
+    {
+      "word": "burden",
+      "meaning": "负担"
+    },
+    {
+      "word": "ludicrous",
+      "meaning": "荒唐的"
+    },
+    {
+      "word": "virtually",
+      "meaning": "几乎"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/education/2026/nov/10/is-it-fair-to-give-eu-students-discounted-university-fees-in-the-uk",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5875",
+  "levelScore": 57.4,
+  "levelMethod": "readen-source-cefr"
+}

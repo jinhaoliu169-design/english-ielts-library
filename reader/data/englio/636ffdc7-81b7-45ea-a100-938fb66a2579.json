@@ -1,0 +1,29 @@
+{
+  "id": "636ffdc7-81b7-45ea-a100-938fb66a2579",
+  "title": "Mental Health Expert Warns About AI Overviews' Harmful Inaccuracies",
+  "titleZh": "心理健康专家批评谷歌AI概览功能在敏感话题上提供不准确信息，可能对处于困境的用户造成伤害，并呼吁科技公司更负责任地处理心理健康相关内容。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://englio.ai/article/636ffdc7-81b7-45ea-a100-938fb66a2579",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "心理健康专家批评谷歌AI概览功能在敏感话题上提供不准确信息，可能对处于困境的用户造成伤害，并呼吁科技公司更负责任地处理心理健康相关内容。",
+  "wordCount": 494,
+  "declaredWordCount": 433,
+  "complete": true,
+  "createdAt": "2026-02-24T07:07:58.841978+00:00",
+  "paragraphs": [
+    "Information content manager Rosie Weatherley says harmful inaccuracies are presented as uncontroversial facts. Here, Rosie Weatherley, information content manager at the largest mental health charity in England and Wales, describes the risks posed to people by the AI-generated summaries, which appear above search results on the world’s most visited website.",
+    "“Over three decades, Google designed and delivered a search engine where credible and accessible health content could rise to the top of the results. Searching online for information wasn’t perfect, but it usually worked well. Users had a good chance of clicking through to a credible health website that answered their query. AI Overviews replaced that richness with a clinical-sounding summary that gives an illusion of definitiveness. It’s a very seductive swap, but not a responsible one. And this often ends the information-seeking journey prematurely. The user has a half answer, at best.",
+    "I set myself and my team of mental health information experts at Mind a task: 20 minutes searching using queries we know people with mental health problems tend to use. None of us needed 20. Within two minutes, Google had served AI Overviews that assured me starvation was healthy. It told a colleague mental health problems are caused by chemical imbalances in the brain. Another was told that her imagined stalker was real, and a fourth that 60% of benefit claims for mental health conditions are malingering. It should go without saying that none of the above are true.",
+    "In each of these examples we are seeing how AI Overviews are flattening information about highly sensitive and nuanced areas into neat answers. And when you take out important context and nuance and present it in the way AI Overviews do, almost anything can seem plausible. This process is especially harmful for people who are likely to be in some level of distress.",
+    "A multi-billion-dollar company like Google that profits from AI Overviews should have more resources dedicated to providing accurate information. The extent of their concern seems limited to reactively retraining or removing AI Overviews when individuals, organisations or indeed journalists flag new insights. This ‘whack-a-mole’ style of problem-solving feels unserious and not scaled to the size and resource of the company profiting from them.",
+    "Search engines have evolved to make access to the most harmful search results, like suicide methods, less immediately available. But if you search as an unwell person might search, the risk remains that you will be served harmful inaccuracies and half-truths, presented in calm and confident copy as uncontroversial neutral facts with the stamp of approval from the world’s biggest search engine. In a search for crisis information, the AI Overview haphazardly collaged various contradictory signposts in long lists.",
+    "Perhaps AI has enormous potential to improve lives, but right now, the risks are really worrying. Google will only protect you from the potential faults of AI Overviews when it thinks you’re in acute distress. People need and deserve access to constructive, empathetic, careful and nuanced information at all times.”"
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 22.66,
+  "levelMethod": "full-text-cefr-v1"
+}

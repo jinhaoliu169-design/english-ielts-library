@@ -1,0 +1,82 @@
+{
+  "id": "readen-45",
+  "readenId": "45",
+  "title": "Kenyan Legal Challenge Stalls US Ebola Quarantine Camp",
+  "titleZh": "肯尼亚法律挑战叫停美国埃博拉隔离营地计划",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "肯尼亚一家宪法权利机构的请愿，使美国一项计划受阻：原拟在内罗毕附近设营隔离接触过埃博拉病毒的美国人，而不是将他们接回国。美方官员正另寻愿意接收这些人的国家。",
+  "originalSummary": "A petition from a Kenyan rights group has stalled a US plan to quarantine Americans exposed to Ebola at a camp near Nairobi rather than fly them home. Officials are now looking for another country willing to take them.",
+  "wordCount": 337,
+  "declaredWordCount": 337,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.597Z",
+  "paragraphs": [
+    "A Kenyan legal challenge has halted — at least for now — an American plan to quarantine people exposed to Ebola in Kenya rather than fly them home for treatment. The Katiba Institute, a Kenyan group that litigates on constitutional rights, filed its petition on Thursday against the facility. With the site in doubt, US officials are sounding out other governments willing to accept the group.",
+    "The arrangement, disclosed earlier in the week, broke with the usual practice of repatriating citizens for care in specialized facilities. Under the original blueprint, a 50-bed quarantine compound was to open in Laikipia, roughly 120 miles north of Nairobi and close to a US air base, with operations beginning on May 29. A second phase would have added isolation rooms and biocontainment units for people already infected.",
+    "The plan took shape against a worsening picture in the Democratic Republic of the Congo, where the outbreak is still spreading. Ebola passes between people through contact with the blood, vomit, stool or other fluids of someone who is sick or has died of the disease, which is why health workers wear full protective gear and contacts are watched for signs of illness. Early symptoms — fever, sore throat, muscle pain — resemble far more common infections, so cases are easily missed.",
+    "The most contested element was the site itself. Holding people on foreign soil instead of at home raises questions about a government's duty to its own citizens and about the burden a quarantine camp places on the host country. The Katiba Institute's petition turns that dispute into a question of Kenyan law, and it has already achieved its immediate aim: the compound is not opening on schedule.",
+    "What happens next is unsettled. The administration has not given up on finding another country willing to host the group, and officials are still working through the possibilities. The episode shows how narrow the options become when an outbreak outruns the systems built to contain it — and how a plan drawn up quickly can stall the moment it meets a court."
+  ],
+  "translations": [
+    "一项来自肯尼亚的法律挑战，已经叫停了美国的一项计划——至少目前如此：该计划原本要把接触过埃博拉病毒的人隔离在肯尼亚，而不是把他们接回国治疗。肯尼亚宪法权利倡导机构卡蒂巴研究所（Katiba Institute）于周四就该设施提交了请愿书。由于选址存疑，美方官员正试探其他愿意接收这些人的国家。",
+    "这一安排在早些时候被披露，打破了以往把本国公民接回国、在专门设施中救治的惯例。按照最初的方案，一座有50张床位的隔离营地将设在莱基皮亚（Laikipia），距内罗毕约120英里，靠近一处美军空军基地，并计划于5月29日开始运转。第二阶段还将增设隔离病房和生物防护单元，用于收治已经感染病毒的人。",
+    "该计划出台之际，刚果民主共和国的疫情形势正在恶化，那里的埃博拉疫情仍在蔓延。埃博拉通过接触病人或死者的血液、呕吐物、粪便等体液在人与人之间传播，因此医护人员要穿全套防护装备，接触者也要被观察是否出现症状。早期症状——发热、咽痛、肌肉酸痛——与常见得多的感染相似，病例很容易被漏掉。",
+    "最受争议的正是选址本身。把人安置在别国而非本国，会引发疑问：政府对本国公民负有何种责任，隔离营地又给东道国带来多大负担。卡蒂巴研究所的请愿把这一争议变成肯尼亚的法律问题，而它已经实现了眼前的目标：营地没有按计划开放。",
+    "接下来如何尚不确定。美国政府并未放弃寻找另一个愿意接收这批人的国家，官员们仍在逐一梳理可能的选择。这起事件表明，当疫情蔓延的速度超过防控体系时，可选的办法多么有限；也表明，一份匆忙拟定的计划，一旦上了法庭就可能停摆。"
+  ],
+  "vocab": [
+    {
+      "word": "quarantine",
+      "meaning": "隔离；隔离期"
+    },
+    {
+      "word": "repatriating",
+      "meaning": "遣返；把……送回本国"
+    },
+    {
+      "word": "petition",
+      "meaning": "请愿书；诉状"
+    },
+    {
+      "word": "compound",
+      "meaning": "营地；园区"
+    },
+    {
+      "word": "biocontainment",
+      "meaning": "生物防护；生物隔离"
+    },
+    {
+      "word": "outbreak",
+      "meaning": "疫情；暴发"
+    },
+    {
+      "word": "contested",
+      "meaning": "有争议的"
+    },
+    {
+      "word": "unsettled",
+      "meaning": "未定的；尚未解决的"
+    },
+    {
+      "word": "outruns",
+      "meaning": "超过；跑在……前面"
+    },
+    {
+      "word": "blueprint",
+      "meaning": "蓝图；详细方案"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/45",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 54.4,
+  "levelMethod": "readen-source-cefr"
+}

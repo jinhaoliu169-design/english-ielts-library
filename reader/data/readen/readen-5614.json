@@ -1,0 +1,84 @@
+{
+  "id": "readen-5614",
+  "readenId": "5614",
+  "title": "The First Foreign Astronaut Will Reach Tiangong — and Come Home on a Different Ship",
+  "titleZh": "天宫要来第一位外国航天员，而且回程换一艘船",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "神舟二十四号将搭载 1 名巴基斯坦载荷专家上天宫，完成短期在轨飞行后改乘仍对接在站的神舟二十三号返回，形成「交叉返回」。选拔始于 2025 年 2 月，两名巴方预备航天员均为空军战机机师。",
+  "originalSummary": "A Pakistani payload specialist will fly up on Shenzhou-24 and return on Shenzhou-23, which will still be docked — a “cross return” the station has not done before.",
+  "wordCount": 312,
+  "declaredWordCount": 312,
+  "complete": true,
+  "createdAt": "2026-11-07T04:31:25.013Z",
+  "paragraphs": [
+    "A Pakistani astronaut will fly to China's space station on Shenzhou-24 as a payload specialist, the country's human spaceflight agency said — the first time a foreign astronaut has joined a Chinese crewed mission.",
+    "The arrangement is unusual in one detail. The Pakistani specialist will fly up on Shenzhou-24 but come home on Shenzhou-23, which will still be docked. That means the station will see a “cross return”: the visitor and part of the older crew leave together, while the rest stay aboard. Shenzhou-24 is expected to launch from Jiuquan in late November, with the date set by the launch window.",
+    "The selection began in February 2025, when the two countries signed an agreement in Islamabad on choosing and training Pakistani astronauts. Two candidates emerged in April 2026 — Muhammad Zeeshan Ali and Khurram Daud, both fighter pilots in the Pakistan Air Force — and both went to China for training that included intensive Chinese language work, spacecraft systems, adaptation to weightlessness and centrifuge runs at high g.",
+    "Yang Liwei, China's first astronaut and now a deputy chief designer of the programme, said in October that both had performed very well and were training alongside Chinese crew members. One will fly; the other will serve as backup.",
+    "A payload specialist is not a pilot. The role covers operating, maintaining and repairing experiments and equipment aboard the station, running the science, and collecting and analysing the data. It does not include flying the spacecraft or operating the station itself — on this mission the Pakistani astronaut will concentrate on Pakistan's own experiments.",
+    "That division of labour is why the mission can work with a visitor at all. Handing a scientist a seat is a much smaller commitment than training a foreign pilot to fly the vehicle, and it is the usual path for space agencies opening their stations to partners: first the experiments, then the people who run them."
+  ],
+  "translations": [
+    "中国载人航天工程办公室宣布，一名巴基斯坦航天员将以载荷专家身份搭乘神舟二十四号前往中国空间站——这是首次有外国航天员加入中国的载人飞行任务。",
+    "这次安排在某个细节上并不寻常：这名巴基斯坦专家乘神舟二十四号上去，却乘仍然对接在站的神舟二十三号返回。这意味着空间站将出现一次「交叉返回」——来访者与部分老乘组一同离站，其余人继续驻留。神舟二十四号预计于 11 月底在酒泉发射，具体日期取决于发射窗口。",
+    "选拔始于 2025 年 2 月，两国在伊斯兰堡签署了关于选拔、训练巴基斯坦航天员并参与中国空间站飞行任务的合作协议。2026 年 4 月选出两名候选人——穆罕默德·齐尚·阿里与胡拉姆·达乌德，两人都是巴基斯坦空军战机机师——随后赴华训练，内容包括高强度的中文强化、航天器系统知识、微重力适应，以及离心机高过载耐受。",
+    "中国首飞航天员、现任载人航天工程副总设计师杨利伟在 10 月表示，两人训练表现「非常优异」，正与中国航天员一同配合训练。最终一人执行任务，另一人作为备份。",
+    "载荷专家不是驾驶员。这个角色负责操作、维护和修理站上的实验与设备，开展科学实验，并采集与分析数据；它不包括驾驶飞船或操作空间站平台本身——在这次任务中，巴基斯坦航天员将专注于巴方自己的实验。",
+    "这种分工正是「带一位访客」能够成立的原因。给一位科学家一个座位，比训练一名外国飞行员去驾驶飞船的承诺要小得多；而这也是各国航天机构向伙伴开放空间站的惯常路径：先是实验，然后是做实验的人。"
+  ],
+  "vocab": [
+    {
+      "word": "payload specialist",
+      "meaning": "载荷专家"
+    },
+    {
+      "word": "dock",
+      "meaning": "对接"
+    },
+    {
+      "word": "centrifuge",
+      "meaning": "离心机"
+    },
+    {
+      "word": "weightlessness",
+      "meaning": "失重"
+    },
+    {
+      "word": "backup",
+      "meaning": "备份"
+    },
+    {
+      "word": "crewed",
+      "meaning": "载人的"
+    },
+    {
+      "word": "launch window",
+      "meaning": "发射窗口"
+    },
+    {
+      "word": "adaptation",
+      "meaning": "适应"
+    },
+    {
+      "word": "division of labour",
+      "meaning": "分工"
+    },
+    {
+      "word": "commitment",
+      "meaning": "承诺；投入"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5614",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.8,
+  "levelMethod": "readen-source-cefr"
+}

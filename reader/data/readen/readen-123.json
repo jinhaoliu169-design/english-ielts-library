@@ -1,0 +1,84 @@
+{
+  "id": "readen-123",
+  "readenId": "123",
+  "title": "A Chinese Court Lets a Son Inherit the Right to Use His Late Mother's Number",
+  "titleZh": "法院准许儿子继承亡母手机号的使用权",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "黑龙江齐齐哈尔一名男子为继承亡母手机号起诉两位姐姐，法院以民事调解书确认其取得号码使用权。法官强调，继承人得到的只是服务合同项下的使用权，号码所有权仍归国家。",
+  "originalSummary": "A court in northeastern China has confirmed that a man may inherit the right to use his late mother's mobile number after the family failed to reach one sister. The judge stressed that only the right of use passes on, not the number itself or the accounts it unlocks.",
+  "wordCount": 520,
+  "declaredWordCount": 520,
+  "complete": true,
+  "createdAt": "2026-10-11T10:30:34.742Z",
+  "paragraphs": [
+    "A court in Qiqihar, in northeastern China's Heilongjiang province, has confirmed that a man may inherit the right to use his late mother's mobile phone number, settling a question that surfaces whenever a subscriber dies: whether a phone line is an asset that can be passed on with the rest of an estate. The number is not a collector's prize, the kind of sequence that sells for a premium. Mr Wen wanted it because of the broadband discount attached to his mother's plan, and because the line had become the key to much of his household's daily life.",
+    "His mother died in 2025, after the two had shared a home for years. Over that time the number had quietly become infrastructure. It was tied to her WeChat and Alipay accounts and to the family's broadband service, and it served as the contact point for much else besides. Keeping it would make ordinary life easier, Mr Wen reasoned, and it would preserve the discount the old plan carried.",
+    "Telecom operators do not simply hand a dead subscriber's line to a relative. The carrier asked for proof of inheritance rights, which is where the case turned awkward. Under Chinese law the right to use a phone number can pass to an heir, but it does not pass automatically: all lawful heirs must either agree unanimously among themselves or have a court settle the matter.",
+    "Mr Wen and his two sisters were all lawful heirs. Agreement, however, required reaching everyone, and one sister could not be contacted. With consensus out of reach, he took the only route left and sued, asking a court to confirm what the family could not work out privately. The outcome was not a trial verdict but a civil mediation document issued once the parties came to terms: the right to use the number goes to Mr Wen, while both sisters gave up their share of it voluntarily.",
+    "The judge was careful to define what had been decided. What passes to an heir is the right of use under the service contract with the carrier, together with the benefits that come with it — not the number itself, which remains state property. Nor does the document reach into the private agreements a phone number unlocks. If a platform's terms forbid a transfer or attach special conditions to an account, that falls outside the court's remit. The same holds for the value sitting behind a login: money in a WeChat wallet linked to the number, for instance, is not something the mediation document can dispose of.",
+    "The case is small, but it points at something larger. A mobile number is now bound to bank cards and online accounts and carries both data and economic value, which is why estates increasingly include one. A court can settle who controls the line; it cannot rewrite the contracts the line opens. For families, the practical lesson is narrow but useful: a phone number can be inherited, but only the right to use it, and only once the heirs agree or a judge decides — which is far easier to arrange before a death than after one."
+  ],
+  "translations": [
+    "黑龙江齐齐哈尔的一家法院确认，一名男子可以继承已故母亲手机号的使用权，这为一桩每逢用户离世便会出现的问题给出了答案：手机号码能否作为资产，随其他遗产一并传承。这个号码并非所谓靓号，不是那种能卖出溢价的连号；温先生想要它，一方面是因为母亲的套餐附带宽带优惠，另一方面是因为这个号码早已成为家中日常生活的关键。",
+    "温先生的母亲于2025年去世，此前母子二人多年共同生活。这些年里，这个号码悄然成了生活的基础设施：它绑定了母亲的微信和支付宝，也绑定了家里的宽带，还充当着许多其他事务的联系方式。温先生的想法是，保留这个号码能让日常生活更方便，也能保住老套餐带来的优惠。",
+    "运营商不会径自把一个已故用户的号码交给亲属。对方要求提供继承权证明，事情正是在这里卡住。依照法律，手机号码的使用权可以继承，但不会自动转移：全体法定继承人须协商一致，或者由法院作出裁判。",
+    "温先生与两个姐姐都是法定继承人。但协商需要联系到每一个人，而其中一位姐姐始终联系不上。既然无法取得一致，他只剩下一条路——起诉，请法院确认家人私下无法谈妥的事。结果不是判决，而是一份民事调解书：各方达成一致后，号码的使用权归温先生，两个姐姐则自愿放弃各自的份额。",
+    "法官对“确认了什么”作了严格界定。继承人取得的是与运营商所签服务合同项下的使用权及随之而来的权益，而不是号码本身——号码的所有权仍归国家。这份文书也不涉及号码所关联的第三方平台协议。若平台条款禁止转让，或对账户附加特殊条件，那不在法院的处理范围之内。登录名背后的价值同样如此：例如绑定该号码的微信钱包里的钱，并不在这份调解书的处置之列。",
+    "案子不大，指向的问题却不小。手机号如今绑定着银行卡和各类线上账户，既有数据价值也有经济价值，遗产中因此越来越多地出现它的身影。法院可以确定号码由谁掌控，却无法改写号码所开启的那些合同。对普通家庭来说，可操作的启示不多但有用：手机号可以继承，但继承的只是使用权；而且须经继承人协商一致或由法院裁判——这件事在生前安排，远比身后补救容易。"
+  ],
+  "vocab": [
+    {
+      "word": "estate",
+      "meaning": "遗产"
+    },
+    {
+      "word": "premium",
+      "meaning": "溢价；加价"
+    },
+    {
+      "word": "asset",
+      "meaning": "资产；财产"
+    },
+    {
+      "word": "infrastructure",
+      "meaning": "基础设施（此处喻指生活中不可或缺的系统）"
+    },
+    {
+      "word": "subscriber",
+      "meaning": "用户；订户"
+    },
+    {
+      "word": "consensus",
+      "meaning": "共识；一致意见"
+    },
+    {
+      "word": "mediation",
+      "meaning": "调解"
+    },
+    {
+      "word": "voluntarily",
+      "meaning": "自愿地"
+    },
+    {
+      "word": "remit",
+      "meaning": "职权范围；处理范围"
+    },
+    {
+      "word": "dispose of",
+      "meaning": "处置；处理"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/123",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 37.1,
+  "levelMethod": "readen-source-cefr"
+}

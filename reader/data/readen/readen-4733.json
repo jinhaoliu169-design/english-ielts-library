@@ -1,0 +1,33 @@
+{
+  "id": "readen-4733",
+  "readenId": "4733",
+  "title": "Wolves Threaten Santa's Reindeer in Finland",
+  "titleZh": "",
+  "level": "A2",
+  "levelZh": "A2",
+  "topic": "环境",
+  "source": "Breaking News English",
+  "reference": "Breaking News English",
+  "sourceUrl": "",
+  "sourceHome": "https://breakingnewsenglish.com/",
+  "summary": "芬兰拉普兰地区的驯鹿因帮助圣诞老人送礼物而闻名，但近年来狼群数量增加导致驯鹿被大量捕杀，驯鹿主人认为乌克兰战争导致俄罗斯猎人减少是主要原因。",
+  "originalSummary": "芬兰拉普兰地区的驯鹿因帮助圣诞老人送礼物而闻名，但近年来狼群数量增加导致驯鹿被大量捕杀，驯鹿主人认为乌克兰战争导致俄罗斯猎人减少是主要原因。",
+  "wordCount": 191,
+  "declaredWordCount": 193,
+  "complete": true,
+  "createdAt": "2026-02-24T04:00:00.000Z",
+  "paragraphs": [
+    "Reindeer in Lapland, Finland, are famous worldwide. That's because they help Santa Claus to deliver presents to children all over the world. However, the animals are in danger. Reindeer owners report that increasing numbers of reindeer are being killed by wolves. A reindeer association said wolves killed around 1,950 reindeer this year. That is a 70 per cent increase from last year.",
+    "Juha Kujala, a reindeer owner, is worried about his animals. He said there has been a sudden increase in the number of wolves in Finland. This has upset the natural balance between reindeer and wolves. Mr Kujala joked to reporters about his animals, even though he is worried. He said: \"These are Santa's reindeer. We are really lucky because Santa needs them for only one day of the year, so we can fly them for the other 364 days.\"",
+    "Many owners believe the Ukraine War is the reason why there are more wolves. They say that hunters in Russia have gone to fight in Ukraine. This means more wolves are crossing the border between Russia and Finland. Kujala said: \"It's worse since the Ukraine War started.…There's nobody left hunting the wolves.\""
+  ],
+  "translations": [],
+  "vocab": [],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/4733",
+  "levelScore": 10,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "readen-5851",
+  "readenId": "5851",
+  "title": "The Sense Robots Cannot See: Ant Open-Sources a Touch Model",
+  "titleZh": "机器人摸不到手感，蚂蚁开源了一个触觉模型",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "蚂蚁灵波开源触觉基础模型 LingBot-Touch：基于近 5000 小时真实触觉数据、覆盖磁/视/压阻三类传感，把不同信号转成统一触觉表征。26 项真机测试中，四种动作模型成功率提升 14–26 个百分点；拧瓶盖任务从 62.5%（原始信号）提升到 90%。",
+  "originalSummary": "Trained on 5,000 hours of contact data across three sensor types, LingBot-Touch turns raw touch into something any action model can use — and lifted success by 14–26 points.",
+  "wordCount": 395,
+  "declaredWordCount": 395,
+  "complete": true,
+  "createdAt": "2026-11-10T04:31:48.911Z",
+  "paragraphs": [
+    "Ant Lingbo, a robotics unit of Ant Group, has open-sourced a tactile foundation model called LingBot-Touch, aimed at the part of robot manipulation that cameras cannot see.",
+    "The motivation is easy to state. A robot that can see where a bottle cap is can line its fingers up with it. Once it starts turning, two different things may be happening — the cap is coming loose, or the fingertips are slipping along the cap — and in the video feed they look nearly identical. What separates them is contact force, contact point, and how those change over time. That information is usually hidden by the fingers themselves.",
+    "The team pretrained on about 5,000 hours of real tactile data from three sensor families: magnetic, optical and piezoresistive. The same touch produces quite different raw signals across them, which is the central engineering problem. A model that understands only one cannot reuse what it learned when the hardware changes.",
+    "The approach is to remove that dependence. Each sensing principle gets its own encoder; contact points from different layouts are mapped into a shared fingertip coordinate space; a shared model then learns contact position, force and how they evolve, and outputs what the team calls tactile tokens — a representation any action model can consume. Data from human-worn tactile gloves and from teleoperated hands can be trained together.",
+    "Tests ran on two dexterous hands, Sharpa Wave and XHand, across 26 real-robot tasks including page turning, cap unscrewing and identifying mahjong tiles. Adding the representation lifted average success by roughly 14 to 26 percentage points across four different action models.",
+    "The clearest single number comes from the cap task with Sharpa Wave: 56.25% success without touch, 62.5% when raw sensor signals were fed in directly, and 90% with the LingBot-Touch representation. The middle figure is the interesting one — a raw signal is not useless, but it is not yet knowledge.",
+    "Cross-hardware transfer got its own test. XHand uses a magnetic sensor model that was absent from the pretraining data; the model's magnetic experience came entirely from glove data. With LingBot-Touch frozen and only the action model trained on XHand demonstrations, the capability still carried over.",
+    "Two sizes are released. All 26 tests used a 5.3-million-parameter Tiny version, which adds roughly 0.13% to 0.16% of parameters to the action model it plugs into. A larger Small version kept improving as pretraining data approached 5,000 hours, which suggests the ceiling here has not been reached."
+  ],
+  "translations": [
+    "蚂蚁集团旗下的机器人团队蚂蚁灵波，开源了一个名为 LingBot-Touch 的触觉基础模型，瞄准的是机器人操作中摄像头看不见的那一部分。",
+    "动机很容易说明。能看见瓶盖在哪的机器人，可以把手指对准它。可一旦开始转动，可能有两种情况同时存在——瓶盖正在松脱，或者指腹正沿着盖壁打滑——而在视频画面里它们看起来几乎一样。区分它们的是接触力、接触位置，以及这些量随时间的变化。而这些信息通常被手指自己挡住了。",
+    "团队用约 5000 小时的真实触觉数据做了预训练，数据来自磁触觉、视触觉与压阻式三类传感器。同一次接触，在这三类传感器上产生的原始信号差别很大，这就是核心的工程难题。只理解其中一种的模型，一旦硬件更换，学过的东西就用不上了。",
+    "他们的做法是摆脱这种依赖。每种传感原理配一个独立编码入口；不同布局的触点被映射进统一的指尖坐标空间；再让共享模型学习接触位置、受力及其演变，输出团队所称的「触觉 Token」——一种任何动作模型都能使用的表征。人戴触觉手套采集的数据与遥操作灵巧手的数据可以一起训练。",
+    "测试在两款灵巧手上进行——Sharpa Wave 与 XHand——覆盖翻书页、拧瓶盖、辨识麻将牌等 26 项真机任务。接入这一表征后，四种不同动作模型的平均成功率提升了约 14 至 26 个百分点。",
+    "最清楚的一个数字来自 Sharpa Wave 的拧瓶盖任务：不用触觉时成功率 56.25%，直接接入传感器原始信号时为 62.5%，用上 LingBot-Touch 表征后达到 90%。中间那个数字最值得注意——原始信号并非无用，但它还不是知识。",
+    "跨硬件迁移单独做了验证。XHand 使用的磁触觉传感器型号并不在预训练数据中，模型的磁触觉经验全部来自手套数据。在冻结 LingBot-Touch 参数、只用 XHand 的示范训练动作模型的情况下，这项能力依然迁移过去了。",
+    "模型发布了两个规格。26 项测试全部使用约 530 万参数的 Tiny 版本，它给所接入的动作模型带来的参数增量仅约 0.13% 至 0.16%。更大的 Small 版本在预训练数据接近 5000 小时时仍在持续变好，说明这里的天花板还没到。"
+  ],
+  "vocab": [
+    {
+      "word": "tactile",
+      "meaning": "触觉的"
+    },
+    {
+      "word": "piezoresistive",
+      "meaning": "压阻式的"
+    },
+    {
+      "word": "dexterous",
+      "meaning": "灵巧的"
+    },
+    {
+      "word": "slip",
+      "meaning": "打滑"
+    },
+    {
+      "word": "representation",
+      "meaning": "表征"
+    },
+    {
+      "word": "encoder",
+      "meaning": "编码器"
+    },
+    {
+      "word": "token",
+      "meaning": "（数据）Token"
+    },
+    {
+      "word": "transfer",
+      "meaning": "迁移"
+    },
+    {
+      "word": "parameter",
+      "meaning": "参数"
+    },
+    {
+      "word": "ceiling",
+      "meaning": "天花板；上限"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5851",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.7,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "readen-5999",
+  "readenId": "5999",
+  "title": "The folly of just-in-time supply chains | Letters",
+  "titleZh": "准时制供应链的谬误 | 读者来信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "社会",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/society/2026/nov/13/the-folly-of-just-in-time-supply-chains",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信：Hannah Walker 表示，那些以效率之名把开支压到最低的系统，最终可能反而更无力实现其真正目的",
+  "originalSummary": "Letters: Hannah Walker says systems designed to minimise expenditure in the name of efficiency can end up less capable of fulfilling their actual purpose",
+  "wordCount": 244,
+  "declaredWordCount": 254,
+  "complete": true,
+  "createdAt": "2026-11-13T17:52:48.000Z",
+  "paragraphs": [
+    "The article by Steven Strogatz and Alex Townsend on the dangers of excessive optimisation identifies a problem extending far beyond mathematics and artificial intelligence (The efficiency trap: why optimising everything can backfire, badly, 8 November).",
+    "The widespread adoption of just-in-time supply chains illustrates it perfectly. By eliminating inventories and spare capacity, businesses reduced costs and improved efficiency, but frequently transferred those savings into risks that remained invisible until something went wrong. The disruption of global manufacturing during the pandemic exposed the consequences.",
+    "The same thinking has shaped public services and national defence. Hospital beds, experienced staff, strategic stockpiles and redundant infrastructure can all appear wasteful when measured against immediate demand. Yet their value lies precisely in their availability when circumstances cease to be normal.",
+    "Europe’s dependence on American military capabilities provides a particularly troubling example. What appeared financially efficient in peacetime has created strategic vulnerabilities as the reliability of US commitments comes into question.",
+    "The fundamental error is not optimisation itself, but optimising the wrong objective. A system designed to minimise expenditure may succeed brilliantly at doing so while becoming progressively less capable of fulfilling its actual purpose. Resilience is not inefficiency. It is a form of insurance. Like all insurance, the value only becomes apparent when it is needed – usually in a crisis. Hannah Walker Wymondham, Leicestershire",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "Steven Strogatz 与 Alex Townsend 关于过度优化之害的文章，指出了一个远远超出数学和人工智能领域的问题（《效率陷阱：为什么把一切都优化反而可能严重反噬》，11 月 8 日）。",
+    "准时制供应链的普遍采用就是绝佳的例证。通过消除库存和冗余产能，企业降低了成本、提高了效率，但往往把这些节省转化成了风险——这些风险直到出事之前一直看不见。疫情期间全球制造业的停摆暴露了其后果。",
+    "同样的思路也塑造了公共服务和国防。医院床位、经验丰富的员工、战略储备和冗余基础设施，若以眼前需求来衡量，都可能显得浪费。然而它们的价值恰恰在于：当情况不再正常时，它们依然可用。",
+    "欧洲对美国军事能力的依赖就是一个尤其令人不安的例子。和平年代看似在财政上高效的做法，随着美国承诺的可靠性受到质疑，已经造成了战略上的脆弱。",
+    "根本的错误不在优化本身，而在于优化了错误的目标。一个以把开支压到最低为设计目标的系统，也许能极其出色地做到这一点，同时却越来越无力实现自己真正的目的。韧性不等于低效，它是一种保险。和所有保险一样，它的价值只有在需要时才显现出来——而通常是在危机之中。Hannah Walker，Wymondham，Leicestershire",
+    "• 对今天在《卫报》上读到的内容有看法吗？请把你的来信电邮给我们，我们会考虑将其刊发在读者来信栏目。"
+  ],
+  "vocab": [
+    {
+      "word": "excessive",
+      "meaning": "过度的"
+    },
+    {
+      "word": "adoption",
+      "meaning": "采用"
+    },
+    {
+      "word": "inventory",
+      "meaning": "库存"
+    },
+    {
+      "word": "stockpile",
+      "meaning": "储备"
+    },
+    {
+      "word": "redundant",
+      "meaning": "多余的"
+    },
+    {
+      "word": "vulnerability",
+      "meaning": "脆弱性"
+    },
+    {
+      "word": "expenditure",
+      "meaning": "支出"
+    },
+    {
+      "word": "resilience",
+      "meaning": "韧性"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/society/2026/nov/13/the-folly-of-just-in-time-supply-chains",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5999",
+  "levelScore": 83.8,
+  "levelMethod": "readen-source-cefr"
+}

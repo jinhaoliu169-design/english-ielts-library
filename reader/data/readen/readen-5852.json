@@ -1,0 +1,84 @@
+{
+  "id": "readen-5852",
+  "readenId": "5852",
+  "title": "F1 Wants a Twelfth Team, and Would Like It to Be Chinese",
+  "titleZh": "F1 想要第十二支车队，而且希望它来自中国",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "FIA 已与比亚迪、吉利就第 12 支 F1 车队展开谈判。主席苏拉耶姆称更希望中国厂商加入，但强调技术规则不会为中国车重写，且新队必须带来竞技与商业价值；他曾建议比亚迪收购现有车队，被拒。",
+  "originalSummary": "The FIA has talked to BYD and Geely. BYD reportedly turned down buying an existing team — it wants to build its own, which is the expensive way.",
+  "wordCount": 283,
+  "declaredWordCount": 283,
+  "complete": true,
+  "createdAt": "2026-11-10T04:31:49.146Z",
+  "paragraphs": [
+    "Formula One's governing body has held talks with BYD and Geely about becoming the sport's twelfth team, according to the FIA's president — though no formal process to expand the grid exists yet.",
+    "Mohammed Ben Sulayem said at the Madrid economic forum that he would prefer a Chinese manufacturer as the next entrant, and that he has met several. “One of them is BYD, and another is Geely,” he said. Any of them, he added, would first have to present a credible project.",
+    "This season the grid grew to eleven teams, with Cadillac joining and Audi arriving through its purchase of Sauber. There is no equivalent route open for a twelfth, so a new entrant would need the FIA to open another expression-of-interest round — which Ben Sulayem says he would do if the intent were serious enough.",
+    "One detail is revealing. He suggested BYD buy an existing team rather than build one from nothing, which is how Audi came in and by far the cheaper path. BYD declined; it wants its own team.",
+    "Two limits were set out plainly. The technical regulations will not be rewritten to suit a Chinese car, despite China's lead in electric vehicle technology; and the twelfth team must add value competitively and commercially, not merely exist. Ben Sulayem's case for China is straightforward — an automotive industry, a technology sector, a grand prix already on the calendar, and closer ties to Asian fans.",
+    "Whether a manufacturer actually arrives will depend on something less quotable than national ambition: whether the business case closes. Building a team from nothing costs hundreds of millions before it scores a point, and the sport's cost cap limits annual spending rather than the price of entry."
+  ],
+  "translations": [
+    "据国际汽联主席透露，F1 的管理机构已与比亚迪和吉利就成为第 12 支车队一事进行过商谈——不过目前还没有正式启动扩军程序。",
+    "穆罕默德·本·苏拉耶姆在马德里经济论坛上表示，他更希望下一支新车队来自中国厂商，而且他已经见过几家。「其中一家是比亚迪，另一家是吉利。」他说。他补充道，任何一家都得先拿出一个可信的方案。",
+    "本赛季车队数量增至 11 支，凯迪拉克加入，奥迪则通过收购索伯进场。第 12 支车队没有现成的通道，新加入者需要国际汽联再次开启意向表达程序——本·苏拉耶姆说，如果意愿足够强烈，他会这么做。",
+    "有个细节很说明问题。他建议比亚迪收购一支现有车队，而不是从零组建——奥迪就是这么进来的，也是便宜得多的路径。比亚迪拒绝了，它想要自己的车队。",
+    "两条限制说得很直接。尽管中国在电动车技术上领先，技术规则不会为中国车改写；第 12 支车队必须在竞技和商业上都带来价值，而不只是存在。本·苏拉耶姆为中国说话的理由也很直白——这里有汽车产业、有科技行业、赛历上已有一站大奖赛，还能拉近与亚洲车迷的距离。",
+    "至于厂商最终会不会来，取决于一件没那么适合引用的事：商业账能不能算平。从零建一支车队，在拿到第一个积分之前就要花掉数亿美元；而这项运动的预算帽限制的是年度开支，不是入场价格。"
+  ],
+  "vocab": [
+    {
+      "word": "governing body",
+      "meaning": "管理机构"
+    },
+    {
+      "word": "grid",
+      "meaning": "（发车）阵容；车队阵容"
+    },
+    {
+      "word": "entrant",
+      "meaning": "参赛者"
+    },
+    {
+      "word": "expression of interest",
+      "meaning": "意向表达"
+    },
+    {
+      "word": "regulations",
+      "meaning": "技术规则"
+    },
+    {
+      "word": "cost cap",
+      "meaning": "预算帽"
+    },
+    {
+      "word": "from scratch",
+      "meaning": "从零开始"
+    },
+    {
+      "word": "credible",
+      "meaning": "可信的"
+    },
+    {
+      "word": "commercially",
+      "meaning": "在商业上"
+    },
+    {
+      "word": "intent",
+      "meaning": "意愿"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5852",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 47.8,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-5563",
+  "readenId": "5563",
+  "title": "The Health Rumours That China's Regulator Has Listed for Removal",
+  "titleZh": "网信办列了张清单：哪些健康谣言最该管",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "政治",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中央网信办部署为期两个月的「清朗·整治科普健康类网络谣言」专项行动，重点整治四类问题：把普通食品包装成神药、夸大副作用制造恐慌、以「辟谣」之名下极端论断、借古法养生传播伪科学，并整治冒充专业人士的账号。",
+  "originalSummary": "A two-month campaign targets supplements sold as cures, claims that blood-pressure pills brittle the vessels, and the debunking voice that tells readers to skip treatment.",
+  "wordCount": 302,
+  "declaredWordCount": 302,
+  "complete": true,
+  "createdAt": "2026-11-06T10:32:45.153Z",
+  "paragraphs": [
+    "China's internet regulator has launched a two-month campaign against health misinformation, and its list of targets reads like a catalogue of the genre: supplements sold as miracle cures, blood-pressure medicine that supposedly makes blood vessels brittle, and the claim that reheating MSG makes it toxic.",
+    "The Cyberspace Administration of China named four categories. The first is commerce dressed as science — ordinary food and health products repackaged as “miracle drugs”, folk remedies that cure everything, and pseudo-science that turns body anxiety into a product, such as the widely shared claim that berberine is a weight-loss drug.",
+    "The second is fear. Exaggerated side effects, lurid headlines and assertions that blood donation damages the body or that crystallised honey is unsafe — claims that are either unsupported or lifted out of context, and whose function is to alarm.",
+    "The third is the debunking voice itself: posts promising to reveal “what doctors won't tell you”, declaring an entire category of food a waste of money, or insisting a routine test is pointless. Claims that extreme can end with readers diagnosing themselves and skipping treatment, which is where the real harm sits.",
+    "The fourth is tradition used as a shield — “ancient methods” of wellness and childcare, arguments that Chinese people do not need protein, and concepts such as “quantum empowerment” that dress superstition in technical language.",
+    "A parallel set of targets concerns who is speaking. The campaign covers people posing as medical professionals, retirees still trading on a former hospital and title, invented credentials such as “national first-class nutritionist”, and staged photographs in consulting rooms meant to look like clinical practice.",
+    "Two months of enforcement will not remove any of this. What the list does show is that the genre has a shape: it borrows the authority of medicine, sells certainty, and treats the body as a market."
+  ],
+  "translations": [
+    "中国互联网监管机构启动了一场为期两个月的健康谣言专项整治，其清单读起来就像这类内容的目录：把保健品当神药卖、声称降压药会让血管变脆，以及「味精加热有毒」。",
+    "中央网信办列出了四类问题。第一类是把生意包装成科学——普通食品与保健品被重新包装成「神药」、号称包治百病的偏方，以及把身体焦虑变成商品的伪科普，比如流传甚广的「黄连素是减肥神药」。",
+    "第二类是制造恐惧。夸大副作用、耸动的标题，以及「献血伤身」「蜂蜜结晶不能吃」这类说法——它们要么没有依据，要么是断章取义，作用就是让人慌张。",
+    "第三类是「辟谣」这个声音本身：承诺揭露「医生不会告诉你的」、断言某一类食物全是智商税、坚称某项常规检查毫无必要。极端到这种程度的说法，最后可能让读者自我诊断、放弃就医，真正的伤害就在这里。",
+    "第四类是把传统当护身符——「古法」养生与育儿、中国人不需要蛋白质之类的论调，以及用技术语言给迷信包装的「量子赋能」等概念。",
+    "另一组整治对象是「谁在说话」：冒充医疗专业人士的人、仍沿用原医院与职务的离职人员、编造「国家一级营养师」之类头衔的人，以及在诊室里摆拍、装成临床场景的账号。",
+    "两个月的执法不会让这些东西消失。但这份清单至少说明这类内容有形状：它借用医学的权威，贩卖确定性，把身体当作市场。"
+  ],
+  "vocab": [
+    {
+      "word": "misinformation",
+      "meaning": "错误信息；谣言"
+    },
+    {
+      "word": "cure",
+      "meaning": "疗法；解药"
+    },
+    {
+      "word": "supplement",
+      "meaning": "保健品；补充剂"
+    },
+    {
+      "word": "brittle",
+      "meaning": "脆的；易碎的"
+    },
+    {
+      "word": "lurid",
+      "meaning": "耸动的；骇人的"
+    },
+    {
+      "word": "debunk",
+      "meaning": "辟谣；揭穿"
+    },
+    {
+      "word": "credential",
+      "meaning": "资历；头衔"
+    },
+    {
+      "word": "superstition",
+      "meaning": "迷信"
+    },
+    {
+      "word": "enforcement",
+      "meaning": "执法；执行"
+    },
+    {
+      "word": "out of context",
+      "meaning": "断章取义"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5563",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 74.2,
+  "levelMethod": "readen-source-cefr"
+}

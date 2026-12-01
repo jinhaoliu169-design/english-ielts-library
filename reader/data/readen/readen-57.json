@@ -1,0 +1,82 @@
+{
+  "id": "readen-57",
+  "readenId": "57",
+  "title": "New Glenn's First Stage Destroyed in Pad Explosion During Static Fire",
+  "titleZh": "新格伦火箭首级在发射台静态点火中炸毁",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "周四傍晚，蓝色起源的新格伦火箭在佛罗里达发射台做静态点火测试时爆炸，首级在火球中被毁。这次测试原本是为下一次飞行做准备。",
+  "originalSummary": "Blue Origin's New Glenn rocket exploded during a static-fire test on its Florida pad on Thursday evening, destroying the first stage in a fireball above the site. The test had been meant to clear the vehicle for its next mission.",
+  "wordCount": 328,
+  "declaredWordCount": 328,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.717Z",
+  "paragraphs": [
+    "Blue Origin lost the first stage of its New Glenn rocket on Thursday evening when the vehicle exploded during a ground test on its Florida launch pad, an accident that turned a routine engine check into a fireball above Launch Complex 36A. The booster, loaded with methane, came apart moments after ignition, and the test meant to clear the rocket for its next mission instead ended its campaign on the pad.",
+    "The procedure is a static fire. The rocket is clamped to the pad, its tanks are loaded, and the engines are lit while the vehicle is held in place; nothing is supposed to leave the ground. That is what makes a failure at this stage so costly. The hardware sits inside a dense web of plumbing, tanks and control equipment, all of it arranged around the vehicle and all of it close enough to take damage.",
+    "Footage of the accident spread within minutes. A livestream run by a spaceflight news outlet showed the booster disappearing into a rolling mass of flame and smoke, with debris rising above the pad. The sequence was over in seconds, and the smoke kept climbing long after the rocket had gone.",
+    "It may be the most violent rocket explosion since 1969, when the Soviet Union's N1 moon rocket came apart in a launch attempt. That failure has served ever since as the benchmark for an accident of this magnitude. New Glenn is a heavy-lift vehicle with a role in NASA's Artemis program, and losing a first stage on the ground is a different kind of loss from losing one in flight.",
+    "What failed after ignition is not yet clear, and the answer will shape the company's schedule. A launch pad is not easily replaced: propellant lines, storage tanks and instruments are calibrated to a single vehicle and sit exactly where the blast occurred. Every test and flight assigned to 36A now waits on how quickly the site can be put back into service."
+  ],
+  "translations": [
+    "周四傍晚，蓝色起源的新格伦火箭在佛罗里达的发射台上做地面测试时爆炸，首级被毁；这场事故把例行的发动机检查变成了一团冲上 36A 发射综合体的火球。这枚加注甲烷的助推器在点火后不久解体，原本要为下一次任务放行的测试，最终让这枚火箭止步于发射台。",
+    "这项流程叫静态点火。火箭被固定在发射台上，贮箱完成加注，发动机点火，而箭体始终被压住——按设计，不该有任何东西离开地面。也正因为如此，这一阶段出事的代价格外高昂。火箭周围是密集的管路、贮箱与控制设备，它们都紧贴箭体布置，近到足以被爆炸波及。",
+    "事故视频几分钟内就传开了。一家航天新闻媒体的直播画面中，助推器被翻滚的火焰与浓烟吞没，碎片升到发射台上方。整个过程只持续了几秒，而火箭消失之后，烟柱仍在不断升高。",
+    "这可能是自 1969 年以来最猛烈的一次火箭爆炸，当年苏联的 N1 登月火箭在一次发射尝试中解体。此后，那场失败一直是同类规模事故的参照。新格伦是一枚重型运载火箭，在 NASA 的阿耳忒弥斯计划中占有一席之地；而在地面上损失一枚一级火箭，与在飞行中损失，是两种不同的损失。",
+    "点火之后究竟哪里出了故障，目前还不清楚，而答案将决定公司的日程。发射台并不容易替换：推进剂管线、储罐与仪器都是按特定一枚火箭校准的，位置又恰好是爆炸发生之处。如今，所有排给 36A 的测试与飞行，都要看这座场地多快能重新投入使用。"
+  ],
+  "vocab": [
+    {
+      "word": "static fire",
+      "meaning": "静态点火（试验）"
+    },
+    {
+      "word": "ignition",
+      "meaning": "点火；着火"
+    },
+    {
+      "word": "methane",
+      "meaning": "甲烷；沼气"
+    },
+    {
+      "word": "fireball",
+      "meaning": "火球"
+    },
+    {
+      "word": "clamped",
+      "meaning": "被夹紧；被固定"
+    },
+    {
+      "word": "plumbing",
+      "meaning": "管路系统"
+    },
+    {
+      "word": "heavy-lift",
+      "meaning": "重型的；大载荷的"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准；参照标准"
+    },
+    {
+      "word": "magnitude",
+      "meaning": "规模；量级"
+    },
+    {
+      "word": "propellant",
+      "meaning": "推进剂"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/57",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 47.5,
+  "levelMethod": "readen-source-cefr"
+}

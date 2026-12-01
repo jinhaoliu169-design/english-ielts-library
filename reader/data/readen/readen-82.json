@@ -1,0 +1,84 @@
+{
+  "id": "readen-82",
+  "readenId": "82",
+  "title": "A Crocodile That Was Never There: Singapore Man Charged Over AI Image",
+  "titleZh": "水库里从未有过的鳄鱼：新加坡男子因AI合成图被控",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "新加坡一名男子用谷歌 Gemini 生成水库出现鳄鱼的假图，引来官方搜湖，随后又删除相关记录；他因传播虚假信息和妨碍司法公正被控，最高可判十年监禁并罚款 1 万新元。",
+  "originalSummary": "A Singapore man faces up to ten years in prison and a S$10,000 fine after using Google's Gemini app to create a fake crocodile sighting in a reservoir, which sent officers searching the water and left him accused of destroying the evidence.",
+  "wordCount": 391,
+  "declaredWordCount": 391,
+  "complete": true,
+  "createdAt": "2026-09-30T20:29:39.223Z",
+  "paragraphs": [
+    "An image of a crocodile gliding through the water of a Singapore reservoir looked convincing enough to set off a real search. It had been invented with a chatbot, and the man who made it faces up to ten years in prison and a fine of S$10,000 after being charged over the picture, and over what he did to the evidence afterwards.",
+    "The case against Ye Lin traces back to the afternoon of 20 August, when he used Google's Gemini app to generate the crocodile image and sent it to a colleague, Min Min Oo. What began as a message between two people did not stay that way for long. Such tools turn a short written request into a realistic-looking scene in seconds, and the output is hard to distinguish from a photograph at a glance. Like any sufficiently alarming picture, it was passed along, spreading across the internet until it reached Singapore's national water agency, PUB.",
+    "PUB, which oversees the country's reservoirs, began fielding reports that a crocodile had been spotted at Pandan Reservoir. It called in the National Parks Board to search the water, and it warned the public to stay out of the reservoir and avoid any water activities nearby.",
+    "By 21 August the agency had concluded that the picture was fabricated and referred the matter to the police. The same day, according to the charges, Ye Lin opened his phone and deleted the crocodile image, together with the Gemini app's log of the session that produced it.",
+    "He now faces two counts: communicating false information, and intentionally destroying the material in order to obstruct the course of justice. The second charge matters because deleting a file can frustrate an investigation even when the act it relates to is minor. Investigators can only test a claim if the material behind it still exists, which is why the deletion is treated as a separate offence rather than an afterthought. Singapore's police said they take a zero-tolerance approach towards anyone who spreads false information.",
+    "Ye Lin is due back in court on 10 November. A conviction on both counts could bring the maximum decade-long sentence and the fine. For the authorities, the harm lies less in a crocodile that was never there than in the search teams and public warnings that a fabricated image drew into a place where nothing had gone wrong."
+  ],
+  "translations": [
+    "一张鳄鱼在新加坡水库水面游弋的图片看上去足够逼真，以至于引发了一场真实的搜寻。这张图是用聊天机器人生成的，而制作它的男子如今面临最高十年监禁和 1 万新元罚款——他不仅因这张图片被起诉，也因事后对证据的处理被起诉。",
+    "对 Ye Lin 的指控要追溯到 8 月 20 日下午，当时他用谷歌 Gemini 应用生成这张鳄鱼图片，并发给同事 Min Min Oo。起初它只是两个人之间的一条消息，但并没有停在这个范围里。这类工具能在几秒钟内把一句简短的文字要求变成看似真实的场景，生成结果乍看之下与照片很难分辨。和任何足够骇人的图片一样，它被不断转发，在互联网上扩散，最终传到新加坡国家水务机构 PUB 那里。",
+    "PUB 负责管理该国的水库，它开始接连收到报告，称在班丹蓄水池发现了鳄鱼。该机构请国家公园局下水搜寻，并提醒公众不要进入这座蓄水池，也不要在附近进行任何水上活动。",
+    "到 8 月 21 日，该机构已认定这张图片是伪造的，并将此事移交警方。根据控状，同一天，Ye Lin 打开手机，删除了那张鳄鱼图片，以及 Gemini 应用中生成该图的操作记录。",
+    "他目前面临两项控状：传播虚假信息，以及为妨碍司法公正而故意销毁相关材料。第二项控状之所以重要，是因为即使所涉事情本身并不严重，删除文件也可能阻碍调查。调查人员只有在该说法背后的材料仍然存在时才能加以核实，这也是删除行为被单列一项罪名、而非无关紧要的后续动作的原因。新加坡警方表示，他们对任何传播虚假信息的人采取零容忍态度。",
+    "Ye Lin 将于 11 月 10 日再次出庭。若两项控状均成立，他可能被判最高十年监禁并处以罚款。对当局而言，真正的危害并不在于那头从未存在过的鳄鱼，而在于一张伪造的图片把搜寻队伍和公众警示引向了一个其实什么都没发生的地方。"
+  ],
+  "vocab": [
+    {
+      "word": "fabricated",
+      "meaning": "伪造的；捏造的"
+    },
+    {
+      "word": "fielding",
+      "meaning": "收到并处理（大量来电、投诉、报告等）"
+    },
+    {
+      "word": "spotted",
+      "meaning": "被发现；被看见"
+    },
+    {
+      "word": "oversees",
+      "meaning": "负责管理；主管"
+    },
+    {
+      "word": "referred",
+      "meaning": "移交；转交"
+    },
+    {
+      "word": "obstruct",
+      "meaning": "阻碍；妨碍"
+    },
+    {
+      "word": "frustrate",
+      "meaning": "使受挫；阻挠"
+    },
+    {
+      "word": "zero-tolerance",
+      "meaning": "零容忍"
+    },
+    {
+      "word": "conviction",
+      "meaning": "定罪；判罪"
+    },
+    {
+      "word": "counts",
+      "meaning": "（起诉的）罪状；罪名"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/82",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 46.1,
+  "levelMethod": "readen-source-cefr"
+}

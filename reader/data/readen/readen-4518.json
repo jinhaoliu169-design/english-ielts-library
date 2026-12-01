@@ -1,0 +1,86 @@
+{
+  "id": "readen-4518",
+  "readenId": "4518",
+  "title": "Lenovo's Fingerprint USB Drive Promised AES-256. Inside Was an Unencrypted SD Card",
+  "titleZh": "联想指纹U盘自称AES-256加密，拆开只有一张未加密SD卡",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "研究人员拆开联想 ThinkPlus FU100 指纹U盘后发现，内部只是一张未加密的 SD 卡，所谓 AES-256 硬件加密并不存在。联想对这款U盘与 TSD303 移动固态硬盘给出的修复均不彻底，相关漏洞已生成三个 CVE 编号。",
+  "originalSummary": "A teardown of Lenovo's ThinkPlus FU100 found none of the advertised AES-256 hardware encryption: the shell holds an ordinary SD card that stores files in plaintext. Fixes for that drive and a sibling SSD both left gaps, and three CVE identifiers are now public.",
+  "wordCount": 513,
+  "declaredWordCount": 513,
+  "complete": true,
+  "createdAt": "2026-11-01T04:31:01.773Z",
+  "paragraphs": [
+    "A teardown of Lenovo's ThinkPlus FU100, a USB flash drive that opens with a fingerprint, has found no trace of the AES-256 hardware encryption the product was sold on. Inside the shell sits an ordinary SD card, its contents stored in plaintext. The fingerprint sensor turns out to do nothing more than switch the drive's connection to the host computer on and off; the files on the card stay readable to anyone who takes it out.",
+    "Xusheng Li, the researcher behind the analysis, reported the problem to Lenovo in August 2025. The response came in stages. First the company covered the SD card in a layer of epoxy resin, a stopgap that made the card harder, if not impossible, to pry out. A formal fix followed that December.",
+    "A second Lenovo product, the ThinkPlus TSD303 fingerprint external SSD, failed in a different way. Its data really is encrypted, and the enclosure holds a standard M.2 drive. But when Lenovo's companion software on the PC asks for the password, the drive hands it back over the USB cable in the clear. Anyone able to watch that traffic, or to read the program, walks away with the credential.",
+    "Three months after the report, Lenovo supplied a test build. It stopped sending the password as text and returned ciphertext instead, but the scheme did not survive scrutiny. Li first took that ciphertext for a hash, then used a debugger to trace where it came from and found the SM4 block cipher, a Chinese standard similar in design to AES. Its key is generated from a number that looks like a timestamp; in his test the value was 2021012700000000, and a decryption tool recovered it without difficulty. Because the software can reconstruct the key, so can anyone who pulls the software apart.",
+    "Lenovo published security advisory LEN-210545 on 13 January 2026, rating the flaws high severity and assigning three CVE identifiers. CVE-2025-13453 covers ThinkPlus drives that let someone with physical access read the data stored on them. CVE-2025-13454 describes the configuration utility exposing sensitive device information to a user who is already logged in locally. CVE-2025-13455 covers a second flaw in that utility, which lets such a user bypass device authentication and register a fingerprint the owner never approved.",
+    "Owners of the FU100 are told to call Lenovo's China service line, +86 400-640-1886, and request a free upgrade. The company checks the serial number, then has the drive shipped back for replacement or sends staff to update its firmware on site. For the TSD303, a second revision of the fix, released in December 2025, moves password verification onto the drive itself, so the correct password no longer crosses the cable.",
+    "The episode shows how much of a hardware-encryption claim rests on firmware no outsider can inspect. The FU100 was one of the USB drives from five vendors examined in the same research, and the pattern repeats across them: a security boundary that exists in the marketing and dissolves once the enclosure is open or the bus is monitored. Physical access remains the test that separates a genuinely encrypted drive from a merely convincing one."
+  ],
+  "translations": [
+    "一次拆解显示，联想 ThinkPlus FU100 这款靠指纹解锁的U盘，标称的 AES-256 硬件加密根本不存在。外壳里面是一张普通的 SD 卡，内容以明文存放。指纹传感器实际上只负责接通或断开U盘与电脑的连接，把卡取出来的人照样能读到里面的文件。",
+    "最早发现问题的是研究员 Xusheng Li，他于 2025 年 8 月向联想报告。联想的处理分了几个阶段：先是在 SD 卡上覆盖一层环氧树脂，让这张卡更难被撬出——虽非完全不可能，但这只是权宜之计；正式的修复方案在当年 12 月推出。",
+    "另一款产品 ThinkPlus TSD303 指纹移动固态硬盘出的则是另一种问题。它的数据确实经过加密，外壳里装着一块标准尺寸的 M.2 固态硬盘。但当电脑上的联想配套软件向硬盘索取密码时，硬盘会顺着 USB 线把密码明文交回去。任何能监听这段通信、或能读取该程序的人，都能直接拿走这组凭据。",
+    "报告提交三个月后，联想给出了测试版本。它不再以文本形式发送密码，而是返回密文，但这一方案经不起推敲。李起初以为那串密文是哈希值，随后用调试器追踪它的来源，发现用的是 SM4 分组密码——一种设计思路与 AES 相近的中国标准算法。它的密钥由一个看起来像时间戳的数字生成，在他的测试中该数值为 2021012700000000，解密工具毫无困难地就还原了出来。既然软件自己就能推导出密钥，把软件拆开的人同样做得到。",
+    "联想随后于 2026 年 1 月 13 日发布安全公告 LEN-210545，将漏洞定为高危，并给出三个 CVE 编号。CVE-2025-13453 涉及部分 ThinkPlus U 盘，拥有物理接触条件的人可读取其中存储的数据。CVE-2025-13454 涉及联想的配置软件，本地已登录用户可以获取设备的敏感信息。CVE-2025-13455 是该配置软件的另一处漏洞，此类用户可以绕过设备身份验证，注册一个机主从未授权过的指纹。",
+    "FU100 的用户被要求拨打联想中国服务热线 +86 400-640-1886，申请免费升级。联想会核对序列号，然后安排用户把设备寄回更换，或由工作人员上门刷新固件。TSD303 方面，2025 年 12 月推出的第二版修复把密码校验挪到了硬盘自身，正确密码不再经过数据线传输。",
+    "这件事说明，所谓硬件加密的说法有多少分量，取决于谁也看不到的固件。在同一项研究里接受检查的U盘来自五家厂商，FU100 只是其中之一，而它们的问题如出一辙：安全边界只存在于宣传里，一旦拆开外壳或监听总线便荡然无存。物理接触，仍然是区分“真正加密”与“只是看起来加密”的那道门槛。"
+  ],
+  "vocab": [
+    {
+      "word": "teardown",
+      "meaning": "拆解；拆机分析"
+    },
+    {
+      "word": "plaintext",
+      "meaning": "明文"
+    },
+    {
+      "word": "stopgap",
+      "meaning": "权宜之计；临时补救措施"
+    },
+    {
+      "word": "epoxy resin",
+      "meaning": "环氧树脂"
+    },
+    {
+      "word": "pry out",
+      "meaning": "撬出；撬开取出"
+    },
+    {
+      "word": "ciphertext",
+      "meaning": "密文"
+    },
+    {
+      "word": "debugger",
+      "meaning": "调试器"
+    },
+    {
+      "word": "block cipher",
+      "meaning": "分组密码"
+    },
+    {
+      "word": "reconstruct",
+      "meaning": "重建；还原；推导出"
+    },
+    {
+      "word": "bypass",
+      "meaning": "绕过；规避"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4518",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 52.9,
+  "levelMethod": "readen-source-cefr"
+}

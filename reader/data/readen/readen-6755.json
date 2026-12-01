@@ -1,0 +1,82 @@
+{
+  "id": "readen-6755",
+  "readenId": "6755",
+  "title": "A Paralysed Patient Played GTA 6 With a Brain Implant",
+  "titleZh": "一位四肢瘫痪的患者，用脑机接口玩起了《GTA 6》",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Neuralink 公布成果：一名四肢瘫痪的临床试验参与者通过植入芯片，把想象肢体运动产生的神经信号映射到 PS5 手柄全部按键，在《GTA 6》中驾驶、射击、漂移与微调方向。这表明脑机接口已能识别连续的方向与力度变化，而不只是开关指令。",
+  "originalSummary": "He imagined moving his limbs, and the implant turned the signals into every button on a PS5 controller — including the analogue sticks.",
+  "wordCount": 257,
+  "declaredWordCount": 257,
+  "complete": true,
+  "createdAt": "2026-11-22T10:31:47.271Z",
+  "paragraphs": [
+    "Neuralink, the brain implant company owned by Elon Musk, has shown a patient with paralysis playing Grand Theft Auto 6 using only his thoughts. The video was released on 21 November.",
+    "The participant has a chip implanted in his brain. The device is a small unit connected to very fine threads that sit in the tissue, where they pick up the electrical activity of nearby neurons. To control the game he imagines moving different parts of his limbs, and the implant turns the resulting nerve signals into commands. Those commands are mapped onto every button of a PlayStation 5 controller. He is taking part in a clinical trial.",
+    "In the video he uses the analogue sticks to drive a boat and a car, aims and fires, and even drifts and makes small steering corrections. That is the interesting part. A system that can only click on and off cannot steer a car; this one reads direction and how hard the input should be, continuously.",
+    "For people who cannot move their arms or legs, that difference is the whole point. Simple switches let someone choose an option on a screen. Continuous control is what lets someone do something with a machine rather than answer it.",
+    "Neuralink frames the result as progress on real-time performance and complex commands. The path to daily life is less about games than about combining this kind of control with training and with equipment such as a robotic arm — at which point the point of the system stops being the demonstration and starts being the ordinary task."
+  ],
+  "translations": [
+    "马斯克旗下的脑机接口公司 Neuralink 展示了一位瘫痪患者只用想法玩《GTA 6》。视频于 11 月 21 日发布。",
+    "这位参与者脑中植入了芯片。该装置由一个小单元与许多极细的线组成，这些线置于脑组织中，在那里采集附近神经元的电活动。为了控制游戏，他想象自己身体不同部位在运动，芯片把由此产生的神经信号转换成指令。这些指令被映射到 PlayStation 5 手柄的每一个按键上。他正在参加一项临床试验。",
+    "在视频里，他用摇杆开船、开车，瞄准并射击，甚至能漂移和做细微的方向修正。有意思的地方正在这里：一个只能「开/关」的系统没法开车，而这套系统能连续读取方向与力度。",
+    "对无法活动手臂或双腿的人来说，这个差别就是全部意义。简单的开关能让人在屏幕上选一项；连续控制才让人能用一台机器去做一件事，而不只是回答它。",
+    "Neuralink 把这一成果说成是实时性与复杂指令处理上的进展。通往日常生活的路，与其说在游戏上，不如说在于把这类控制与训练、以及机械臂等设备结合起来——到那时，这套系统的意义就不再是演示，而是普通的日常任务。"
+  ],
+  "vocab": [
+    {
+      "word": "paralysis",
+      "meaning": "瘫痪"
+    },
+    {
+      "word": "implant",
+      "meaning": "植入物"
+    },
+    {
+      "word": "signal",
+      "meaning": "信号"
+    },
+    {
+      "word": "map onto",
+      "meaning": "映射到"
+    },
+    {
+      "word": "analogue stick",
+      "meaning": "摇杆"
+    },
+    {
+      "word": "continuous",
+      "meaning": "连续的"
+    },
+    {
+      "word": "switch",
+      "meaning": "开关"
+    },
+    {
+      "word": "steer",
+      "meaning": "驾驶；转向"
+    },
+    {
+      "word": "robotic arm",
+      "meaning": "机械臂"
+    },
+    {
+      "word": "demonstration",
+      "meaning": "演示"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6755",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 34.1,
+  "levelMethod": "readen-source-cefr"
+}

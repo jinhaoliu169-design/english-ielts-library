@@ -1,0 +1,30 @@
+{
+  "id": "c94c0507-6ee7-494c-9e7c-e3e421e92382",
+  "title": "Sewer Pipe Collapse Causes Major Wastewater Overflow into Potomac River",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "环境",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "https://englio.ai/article/c94c0507-6ee7-494c-9e7c-e3e421e92382",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "华盛顿特区附近一条污水管道破裂，导致数亿加仑废水流入波托马克河。修复工作因巨大岩石堵塞而复杂化，可能需要数月时间，尽管官方表示目前水质已符合安全标准，但环保组织呼吁发布公共卫生警告。",
+  "wordCount": 400,
+  "declaredWordCount": 318,
+  "complete": true,
+  "createdAt": "2026-02-24T03:39:22.559155+00:00",
+  "paragraphs": [
+    "It could now take months to repair a broken sewer pipe that pumped millions of gallons of wastewater into the Potomac River about 8 miles from the White House. The damage is worse than initially thought after officials found a massive blockage in the ruptured pipe. DC Water, the local authority that operates the pipe, said Friday that there's a risk of limited overflow of wastewater until repairs are completed.",
+    "Approximately 243 million gallons of wastewater has overflowed from the pipe that collapsed on January 19 in Montgomery County, Md., according to a release from DC Water. That translates into 368 Olympic-sized swimming pools worth of sewage. The brunt of this surge happened in the first five days, before interim bypass pumping was activated — a system that reroutes sewage around the damaged section.",
+    "\"Analysis of Potomac River flow data indicates that the estimated peak discharge of wastewater, approximately 40 million gallons per day, represents about 2% of the Potomac River's total flow during that period,\" the statement reads. The collapse occurred along the Potomac near the Chesapeake and Ohio Canal.",
+    "While trying to repair the collapse, DC Water found a large rock dam blocking the sewer pipe. Removing the boulders and large rocks will require heavy machinery, manual labor and additional equipment coming in from Florida and Texas, it said. This process is estimated to take four to six weeks.",
+    "DC Water spokesperson Sherri Lewis said in an email on Saturday that the company will not be able to assess the damage and determine a timeline for a full repair until the blockage is removed. According to the Friday statement from DC Water, until the pipe is fully repaired, there's still \"residual risk\" of additional overflows. But those are \"expected to remain minimal.\"",
+    "The water authority also said that, since February 1, E. coli concentrations downstream of the collapsed site \"have remained within the US Environmental Protection Agency's acceptable range for primary contact recreational activities.\"",
+    "However, clean water advocates are calling on public officials to issue a public health warning. \"People want to know if the river is safe. Right now, the Potomac River is not safe!\" wrote Betsy Nicholas, president of the Potomac Riverkeeper Network, in a statement.",
+    "The group, working in collaboration with University of Maryland scientists, said that water testing from samples collected nine days after the pipe collapse showed \"fecal bacteria levels more than 2,700 times the safe limit established by Maryland and Virginia.\""
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 24.12,
+  "levelMethod": "full-text-cefr-v1"
+}

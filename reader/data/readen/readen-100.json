@@ -1,0 +1,86 @@
+{
+  "id": "readen-100",
+  "readenId": "100",
+  "title": "The AI Interviewer Is Watching Your Face, and Candidates Feel the Creeps",
+  "titleZh": "AI 面试官盯着你的脸，求职者直呼发毛",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "秋招季，越来越多企业用 AI 数字人面试官初筛应聘者。求职者吐槽这种面无表情、实时追踪微表情的面试正落入“恐怖谷”，相关话题已冲上热搜。",
+  "originalSummary": "Companies hiring through China's autumn campus recruitment season increasingly use digital-human interviewers to screen applicants. Job seekers say the blank stares and expression tracking land in the uncanny valley, and a hashtag about it is trending.",
+  "wordCount": 464,
+  "declaredWordCount": 464,
+  "complete": true,
+  "createdAt": "2026-10-03T12:30:28.287Z",
+  "paragraphs": [
+    "The interview room, for a growing share of graduate applicants, is now a webcam and a face on a screen. Companies hiring through the autumn campus recruitment season have been rolling out AI digital-human interviewers, synthetic presenters that ask the questions, watch the candidate answer and return a score. Candidates have pushed back hard, saying the experience drops them into what psychologists call the uncanny valley. In early October a hashtag naming the effect climbed onto the trending list of the microblogging platform Weibo.",
+    "The uncanny valley is the sudden drop in fellow feeling when something non-human, a robot, a virtual character, a synthetic voice or a digital person, comes close to resembling us without quite arriving. Warmth flips into discomfort, sometimes into revulsion or fear, over details that feel subtly wrong. The nearer the imitation, the less forgiving the audience.",
+    "Candidates described precisely that flip. The digital interviewers blink, take audible breaths and leave pauses where a speaker would, yet users on Weibo said the gaze was blank and the micro-expressions froze, producing a plastic, almost-human impression that seemed to set off a conflict in the brain and a physical recoil. An earlier hashtag about the faces generated for AI short dramas drew the same vocabulary of unease.",
+    "What sharpened the reaction was the measurement running underneath the conversation. According to those accounts, cameras follow pupil movement and facial muscle tension in real time, converting involuntary signals, a delayed answer or a voice that quivers, into figures on a report. Many users called the arrangement disrespectful, less an interview than an inspection of a body that has no say in the matter.",
+    "One widely shared clip caught the routine. A user who writes about cars described answering questions at a camera while software parsed expressions, speaking pace and keywords in the background, with a human recruiter possibly never appearing at any point. The framing was blunt: for most openings now, the first gate is a machine, and the candidate must satisfy it before anyone with a face is involved.",
+    "The appeal for employers is easy to see. A digital interviewer does not tire and can sit through far more candidates than any person could, which counts for a great deal in a season when the volume arrives all at once. What the format gains in throughput it risks losing in consent. Applicants are read for reactions they cannot control, and have no obvious way to contest the number that comes out.",
+    "None of this suggests the technology will retreat; the arithmetic points the other way. But the unease is worth taking seriously on its own terms. A hiring process that leaves people feeling inspected rather than heard has already told them something about the job, long before a single answer has been assessed."
+  ],
+  "translations": [
+    "对越来越多的应届毕业生来说，面试间如今就是一台摄像头和屏幕里的一张脸。趁着秋招季招人的企业纷纷启用 AI 数字人面试官——这类合成出来的“面试官”负责提问，看着候选人作答，再给出一个分数。候选人的反弹相当强烈，说这种体验让人直接掉进心理学家所称的“恐怖谷”。十月初，一个点出该效应的话题冲上了社交平台微博的热搜榜。",
+    "所谓恐怖谷，指的是当某种非人事物——机器人、虚拟角色、合成语音或数字人——已经很像人、却又没完全到位时，人心里那种好感骤然下坠的感觉。一些细微的“不对劲”，会把亲切变成不适，有时甚至变成反感或恐惧。模仿得越像，观众的容忍度就越低。",
+    "候选人描述的正是这种下坠。那些数字面试官会眨眼、有听得见的换气，也会像真人说话那样留出停顿，但微博用户说，它们的眼神是空的，微表情是僵的，透着塑料般“像人又不是人”的感觉，仿佛在大脑里激起冲突，让人身体上本能地退缩。此前一个关于 AI 短剧生成面孔的话题，也引来同一套不安的说辞。",
+    "真正加剧反感的，是对话背后正在进行的测量。按这些说法，摄像头会实时追踪瞳孔移动和面部肌肉紧张度，把不受控制的信号——一次迟疑的回答、一把发颤的嗓音——变成报告上的数字。许多用户认为这种做法不尊重人，与其说是面试，不如说是对一个毫无发言权的身体进行检视。",
+    "一段流传很广的视频拍下了这套流程。一位写车评的用户描述，自己对着镜头答题，软件在后台解析表情、语速和关键词，而真人招聘人员从头到尾可能都不露面。他的概括很直白：如今大多数岗位，第一关就是机器，候选人得先让它满意，才有真人出面。",
+    "对雇主来说，吸引力显而易见。数字面试官不会累，能应付的候选人远多于任何真人，这在招聘量一次性涌来的季节里分量很重。但它在处理量上得到的东西，可能要以“同意”为代价。求职者那些控制不了的反应正被读取，而他们对最终得出的数字，没有明显的申辩渠道。",
+    "这一切并不意味着这项技术会退场；账算下来，方向恰恰相反。但这种不安本身值得认真对待。一个让人觉得自己被审视、而不是被倾听的招聘流程，在任何一个回答被评判之前，就已经把这份工作的一部分告诉了他们。"
+  ],
+  "vocab": [
+    {
+      "word": "uncanny valley",
+      "meaning": "恐怖谷（效应）"
+    },
+    {
+      "word": "synthetic",
+      "meaning": "合成的；人工生成的"
+    },
+    {
+      "word": "revulsion",
+      "meaning": "强烈厌恶；反感"
+    },
+    {
+      "word": "micro-expressions",
+      "meaning": "微表情"
+    },
+    {
+      "word": "recoil",
+      "meaning": "畏缩；本能地后退"
+    },
+    {
+      "word": "involuntary",
+      "meaning": "不由自主的；无意识的"
+    },
+    {
+      "word": "quivers",
+      "meaning": "发颤；微微发抖"
+    },
+    {
+      "word": "recruiter",
+      "meaning": "招聘人员"
+    },
+    {
+      "word": "throughput",
+      "meaning": "处理量；吞吐量"
+    },
+    {
+      "word": "contest",
+      "meaning": "质疑；提出异议"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/100",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66.2,
+  "levelMethod": "readen-source-cefr"
+}

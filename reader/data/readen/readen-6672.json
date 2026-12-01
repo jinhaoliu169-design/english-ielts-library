@@ -1,0 +1,86 @@
+{
+  "id": "readen-6672",
+  "readenId": "6672",
+  "title": "A Belfast School Will Raffle Gift Cards to Keep Pupils From Skipping Class",
+  "titleZh": "贝尔法斯特一所学校用抽奖留住学生上课",
+  "level": "A2",
+  "levelZh": "A2",
+  "topic": "社会",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "贝尔法斯特男子模范学校用抽奖鼓励学生 11 月 19、20 日连续两天到校，奖品是两张 70 英镑的 Xbox / PlayStation 礼品卡。19 日既是《GTA 6》发售日，也是 GCSE 数学考试日；抽奖主意由学生提出，因游戏分级 18+ 未直接送游戏。",
+  "originalSummary": "Two £70 cards are the prize, and the draw falls on the day Grand Theft Auto 6 comes out — which is also GCSE maths exam day.",
+  "wordCount": 251,
+  "declaredWordCount": 251,
+  "complete": true,
+  "createdAt": "2026-11-19T04:33:33.623Z",
+  "paragraphs": [
+    "A school in Belfast has found an unusual way to keep students in class on a day when many would rather be at home. It is holding a raffle.",
+    "The prize is two gift cards, one for Xbox and one for PlayStation, each worth £70. Any pupil who comes in on both Thursday 19 and Friday 20 November goes into the draw.",
+    "The timing is not a coincidence. 19 November is the day Grand Theft Auto 6 goes on sale, and the school expects some students to stay away. It has seen this before. In 2013, when the previous game came out, pupils skipped class, and staff still call it the “GTA flu”.",
+    "The date matters for a second reason. On that same Thursday, 15 and 16 year olds sit their GCSE maths exam. In a letter to parents, the school asked families to save gaming for the weekend and to make sure their children came in.",
+    "The raffle was the students' own idea. They first asked for the game itself as the prize. The school said no, because the game is rated for people aged 18 and over, and offered the gift cards instead.",
+    "Mary Montgomery, the head teacher, said good attendance is one of the strongest signs of how well a pupil will do. The draw also ties in with International Men's Day and raises money for charity.",
+    "Not everyone taking a day off is a teenager. A survey by the jobs site Zety found that one in ten workers planned to take leave in order to play."
+  ],
+  "translations": [
+    "贝尔法斯特的一所学校想出了一个不寻常的办法，让很多宁愿待在家里的学生在那一天留在课堂上。它办了一场抽奖。",
+    "奖品是两张礼品卡，一张 Xbox、一张 PlayStation，各值 70 英镑。凡是在 11 月 19 日周四与 20 日周五两天都到校的学生，都能参加抽奖。",
+    "时间不是巧合。11 月 19 日是《GTA 6》开卖的日子，学校预计会有学生不来。这种事以前发生过：2013 年上一代游戏发售时，就有学生逃课，老师们至今还管它叫「GTA 流感」。",
+    "这个日期还有第二个原因。就在同一个周四，15 岁和 16 岁的学生要参加 GCSE 数学考试。学校在给家长的信里请他们把游戏留到周末，并确保孩子到校。",
+    "抽奖是学生自己提的主意。他们一开始希望把游戏本身当奖品。学校拒绝了，因为这款游戏的分级是 18 岁以上，改成了赠送礼品卡。",
+    "校长玛丽·蒙哥马利说，出勤率是判断一个学生将来表现如何的最有力指标之一。这场抽奖还配合了国际男性健康日，并为慈善募款。",
+    "请假的不只是青少年。招聘网站 Zety 的一项调查发现，每十名员工中就有一人打算请假去玩。"
+  ],
+  "vocab": [
+    {
+      "word": "raffle",
+      "meaning": "抽奖"
+    },
+    {
+      "word": "pupil",
+      "meaning": "学生"
+    },
+    {
+      "word": "skip class",
+      "meaning": "逃课"
+    },
+    {
+      "word": "coincidence",
+      "meaning": "巧合"
+    },
+    {
+      "word": "attend",
+      "meaning": "出席；到校"
+    },
+    {
+      "word": "rated",
+      "meaning": "分级的"
+    },
+    {
+      "word": "head teacher",
+      "meaning": "校长"
+    },
+    {
+      "word": "attendance",
+      "meaning": "出勤（率）"
+    },
+    {
+      "word": "charity",
+      "meaning": "慈善（机构）"
+    },
+    {
+      "word": "take leave",
+      "meaning": "请假"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6672",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 6.9,
+  "levelMethod": "readen-source-cefr"
+}

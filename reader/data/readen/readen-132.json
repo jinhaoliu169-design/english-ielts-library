@@ -1,0 +1,84 @@
+{
+  "id": "readen-132",
+  "readenId": "132",
+  "title": "NASA Offers $150,000 to Solve the Moon's Static Shock Problem",
+  "titleZh": "NASA 悬赏 15 万美元，破解月球行走的静电难题",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国航天局征集一套轻巧装置，让宇航员在接触着陆器前安全释放积攒的静电。这项名为“月球接地挑战赛”的征集活动将于 1 月 15 日截止。",
+  "originalSummary": "The US space agency wants a compact system that lets an astronaut shed built-up static charge before touching a lunar lander whose faint positive charge could otherwise draw a spark. Entries for the Lunar Grounding Challenge close on January 15.",
+  "wordCount": 477,
+  "declaredWordCount": 477,
+  "complete": true,
+  "createdAt": "2026-10-14T10:30:34.569Z",
+  "paragraphs": [
+    "NASA is offering $150,000 for a device that does not exist yet: a way to drain static electricity off an astronaut standing on the Moon. Through a competition called the Lunar Grounding Challenge, the agency is asking industry partners to design a system that lets a suited crew member shed built-up charge safely before touching a lunar lander. Proposals are due by January 15.",
+    "The problem is not abstract. NASA intends to send astronauts to the Moon's south pole on the Artemis 4 or 5 mission, planned for 2028, which would be the first crewed lunar landing since Apollo 17 in 1972. Simulated studies show that two effects charge a spacesuit while its wearer works: triboelectric charging, in which contact between materials moves charge from one surface to another, and plasma charging from gas in the surrounding environment. The agency warns that the difficulty can escalate sharply inside lunar shadow and in permanently shadowed craters, the deep pits whose floors never receive sunlight.",
+    "In those dark places the balance shifts. Far more electrons than ions collect on the suit, leaving it strongly negatively charged, while the lander that the astronaut is heading back to carries a faint positive charge. The dangerous moment arrives at the end of the moonwalk, as the crew member approaches the cabin. NASA's own summary is blunt: by then the astronaut has effectively become a charged body looking for somewhere to discharge.",
+    "The failures NASA hopes to prevent fall into three groups: an arc that burns through the outer layers of the pressure suit, a spark that can ignite a fire in the oxygen-enriched atmosphere of a spacecraft, and a shock strong enough to injure the person inside the suit. Static has disrupted simulated missions before. A Mars analogue in 2018 was reportedly cut short after crew members ran into electrical problems, so the hazard is hardly a new discovery.",
+    "Any winning design will have to be modest in size. NASA's technical brief calls for minimal mass, volume and power draw, reliable operation across the Moon's severe temperature swings, and enough endurance for as many as four spacewalks during a surface mission of up to ten days. Dust raises the bar further. Floating regolith, along with the thick dust that can cling to a suit, stretches the distance an arc can bridge, so a spark may cross a wider gap than it would in clean vacuum. The hardware must therefore keep any discharge from striking either the suit or the lander.",
+    "The challenge unfolds in stages: teams submit concepts, discuss them with reviewers, refine their designs and then face a final selection. NASA's announcement sets no target date for getting the technology into crews' hands. The wider plan, however, points toward longer stays. If schedules hold, a lunar base built for extended occupation could be largely in place during the 2030s, letting astronauts work on the surface for far longer periods."
+  ],
+  "translations": [
+    "美国航天局拿出 15 万美元，征集一件目前还不存在的东西：一套能把站立在月球表面的宇航员身上静电导走的装置。在名为“月球接地挑战赛”的竞赛中，该局邀请产业伙伴设计一套系统，让穿着宇航服的乘员在接触登月着陆器之前，安全地释放积累的电荷。方案提交截止日期为 1 月 15 日。",
+    "这个问题并不抽象。NASA 计划在定于 2028 年的“阿尔忒弥斯 4 号”或“阿尔忒弥斯 5 号”任务中把宇航员送到月球南极，那将是自 1972 年阿波罗 17 号以来首次载人登月。模拟研究显示，宇航员作业时宇航服会被两种效应充电：一是摩擦起电，即材料接触时电荷从一个表面转移到另一个表面；二是来自周围环境气体的等离子体充电。该局警告说，一旦进入月球阴影区和永久阴影坑，问题会急剧加重——所谓永久阴影坑，就是坑底永远晒不到阳光的深坑。",
+    "在这些黑暗区域，平衡被打破。附着在宇航服上的电子远多于离子，使宇航服带上很强的负电，而宇航员要返回的着陆器带的是微弱正电。危险时刻出现在月面行走结束、乘员接近舱体的时候。NASA 自己的描述很直接：到那时，宇航员实际上已经成了一个随时要找地方放电的带电体。",
+    "NASA 希望避免的故障分三类：电弧烧穿压力服的外层；火花在航天器富氧环境中引燃火灾；以及强到足以伤及服内人员的电击。静电此前就干扰过模拟任务。据报道，2018 年的一次火星模拟任务就因乘员遇到电气问题被迫提前中止，可见这类隐患算不上新发现。",
+    "任何胜出方案都必须做得小巧。NASA 的技术要求书提出：质量、体积和功耗尽量小；在月球剧烈的温差变化中稳定工作；并且能支撑最长 10 天的月面任务中多达 4 次舱外活动。月尘还会进一步抬高门槛。悬浮的月壤颗粒，加上可能附着在宇航服上的厚厚尘层，会拉长电弧能够跨越的距离，因此火花跨越的间隙比在洁净真空中更大。所以这套装置必须确保放电不会打到宇航服或着陆器上。",
+    "挑战赛分阶段推进：团队先提交概念方案，与评审专家交流后完善设计，最后进入终选。NASA 的公告没有给出把这项技术交到航天员手中的时间表。不过更宏观的规划指向更长的驻留。如果进度顺利，一座为长期驻留而建的月球基地有望在 2030 年代基本成形，让航天员在月面工作更长时间。"
+  ],
+  "vocab": [
+    {
+      "word": "drain",
+      "meaning": "导走；排出（电荷等）"
+    },
+    {
+      "word": "shed",
+      "meaning": "释放；摆脱掉"
+    },
+    {
+      "word": "escalate",
+      "meaning": "加剧；恶化"
+    },
+    {
+      "word": "faint",
+      "meaning": "微弱的；轻微的"
+    },
+    {
+      "word": "arc",
+      "meaning": "电弧"
+    },
+    {
+      "word": "ignite",
+      "meaning": "点燃；引燃"
+    },
+    {
+      "word": "analogue",
+      "meaning": "类比场景；模拟对象"
+    },
+    {
+      "word": "cling",
+      "meaning": "附着；粘附"
+    },
+    {
+      "word": "bridge",
+      "meaning": "跨越（间隙）"
+    },
+    {
+      "word": "brief",
+      "meaning": "任务说明书；技术要求文件"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/132",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 59.1,
+  "levelMethod": "readen-source-cefr"
+}

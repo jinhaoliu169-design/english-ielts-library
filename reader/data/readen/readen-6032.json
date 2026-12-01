@@ -1,0 +1,86 @@
+{
+  "id": "readen-6032",
+  "readenId": "6032",
+  "title": "Amap Retimes Beijing's Traffic Lights From Live Traffic Data",
+  "titleZh": "高德用实时车流给北京红绿灯改配时，路口平均少停 19.4%",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "高德发布「云控红绿灯」系统，依托实时车流感知与推演为交警提供配时优化建议，无需新增摄像头。已与北京交警在朝阳、丰台等地近百个路口落地：平均停车时长下降 19.4%，通行效率提升 19%。",
+  "originalSummary": "Amap's system retimes signals from live traffic flow without adding cameras. Across about 100 Beijing junctions, average stop time fell 19.4%.",
+  "wordCount": 381,
+  "declaredWordCount": 381,
+  "complete": true,
+  "createdAt": "2026-11-16T04:33:24.060Z",
+  "paragraphs": [
+    "Amap has launched a system it calls cloud-controlled traffic lights, which retimes signals according to how traffic is actually moving rather than according to a schedule. It is running at about 100 junctions in Beijing's Chaoyang and Fengtai districts, in partnership with the city's traffic police.",
+    "The measured effect at those junctions: average stop time down 19.4%, traffic efficiency up 19%. Two examples are more informative than the average. At one intersection, redistributing the existing green time — with no new phases — raised throughput by 15.6% and cut average stopping by 23.3%. At another, adding a dedicated southbound phase lifted throughput 11% and cut stopping by 28.9%.",
+    "The problem being solved is the preset plan. Most junctions run on fixed timings, which work reasonably well on an ordinary day and badly at a peak: one direction queues through several red cycles while the other holds a green over an almost empty road.",
+    "What the system does is sense and simulate. Amap's traffic data feeds a model of what is happening and what is about to happen, and the output is a timing recommendation delivered to the traffic police rather than applied by the company. Amap's own description is that a junction stops waiting for cars to fit the light, and starts fitting the light to the cars.",
+    "The design choice that matters commercially is that it adds no roadside hardware. Other congestion systems typically require cameras or sensors at the junction; this one runs on the location data of people already using the navigation app. Which also means the incentive is unusual: the more drivers navigate with it, the better the sensing, and the better the recommendations.",
+    "Drivers get told what happened. When you approach a participating junction, the app will say, by voice and on the map, that the green has been extended — for example by ten seconds, with the estimate that you will clear this cycle. That is a small feature and a significant one: it turns an invisible optimisation into something a driver can notice, which is usually what determines whether people believe it works.",
+    "Separately, Beijing's traffic police have connected signal data from more than 5,000 junctions to Amap. Until now the app inferred countdown timers from historical patterns and observed flow; with the official feed, the seconds it displays should be closer to the truth."
+  ],
+  "translations": [
+    "高德发布了一套名为「云控红绿灯」的系统：红绿灯按车流实际运行情况调整配时，而不是按预设方案走。它已与北京交警合作，在朝阳、丰台等地近百个路口落地。",
+    "这些路口的实测结果是：平均停车时长下降 19.4%，通行效率提升 19%。两个具体例子比平均数更有说服力。在一处路口，仅重新分配原有绿灯时间、不新增相位，通行流量提升 15.6%，平均停车时长下降 23.3%。另一处通过新增南向专用相位，流量提升 11%，停车时长下降 28.9%。",
+    "它要解决的是预设方案的问题。多数路口按固定配时运行，平常日子尚可，高峰期就很糟：一个方向排了几轮红灯还过不去，另一个方向守着绿灯，路面上却没几辆车。",
+    "这套系统做的是感知与推演。高德的车流数据进入一个模型，算出正在发生什么、接下来会发生什么，输出的是交给交警的配时建议，而不是由公司直接下发执行。用高德自己的说法：路口不再等着车去适应灯，而是让灯去适应车。",
+    "在商业上真正重要的设计取舍，是它不增加任何路侧硬件。其他治堵方案通常要在路口加摄像头或传感器；这一套跑在已经在用导航App的人的位置数据上。这也带来一个不太寻常的激励关系：用它导航的司机越多，感知越准，建议就越好。",
+    "司机会被告知发生了什么。接近参与优化的路口时，App 会以语音加地图提示的方式告诉你绿灯已延长——比如加了 10 秒、按估算这一轮能过。这是个小功能，却是个重要的功能：它把一个看不见的优化变成了司机能察觉的东西，而人们信不信一件事，通常就取决于这个。",
+    "另外，北京交警已把 5000 多个路口的信号灯数据接入高德。此前，App 的倒计时是靠历史规律与实时车流推算的；接入官方数据之后，显示的读秒应当更接近真实。"
+  ],
+  "vocab": [
+    {
+      "word": "junction",
+      "meaning": "路口"
+    },
+    {
+      "word": "retime",
+      "meaning": "重新配时"
+    },
+    {
+      "word": "throughput",
+      "meaning": "通行量"
+    },
+    {
+      "word": "phase",
+      "meaning": "（信号）相位"
+    },
+    {
+      "word": "preset",
+      "meaning": "预设的"
+    },
+    {
+      "word": "queue",
+      "meaning": "排队"
+    },
+    {
+      "word": "roadside",
+      "meaning": "路侧的"
+    },
+    {
+      "word": "incentive",
+      "meaning": "激励"
+    },
+    {
+      "word": "infer",
+      "meaning": "推算"
+    },
+    {
+      "word": "countdown",
+      "meaning": "倒计时"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6032",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 53.6,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "readen-6734",
+  "readenId": "6734",
+  "title": "A Repair Shop Destroyed His Graphics Card, Then Offered the Old Price",
+  "titleZh": "维修方把显卡销毁了，商家只肯按原价退款",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一位用户的 RTX 5090 FE 送修后被维修合作方销毁或丢弃：他 2025 年 2 月以 2369 欧元购入，现已明令要求不得进行不可逆操作，商家仍只肯退原价，而该卡市价已接近 7000 欧元。他保留发票、邮件与寄出前照片，已投诉并计划起诉。",
+  "originalSummary": "He paid €2,369 in February 2025. The card now lists near €7,000. The retailer wants to refund the original sum and has not said what happened to the card.",
+  "wordCount": 467,
+  "declaredWordCount": 467,
+  "complete": true,
+  "createdAt": "2026-11-21T04:32:08.748Z",
+  "paragraphs": [
+    "A user on Reddit says the graphics card he sent away for repair was destroyed or thrown out by the retailer's service partner, and that the retailer now wants to refund only what he paid for it eighteen months ago.",
+    "He bought the Nvidia GeForce RTX 5090 Founders Edition, with 32GB of memory, in February 2025 for €2,369. In September 2026 it began showing lower clock speeds and odd power readings, though it still worked. That month he sent it to Proshop, a European retailer, for repair or replacement.",
+    "The card reached the retailer on 23 September and was passed to an outside repair workshop on 9 October. On 6 November he was told it could not be repaired or replaced, and that the purchase price might be refunded. That same day he wrote back refusing the refund. He asked for the card and all its parts to be kept, and said no irreversible work should be done without his written consent. He also asked for the workshop's findings and fault report. He says he never received a clear answer.",
+    "On 16 November the retailer phoned and offered two choices: the card back, or the money. On 19 November his girlfriend called again and was told the outside partner had already destroyed or discarded it. According to his account, the member of staff who took the call agreed this should not have happened.",
+    "So far there is nothing in writing confirming the card is gone. He says the email he received on 19 November only linked to a complaints procedure run by Thuiswinkel, a Dutch retail trade body, and asked for his bank details for the refund. It did not say where the card was, and it did not include the report he had asked for.",
+    "The refund figure is the second dispute. €2,369 is what he paid in February 2025. Listings for some RTX 5090 Founders Edition cards now sit near €7,000.",
+    "Under the EU Sale of Goods Directive, a buyer whose product does not match the agreement normally has the right to free repair or replacement first. A refund, or a price reduction, comes later — and only where repair and replacement are impossible, or would cost the seller an amount out of proportion to the case. Whether the cost is disproportionate depends on the value of the goods and how serious the fault is.",
+    "Reddit users also asked why the card had to be destroyed at all. Even with a damaged circuit board, the GPU core and the GDDR7 memory might still be salvageable by moving them to a compatible board, depending on what failed. Others speculated that valuable parts had been kept, though there is no evidence for that. The owner says he photographed the card before posting it, kept the invoice and the email trail, has filed a complaint with Thuiswinkel and intends to take legal action."
+  ],
+  "translations": [
+    "Reddit 上一位用户说，他送修的显卡被零售商的维修合作方销毁或丢弃了，而商家现在只肯退他一年半前付的那个价钱。",
+    "他在 2025 年 2 月以 2369 欧元买了一支英伟达 GeForce RTX 5090 Founders Edition，32GB 显存。2026 年 9 月，它开始出现频率下降、功耗读数异常，但还能用。当月他把卡送到欧洲零售商 Proshop 维修或更换。",
+    "卡于 9 月 23 日到店，10 月 9 日被转给一家外部维修工作室。11 月 6 日，他被告知无法维修或更换，可能退回购机款。当天他就回信拒绝退款，要求保留这张卡及其全部零件，并强调未经他书面同意不得进行任何不可逆操作。他还索要工作室的检测结果与故障报告。他说自己始终没得到明确答复。",
+    "11 月 16 日，商家打电话给出两个选择：还卡，或退钱。11 月 19 日他女朋友再打过去，被告知外部合作方已经把卡销毁或丢弃了。按他的转述，接电话的工作人员也承认这种事本不该发生。",
+    "到目前为止，没有任何书面文件确认卡已经没了。他说 11 月 19 日收到的邮件只给了一个荷兰零售行业协会 Thuiswinkel 的投诉流程链接，并索要退款用的银行信息。邮件没说卡在哪里，也没附上他要的报告。",
+    "退款金额是第二个争议。2369 欧元是他 2025 年 2 月付的价。现在部分 RTX 5090 Founders Edition 的挂牌价已经在 7000 欧元附近。",
+    "按欧盟《商品销售指令》，买家买到的商品与约定不符时，通常先有权要求免费维修或更换。退款或减价是后一步——而且只在维修与更换不可能，或会让卖家付出与本案不相称的成本时才适用。成本是否不相称，要看商品价值和故障严重程度。",
+    "Reddit 上还有人追问：这张卡为什么非销毁不可。就算电路板坏了，GPU 核心与 GDDR7 显存理论上仍可能靠移植到兼容电路板上救回来，具体取决于坏在哪里。也有人猜测高价值元件被留下了，但没有证据。这位机主说，他在寄出前给卡拍了照，保留了发票和邮件往来，已向 Thuiswinkel 投诉，并打算走法律程序。"
+  ],
+  "vocab": [
+    {
+      "word": "repair",
+      "meaning": "维修"
+    },
+    {
+      "word": "refund",
+      "meaning": "退款"
+    },
+    {
+      "word": "irreversible",
+      "meaning": "不可逆的"
+    },
+    {
+      "word": "consent",
+      "meaning": "同意"
+    },
+    {
+      "word": "workshop",
+      "meaning": "维修点；工作室"
+    },
+    {
+      "word": "discard",
+      "meaning": "丢弃"
+    },
+    {
+      "word": "listing",
+      "meaning": "挂牌（信息）"
+    },
+    {
+      "word": "proportionate",
+      "meaning": "相称的"
+    },
+    {
+      "word": "salvage",
+      "meaning": "抢救；回收"
+    },
+    {
+      "word": "invoice",
+      "meaning": "发票"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6734",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 23.3,
+  "levelMethod": "readen-source-cefr"
+}

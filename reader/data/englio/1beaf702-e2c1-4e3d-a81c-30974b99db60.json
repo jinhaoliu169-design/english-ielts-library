@@ -1,0 +1,25 @@
+{
+  "id": "1beaf702-e2c1-4e3d-a81c-30974b99db60",
+  "title": "Understanding Paid Content Labels in Media",
+  "titleZh": "本文解释了媒体中四种广告标签的含义，特别详细说明了“付费内容”的定义、监管机构及其与新闻编辑部门的区别。",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "其他",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://englio.ai/article/1beaf702-e2c1-4e3d-a81c-30974b99db60",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "本文解释了媒体中四种广告标签的含义，特别详细说明了“付费内容”的定义、监管机构及其与新闻编辑部门的区别。",
+  "wordCount": 92,
+  "declaredWordCount": 86,
+  "complete": true,
+  "createdAt": "2026-02-24T07:00:09.698994+00:00",
+  "paragraphs": [
+    "One of four labels will appear on this content: ‘Supported by’, ‘Advertising partner/Exclusive advertising partner’, ‘Paid content/Paid for by’, or ‘Advertiser content/from our advertisers’.",
+    "‘Paid content/paid for by’ is used to describe advertisement features that are paid for and controlled by the advertiser rather than the publisher and are subject to regulation by the Advertising Standards Authority in the UK, the Federal Trade Commission in the US and the Advertising Standards Bureau in Australia.",
+    "This content is produced by commercial departments and does not involve GNM staff journalists."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 32.52,
+  "levelMethod": "full-text-cefr-v1"
+}

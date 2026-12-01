@@ -1,0 +1,84 @@
+{
+  "id": "readen-756",
+  "readenId": "756",
+  "title": "The Patch Gap: AI Finds Software Flaws Faster Than Defenders Can Fix Them",
+  "titleZh": "补丁缺口：AI 找出漏洞的速度已超过修复速度",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "安全专家认为，由 PHP 漏洞引发的政府网站大面积中断只是一次预演：AI 发现软件漏洞的速度，已经快过防御方打补丁的速度。",
+  "originalSummary": "Security experts say the wave of government site outages caused by a PHP flaw is a preview: AI is surfacing software vulnerabilities faster than defenders can patch them.",
+  "wordCount": 607,
+  "declaredWordCount": 607,
+  "complete": true,
+  "createdAt": "2026-10-25T10:30:34.727Z",
+  "paragraphs": [
+    "Government websites across Europe and beyond went dark this week after a vulnerability was disclosed in PHP, the decades-old programming language that still underpins a large share of the web. Administrators scrambled to install fixes, and some simply pulled their sites offline rather than wait to be attacked. Seven cybersecurity specialists interviewed about the outages said the episode should be read less as an isolated emergency than as a rehearsal. AI tools are now turning up hidden flaws in software at a pace the industry has never had to absorb, and the frantic repair work that follows is becoming ordinary.",
+    "The figures point the same way. VulnCheck, a threat-intelligence firm based in Massachusetts, is preparing research showing that the number of software vulnerabilities found over the past year has doubled year on year, a surge the company attributes to AI. Matthew Prince, chief executive of Cloudflare, said he is aware of serious flaws still lurking in other critical software, and predicted that the industry will spend much of the next two years feeling as though the sky is about to fall. The months ahead, he suggested, will be exceptionally busy.",
+    "What has changed is time. Finding a bug once demanded specialised skill, and turning one into a working exploit usually took an experienced researcher weeks or months — a gap defenders learned to live inside, shipping updates while attackers were still building. AI closes that interval. Models can read code around the clock, surface flaws one after another and assemble attack tools within hours. The chief technology officer of RunSafe Security, a firm based in Virginia, said recent months have settled the argument: the change is fundamental and beyond dispute, and it covers both how fast holes are found and how fast they are weaponised.",
+    "This week supplied plenty of supporting evidence. Node.js, a rival to PHP for running code on servers, and the streaming service Plex both disclosed flaws, while LiteLLM, an AI gateway, and the developer platform Railway were caught up in intrusions. India's eMudhra, which issues digital certificates, was found to be using weak cryptographic keys that could expose users far beyond its own customers. Patrick Garrity, a researcher at VulnCheck, said the PHP scramble had landed on an industry that was already stretched. As one expert put it, four or five events in a single week implies more to come, and any system wired directly to the internet should expect to handle security emergencies more often.",
+    "Not everyone reaches the same conclusion. A senior principal solutions engineer at the security firm ArmorCode argued that more disclosure does not automatically mean more successful break-ins. Daniel Stenberg, the lead developer of the file-transfer tool curl, said the flaws AI tends to surface are often idiosyncratic and hard for a malicious actor to exploit in practice. Early signals from the PHP case fit that reading. Hunt.io, a threat-intelligence company, said it had logged intense attempts to abuse the flaw, as Amazon and Cloudflare did, but its head of research said that as of Thursday afternoon on the US east coast, criminals had yet to produce a working exploit.",
+    "Prince, for his part, has seen scattered signs of compromised systems linked to the PHP bug. Even so, he argues that a rush of AI-assisted discoveries, however disruptive in the short term, beats the alternative. He compares the process to clearing monsters out of a haunted house: meeting them head-on is frightening, but leaving them behind closed doors is worse. The practical upshot, in his view, is that a great many hidden hazards will finally be cleared — as long as defenders can keep pace with the patches."
+  ],
+  "translations": [
+    "本周，欧洲及全球多地政府网站因 PHP 被披露存在漏洞而中断服务。PHP 是问世数十年的编程语言，至今仍支撑着互联网很大一部分站点。运维人员紧急安装补丁，也有人干脆先把站点下线，以免坐等被攻击。七位就此接受采访的网络安全专家认为，与其把这次风波看作一起孤立事件，不如当作一次预演：AI 工具正以行业从未承受过的速度挖出软件中的隐藏缺陷，随之而来的抢修也正在变成常态。",
+    "数据指向同一个方向。位于马萨诸塞州的威胁情报公司 VulnCheck 即将发布研究，显示过去一年被发现的软件漏洞数量同比翻倍，该公司把这一增长归因于 AI。Cloudflare 首席执行官马修·普林斯表示，他知道其他关键软件里仍潜伏着严重漏洞，并预测未来两年里行业会时常觉得天要塌下来。他预计接下来几个月将异常忙碌。",
+    "真正改变的是时间。过去发现一个漏洞需要专业技能，把它变成可用的攻击程序，往往要一名有经验的研究人员花上数周乃至数月，这段空档让防御方得以在攻击者动手之前推出更新。AI 把这段空档抹平了：模型可以全天候阅读代码，接连找出缺陷，并在几小时内拼出攻击工具。弗吉尼亚州 RunSafe Security 的首席技术官表示，近几个月已经让争论有了结论，变化是根本性的、没有争议，而且同时体现在漏洞被发现的速度与武器化的速度上。",
+    "本周提供了不少佐证。作为 PHP 在服务器端运行代码方面的竞争者，Node.js 与流媒体服务 Plex 都披露了漏洞；AI 网关 LiteLLM 与开发者平台 Railway 则卷入了入侵事件。印度的数字证书机构 eMudhra 被发现使用强度极低的加密密钥，可能波及远超其自身客户的用户。VulnCheck 研究员帕特里克·加里蒂说，PHP 引发的抢修落在一个本就紧绷的行业身上。用一位专家的话说，一周之内出现四五起这样的事，意味着以后只会更多；只要系统直接连上互联网，就该预期更频繁地处置安全紧急事件。",
+    "并非所有人都得出相同结论。安全公司 ArmorCode 的一位资深首席解决方案工程师认为，漏洞披露变多，并不必然意味着得手的网络攻击随之增加。文件传输工具 curl 的主要开发者丹尼尔·斯滕伯格说，AI 往往找出的是一些偏门缺陷，恶意攻击者很难真正利用。PHP 一案的早期信号也符合这种判断。威胁情报公司 Hunt.io 称，它记录到有人密集尝试滥用该漏洞，亚马逊和 Cloudflare 也有类似发现；但该公司研究主管表示，截至美东时间周四下午，犯罪分子仍未拿出可用的攻击工具。",
+    "普林斯本人则看到过少量与 PHP 漏洞相关的系统失陷迹象。即便如此，他认为 AI 带来的大量漏洞发现虽在短期内颇具冲击，却仍好过另一种结局。他把这一过程比作清理鬼屋里的怪物：正面交锋固然吓人，但把它们一直关在门后更糟。在他看来，实际的结果是大量隐患终将被清除——只要防御方跟得上打补丁的速度。"
+  ],
+  "vocab": [
+    {
+      "word": "underpins",
+      "meaning": "支撑；构成……的基础"
+    },
+    {
+      "word": "scrambled",
+      "meaning": "慌忙行动；紧急应对"
+    },
+    {
+      "word": "surge",
+      "meaning": "激增；猛增"
+    },
+    {
+      "word": "exploit",
+      "meaning": "漏洞利用程序；攻击手段"
+    },
+    {
+      "word": "interval",
+      "meaning": "间隔；时间差"
+    },
+    {
+      "word": "weaponised",
+      "meaning": "被武器化；被改造成攻击工具"
+    },
+    {
+      "word": "idiosyncratic",
+      "meaning": "特殊的；非典型的"
+    },
+    {
+      "word": "malicious",
+      "meaning": "恶意的；蓄意伤害的"
+    },
+    {
+      "word": "disruptive",
+      "meaning": "具有破坏性的；造成冲击的"
+    },
+    {
+      "word": "upshot",
+      "meaning": "结果；最终结局"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/756",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 62.1,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-5613",
+  "readenId": "5613",
+  "title": "There Is a Hidden Word List Inside the iPhone Keyboard",
+  "titleZh": "iPhone 键盘里有一份不公开的词表",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "研究人员在 iOS 键盘中发现约 10 万条未公开的「灰名单」：只阻止自动补全与滑行输入推荐，不禁止手动输入。名单包含脏话、性与暴力内容，也有「Dictator Trump」等政治表达。苹果未回应名单规模与收录理由。",
+  "originalSummary": "It blocks autocomplete and swipe suggestions for about 100,000 entries — including some political phrases — but does not stop anyone typing them. Apple has not explained why.",
+  "wordCount": 366,
+  "declaredWordCount": 366,
+  "complete": true,
+  "createdAt": "2026-11-07T04:31:24.683Z",
+  "paragraphs": [
+    "A security researcher has found a hidden multilingual word list inside the iPhone keyboard, and the way he found it is as interesting as the list itself.",
+    "Derik Kauffman noticed in September that swipe typing behaved oddly on certain phrases. “Bad boy” and “White man” would stutter; “Bad girl” and “Black man” went through cleanly. The asymmetry suggested a filter, so he turned two coding agents — OpenAI's Codex and Anthropic's Claude Code — on the system files, and they found the list. He calls it the Gray List.",
+    "Its effect is narrow but real. The keyboard will not suggest those entries through autocomplete or swipe, though it does not stop anyone typing them by hand. Kauffman estimates roughly 100,000 words, phrases and variants — a figure he describes as conservative, depending on how you count.",
+    "Most of the list is what you would expect: profanity, sexual content, drugs, violence. Some of it is political. Reuters, testing the finding independently, confirmed that swiping “United Ireland” can produce “United Iceland”, that “Sleepy Joe” can come out as “Sleepy hope”, and that “Dictator Trump” completes but is never recommended, with “Trump” quietly lowercased. Other languages carry their own entries, including Hindi phrases aimed at Indian political figures.",
+    "Apple's response did not dispute the finding. The company said users can always type what they want and override predictions, and that the keyboard is designed not to suggest content that may be inappropriate or offensive. It did not address the list's size, its contents, or why political expressions are on it.",
+    "Another researcher, Matt Suiche of the security firm Tolmo, said he recovered the same list independently and that it matches Kauffman's closely — and that it has been in Apple's software for years.",
+    "The dispute is about transparency rather than intent. Kauffman calls it a mild form of censorship with inconsistent execution, and notes that at the scale of hundreds of millions of phones, even a light touch reaches a great many people. David Greene, senior legal counsel at the Electronic Frontier Foundation, said limiting inappropriate predictions has some justification, but that users should know the mechanism exists and be able to adjust it. Hiding the list entirely, he argued, is the wrong default."
+  ],
+  "translations": [
+    "一名安全研究人员在 iPhone 键盘里发现了一份不公开的多语言词表——而他发现它的方式，和词表本身一样有意思。",
+    "Derik Kauffman 在今年 9 月注意到，滑行输入在某些短语上表现异常：「Bad boy」和「White man」会卡顿，而「Bad girl」和「Black man」则顺利通过。这种不对称暗示存在过滤机制，于是他把两个编程智能体——OpenAI 的 Codex 与 Anthropic 的 Claude Code——指向系统文件，它们找到了这份名单。他称之为「灰名单」。",
+    "它的效果有限但确实存在：键盘不会通过自动补全或滑行输入推荐这些条目，但并不阻止手动输入。Kauffman 估计名单约有 10 万个单词、短语及其变体——他称这是个保守数字，取决于怎么统计。",
+    "名单里大部分是意料之中的内容：粗俗表达、色情、毒品、暴力。也有一部分是政治的。路透社独立测试后确认：滑行输入「United Ireland」可能得到「United Iceland」，「Sleepy Joe」可能变成「Sleepy hope」，而「Dictator Trump」能打出来却从不会被推荐，其中「Trump」还会被悄悄改成小写。其他语言也有各自的条目，包括针对印度政治人物的印地语短语。",
+    "苹果的回应没有否认这一发现。公司表示用户始终可以手动输入、并可覆盖预测建议，键盘的设计目标是避免推荐可能不恰当或冒犯性的内容。但它没有回应名单的规模、构成，以及为什么政治表达会出现在其中。",
+    "另一名研究者、安全公司 Tolmo 的 Matt Suiche 表示，他也独立提取出了同一份名单，与 Kauffman 的结果高度吻合——而且它存在于苹果软件中已有多年。",
+    "争议不在于意图，而在于透明度。Kauffman 称这是一种执行不一致的轻度审查，并指出在数亿台手机的规模上，哪怕是轻微的干预也会波及很多人。电子前沿基金会高级法律顾问 David Greene 表示，限制不当的预测推荐有其合理性，但用户应当知道这一机制的存在并能加以调整；他认为把名单完全隐藏起来是错误的默认做法。"
+  ],
+  "vocab": [
+    {
+      "word": "autocomplete",
+      "meaning": "自动补全"
+    },
+    {
+      "word": "swipe",
+      "meaning": "滑行输入"
+    },
+    {
+      "word": "asymmetry",
+      "meaning": "不对称"
+    },
+    {
+      "word": "variant",
+      "meaning": "变体"
+    },
+    {
+      "word": "profanity",
+      "meaning": "粗俗语"
+    },
+    {
+      "word": "override",
+      "meaning": "覆盖；改写"
+    },
+    {
+      "word": "lowercase",
+      "meaning": "改为小写"
+    },
+    {
+      "word": "censorship",
+      "meaning": "审查"
+    },
+    {
+      "word": "transparency",
+      "meaning": "透明度"
+    },
+    {
+      "word": "counsel",
+      "meaning": "法律顾问"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5613",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 54.5,
+  "levelMethod": "readen-source-cefr"
+}

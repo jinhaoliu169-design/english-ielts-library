@@ -1,0 +1,25 @@
+{
+  "id": "2d68f15e-a1da-4e98-8487-3504bc8703de",
+  "title": "Reproduction and Female Aging",
+  "titleZh": "一项研究发现，女性生育子女的数量可能影响其衰老速度。研究表明，生育五个或更多孩子或未生育的女性衰老更快，这可能与能量分配和社会支持有关。",
+  "level": "A2",
+  "levelZh": "A2",
+  "topic": "健康",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/2d68f15e-a1da-4e98-8487-3504bc8703de",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "一项研究发现，女性生育子女的数量可能影响其衰老速度。研究表明，生育五个或更多孩子或未生育的女性衰老更快，这可能与能量分配和社会支持有关。",
+  "wordCount": 140,
+  "declaredWordCount": 144,
+  "complete": true,
+  "createdAt": "2026-02-24T00:40:22.541061+00:00",
+  "paragraphs": [
+    "A study says the number of children a woman has might affect her ageing. The research found that women who had five children or more, or no children, aged faster. A researcher said: \"Organisms have limited resources, such as time and energy. When a large amount of energy is invested in reproduction, it is taken away from bodily maintenance...which could reduce lifespan.\" Surprisingly, women who never gave birth didn't live longer.",
+    "Researchers analysed blood, DNA, and health data on 14,000 women. Researchers then modelled the effects of reproduction on rates of longevity. They found that fewer pregnancies could have positive effects on a mother's health. One benefit is a possible lower risk of cancer.",
+    "However, the \"wear and tear\" from multiple childbirths could reverse this lowered risk. Another factor that could increase longevity is the social support a mother receives."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 16.36,
+  "levelMethod": "full-text-cefr-v1"
+}

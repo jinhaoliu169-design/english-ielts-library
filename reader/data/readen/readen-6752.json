@@ -1,0 +1,82 @@
+{
+  "id": "readen-6752",
+  "readenId": "6752",
+  "title": "South Korea's Education Minister Quit After AI Cheating Hit Its College Exam",
+  "titleZh": "AI 作弊搅动韩国高考，教育部长官辞职",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "社会",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "韩国教育部长官崔教振 22 日辞职，为 2027 学年度高考防作弊措施不足引发的混乱负责。考前 AI 作弊应对指南反复修改招致批评，李在明 20 日呼吁全面改革。尽管明令禁带电子设备，仍查处 111 名违规考生，其中 5 起为考试中作弊，含 AI 眼镜 1 起。",
+  "originalSummary": "The rules changed several times in the days before the exam. In the end 111 candidates were caught with electronic devices, five of them cheating during the test.",
+  "wordCount": 283,
+  "declaredWordCount": 283,
+  "complete": true,
+  "createdAt": "2026-11-22T04:31:47.528Z",
+  "paragraphs": [
+    "South Korea's education minister, Choi Kyo-jin, resigned on 22 November. He took responsibility for the confusion around this year's college entrance exam, the Suneung. The confusion concerned the measures meant to stop candidates cheating with technology.",
+    "The guidelines for handling AI-assisted cheating were revised several times in the days before the exam. Candidates and schools criticised the resulting disorder. On 20 November, President Lee Jae-myung called a meeting at the presidential office. He asked for a full review of the exam system, saying that new kinds of cheating made possible by fast-moving AI threaten fair competition.",
+    "The rules themselves are strict. No electronic device may be brought into an exam room. AI glasses are named specifically, along with phones, tablets, smart watches and earbuds with Bluetooth. Each test site is assigned a member of staff to check for AI glasses. A candidate found wearing them, even without using them, loses this year's result and the right to sit the exam next year.",
+    "Even so, 111 candidates were caught with devices. Fifty-four had failed to hand in their phones, which were traced through emergency public alert messages. Fifty-two were found carrying smart devices, some of them detected by looking for Wi-Fi signals. Five were caught cheating during the exam itself. One had AI glasses, one had a tiny camera and wireless earbuds, one photographed the paper with a phone, and two used a phone in the toilets.",
+    "The ministry said all 111 cases involve smart devices. Other kinds of cheating, such as breaking the time rules, are not included in the figure. It is still analysing what was carried and how it was used. It intends to finish dealing with the cases before results are published on 11 December."
+  ],
+  "translations": [
+    "韩国教育部长官崔教振 11 月 22 日辞职。他为今年大学修学能力考试（高考）前后的混乱承担责任。混乱涉及的是防止考生用技术作弊的各项措施。",
+    "考前，应对 AI 辅助作弊的指导方针被改了好几次。由此产生的混乱招致考生与学校的批评。11 月 20 日，总统李在明在总统府召开会议。他要求对考试制度进行全面检讨，称快速发展的 AI 带来的新型作弊手段威胁公平竞争。",
+    "规则本身很严。任何电子设备都不得带进考场。AI 眼镜被点名，与手机、平板、智能手表和带蓝牙的耳机并列。每个考点都安排一名工作人员专门检查 AI 眼镜。考生若被查到佩戴——即使没有使用——会被取消今年成绩以及明年报考资格。",
+    "即便如此，仍有 111 名考生因携带设备被查处。54 人未上交手机，这些手机是通过应急公益短信追查出来的。52 人被查出携带智能设备，其中部分是通过探测 Wi-Fi 信号发现的。5 起是在考试过程中作弊：1 起用 AI 眼镜，1 起用微型摄像头加无线耳机，1 起用手机拍摄试卷，2 起在洗手间使用手机。",
+    "教育部说，这 111 起都与智能设备有关。违反考试时间规定等其他类型的作弊，未计入这个数字。该部仍在分析携带的物品与使用方式。它打算在 12 月 11 日公布成绩前处理完毕。"
+  ],
+  "vocab": [
+    {
+      "word": "resign",
+      "meaning": "辞职"
+    },
+    {
+      "word": "entrance exam",
+      "meaning": "入学考试"
+    },
+    {
+      "word": "guideline",
+      "meaning": "指导方针"
+    },
+    {
+      "word": "cheat",
+      "meaning": "作弊"
+    },
+    {
+      "word": "electronic device",
+      "meaning": "电子设备"
+    },
+    {
+      "word": "candidate",
+      "meaning": "考生"
+    },
+    {
+      "word": "disqualify",
+      "meaning": "取消资格"
+    },
+    {
+      "word": "trace",
+      "meaning": "追查"
+    },
+    {
+      "word": "fairness",
+      "meaning": "公平"
+    },
+    {
+      "word": "review",
+      "meaning": "检讨；审查"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6752",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 34.4,
+  "levelMethod": "readen-source-cefr"
+}

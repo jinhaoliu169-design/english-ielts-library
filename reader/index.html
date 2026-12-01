@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Eleven 外刊精读：完整英文外刊、CEFR 分级阅读、逐句翻译、AI 解析、截图识别与生词复习。"
+    />
+    <meta name="application-name" content="Eleven.com" />
+    <meta name="apple-mobile-web-app-title" content="Eleven.com" />
+    <meta property="og:site_name" content="Eleven.com" />
+    <meta property="og:title" content="Eleven.com" />
+    <meta name="twitter:title" content="Eleven.com" />
+    <meta name="theme-color" content="#f8f9f9" />
+    <title>Eleven.com</title>
+    <link rel="stylesheet" href="styles.css?v=20261130-reader7" />
+    <link rel="stylesheet" href="ielts.css?v=20261202-drag1" />
+    <link rel="stylesheet" href="premium.css?v=20261130-settings3" />
+    <link rel="stylesheet" href="motion.css?v=20261130-settings3" />
+    <link rel="stylesheet" href="word-network.css?v=20261130-settings3" />
+    <link rel="stylesheet" href="selection-toolbar.css?v=20261130-settings3" />
+    <link rel="stylesheet" href="englio-word-panel.css?v=20261202-rootfix6" />
+    <link rel="stylesheet" href="account.css?v=20261130-reader6" />
+    <link rel="stylesheet" href="home-intro.css?v=20261130-reader6" />
+    <link rel="stylesheet" href="light-theme.css?v=20261130-settings3" />
+    <link rel="stylesheet" href="neutral-theme.css?v=20261202-drag1" />
+    <link rel="modulepreload" href="app.js?v=20261202-drag1" />
+  </head>
+  <body>
+    <div class="site-wallpaper" id="site-wallpaper" aria-hidden="true" hidden></div>
+    <div class="home-intro" id="home-intro" aria-hidden="true">
+      <div class="home-intro-word" aria-hidden="true">
+        <span>E</span><span>L</span><span>E</span><span>V</span><span>E</span><span>N</span>
+      </div>
+      <div class="home-intro-slab home-intro-slab-left" aria-hidden="true"></div>
+      <div class="home-intro-slab home-intro-slab-right" aria-hidden="true"></div>
+      <div class="home-intro-shine" aria-hidden="true"></div>
+      <div class="home-intro-copy">
+        <span>ELEVEN · 外刊精读</span>
+        <h1>读懂世界，<br />也读懂每一句。</h1>
+        <p>完整外刊 · 逐句精读 · AI 解析</p>
+      </div>
+      <button class="home-intro-skip" id="home-intro-skip" type="button">跳过</button>
+    </div>
+    <div class="boot-screen" id="boot-screen" aria-live="polite">
+      <div class="boot-screen-mark">Eleven</div>
+      <p>正在打开精读书库</p>
+      <span class="boot-screen-line" aria-hidden="true"></span>
+    </div>
+    <script type="module">
+      const intro = document.querySelector("#home-intro");
+      const bootScreen = document.querySelector("#boot-screen");
+      const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      let appLoaded = false;
+      let introFinished = false;
+
+      window.addEventListener(
+        "eleven:ready",
+        () => {
+          bootScreen?.classList.add("is-done");
+          bootScreen?.setAttribute("aria-hidden", "true");
+        },
+        { once: true },
+      );
+
+      const loadApp = () => {
+        if (appLoaded) return;
+        appLoaded = true;
+        import("./app.js?v=20261202-drag1").catch((error) => {
+          intro?.classList.remove("is-active", "is-animating", "is-leaving");
+          document.body.classList.remove("home-intro-lock");
+          if (bootScreen) {
+            bootScreen.classList.remove("is-done");
+            bootScreen.querySelector("p").textContent = "书库加载失败，请刷新重试";
+          }
+          console.error("应用加载失败", error);
+        });
+      };
+
+      const finishIntro = () => {
+        if (!intro || introFinished) return;
+        introFinished = true;
+        document.body.classList.remove("home-intro-lock");
+        intro.classList.add("is-leaving");
+        window.setTimeout(() => {
+          intro.classList.remove("is-active", "is-animating", "is-leaving");
+          intro.setAttribute("aria-hidden", "true");
+          loadApp();
+        }, 300);
+      };
+
+      if (!reduceMotion && intro) {
+        document.body.classList.add("home-intro-lock");
+        intro.setAttribute("aria-hidden", "false");
+        intro.classList.add("is-active");
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => intro.classList.add("is-animating"));
+        });
+        intro.addEventListener("click", finishIntro, { once: true });
+        document.addEventListener(
+          "keydown",
+          (event) => {
+            if (["Escape", "Enter", " "].includes(event.key)) {
+              event.preventDefault();
+              finishIntro();
+            }
+          },
+          { once: true },
+        );
+        window.setTimeout(finishIntro, 1250);
+      } else {
+        if (intro) {
+          intro.classList.remove("is-active", "is-animating", "is-leaving");
+          intro.setAttribute("aria-hidden", "true");
+        }
+        loadApp();
+      }
+    </script>
+    <svg class="svg-sprite" aria-hidden="true">
+      <symbol id="i-highlight" viewBox="0 0 24 24">
+        <path d="M8.5 4.25h4.8a2 2 0 0 1 2 2v9.1a2 2 0 0 1-2 2H8.5z" />
+        <path d="M8.5 4.25H6.7a1.5 1.5 0 0 0-1.5 1.5v9.3a1.2 1.2 0 0 0 1.2 1.2h2.1" />
+        <path d="M5.8 18.2h8.4" />
+      </symbol>
+      <symbol id="i-books" viewBox="0 0 24 24">
+        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5z" />
+        <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5z" />
+      </symbol>
+      <symbol id="i-reader" viewBox="0 0 24 24">
+        <path d="M3.5 5.5A2.5 2.5 0 0 1 6 3h12.5v15H6a2.5 2.5 0 0 0-2.5 2.5z" />
+        <path d="M6.5 7h8M6.5 10.5h8M6.5 14h5.5" />
+      </symbol>
+      <symbol id="i-notebook" viewBox="0 0 24 24">
+        <path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v18H7.5A2.5 2.5 0 0 0 5 22z" />
+        <path d="M9 6h7M9 10h7M9 14h4" />
+        <path d="M2.5 6.5H5M2.5 11H5M2.5 15.5H5" />
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M12 16V3.5M7.5 8 12 3.5 16.5 8" />
+        <path d="M4 14.5V19a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4.5" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5" />
+        <path d="m15.5 15.5 5 5" />
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15M14 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24">
+        <path d="m14.5 5-7 7 7 7" />
+      </symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24">
+        <path d="m9.5 5 7 7-7 7" />
+      </symbol>
+      <symbol id="i-volume" viewBox="0 0 24 24">
+        <path d="M5 9.5h3l4-3.5v12l-4-3.5H5z" />
+        <path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" />
+      </symbol>
+      <symbol id="i-restart" viewBox="0 0 24 24">
+        <path d="M19.5 8.5A8 8 0 1 0 20 15" />
+        <path d="M19.5 4.5v4h-4" />
+      </symbol>
+      <symbol id="i-bookmark" viewBox="0 0 24 24">
+        <path d="M6 3.5h12v17l-6-3.8-6 3.8z" />
+      </symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M9 3.5h6l-1 6 3.5 3.5v1.5H6v-1.5L9.5 9.5z" />
+        <path d="M12 15v5.5" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="m5 5 14 14M19 5 5 19" />
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 4v16M4 12h16" />
+      </symbol>
+      <symbol id="i-external" viewBox="0 0 24 24">
+        <path d="M13 5h6v6M19 5l-8 8" />
+        <path d="M17.5 14v4.5A1.5 1.5 0 0 1 16 20H5.5A1.5 1.5 0 0 1 4 18.5V8a1.5 1.5 0 0 1 1.5-1.5H10" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M4.5 6.5h15M9 3.5h6l1 3H8zM7 6.5l.8 14h8.4l.8-14" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5" />
+        <path d="M12 7v5.5l3.5 2" />
+      </symbol>
+      <symbol id="i-history" viewBox="0 0 24 24">
+        <path d="M4 4.5v5h5" />
+        <path d="M4.8 9.2A8.2 8.2 0 1 1 5 15" />
+        <path d="M12 7v5.5l3.5 2" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m4.5 12.5 5 5 10-11" />
+      </symbol>
+      <symbol id="i-image" viewBox="0 0 24 24">
+        <rect x="3.5" y="4" width="17" height="16" rx="1.5" />
+        <circle cx="9" cy="9" r="1.5" />
+        <path d="m4.5 18 5-5 3 3 2-2 5 4" />
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path d="M12 3.5c.4 4.8 2.9 7.3 7.5 7.7-4.6.4-7.1 2.9-7.5 7.7-.4-4.8-2.9-7.3-7.5-7.7 4.6-.4 7.1-2.9 7.5-7.7Z" />
+      </symbol>
+      <symbol id="i-analysis-note" viewBox="0 0 24 24">
+        <path d="M6 3.25h8l4 4v9.25" />
+        <path d="M14 3.25v4h4" />
+        <path d="M6 3.25v17.5h7.25" />
+        <path d="M6 20.75h4.25" />
+        <path d="M9 10.75h6M9 14.25h4.25" />
+        <path d="m14.5 19.25 1.15-3 3.6-3.6 1.85 1.85-3.6 3.6-3 1.15Z" />
+      </symbol>
+      <symbol id="i-cyber-core" viewBox="0 0 24 24">
+        <path d="M12 2.4 20.45 7.2v9.6L12 21.6 3.55 16.8V7.2Z" fill="none" stroke="currentColor" stroke-width="1.35" />
+        <path d="M8.2 5.45 12 7.6l3.8-2.15M8.2 18.55 12 16.4l3.8 2.15M3.55 12h2.15M18.3 12h2.15" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" />
+        <circle cx="12" cy="12" r="3.35" fill="none" stroke="currentColor" stroke-width="1.4" />
+        <path d="M12 8.65V6.2M12 15.35v2.45M8.65 12H6.2M15.35 12h2.45" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" />
+        <circle cx="12" cy="12" r="1.15" fill="currentColor" stroke="none" />
+        <circle cx="12" cy="4.5" r=".9" fill="currentColor" stroke="none" />
+        <circle cx="19.2" cy="8.25" r=".9" fill="currentColor" stroke="none" />
+        <circle cx="19.2" cy="15.75" r=".9" fill="currentColor" stroke="none" />
+        <circle cx="12" cy="19.5" r=".9" fill="currentColor" stroke="none" />
+        <circle cx="4.8" cy="15.75" r=".9" fill="currentColor" stroke="none" />
+        <circle cx="4.8" cy="8.25" r=".9" fill="currentColor" stroke="none" />
+      </symbol>
+      <symbol id="i-gpt" viewBox="0 0 180 180">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M75.91 73.628V62.232c0-.96.36-1.68 1.199-2.16l22.912-13.194c3.119-1.8 6.838-2.639 10.676-2.639 14.394 0 23.511 11.157 23.511 23.032 0 .839 0 1.799-.12 2.758l-23.752-13.914c-1.439-.84-2.879-.84-4.318 0L75.91 73.627Zm53.499 44.383v-27.23c0-1.68-.72-2.88-2.159-3.719L97.142 69.55l9.836-5.638c.839-.48 1.559-.48 2.399 0l22.912 13.195c6.598 3.839 11.035 11.995 11.035 19.912 0 9.116-5.397 17.513-13.915 20.992v.001Zm-60.577-23.99-9.836-5.758c-.84-.48-1.2-1.2-1.2-2.16v-26.39c0-12.834 9.837-22.55 23.152-22.55 5.039 0 9.716 1.679 13.676 4.678L70.993 55.516c-1.44.84-2.16 2.039-2.16 3.719v34.787-.002Zm21.173 12.234L75.91 98.339V81.546l14.095-7.917 14.094 7.917v16.793l-14.094 7.916Zm9.056 36.467c-5.038 0-9.716-1.68-13.675-4.678l23.631-13.676c1.439-.839 2.159-2.038 2.159-3.718V85.863l9.956 5.757c.84.48 1.2 1.2 1.2 2.16v26.389c0 12.835-9.957 22.552-23.27 22.552v.001Zm-28.43-26.75L47.72 102.778c-6.599-3.84-11.036-11.996-11.036-19.913 0-9.236 5.518-17.513 14.034-20.992v27.35c0 1.68.72 2.879 2.16 3.718l29.989 17.393-9.837 5.638c-.84.48-1.56.48-2.399 0Zm-1.318 19.673c-13.555 0-23.512-10.196-23.512-22.792 0-.959.12-1.919.24-2.879l23.63 13.675c1.44.84 2.88.84 4.32 0l30.108-17.392v11.395c0 .96-.361 1.68-1.2 2.16l-22.912 13.194c-3.119 1.8-6.837 2.639-10.675 2.639Zm29.748 14.274c14.515 0 26.63-10.316 29.39-23.991 13.434-3.479 22.071-16.074 22.071-28.91 0-8.396-3.598-16.553-10.076-22.43.6-2.52.96-5.039.96-7.557 0-17.153-13.915-29.99-29.989-29.99-3.239 0-6.358.48-9.477 1.56-5.398-5.278-12.835-8.637-20.992-8.637-14.515 0-26.63 10.316-29.39 23.991-13.434 3.48-22.07 16.074-22.07 28.91 0 8.396 3.598 16.553 10.075 22.431-.6 2.519-.96 5.038-.96 7.556 0 17.154 13.915 29.989 29.99 29.989 3.238 0 6.357-.479 9.476-1.559 5.397 5.278 12.835 8.637 20.992 8.637Z"
+        />
+      </symbol>
+      <symbol id="i-deepseek" viewBox="0 0 24 24">
+        <path d="M23.748 4.651c-.254-.124-.364.113-.512.233-.051.04-.094.09-.137.137-.372.397-.806.657-1.373.626-.829-.046-1.537.214-2.163.848-.133-.782-.575-1.248-1.247-1.548-.352-.155-.708-.311-.955-.65-.172-.24-.219-.509-.305-.774-.055-.16-.11-.323-.293-.35-.2-.031-.278.136-.356.276-.313.572-.434 1.202-.422 1.84.027 1.436.633 2.58 1.838 3.393.137.094.172.187.129.323-.082.28-.18.553-.266.833-.055.179-.137.218-.328.14a5.5 5.5 0 0 1-1.737-1.179c-.857-.828-1.631-1.743-2.597-2.46a12 12 0 0 0-.689-.47c-.985-.957.13-1.743.387-1.836.27-.098.094-.433-.778-.428-.872.003-1.67.295-2.687.685a3 3 0 0 1-.465.136 9.6 9.6 0 0 0-2.883-.101c-1.885.21-3.39 1.1-4.497 2.622C.082 8.776-.231 10.854.152 13.02c.403 2.284 1.568 4.175 3.36 5.653 1.857 1.533 3.997 2.284 6.438 2.14 1.482-.085 3.132-.284 4.994-1.86.47.234.962.328 1.78.398.629.058 1.235-.031 1.705-.129.735-.155.684-.836.418-.961-2.155-1.004-1.682-.595-2.112-.926 1.095-1.295 2.768-3.598 3.284-6.733.05-.346.115-.834.108-1.114-.004-.171.035-.238.23-.257a4.2 4.2 0 0 0 1.545-.475c1.397-.763 1.96-2.016 2.093-3.517.02-.23-.004-.467-.247-.588M11.58 18.168c-2.088-1.642-3.101-2.183-3.52-2.16-.39.024-.32.472-.234.763.09.288.207.487.371.74.114.167.192.416-.113.603-.673.416-1.842-.14-1.897-.168-1.361-.801-2.5-1.86-3.301-3.306-.775-1.393-1.225-2.888-1.299-4.482-.02-.385.094-.522.477-.592a4.7 4.7 0 0 1 1.53-.038c2.131.311 3.946 1.264 5.467 2.774.868.86 1.525 1.887 2.202 2.89.72 1.066 1.494 2.082 2.48 2.915.348.291.626.513.892.677-.802.09-2.14.109-3.055-.615zm1.001-6.44a.306.306 0 0 1 .415-.287.3.3 0 0 1 .113.074.3.3 0 0 1 .086.214c0 .17-.136.307-.308.307a.303.303 0 0 1-.306-.307m3.11 1.596c-.2.081-.4.151-.591.16a1.25 1.25 0 0 1-.798-.254c-.274-.23-.47-.358-.551-.758a1.7 1.7 0 0 1 .015-.588c.07-.327-.007-.537-.238-.727-.188-.156-.426-.199-.689-.199a.6.6 0 0 1-.254-.078.253.253 0 0 1-.114-.358 1 1 0 0 1 .192-.21c.356-.202.767-.136 1.146.016.352.144.618.408 1.001.782.392.451.462.576.685.915.176.264.336.536.446.848.066.194-.02.353-.25.45" />
+      </symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24">
+        <path d="M4 7h7M15 7h5M4 17h4M12 17h8" />
+        <circle cx="13" cy="7" r="2" />
+        <circle cx="10" cy="17" r="2" />
+      </symbol>
+      <symbol id="i-translate" viewBox="0 0 24 24">
+        <path d="M4 5h8v7H8l-3 2v-2H4z" />
+        <path d="M12 12h8v6h-2v2l-3-2h-3z" />
+      </symbol>
+      <symbol id="i-filter" viewBox="0 0 24 24">
+        <path d="M3.5 5h17l-6.4 7.2v5.6l-4.2 2.1v-7.7z" />
+      </symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24">
+        <path d="M4 19.5h4.4L19.8 8.1l-4-4L4.4 15.5z" />
+        <path d="m14.3 5.6 4 4M4.4 15.5l4 4" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4.5 21a7.5 7.5 0 0 1 15 0" />
+      </symbol>
+    </svg>
+
+    <div class="app-shell">
+      <header class="app-header">
+        <a class="header-brand" href="#/magazines" aria-label="Eleven 外刊精读首页">
+          <span class="brand-copy">
+            <strong>Eleven 外刊精读</strong>
+          </span>
+        </a>
+
+        <div class="header-tools">
+          <form class="global-search" id="global-search" role="search">
+            <svg aria-hidden="true"><use href="#i-search"></use></svg>
+            <input
+              id="global-search-input"
+              type="search"
+              autocomplete="off"
+              placeholder="搜索书名、作者或我的图书"
+              aria-label="搜索书名或作者"
+            />
+            <kbd>/</kbd>
+          </form>
+          <button class="header-auth" id="auth-button" type="button" data-action="open-auth" aria-label="登录或注册">
+            <img class="header-auth-avatar" id="auth-avatar" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" hidden />
+            <svg id="auth-user-icon"><use href="#i-user"></use></svg>
+            <span id="auth-label">登录</span>
+          </button>
+          <button class="header-chat" type="button" data-action="open-deepseek-chat" aria-label="向 AI 提问">
+            问 AI
+          </button>
+          <button class="header-import" type="button" data-action="open-import" aria-label="导入截图或文本">
+            <svg><use href="#i-upload"></use></svg>
+          </button>
+          <button class="header-settings" type="button" data-action="open-settings" aria-label="设置" title="设置">
+            <svg><use href="#i-sliders"></use></svg>
+          </button>
+          <span class="library-count" id="topbar-count">加载中</span>
+        </div>
+        <div class="header-context">
+          <span class="context-dot" aria-hidden="true"></span>
+          <span id="topbar-context">Eleven 外刊精读</span>
+        </div>
+      </header>
+
+      <div class="app-workspace">
+        <main id="app-main" tabindex="-1"></main>
+      </div>
+
+      <nav class="app-dock" id="app-dock" aria-label="主导航">
+        <button class="app-dock-link" type="button" data-nav="magazines" aria-label="外刊精读">
+          <svg><use href="#i-notebook"></use></svg>
+          <span class="dock-label">外刊精读</span>
+        </button>
+        <button class="app-dock-link" type="button" data-nav="library" aria-label="书库">
+          <svg><use href="#i-books"></use></svg>
+          <span class="dock-label">书库</span>
+        </button>
+        <button class="app-dock-link" type="button" data-nav="reading" aria-label="阅读">
+          <svg><use href="#i-reader"></use></svg>
+          <span class="dock-label">阅读</span>
+        </button>
+        <button class="app-dock-link" type="button" data-nav="import" aria-label="截图精读">
+          <svg><use href="#i-image"></use></svg>
+          <span class="dock-label">截图精读</span>
+        </button>
+        <button class="app-dock-link" type="button" data-nav="wordbook" aria-label="生词本">
+          <svg><use href="#i-bookmark"></use></svg>
+          <span class="dock-label">生词本</span>
+        </button>
+        <button class="app-dock-link" type="button" data-nav="me" aria-label="我的">
+          <svg><use href="#i-user"></use></svg>
+          <span class="dock-label">我的</span>
+        </button>
+      </nav>
+    </div>
+
+    <div class="selection-toolbar" id="selection-toolbar" role="toolbar" aria-label="选中文字操作" hidden>
+      <div class="selection-context">
+        <span class="selection-hint" id="selection-hint">选择英文词句后显示可用操作</span>
+      </div>
+      <div class="selection-main">
+        <button class="selection-drag-handle" type="button" data-selection-drag-handle aria-label="拖动工具栏到其他位置" title="拖动工具栏到其他位置">
+          <span aria-hidden="true">⠿</span>
+        </button>
+        <div class="selection-action-group selection-primary-actions">
+          <button class="selection-lookup" type="button" data-action="lookup-or-translate-selection" aria-label="查询选中内容">
+            <svg><use href="#i-search"></use></svg>
+            <span class="optional-label">查词典</span>
+          </button>
+          <button class="selection-ai" type="button" data-action="open-selection-analysis" aria-label="解析选中内容">
+            <svg><use href="#i-spark"></use></svg>
+            <span class="optional-label">AI 解析</span>
+          </button>
+        </div>
+        <div class="selection-action-group selection-reading-actions">
+          <button class="selection-pronounce" type="button" data-action="pronounce-selection" aria-label="播放发音" title="播放发音">
+            <svg><use href="#i-volume"></use></svg>
+          </button>
+          <button class="selection-read" type="button" data-action="read-selection" aria-label="只读选中的这一句" title="只读选中的这一句">
+            <svg><use href="#i-volume"></use></svg>
+            <span class="optional-label">读这句</span>
+          </button>
+          <button class="selection-read-from" type="button" data-action="read-from-selection" aria-label="从这一句开始往后读" title="从这一句开始往后读">
+            <svg><use href="#i-volume"></use></svg>
+            <span class="optional-label">续读</span>
+          </button>
+        </div>
+        <span class="toolbar-separator" aria-hidden="true"></span>
+        <div class="selection-action-group selection-mark-actions">
+          <button class="highlight-button" type="button" data-action="confirm-highlight" aria-label="标记并查词">
+            <svg><use href="#i-highlight"></use></svg>
+            <span class="optional-label">标记</span>
+          </button>
+          <div class="color-options" role="radiogroup" aria-label="标记颜色">
+            <button class="color-dot is-active" type="button" data-highlight-color="yellow" aria-label="黄色" aria-checked="true" role="radio"></button>
+            <button class="color-dot" type="button" data-highlight-color="green" aria-label="绿色" title="绿色" aria-checked="false" role="radio"></button>
+            <button class="color-dot" type="button" data-highlight-color="pink" aria-label="粉色" aria-checked="false" role="radio"></button>
+            <button class="color-dot" type="button" data-highlight-color="blue" aria-label="蓝色" aria-checked="false" role="radio"></button>
+          </div>
+        </div>
+        <span class="toolbar-separator" aria-hidden="true"></span>
+        <div class="selection-action-group selection-utility-actions">
+          <button class="selection-pin" type="button" data-action="toggle-selection-pin" aria-pressed="false" aria-label="固定工具栏位置" title="固定工具栏位置">
+            <svg><use href="#i-pin"></use></svg>
+            <span class="optional-label">固定</span>
+          </button>
+          <button class="selection-cancel" type="button" data-action="cancel-highlight" aria-label="取消选择" title="取消选择">
+            <svg><use href="#i-x"></use></svg>
+            <span class="optional-label">取消</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <aside class="magazine-history-panel" id="magazine-history-panel" role="dialog" aria-modal="false" aria-labelledby="magazine-history-title" hidden>
+      <header class="magazine-history-head">
+        <div>
+          <span>Reading trail</span>
+          <h2 id="magazine-history-title">外刊阅读历史</h2>
+        </div>
+        <button type="button" data-action="close-magazine-history" aria-label="关闭阅读历史">
+          <svg><use href="#i-x"></use></svg>
+        </button>
+      </header>
+      <div class="magazine-history-list" id="magazine-history-list"></div>
+    </aside>
+
+    <aside class="deepseek-chat-panel" id="deepseek-chat-panel" role="dialog" aria-modal="true" aria-labelledby="deepseek-chat-title" hidden>
+      <div class="ai-drawer-resizer" role="separator" aria-orientation="vertical" aria-label="拖动调整 AI 面板宽度，双击恢复默认" tabindex="0"></div>
+      <header class="deepseek-chat-head">
+        <div>
+          <span class="ai-analysis-icon deepseek-brand-badge cyber-brand-badge"><svg class="cyber-engine-icon" aria-hidden="true"><use href="#i-cyber-core"></use></svg></span>
+          <div>
+            <h2 id="deepseek-chat-title">问 AI</h2>
+            <p id="deepseek-chat-context">结合当前阅读内容提问</p>
+          </div>
+        </div>
+        <div class="ai-analysis-head-actions">
+          <button class="chat-history-toggle" type="button" data-action="toggle-chat-history" aria-label="显示历史对话" title="历史对话">
+            <svg><use href="#i-history"></use></svg>
+          </button>
+          <button type="button" data-action="clear-chat" aria-label="清空对话" title="清空对话">
+            <svg><use href="#i-trash"></use></svg>
+          </button>
+          <button type="button" data-action="close-chat" aria-label="关闭问答">
+            <svg><use href="#i-x"></use></svg>
+          </button>
+        </div>
+      </header>
+      <div class="ai-chat-body">
+        <aside class="ai-chat-sessions" id="deepseek-chat-sessions" aria-label="历史对话">
+          <div class="ai-chat-sessions-head">
+            <strong>历史对话</strong>
+            <button type="button" data-action="new-chat-session">新对话</button>
+          </div>
+          <div class="ai-chat-session-list" id="deepseek-chat-session-list"></div>
+        </aside>
+        <div class="ai-chat-conversation">
+          <div class="deepseek-chat-messages" id="deepseek-chat-messages" aria-live="polite"></div>
+          <form class="deepseek-chat-composer" id="deepseek-chat-form">
+            <textarea id="deepseek-chat-input" rows="2" placeholder="问词汇、语法、句意或让 AI 改写…（Enter 发送）" aria-label="输入问题"></textarea>
+            <button class="button-primary" type="submit" aria-label="发送问题">
+              发送
+              <svg><use href="#i-arrow"></use></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </aside>
+
+    <dialog class="auth-dialog" id="auth-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-auth" aria-label="关闭">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <div class="paste-dialog-head">
+        <span id="auth-kicker">ELEVEN ACCOUNT</span>
+        <h2 id="auth-title">登录你的阅读账号</h2>
+        <p id="auth-description">登录后同步阅读进度、生词、标记和问答记录。</p>
+      </div>
+      <div id="auth-guest-view">
+        <div class="social-login-section" aria-label="快捷登录">
+          <button class="social-login-button is-wechat is-unconfigured" type="button" data-oauth-provider="wechat" disabled hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M10.1 5.1c-3.9 0-7.1 2.5-7.1 5.7 0 1.8 1 3.4 2.7 4.5l-.8 2.3 2.6-1.3c.8.2 1.7.4 2.6.4 3.9 0 7.1-2.6 7.1-5.8s-3.2-5.8-7.1-5.8Z" />
+              <path d="M13.7 9.2c3.4 0 6.1 2.2 6.1 4.9 0 1.6-.9 3-2.3 3.9l.5 1.8-2.1-1c-.7.2-1.5.3-2.2.3-3.4 0-6.1-2.2-6.1-4.9s2.7-5 6.1-5Z" />
+              <circle cx="7.4" cy="10.1" r=".75" />
+              <circle cx="12.3" cy="10.1" r=".75" />
+              <circle cx="11.6" cy="13.4" r=".68" />
+              <circle cx="15.6" cy="13.4" r=".68" />
+            </svg>
+            <span>微信登录</span>
+          </button>
+          <button class="social-login-button is-qq is-unconfigured" type="button" data-oauth-provider="qq" disabled hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M12 3.2c-3.3 0-5.6 2.4-5.6 5.7 0 1.3.3 2.3.7 3.2-.9 1.6-1.8 3.4-1.8 5 0 1 .5 1.7 1.4 1.7 1.1 0 1.8-1 2.4-2 1 .7 2 1 3.2 1s2.2-.3 3.2-1c.6 1 1.3 2 2.4 2 .9 0 1.4-.7 1.4-1.7 0-1.6-.9-3.4-1.8-5 .4-.9.7-1.9.7-3.2 0-3.3-2.3-5.7-5.6-5.7Z" />
+              <ellipse cx="9.8" cy="8.7" rx=".9" ry="1.2" />
+              <ellipse cx="14.2" cy="8.7" rx=".9" ry="1.2" />
+              <path d="M10.2 11.2c.5.7 1.1 1 1.8 1s1.3-.3 1.8-1" />
+            </svg>
+            <span>QQ 登录</span>
+          </button>
+          <button class="social-login-button is-google is-unconfigured" type="button" data-oauth-provider="google" disabled hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path class="google-red" d="M21 12.2c0-.7-.1-1.4-.2-2H12v3.9h5.1a4.4 4.4 0 0 1-1.9 2.8v2.5h3.1c1.8-1.7 2.7-4.1 2.7-7.2Z" />
+              <path class="google-blue" d="M12 21c2.6 0 4.7-.8 6.3-2.3l-3.1-2.5c-.9.6-2 .9-3.2.9-2.5 0-4.7-1.7-5.4-4H3.4v2.6A9.6 9.6 0 0 0 12 21Z" />
+              <path class="google-yellow" d="M6.6 13.1a5.8 5.8 0 0 1 0-3.7V6.8H3.4a9.7 9.7 0 0 0 0 8.9l3.2-2.6Z" />
+              <path class="google-green" d="M12 5.4c1.4 0 2.7.5 3.7 1.5l2.7-2.7A9.1 9.1 0 0 0 12 2a9.6 9.6 0 0 0-8.6 4.8l3.2 2.6c.7-2.3 2.9-4 5.4-4Z" />
+            </svg>
+            <span>Google 登录</span>
+          </button>
+        </div>
+        <p class="auth-provider-note" id="auth-provider-note">第三方快捷登录暂未开通，请使用邮箱登录或注册。</p>
+        <div class="auth-divider"><span>邮箱登录 / 注册</span></div>
+        <div class="auth-tabs glass-tab-options" role="tablist" aria-label="登录或注册">
+          <button class="is-active" type="button" data-auth-mode="login" role="tab" aria-selected="true">登录</button>
+          <button type="button" data-auth-mode="register" role="tab" aria-selected="false">注册</button>
+        </div>
+        <form class="auth-form" id="auth-form">
+          <label>
+            <span>邮箱</span>
+            <input id="auth-email" type="email" autocomplete="email" placeholder="QQ邮箱、Gmail 或其他邮箱" required />
+          </label>
+          <div class="email-domain-shortcuts" aria-label="快速选择邮箱类型">
+            <button type="button" data-email-suffix="@qq.com">QQ 邮箱</button>
+            <button type="button" data-email-suffix="@gmail.com">Gmail</button>
+          </div>
+          <label>
+            <span>密码</span>
+            <input id="auth-password" type="password" autocomplete="current-password" minlength="8" placeholder="至少 8 位" required />
+          </label>
+          <label id="auth-confirm-field" hidden>
+            <span>确认密码</span>
+            <input id="auth-password-confirm" type="password" autocomplete="new-password" minlength="8" placeholder="再次输入密码" />
+          </label>
+          <p class="auth-error" id="auth-error" role="alert" hidden></p>
+          <button class="button-primary auth-submit" type="submit">登录</button>
+        </form>
+      </div>
+      <section class="account-profile-view" id="auth-account-view" hidden>
+        <div class="profile-hero">
+          <button class="profile-avatar-button" type="button" data-action="pick-avatar" aria-label="更换头像">
+            <img id="profile-avatar-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="" hidden />
+            <span id="profile-avatar-fallback">E</span>
+            <i aria-hidden="true"><svg><use href="#i-upload"></use></svg></i>
+          </button>
+          <input id="profile-avatar-file" type="file" accept="image/png,image/jpeg,image/webp" hidden />
+          <div>
+            <span class="profile-role-badge" id="profile-role-badge">普通用户</span>
+            <h3 id="profile-name-title">阅读账号</h3>
+            <p id="profile-email-title"></p>
+          </div>
+        </div>
+        <label class="profile-field">
+          <span>显示名称</span>
+          <input id="profile-display-name" type="text" maxlength="40" autocomplete="nickname" placeholder="设置你的昵称" />
+        </label>
+        <div class="profile-detail-grid">
+          <label>
+            <span>性别</span>
+            <select id="profile-gender">
+              <option value="">未填写</option>
+              <option value="男">男</option>
+              <option value="女">女</option>
+              <option value="其他">其他</option>
+              <option value="不公开">不公开</option>
+            </select>
+          </label>
+          <label>
+            <span>出生日期</span>
+            <input id="profile-birth-date" type="date" />
+          </label>
+          <label>
+            <span>位置</span>
+            <input id="profile-location" type="text" maxlength="80" placeholder="未填写" />
+          </label>
+          <label>
+            <span>学校</span>
+            <input id="profile-school" type="text" maxlength="100" placeholder="未填写" />
+          </label>
+          <label>
+            <span>年级</span>
+            <input id="profile-grade" type="text" maxlength="40" placeholder="未填写" />
+          </label>
+          <div class="profile-readonly">
+            <span>IP 属地</span>
+            <strong id="profile-ip-location">登录后自动识别</strong>
+          </div>
+        </div>
+        <p class="profile-avatar-note">头像会压缩后保存，并同步到当前账号。</p>
+        <section class="ai-credential-section">
+          <div class="ai-credential-head">
+            <span class="ai-provider-icon" id="ai-provider-icon"><svg><use href="#i-cyber-core"></use></svg></span>
+            <div>
+              <strong id="ai-provider-name">自己的 AI API</strong>
+              <small id="ai-provider-status">尚未连接</small>
+            </div>
+          </div>
+          <div class="ai-credential-fields">
+            <label>
+              <span>API Key</span>
+              <input id="ai-api-key" type="password" autocomplete="off" spellcheck="false" placeholder="粘贴 Claude、GPT、DeepSeek、Gemini 或兼容接口密钥" />
+            </label>
+            <label>
+              <span>服务商</span>
+              <select id="ai-provider-select">
+                <option value="auto">自动验证（推荐）</option>
+                <option value="anthropic">Anthropic · Claude</option>
+                <option value="openai">OpenAI · GPT</option>
+                <option value="deepseek">DeepSeek</option>
+                <option value="gemini">Google · Gemini</option>
+                <option value="openrouter">OpenRouter</option>
+                <option value="compatible">OpenAI 兼容接口</option>
+              </select>
+            </label>
+            <label>
+              <span>选择模型</span>
+              <select id="ai-model-name"></select>
+            </label>
+            <label id="ai-custom-model-field" hidden>
+              <span>自定义模型 ID</span>
+              <input id="ai-custom-model" type="text" autocomplete="off" spellcheck="false" placeholder="填写 API 控制台显示的模型 ID" />
+            </label>
+            <label>
+              <span>Base URL（可选）</span>
+              <input id="ai-base-url" type="url" autocomplete="off" spellcheck="false" placeholder="自定义兼容接口才需要填写" />
+            </label>
+          </div>
+          <p class="ai-detection-note" id="ai-detection-note">输入 API Key 后会用真实接口验证服务商和模型，不会仅凭密钥前缀猜测。</p>
+          <div class="ai-credential-actions">
+            <button class="button-secondary" type="button" data-action="save-ai-config">保存并启用</button>
+            <button class="button-quiet" type="button" data-action="remove-ai-config">移除自定义 API</button>
+          </div>
+          <p class="ai-security-note">可选：填入你自己的 API Key 后，AI 问答、单词查询、句子讲解和分级改写都会优先真实调用对应模型，费用由该 API 账户承担。不填写也可正常使用。密钥会加密保存，前端与站长后台都不会显示完整内容。</p>
+        </section>
+        <p class="auth-error" id="profile-error" role="alert" hidden></p>
+        <div class="profile-actions">
+          <button class="button-primary" type="button" data-action="save-profile">保存资料</button>
+          <button class="button-quiet" type="button" data-action="logout-account">退出登录</button>
+        </div>
+        <button class="owner-admin-entry" id="owner-admin-entry" type="button" data-action="open-admin" hidden>
+          <span><strong>站长后台</strong><small>用户、内容与系统概览</small></span>
+          <svg><use href="#i-arrow"></use></svg>
+        </button>
+      </section>
+    </dialog>
+
+    <dialog class="admin-dialog" id="admin-dialog">
+      <button class="reader-icon-button admin-close" type="button" data-action="close-admin" aria-label="关闭站长后台">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <header class="admin-head">
+        <span class="admin-mark">OWNER</span>
+        <div>
+          <h2>站长后台</h2>
+          <p>仅站长账号可见</p>
+        </div>
+      </header>
+      <div class="admin-content" id="admin-content">
+        <div class="admin-loading">正在读取站点数据…</div>
+      </div>
+    </dialog>
+
+    <div class="drop-overlay" id="drop-overlay" hidden>
+      <div class="drop-overlay-inner">
+        <div class="drop-icon">
+          <svg><use href="#i-books"></use></svg>
+        </div>
+        <h2>松手，放进你的书架</h2>
+        <p>EPUB、PDF 会自动排版进“我的图书”；PNG、JPG、WebP 或 TXT 会进入截图精读</p>
+      </div>
+    </div>
+
+    <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <dialog class="book-dialog" id="book-dialog">
+      <div id="book-dialog-content"></div>
+    </dialog>
+
+    <dialog class="paste-dialog" id="paste-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-paste" aria-label="关闭">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <div class="paste-dialog-head">
+        <span>PASTE TEXT</span>
+        <h2>把英文段落粘贴进来</h2>
+        <p>适合从网页、PDF 或电子书中复制文字。粘贴后会直接进入可编辑的识别结果。</p>
+      </div>
+      <textarea
+        id="paste-textarea"
+        class="paste-textarea"
+        placeholder="Paste the English article or passage here…"
+        spellcheck="false"
+        aria-label="粘贴英文文章"
+      ></textarea>
+      <div class="paste-dialog-actions">
+        <button class="button-secondary" type="button" data-action="close-paste">取消</button>
+        <button class="button-primary" type="button" data-action="commit-paste">
+          读入这段文字
+          <svg><use href="#i-arrow"></use></svg>
+        </button>
+      </div>
+    </dialog>
+
+    <dialog class="metadata-dialog" id="metadata-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-metadata" aria-label="关闭">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <div class="paste-dialog-head">
+        <span>EDIT ARTICLE</span>
+        <h2>编辑文章和正文</h2>
+        <p>修正识别错误的单词、删除多余字母，也可以修改标题、子标题、来源和备注。</p>
+      </div>
+      <div class="metadata-fields">
+        <label class="ocr-field-label">
+          <span>英文标题</span>
+          <input class="ocr-meta-input" id="meta-title-input" placeholder="文章英文标题" />
+        </label>
+        <label class="ocr-field-label">
+          <span>子标题</span>
+          <input class="ocr-meta-input" id="meta-subtitle-input" placeholder="例如：Losing momentum" />
+        </label>
+        <label class="ocr-field-label">
+          <span>中文备注</span>
+          <input class="ocr-meta-input" id="meta-title-zh-input" placeholder="例如：关于阅读与好奇心的文章" />
+        </label>
+        <label class="ocr-field-label">
+          <span>文章来源</span>
+          <input class="ocr-meta-input" id="meta-source-input" placeholder="书名、网站或来源备注" />
+        </label>
+        <label class="ocr-field-label">
+          <span>文章备注</span>
+          <textarea class="ocr-notes-input" id="meta-notes-input" placeholder="记录这篇文章的重点、主题或自己的备注"></textarea>
+        </label>
+        <label class="ocr-field-label article-edit-field">
+          <span>文章正文</span>
+          <textarea class="article-edit-textarea" id="meta-text-input" spellcheck="false" placeholder="修改识别错误的英文、删除多余字母或重新整理段落"></textarea>
+          <small>保存后会同步更新阅读页；错识别出来的英文和字母可在这里直接删除。</small>
+        </label>
+      </div>
+      <div class="paste-dialog-actions">
+        <button class="button-secondary" type="button" data-action="close-metadata">取消</button>
+        <button class="button-primary" type="button" data-action="save-import-meta">
+          保存信息
+          <svg><use href="#i-check"></use></svg>
+        </button>
+      </div>
+    </dialog>
+
+    <dialog class="paste-dialog magazine-link-dialog" id="magazine-link-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-magazine-link" aria-label="关闭">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <div class="paste-dialog-head">
+        <span>MY MAGAZINE LINK</span>
+        <h2>保存一篇外刊链接</h2>
+        <p>把从抖音、小红书或搜索引擎看到的文章链接记在这里。保存后可以点「截图精读」，把标题和来源自动带到导入页。</p>
+      </div>
+      <div class="metadata-fields">
+        <label class="ocr-field-label">
+          <span>网页链接</span>
+          <input class="ocr-meta-input" id="mag-link-url" placeholder="https://..." />
+        </label>
+        <label class="ocr-field-label">
+          <span>英文标题</span>
+          <input class="ocr-meta-input" id="mag-link-title" placeholder="文章或刊物英文名" />
+        </label>
+        <label class="ocr-field-label">
+          <span>中文备注</span>
+          <input class="ocr-meta-input" id="mag-link-title-zh" placeholder="例如：一篇关于AI与工作的文章" />
+        </label>
+        <div class="magazine-link-fields">
+          <label class="ocr-field-label">
+            <span>来自哪本外刊</span>
+            <input class="ocr-meta-input" id="mag-link-source" placeholder="The Economist / 经济学人" />
+          </label>
+          <label class="ocr-field-label">
+            <span>难度</span>
+            <select class="ocr-meta-input" id="mag-link-level">
+              <option value="">未标注</option>
+              <option value="四级">四级</option>
+              <option value="六级">六级</option>
+              <option value="雅思">雅思</option>
+            </select>
+          </label>
+          <label class="ocr-field-label">
+            <span>阅读条件</span>
+            <select class="ocr-meta-input" id="mag-link-access">
+              <option value="unknown">不确定 / 以官网为准</option>
+              <option value="free">免费</option>
+              <option value="metered">部分免费</option>
+              <option value="paid">付费</option>
+            </select>
+          </label>
+        </div>
+        <label class="ocr-field-label">
+          <span>备注</span>
+          <textarea class="ocr-notes-input" id="mag-link-notes" placeholder="例如：小红书看到，官网可能付费；先截图精读首页短篇"></textarea>
+        </label>
+      </div>
+      <div class="paste-dialog-actions">
+        <button class="button-secondary" type="button" data-action="close-magazine-link">取消</button>
+        <button class="button-primary" type="button" data-action="save-magazine-link">
+          保存链接
+          <svg><use href="#i-check"></use></svg>
+        </button>
+      </div>
+    </dialog>
+
+    <dialog class="selection-translation-dialog" id="selection-translation-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-selection-translation" aria-label="关闭">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <div class="selection-translation-head">
+        <span>SELECTION TRANSLATION</span>
+        <h2>这句中文意思</h2>
+      </div>
+      <p class="selection-translation-original" id="selection-translation-original"></p>
+      <div class="selection-translation-result" id="selection-translation-result" aria-live="polite">正在翻译…</div>
+      <div class="selection-translation-actions">
+        <button class="button-secondary" type="button" data-action="copy-selection-translation">复制译文</button>
+        <button class="button-primary" type="button" data-action="close-selection-translation">知道了</button>
+      </div>
+    </dialog>
+
+    <dialog class="morphology-preview-dialog" id="morphology-preview-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-morphology-preview" aria-label="关闭词形与词源放大预览">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <header class="morphology-preview-head">
+        <h2>词形与词源</h2>
+        <p><strong id="morphology-preview-word"></strong> · 原 AI 分析保留</p>
+      </header>
+      <div class="morphology-preview-content" id="morphology-preview-content"></div>
+    </dialog>
+
+    <dialog class="private-reference-dialog" id="private-reference-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-private-reference" aria-label="关闭私人资料预览">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <header class="private-reference-dialog-head">
+        <h2>书中参考</h2>
+        <p><strong id="private-reference-word"></strong><span id="private-reference-source"></span></p>
+      </header>
+      <div class="private-reference-mode-tabs" role="group" aria-label="书籍参考查看方式">
+        <button class="is-active" type="button" data-action="show-private-reference-text">整理预览</button>
+        <button type="button" data-action="show-private-reference-page">查看原书页</button>
+      </div>
+      <div class="private-reference-text-panel" id="private-reference-text-panel">
+        <div id="private-reference-text-content"></div>
+      </div>
+      <div class="private-reference-page-panel" id="private-reference-page-panel" hidden>
+        <div class="private-reference-pdf-toolbar">
+          <button type="button" data-action="private-pdf-previous">上一页</button>
+          <strong id="private-reference-page-label"></strong>
+          <button type="button" data-action="private-pdf-next">下一页</button>
+          <button type="button" data-action="open-private-pdf-tab" hidden>独立打开 PDF</button>
+        </div>
+        <div class="private-reference-pdf-stage">
+          <canvas id="private-reference-pdf-canvas"></canvas>
+          <p id="private-reference-pdf-status">正在读取 PDF…</p>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="selection-translation-dialog person-dialog" id="person-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-person-dialog" aria-label="关闭">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <div class="selection-translation-head">
+        <span>PERSON NOTE · GREEN MARK</span>
+        <h2>记录这个人名</h2>
+      </div>
+      <div class="person-dialog-fields">
+        <label class="ocr-field-label">
+          <span>英文人名</span>
+          <input class="ocr-meta-input" id="person-name-input" placeholder="选中的英文人名" />
+        </label>
+        <label class="ocr-field-label">
+          <span>备注</span>
+          <textarea class="ocr-notes-input" id="person-note-input" placeholder="例如：中文名、身份、和主角的关系、第一次出现的情节"></textarea>
+        </label>
+      </div>
+      <div class="selection-translation-actions">
+        <button class="button-secondary" type="button" data-action="close-person-dialog">取消</button>
+        <button class="button-primary" type="button" data-action="save-person-note">
+          保存绿色人名标记
+          <svg><use href="#i-check"></use></svg>
+        </button>
+      </div>
+    </dialog>
+
+    <dialog class="epub-toc-dialog" id="epub-toc-dialog">
+      <button class="reader-icon-button paste-close" type="button" data-action="close-epub-toc" aria-label="关闭目录">
+        <svg><use href="#i-x"></use></svg>
+      </button>
+      <div class="paste-dialog-head">
+        <span>CONTENTS</span>
+        <h2 id="epub-toc-dialog-title">目录</h2>
+        <p>选择章节，跳到对应的正文位置。</p>
+      </div>
+      <div class="epub-toc-dialog-list" id="epub-toc-dialog-list"></div>
+    </dialog>
+
+    <input
+      id="global-import-file"
+      class="visually-hidden"
+      type="file"
+      accept="image/png,image/jpeg,image/webp,image/gif,.txt,.md,.epub,.pdf,application/epub+zip,application/pdf,text/plain,text/markdown"
+      multiple
+    />
+    <input
+      id="global-epub-file"
+      class="visually-hidden"
+      type="file"
+      accept=".epub,.pdf,application/epub+zip,application/pdf"
+      multiple
+    />
+  </body>
+</html>
+
+
+
+

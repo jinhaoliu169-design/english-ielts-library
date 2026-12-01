@@ -1,0 +1,72 @@
+{
+  "id": "readen-6712",
+  "readenId": "6712",
+  "title": "Academic integrity matters, but students shouldn’t be penalised for using AI | Letter",
+  "titleZh": "学术诚信很重要，但学生不该因使用 AI 而受罚 | 读者来信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "教育",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/education/2026/nov/19/academic-integrity-matters-but-students-shouldnt-be-penalised-for-using-ai",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信：Ofqual 负责人称，学生若在计入考核的课程作业中试图使用 AI，可能被取消 GCSE 和 A-level 资格，Berthold Schoene 就此作出回应",
+  "originalSummary": "Letters: Berthold Schoene responds after the head of Ofqual said students could be disqualified from GCSEs and A-levels if they tried to use AI in assessed coursework",
+  "wordCount": 274,
+  "declaredWordCount": 278,
+  "complete": true,
+  "createdAt": "2026-11-19T18:07:23.000Z",
+  "paragraphs": [
+    "Is this really the best we can do: draconically penalise the young for making use of the latest cognitive resources and tools available to them (Ofqual urges ‘life-altering’ penalties for students who use tech to cheat, 18 November)? Our generation has allowed the introduction of “life-altering” new technologies into every walk of life without much democratic debate, public scrutiny or governmental oversight. And now our education leaders are threatening to jeopardise young people’s career prospects for deploying these technologies within an education system that can’t cope and struggles to adapt?",
+    "We all know that AI is here to stay. And importantly, it is so much more than just a cheap cheating device. Within an incredibly short space of time, it has transformed how we work, communicate, solve problems, research and learn. Surely the pedagogical response cannot simply be to devise ever more elaborate ways of preventing students from using it?",
+    "Of course, academic integrity matters. There is an important distinction between using AI as a cognitive resource and passing off the result as entirely one’s own work. But placing the ethical burden of navigating this technological tsunami on young people while the adult world struggles to catch up is an extraordinary dereliction of pedagogical responsibility and care. Our job is to provide future-proof guidance and teach the young how to engage with and live and work alongside technologies that our generation continues to welcome so naively and unquestioningly into the world. Berthold Schoene Professor emeritus, Manchester Metropolitan University",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "这真的是我们能拿出的最好办法吗：因为年轻人使用了他们所能获得的最新认知资源和工具，就严苛地惩罚他们（《Ofqual 呼吁对使用技术作弊的学生施以“改变人生”的处罚》，11 月 18 日）？我们这一代人任由“改变人生”的新技术进入生活的方方面面，既没有多少民主讨论，也缺乏公众审视与政府监管。而如今，我们的教育界领袖却威胁要因为年轻人在一个应对不暇、难以适应的教育体系中运用这些技术，就损害他们的职业前途？",
+    "我们都知道，AI 已经到来，而且会一直存在。更重要的是，它远不只是一件廉价的作弊工具。在极短的时间里，它已经改变了我们工作、沟通、解决问题、做研究和学习的方式。难道教学上的应对之道，就只能是想出越来越精巧的办法来阻止学生使用它吗？",
+    "当然，学术诚信很重要。把 AI 当作认知资源来使用，与把它产出的成果当作完全属于自己的作品上交，两者之间有重要区别。但在成人世界还在奋力追赶之际，却把在这场技术海啸中辨明方向的伦理重担压在年轻人身上，这是对教育责任与关怀的严重失职。我们的职责是提供经得起未来考验的指引，教年轻人如何与这些技术打交道，如何与之共同生活、共同工作——而这些技术，正是我们这一代人仍在如此天真、毫不质疑地迎入世界的。Berthold Schoene，曼彻斯特城市大学荣休教授",
+    "• 对今天在《卫报》上读到的任何内容有看法？请把你的来信发给我们，我们会考虑将其发表在读者来信栏目。"
+  ],
+  "vocab": [
+    {
+      "word": "draconically",
+      "meaning": "严厉地"
+    },
+    {
+      "word": "cognitive",
+      "meaning": "认知的"
+    },
+    {
+      "word": "scrutiny",
+      "meaning": "审查"
+    },
+    {
+      "word": "jeopardise",
+      "meaning": "危及"
+    },
+    {
+      "word": "pedagogical",
+      "meaning": "教学法的"
+    },
+    {
+      "word": "elaborate",
+      "meaning": "复杂精细的"
+    },
+    {
+      "word": "integrity",
+      "meaning": "诚信"
+    },
+    {
+      "word": "dereliction",
+      "meaning": "失职"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/education/2026/nov/19/academic-integrity-matters-but-students-shouldnt-be-penalised-for-using-ai",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6712",
+  "levelScore": 81.1,
+  "levelMethod": "readen-source-cefr"
+}

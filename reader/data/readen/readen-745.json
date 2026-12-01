@@ -1,0 +1,84 @@
+{
+  "id": "readen-745",
+  "readenId": "745",
+  "title": "PHP Rushes Patches for Two Critical Flaws as Europe Warns Unprepared Sites",
+  "titleZh": "PHP 紧急修补两处高危漏洞，欧盟警告来不及修复的网站应暂停服务",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "PHP 开发团队正为两处 CVSS 4.0 评分 9.2 的漏洞准备补丁，该分数意味着未授权攻击者可远程执行代码。欧盟与澳大利亚机构要求管理员做好第一时间修补的准备，无力修复者应考虑让网站下线。",
+  "originalSummary": "The PHP project is preparing fixes for two flaws rated 9.2 under CVSS 4.0, a score that points to remote code execution by unauthenticated attackers. European and Australian agencies say administrators should be ready to patch at once, or take affected sites offline.",
+  "wordCount": 431,
+  "declaredWordCount": 431,
+  "complete": true,
+  "createdAt": "2026-10-21T10:30:49.045Z",
+  "paragraphs": [
+    "The PHP development team is preparing patches for two security flaws that score 9.2 out of 10 under version 4.0 of the Common Vulnerability Scoring System. Europe's computer emergency response team, CERT-EU, has told organizations that cannot install the fixes in time to consider taking the affected websites offline. The project confirmed its plans after a day of speculation about how badly PHP-based websites might be exposed. The maintainers have promised to publish technical details only when the updates are ready, leaving administrators to plan around a threat they cannot yet see.",
+    "The stakes are high because of reach. PHP underpins a large part of the public web: sites built on WordPress, Drupal, Joomla and Magento, shared hosting platforms and administrative control panels, along with plenty of software that never advertises what it runs on. Security firm Huntress made the point in a blog post, noting that PHP is everywhere, quietly supporting everything from publishing systems to the panels that manage servers.",
+    "In an advisory published on 20 October, CERT-EU said the 9.2 rating points to a risk of remote code execution by an unauthenticated attacker, meaning someone could run malicious code on a vulnerable server without first logging in. Flaws of that kind rank among the most dangerous in web software, because no password, session or user account is needed to exploit them.",
+    "CERT-EU urged administrators to be ready to patch the moment a fix appears, and said organizations that cannot repair their systems in time should weigh withdrawing affected websites until they can. The Australian Cyber Security Centre issued similar guidance, telling organizations to inventory the systems they run on PHP, prepare to install updates, and monitor applications for signs of malicious activity. The centre said it had not yet observed the flaws being exploited.",
+    "Hosting provider GoDaddy warned about what a successful attack could mean: code running over the internet on an affected server, followed by stolen data, defaced pages, or a fully compromised system. Because PHP is so often installed as a dependency of something else, many operators may not know whether the flaw applies to them until the affected versions are named.",
+    "The PHP security team has said it will release details of the vulnerabilities, the affected versions and the fixed releases alongside the patch itself. CERT-EU and the Australian centre both believe every version from PHP 5 onward may be affected, though the project has not yet specified which branches are vulnerable. Until the patches land, the advice is to prepare rather than assume safety: a site that never mentions PHP is not necessarily a site that does not use it."
+  ],
+  "translations": [
+    "PHP 开发团队正在为两处安全漏洞准备补丁，按照通用漏洞评分系统（CVSS）4.0 版的标准，两处漏洞的评分均为 9.2 分（满分 10 分）。欧盟计算机应急响应小组（CERT-EU）已告知各机构，若无法及时安装修复程序，应考虑让受影响的网站下线。在项目确认上述计划之前，关于 PHP 网站可能遭到严重入侵的猜测已经流传了一天。维护团队承诺，只有在更新就绪时才会公布技术细节，这意味着管理员只能围绕一个还看不见的威胁做准备。",
+    "事态的严重性来自 PHP 的覆盖面。PHP 支撑着公共网络的很大一部分：用 WordPress、Drupal、Joomla 和 Magento 搭起来的站点，共享主机平台、管理控制台，还有许多从不标明自己运行在什么之上的软件。安全公司 Huntress 在博客中指出了这一点，称 PHP 无处不在，从内容发布系统到管理服务器的面板，背后都有它在默默支撑。",
+    "在 10 月 20 日发布的公告中，CERT-EU 表示 9.2 的评分意味着存在未授权攻击者远程执行代码的风险，也就是有人无需先登录，就能在存在漏洞的服务器上运行恶意代码。这类漏洞属于 Web 软件中最危险的一类，因为利用它既不需要密码，也不需要会话或用户账号。",
+    "CERT-EU 敦促管理员在修复程序出现的当下就做好安装准备，并表示无法及时修补系统的机构应权衡是否先让受影响的网站下线，直到能够修复为止。澳大利亚网络安全中心给出了类似建议，要求各机构清点自家运行 PHP 的系统，准备安装更新，并监测应用是否出现恶意活动迹象。该中心表示，目前尚未观察到这些漏洞被实际利用。",
+    "主机服务商 GoDaddy 警告了攻击得手可能带来的后果：代码通过互联网在受影响服务器上运行，随之而来的是数据被窃、页面被篡改，乃至整个系统被攻陷。由于 PHP 常常是作为其他软件的依赖被一并安装的，在受影响的版本被点名之前，许多运营者可能并不清楚这个漏洞是否落到自己头上。",
+    "PHP 安全团队表示，补丁发布时会一并公布漏洞详情、受影响的版本以及修复后的版本。CERT-EU 与澳大利亚网络安全中心都认为，从 PHP 5 起的每一个版本都可能受到影响，但该项目尚未说明具体哪些分支存在漏洞。在补丁落地之前，建议是做好准备而不是假定安全：一个从不提及 PHP 的网站，未必就是不使用 PHP 的网站。"
+  ],
+  "vocab": [
+    {
+      "word": "flaw",
+      "meaning": "漏洞，缺陷"
+    },
+    {
+      "word": "advisory",
+      "meaning": "安全公告，警示通告"
+    },
+    {
+      "word": "unauthenticated",
+      "meaning": "未经身份验证的"
+    },
+    {
+      "word": "underpins",
+      "meaning": "支撑，构成……的基础"
+    },
+    {
+      "word": "urged",
+      "meaning": "敦促，力劝"
+    },
+    {
+      "word": "inventory",
+      "meaning": "清点，盘点"
+    },
+    {
+      "word": "defaced",
+      "meaning": "被篡改的，被涂改的"
+    },
+    {
+      "word": "compromised",
+      "meaning": "被攻陷的，失陷的"
+    },
+    {
+      "word": "weigh",
+      "meaning": "权衡，考虑"
+    },
+    {
+      "word": "maintainers",
+      "meaning": "维护者"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/745",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57,
+  "levelMethod": "readen-source-cefr"
+}

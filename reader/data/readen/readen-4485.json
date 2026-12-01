@@ -1,0 +1,86 @@
+{
+  "id": "readen-4485",
+  "readenId": "4485",
+  "title": "When AI Does the Work, Expertise Quietly Erodes",
+  "titleZh": "当 AI 代劳，专业本领悄然退化",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一篇发表于《人类事务》的论文追问：当医生、科研人员与开发者把工作交给 AI，专业能力悄然退化，该由谁负责。作者凯萨 · 凯尔基认为这是结构性问题，行业应划定必须由人类掌握的核心技能。",
+  "originalSummary": "Philosophers are asking who should answer for \"skill degeneration\" — the quiet loss of professional competence that follows when doctors, researchers and developers delegate work to AI. A new paper argues the problem is structural, not a personal failing.",
+  "wordCount": 524,
+  "declaredWordCount": 524,
+  "complete": true,
+  "createdAt": "2026-10-28T04:30:28.808Z",
+  "paragraphs": [
+    "Artificial intelligence has become a routine assistant in medicine, scientific research and software development, and that is exactly where the worry begins. When professionals hand more of their work to a model, the skills they once practiced can quietly thin out — an effect researchers call skill degeneration. A new paper in the journal Human Affairs asks who, if anyone, should answer for it. Its author, Kaisa Kärki, a researcher in theoretical philosophy, argues that responsibility cannot be pinned on individual workers alone.",
+    "The trouble starts with noticing. Talking to a large language model feels like consulting a capable colleague: the replies are fluent, confident and usually plausible. That fluency makes over-reliance easy, and it also makes over-reliance risky, because these systems are wrong often enough, and their errors arrive in the same assured tone as their correct answers. A doctor who leans on a model and fails to catch a faulty recommendation could harm a patient. At that point the question of liability stops being abstract.",
+    "Philosophical accounts of responsibility tend to assume that people answer for what they knowingly do. The subtle cognitive biases that accompany AI use strain that assumption. Practitioners rarely register that their own judgment is drifting, or that they have grown dependent on a machine, because the drift happens gradually and from the inside. Whether someone should be blamed for a slow loss of competence, and for the mistakes it eventually produces, remains an open question.",
+    "Kärki's answer is that the burden should not fall entirely on the practitioner. Because degeneration is so hard to self-diagnose, she treats it as a social and structural problem rather than a personal failing. Professional communities, she argues, need to decide which capabilities are core to their field and must remain in human hands.",
+    "Aviation offers a model. Pilots rehearse what to do when automation fails, drilling the manual handling they hope never to need. Other professions face the same question: if the tools disappeared at a critical moment, could a practitioner still do the work? Medical educators have begun to suggest that foundational training should include phases where AI is off-limits. Diagnostic reasoning is one such core skill; so is a broad, integrated understanding of the field itself.",
+    "The stakes reach beyond individual careers. If workplaces keep widening access to AI while ignoring what it displaces, the professions may eventually lose the ability to train newcomers without it. Dependence would deepen, and with it a diminished capacity to spot the machine's errors. The resilience of any society, the argument runs, rests on a varied reserve of human skill.",
+    "Kärki warns that the risk is large enough to address before an entire industry slips. Her proposed responses are practical: make practitioners aware that competence can erode without warning; reassess even seasoned professionals periodically; reserve some tasks for humans; and have employers write AI policies that account for deskilling. She also calls for AI-free stages in professional education, incentives that reward people for keeping their expertise sharp, regulation in fields where decline would threaten critical services, industry-defined lists of skills that must stay human, and more research into degeneration beyond medicine."
+  ],
+  "translations": [
+    "人工智能如今已是医疗、科研和软件开发中常见的助手，而担忧恰恰由此而来。当从业者把越来越多的工作交给模型，他们曾经反复练就的本领可能悄然变薄——研究者称之为技能退化。一篇发表于《人类事务》期刊的新论文追问：这件事究竟该由谁负责？作者、理论哲学方向的研究员凯萨 · 凯尔基认为，不能把责任全推给从业者个人。",
+    "麻烦首先出在察觉上。与大型语言模型对话，感觉像是向一位能干的同事请教：回答流畅、自信，而且通常听起来合情合理。这种流畅让过度依赖变得容易，也让过度依赖变得危险，因为这类系统出错的频率并不低，而错误与正确答案用的是同样笃定的口吻。一名医生若依赖模型却没能发现错误建议，就可能伤害到病人。此时，责任归属便不再是抽象的问题。",
+    "关于责任的哲学讨论往往假定：人只为自己知情情况下所做之事负责。而伴随 AI 使用而来的隐性认知偏差，正让这一假定变得吃紧。从业者很少意识到自己的判断正在漂移，或已对机器产生依赖，因为这种漂移是渐进的，而且发生在自己看不见的地方。一个人是否应当为这种缓慢的能力流失、以及它最终引发的失误承担责任，目前仍无定论。",
+    "凯尔基的答案是：责任不应完全落在从业者身上。既然退化如此难以自察，她把它看作社会性与结构性的问题，而不是个人过失。她主张，各个专业社群需要明确哪些能力属于本行业的核心、必须掌握在人类手中。",
+    "航空业提供了一个范本。飞行员会反复演练自动驾驶失效时的处置，把那些但愿永远用不到的手动操作练熟。其他行业面临同样的问题：如果工具在关键时刻消失了，从业者还能独立完成工作吗？医学教育界已有人提出，基础训练中应设置禁止使用 AI 的阶段。诊断推理就是这样的核心技能之一，对所在领域形成整体性理解同样不可或缺。",
+    "这场讨论的影响不止于个人职业。如果职场不断放宽 AI 的使用，却忽视它替代了什么，各行业或许终将失去脱离 AI 培养新人的能力。依赖会进一步加深，随之而来的是辨别机器错误的能力下降。按这套论证，一个社会的抗风险能力，建立在多元的人类技能储备之上。",
+    "凯尔基警告说，风险之大，值得在某个行业整体滑坡之前就着手应对。她给出的对策相当具体：让从业者意识到能力可能毫无征兆地退化；即便是资深人士也要定期重新考核；保留一部分只由人类承担的任务；并要求用人单位制定顾及技能退化的 AI 使用规范。她还呼吁在专业教育中设置禁用 AI 的环节、设计奖励人们维持专业水准的激励机制、对退化会威胁关键服务的领域出台监管、由行业社群划定必须由人类掌握的技能清单，并把退化研究扩展到医学以外。"
+  ],
+  "vocab": [
+    {
+      "word": "degeneration",
+      "meaning": "退化；衰退"
+    },
+    {
+      "word": "plausible",
+      "meaning": "听起来合理的；貌似可信的"
+    },
+    {
+      "word": "over-reliance",
+      "meaning": "过度依赖"
+    },
+    {
+      "word": "liability",
+      "meaning": "责任；法律义务"
+    },
+    {
+      "word": "cognitive",
+      "meaning": "认知的"
+    },
+    {
+      "word": "practitioner",
+      "meaning": "从业者；执业者"
+    },
+    {
+      "word": "rehearse",
+      "meaning": "演练；排练"
+    },
+    {
+      "word": "resilience",
+      "meaning": "抗风险能力；韧性"
+    },
+    {
+      "word": "deskilling",
+      "meaning": "技能贬值；去技能化"
+    },
+    {
+      "word": "fluency",
+      "meaning": "流畅；娴熟"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4485",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 62.1,
+  "levelMethod": "readen-source-cefr"
+}

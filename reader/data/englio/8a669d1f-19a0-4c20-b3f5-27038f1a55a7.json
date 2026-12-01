@@ -1,0 +1,24 @@
+{
+  "id": "8a669d1f-19a0-4c20-b3f5-27038f1a55a7",
+  "title": "Beyond Growth: The Debate Between Green Growth and Degrowth",
+  "titleZh": "本文探讨了自1960年代以来全球GDP快速增长与碳排放上升之间的矛盾，介绍了经济学家关于绿色增长与去增长两种应对气候变化的观点。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "经济",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://englio.ai/article/8a669d1f-19a0-4c20-b3f5-27038f1a55a7",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "本文探讨了自1960年代以来全球GDP快速增长与碳排放上升之间的矛盾，介绍了经济学家关于绿色增长与去增长两种应对气候变化的观点。",
+  "wordCount": 146,
+  "declaredWordCount": 157,
+  "complete": true,
+  "createdAt": "2026-03-19T02:20:51.882955+00:00",
+  "paragraphs": [
+    "Since the 1960s, global GDP has been rapidly rising and living standards have reached record highs. But something else has been rocketing up too – carbon emissions. For years, scientists and economists have been asking: is it possible to grow without heating and polluting the Earth? And as the climate becomes more unstable, the issue is only becoming more urgent. Madeleine Finlay hears from two economists arguing for a change in how we measure a country’s success. Nick Stern is professor of economics and government at the London School of Economics and an advocate of green growth, an approach to growth that prioritises green industry. Jason Hickel is a political economist and professor at the Autonomous University of Barcelona who advocates degrowth, shrinking parts of the economy that do not advance our social and ecological goals.",
+    "Catch up with all the pieces in the Beyond Growth series"
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 22.45,
+  "levelMethod": "full-text-cefr-v1"
+}

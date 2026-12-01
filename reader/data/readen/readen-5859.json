@@ -1,0 +1,128 @@
+{
+  "id": "readen-5859",
+  "readenId": "5859",
+  "title": "COP31: Governments are failing to rein in emissions from their own power plants",
+  "titleZh": "COP31：各国政府没能管住自家电厂的排放",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "环境",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/cop31-governments-are-failing-to-rein-in-emissions-from-their-own-power-plants-295592",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "一项新研究比较了各类电厂的碳排放，发现政府所有的电厂排放高得多，对气候政策的反应也更迟钝。",
+  "originalSummary": "A new study compared power plants’ carbon emissions and found government-owned plants’ emissions were much higher and less responsive to climate policies.",
+  "wordCount": 1034,
+  "declaredWordCount": 1063,
+  "complete": true,
+  "createdAt": "2026-11-10T13:36:45.000Z",
+  "paragraphs": [
+    "World leaders meeting at the annual U.N. climate summit in November 2026 are wrestling with a persistent challenge: how to get countries to follow through on their commitments to reduce greenhouse gas emissions that are warming the planet.",
+    "One of the biggest problems has long been fossil fuel power plants, but new research shows that one type of power plant in particular has been slowest to change: those owned by the very governments making the promises and writing the laws.",
+    "My colleagues and I examined carbon dioxide emissions from thousands of fossil-fueled power plants across 134 countries. What we found reveals an important hurdle to achieving the world’s goals for keeping climate change in check.",
+    "Although countries have adopted a variety of pricing, regulatory and subsidy measures designed to curb the emissions of the electricity sector, the effectiveness of these climate policies depends on utilities responding to them.",
+    "We found that power plants owned by governments had the highest emissions as a group and didn’t cut their emissions as quickly as investor-owned facilities did in response to most policies. That does not necessarily mean they are violating policy requirements, but they were slower to move.",
+    "This matters because governments control nearly two-thirds of the world’s electricity-generating capacity.",
+    "The results suggest that to limit global warming, governments need to do more than just enact climate policies – they need to ensure that all plants translate those policies into meaningful emissions cuts.",
+    "Of the 13,661 power plants that my colleagues Minh Anh Ly and Musabber Ali Chisty and I studied, 5,149 were government-owned – about 38% of them.",
+    "But those government-owned plants were responsible for 69% of the carbon emissions, based on the plants we reviewed. Together, power plants are the largest source of climate-warming carbon pollution globally.",
+    "On average, we found that government-owned power plants emitted roughly 910,000 metric tons of carbon dioxide annually – three times the average of 290,000 tons for investor-owned plants and over eight times the average of 109,000 for cooperatively owned plants.",
+    "Part of the reason for the difference is that governments often invest in large power plants that burn the dirtiest fuel – coal.",
+    "However, we also compared the plants’ emissions in 2018 to their emissions a decade earlier and looked at different national policies that were applied over that time. We found some interesting results.",
+    "Several policies were statistically associated with investor-owned power plants cutting their emissions from 2009 to 2018, including:",
+    "Pricing policies such as carbon taxes that charge companies for emissions released and emission trading systems that set limits that tighten over time.",
+    "Fossil fuel subsidy reforms that cut federal support for using fossil fuels.",
+    "Regulation policies like air pollution standards and banning and phasing out coal plants.",
+    "Renewable portfolio standards that require utilities to expand their use of renewable energy.",
+    "Subsidy policies that increase renewable energy use.",
+    "But when it came to government-owned power plants, only renewable portfolio standards were associated with significant emissions cuts. The other policies had little effect on their emissions.",
+    "These differences also appeared when we examined the stringency of policies, meaning how demanding the policy is, and the amount of time utilities have had to adjust to the policies.",
+    "So, what might explain why government-owned utilities respond differently?",
+    "Government ownership creates competing pressures that other plants are less subject to. For example, state-owned utilities may be expected to provide affordable electricity, support job growth and generate tax revenue for governments. In countries dependent on payments from companies that extract fossil fuels, utilities may also face political pressure to keep coal and gas facilities operating.",
+    "South Africa’s state-owned utility, Eskom, is a prime example. It runs a fleet of aging coal-fired power plants that make it the country’s biggest polluter. But it also provides about 90% of South Africa’s power, and when the country has faced power shortages, it has at times violated emissions standards. Despite years of climate talks, Eskom’s emissions fell little in the 2010s. They have fallen about 16% since 2019, in part due to power outages and more people relying on home solar.",
+    "The extra pressure may make it harder for government-owned power plants to reduce their emissions than for private utilities that are accountable to fewer stakeholders and can respond more directly to financial incentives to shift toward cleaner production.",
+    "There is also a potential conflict when the same government both regulates and owns a utility. Officials may be reluctant to impose costs that could raise electricity prices or require public subsidies. Our study did not measure enforcement, so we couldn’t establish that publicly owned facilities receive special treatment or disregard legal requirements.",
+    "Our findings suggest that in addition to persuading governments to adopt and enforce more ambitious climate policies, negotiators at the U.N. climate talks will need to get governments to ensure that the power plants they own actually respond to those policies.",
+    "Here are three ways governments could do more to get their own power plants to cut emissions.",
+    "Governments could follow the example of Ireland and establish emissions-reductions targets specifically for publicly owned utilities and tie managers’ performance reviews, investment approvals and public reporting to measurable progress. Targets are more likely to get attention when managers are held accountable for meeting them. Ireland’s emissions from electricity production fell by more than a quarter from 2019, when it added emissions-reduction targets, to 2025.",
+    "They could also do more to address the financial and political constraints their utilities face. In Morocco, for example, international financing helped a state-owned agency expand solar power while limiting costs to electricity consumers. Similar measures, combined with assistance for communities affected by coal-plant closures, could make emissions reductions more feasible.",
+    "And governments could pay closer attention to emissions of individual plants as opposed to power sectors as a whole. Publishing comparable annual plant-level emissions and flagging facilities with persistently high pollution would reveal whether sector-wide gains are masking a lack of progress at specific plants.",
+    "None of this is to suggest that privatization is the answer to climate change. Government-owned power plants offer special advantages, like coordinating long-term investment and providing reliable electricity in underserved areas. The data shows, however, that for governments to meet their obligations, they need to look closely at their own plants’ emissions, as well.",
+    "Don Grant received funding from the National Science Foundation (award # 1824106)."
+  ],
+  "translations": [
+    "2026年11月，各国领导人齐聚一年一度的联合国气候峰会，正费力应对一个顽固难题：如何让各国真正兑现承诺，削减导致全球变暖的温室气体排放。",
+    "长期以来，化石燃料电厂一直是最大的问题之一；但新研究显示，有一类电厂的变化尤其缓慢——它们恰恰归那些作出承诺、制定法律的政府所有。",
+    "我和同事们考察了134个国家数千座化石燃料电厂的二氧化碳排放。我们的发现揭示了实现全球遏制气候变化目标的一道重要障碍。",
+    "尽管各国已采取多种定价、监管与补贴措施来抑制电力行业排放，但这些气候政策的成效取决于电力企业是否作出响应。",
+    "我们发现，政府所有的电厂作为一个群体排放最高，而且面对大多数政策时，它们的减排速度不如投资者所有的电厂。这未必意味着它们在违反政策要求，但它们行动更慢。",
+    "这一点很重要，因为各国政府掌控着全球近三分之二的发电装机容量。",
+    "结果提示，要限制全球变暖，政府不能只制定气候政策——还要确保所有电厂把这些政策转化为实实在在的减排。",
+    "我的同事Minh Anh Ly、Musabber Ali Chisty和我研究了13661座电厂，其中5149座为政府所有，约占38%。",
+    "但就我们考察的这些电厂而言，政府所有的电厂贡献了69%的碳排放。总体来看，电厂是全球最大的气候变暖碳污染来源。",
+    "平均而言，政府所有的电厂每年排放约91万吨二氧化碳，是投资者所有电厂平均水平（29万吨）的三倍多，也是合作社所有电厂平均水平（10.9万吨）的八倍多。",
+    "差异的部分原因在于，政府往往投资于燃烧最脏燃料——煤炭——的大型电厂。",
+    "不过，我们也把这些电厂2018年的排放与十年前的排放做了比较，并考察了这期间实施的各项国家政策。结果颇有意思。",
+    "有若干政策在统计上与投资者所有的电厂在2009至2018年间实现减排相关，包括：",
+    "定价类政策：如对排放收费的碳税，以及上限逐年收紧的排放交易体系。",
+    "化石燃料补贴改革：削减联邦政府对使用化石燃料的支持。",
+    "监管类政策：如空气污染标准，以及禁止和逐步淘汰燃煤电厂。",
+    "可再生能源配额制：要求电力企业扩大可再生能源的使用比例。",
+    "提高可再生能源使用量的补贴政策。",
+    "但对于政府所有的电厂，只有可再生能源配额制与显著减排相关，其他政策对其排放几乎没有影响。",
+    "当我们考察政策的严格程度（即要求有多高）以及电力企业适应政策的时间长短时，这些差异同样出现。",
+    "那么，如何解释政府所有的电力企业反应不同？",
+    "政府所有权带来其他电厂较少承受的多重压力。例如，国有电力企业可能被期望提供廉价电力、支持就业增长并为政府创收。在依赖化石燃料开采企业付款的国家，电力企业还可能面临政治压力，不得不让煤电和燃气设施继续运转。",
+    "南非国有电力公司Eskom就是典型例子。它运营着一批老旧的燃煤电厂，使其成为该国最大污染源；但它同时供应南非约90%的电力，在电力短缺时曾数次违反排放标准。尽管多年参与气候谈判，Eskom的排放在2010年代几乎没有下降。2019年以来下降约16%，部分原因是停电以及更多人改用家庭太阳能。",
+    "这些额外压力可能使政府所有的电厂比私人电力企业更难减排——后者只需对更少的利益相关方负责，也能更直接地回应转向清洁生产的财务激励。",
+    "当同一个政府既监管又拥有电力企业时，还存在潜在冲突。官员可能不愿施加会推高电价或需要公共补贴的成本。我们的研究没有衡量执法情况，因此无法认定公有设施获得了特殊对待或无视法律要求。",
+    "我们的发现提示，除了说服各国采纳并执行更有雄心的气候政策，联合国气候谈判的代表们还需要让政府确保其拥有的电厂真正响应这些政策。",
+    "以下是政府可以加把劲、推动自家电厂减排的三种方式。",
+    "政府可以效仿爱尔兰，为公有电力企业设定专门的减排目标，并把管理者的绩效考核、投资审批和公开报告与可衡量的进展挂钩。当管理者要为达成目标负责时，目标更容易受到重视。爱尔兰自2019年（开始设定减排目标）到2025年，发电环节排放下降了四分之一以上。",
+    "政府还可以着力化解其电力企业面临的财务与政治约束。例如在摩洛哥，国际融资帮助一家国有机构扩大太阳能发电，同时限制了消费者的用电成本。类似措施若能配合对受煤电厂关停影响社区的援助，减排将更可行。",
+    "政府还应更关注单座电厂的排放，而不是只看整个电力行业。按年公布可比的电厂级排放数据，并对污染长期偏高的设施作出标记，就能看出行业层面的改善是否掩盖了某些具体电厂毫无进展。",
+    "这并非在说私有化就是应对气候变化的答案。政府所有的电厂有其独特优势，比如统筹长期投资、为服务不足的地区提供可靠电力。但数据显示，政府要履行自身义务，也必须仔细审视自家电厂的排放。",
+    "Don Grant获得美国国家科学基金会资助（项目编号1824106）。"
+  ],
+  "vocab": [
+    {
+      "word": "persistent",
+      "meaning": "持续的"
+    },
+    {
+      "word": "commitment",
+      "meaning": "承诺"
+    },
+    {
+      "word": "hurdle",
+      "meaning": "障碍"
+    },
+    {
+      "word": "subsidy",
+      "meaning": "补贴"
+    },
+    {
+      "word": "utility",
+      "meaning": "公用事业公司"
+    },
+    {
+      "word": "capacity",
+      "meaning": "装机容量"
+    },
+    {
+      "word": "enact",
+      "meaning": "颁布"
+    },
+    {
+      "word": "accountable",
+      "meaning": "有责任的"
+    }
+  ],
+  "author": "Don Grant, Professor of Sociology, University of Colorado Boulder",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/cop31-governments-are-failing-to-rein-in-emissions-from-their-own-power-plants-295592",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5859",
+  "levelScore": 56.9,
+  "levelMethod": "readen-source-cefr"
+}

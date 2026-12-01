@@ -1,0 +1,86 @@
+{
+  "id": "readen-6123",
+  "readenId": "6123",
+  "title": "Salesforce Will Give Each Role a Monthly Budget for AI Tokens",
+  "titleZh": "Salesforce 要给每个岗位定一个每月的 AI Token 预算",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Salesforce 内部备忘录显示，部分员工上季度每月 Token 支出高达数千美元，公司因此按岗位设定每月 AI 使用预算：销售部门技术岗 1000 美元、非技术岗 100 美元；客服与专业服务部门技术岗 500 美元。Coinbase、摩根大通也设了类似上限。",
+  "originalSummary": "Technical sales roles get $1,000 a month and non-technical ones $100. Benioff said in May the company expected to spend about $300 million on Anthropic tokens this year.",
+  "wordCount": 346,
+  "declaredWordCount": 346,
+  "complete": true,
+  "createdAt": "2026-11-18T10:34:01.073Z",
+  "paragraphs": [
+    "Salesforce has begun setting monthly budgets for AI use by role, after some employees ran up token bills of several thousand dollars a month last quarter, according to an internal memo reported by Business Insider.",
+    "The company's chief operating officer, Miguel Milano, told staff in an email that from this month each role would have a monthly token budget, so that AI spending is concentrated where it creates the most value for customers and the business.",
+    "That framing captures the problem companies are running into. AI is expensive, but a company that responds by restricting spend can also dampen the enthusiasm that made the tool useful in the first place. Salesforce's spokesperson pushed back on one reading of the memo, saying there is no company-wide, uniform individual token budget and that each team manages its own AI usage; the goal, the spokesperson said, is to make sure AI investment delivers the most value.",
+    "The model was piloted in one team for a month. By the second month, according to the memo, actual spending there was comfortably below budget and output had not dropped.",
+    "The numbers are concrete. In the sales organisation led by Alexa Vignone, president and chief revenue officer, technical roles get $1,000 a month and non-technical roles such as sales reps get $100. In customer success, led by Jim Roth, and global professional services, led by Lori Steele, technical roles get $500 and non-technical roles $100.",
+    "Salesforce is not the first to do this. Coinbase sets weekly AI spending limits of $500 to $5,000 depending on role and seniority, and JPMorgan caps some engineers using Anthropic's Claude Code at $2,000 a month.",
+    "The scale of the underlying bill explains the caution. In May, Salesforce's chief executive, Marc Benioff, said the company expected to spend about $300 million on Anthropic tokens this year, mainly for coding agents. A budget per role is a reasonable way to make that number visible to the people who generate it — though it does mean that the amount of AI an employee gets depends on their job title, which is a new kind of allocation to argue about."
+  ],
+  "translations": [
+    "据《商业内幕》报道的一份内部备忘录，Salesforce 已开始按岗位设定每月 AI 使用预算——此前上季度有员工的 Token 账单高达每月数千美元。",
+    "公司首席运营官米格尔·米拉诺在给员工的邮件中说，从本月起，每个岗位都会有每月 Token 预算，从而把 AI 支出集中在能为客户和业务创造最多价值的地方。",
+    "这个说法正好点出了企业正在撞上的问题。AI 很贵，但如果一家公司用限制支出来回应，也可能把当初让工具变得有用的那股热情一起压掉。Salesforce 的发言人则反驳了备忘录的一种解读：并不存在全公司统一的个人 Token 预算，各团队自己管理 AI 使用；他说，目标是确保 AI 投资产出最大价值。",
+    "这套办法先在一个团队试点了一个月。按备忘录的说法，到第二个月，该团队的实际支出已明显低于预算，产出也没有下降。",
+    "数字很具体。在总裁兼首席营收官亚历克莎·维尼奥内领导的销售部门，技术岗位每月 1000 美元，销售代表等非技术岗位 100 美元。在吉姆·罗斯领导的客户成功部门与洛里·斯蒂尔领导的全球专业服务部门，技术岗位 500 美元，非技术岗位 100 美元。",
+    "Salesforce 不是第一家这么做的。Coinbase 按岗位与资历设了每周 500 至 5000 美元的 AI 支出上限；摩根大通对部分使用 Claude Code 的工程师设了每月 2000 美元的额度。",
+    "底下的账单规模解释了这份谨慎。今年 5 月，Salesforce 首席执行官马克·贝尼奥夫说，公司预计今年在 Anthropic Token 上花约 3 亿美元，主要用于编程智能体。按岗位定额，是让这个数字变得「种它的人看得见」的合理办法——但它也意味着，一名员工能用多少 AI，取决于他的职位名称。这是一种新的分配问题，值得吵。"
+  ],
+  "vocab": [
+    {
+      "word": "memo",
+      "meaning": "备忘录"
+    },
+    {
+      "word": "token",
+      "meaning": "词元（计费单位）"
+    },
+    {
+      "word": "budget",
+      "meaning": "预算"
+    },
+    {
+      "word": "dampen",
+      "meaning": "压制；减弱"
+    },
+    {
+      "word": "pilot",
+      "meaning": "试点"
+    },
+    {
+      "word": "seniority",
+      "meaning": "资历"
+    },
+    {
+      "word": "cap",
+      "meaning": "设上限"
+    },
+    {
+      "word": "allocation",
+      "meaning": "分配"
+    },
+    {
+      "word": "visibility",
+      "meaning": "可见性"
+    },
+    {
+      "word": "coding agent",
+      "meaning": "编程智能体"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6123",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60.1,
+  "levelMethod": "readen-source-cefr"
+}

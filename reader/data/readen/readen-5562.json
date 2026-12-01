@@ -1,0 +1,84 @@
+{
+  "id": "readen-5562",
+  "readenId": "5562",
+  "title": "6G Is Being Designed With AI Inside the Radio, Not On Top of It",
+  "titleZh": "6G 想把 AI 直接焊进网络里",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "高通 CEO 安蒙称 6G 从设计之初就是「AI 原生」：网络不仅估计信道，还能预测其变化；算力分布在基站、边缘与数据中心之间。行业目标 2029 年商用，今年 9 月已与中国移动完成 U6G 原型互通测试。",
+  "originalSummary": "Qualcomm's chief executive describes a network that predicts channel changes rather than just measuring them, with compute spread from base stations to data centres. Target: 2029.",
+  "wordCount": 274,
+  "declaredWordCount": 274,
+  "complete": true,
+  "createdAt": "2026-11-06T10:32:44.982Z",
+  "paragraphs": [
+    "6G will have AI built into it from the start rather than added afterwards, Qualcomm's chief executive said at a mobile network conference this week. Cristiano Amon described a network that not only measures the radio channel but predicts how it will change, holding performance up even when the signal is weak.",
+    "The mechanism he sketched is a continuous exchange of context between device, edge and cloud. With that, AI stops being an application running on top of the network and becomes part of how the radio itself works.",
+    "The second idea is distributed compute. Instead of concentrating inference in data centres, processing would spread across base stations, network edges and central sites, so a task can run wherever it is cheapest to run.",
+    "Concrete progress is thin but real. In September, Qualcomm and China Mobile completed the first interoperability test between a prototype base station in the upper 6 GHz band and a prototype 6G terminal, built to the latest 3GPP definitions. This month Qualcomm showed a 6G terminal prototype publicly for the first time, at the import expo in Shanghai.",
+    "The industry target is commercial launch in 2029 — aggressive, given how long 5G's own standards took to settle, and a reminder that at this stage a prototype's job is to prove the pieces can talk to each other.",
+    "The more interesting claim is about devices. Durga Malladi, who runs Qualcomm's edge solutions and data centre business, expects 6G to produce a new class of hardware he calls “agentic AI devices”: machines whose main job is to act on your behalf rather than to run apps. He says the pattern is already visible in China."
+  ],
+  "translations": [
+    "6G 会把 AI 从设计之初就砌进去，而不是事后加上去——高通首席执行官本周在一场移动网络大会上这样说。克里斯蒂亚诺·安蒙描述的是一张不仅能测量无线信道、还能预测信道如何变化的网络，即便信号很弱也能维持性能。",
+    "他勾勒的机制是终端、边缘与云端之间持续交换上下文。这样一来，AI 就不再是跑在网络之上的一个应用，而成为无线电本身工作方式的一部分。",
+    "第二个思路是分布式算力。推理不再集中在数据中心，而是分散到基站、网络边缘与中心机房，让任务在成本最低的地方执行。",
+    "具体进展不多，但确实存在。今年 9 月，高通与中国移动完成了上 6GHz 频段基站原型与 6G 终端原型的首次互通测试，依据最新的 3GPP 定义。本月，高通在上海进博会上首次公开展出了 6G 终端原型机。",
+    "行业目标是 2029 年商用——考虑到 5G 自身的标准花了多久才定下来，这个时间表相当激进，也提醒人们：在这个阶段，原型机的任务是证明各个部件能彼此对话。",
+    "更有意思的说法关于设备。高通边缘解决方案与数据中心业务负责人杜尔加·马达利预计，6G 会催生一类他称为「智能体 AI 设备」的新硬件：主要工作是替你办事，而不是运行应用。他说这种形态在中国已经出现。"
+  ],
+  "vocab": [
+    {
+      "word": "native",
+      "meaning": "原生的"
+    },
+    {
+      "word": "channel",
+      "meaning": "信道"
+    },
+    {
+      "word": "inference",
+      "meaning": "推理"
+    },
+    {
+      "word": "interoperability",
+      "meaning": "互操作性；互通"
+    },
+    {
+      "word": "prototype",
+      "meaning": "原型机"
+    },
+    {
+      "word": "commercial launch",
+      "meaning": "商用"
+    },
+    {
+      "word": "edge",
+      "meaning": "边缘（计算）"
+    },
+    {
+      "word": "distributed",
+      "meaning": "分布式的"
+    },
+    {
+      "word": "sketch",
+      "meaning": "勾勒；概述"
+    },
+    {
+      "word": "aggressive",
+      "meaning": "激进的；冒进的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5562",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 47.3,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-11",
+  "readenId": "11",
+  "title": "ByteDance Open-Sources Cola DLM, a Language Model Built on Meaning, Not Tokens",
+  "titleZh": "字节新模型Cola DLM：建在语义之上，而非token之上",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "字节跳动开源Cola DLM：一个在连续语义空间中生成、而非逐个预测token的20亿参数语言模型。作者表示，真正的目标是表征，而不是扩散本身。",
+  "originalSummary": "ByteDance has open-sourced Cola DLM, a two-billion-parameter language model that generates in a continuous semantic space rather than predicting one token at a time. Its authors say representation, not diffusion, was the goal.",
+  "wordCount": 869,
+  "declaredWordCount": 869,
+  "complete": true,
+  "createdAt": "2026-05-19T02:43:46.319Z",
+  "paragraphs": [
+    "ByteDance has released Cola DLM, a two-billion-parameter language model that never predicts the next token. Its weights, training code, paper and a long technical blog all went public together, days after a similar result from Kaiming He's group. Two teams, arriving separately, now question an assumption that has stood for two decades: that a language model must be built on discrete tokens.",
+    "Cola DLM — Continuous Latent Diffusion Language Model — was evaluated at roughly two billion parameters under a controlled budget of about 2,000 EFLOPs, a measure of training compute. In that comparison it showed a steadier scaling trend than both autoregressive models and mainstream discrete diffusion models. The result matters because the diffusion-language-model field has so far belonged to the discrete camp: LLaDA, Dream-7B, MDLM and others still add noise to token sequences and remove it again. Cola DLM adds noise to nothing that resembles text.",
+    "The more revealing claim is about motive. Diffusion, the authors say, was never the point; representation was. In their account the token is an artifact of tokenizer engineering and of the way the field evolved, a surface carrier for language rather than meaning itself. Two sentences that say the same thing can differ sharply in token count, and a conventional model is obliged to learn them as separate expressions, aligning them one token at a time. Give a model a stable, abstract semantic state instead and such paraphrases no longer need to be stored apart; they can converge on similar internal representations. Read that way, the diffusion process is not restoring tokens. It is transporting a latent prior.",
+    "Mechanically, that means separating meaning from wording. A latent prior produces the underlying semantics and a decoder turns them into text. All the diffusion and flow matching happens in latent space, never in token space, so tokens appear only at the final step. The team also declined to bolt a diffusion head onto word embeddings, which would leave one vector per token and therefore still a token sequence. A purpose-built text VAE yields a latent that varies continuously and can be modeled probabilistically, so the object of modeling becomes the semantic state of a whole passage rather than the next word. Instead of the familiar add-noise-then-denoise cycle, a block-causal diffusion transformer paired with flow matching learns a direct path from noise to meaning: blocks organize local semantics in parallel, while causal order between blocks keeps the overall argument intact.",
+    "The safeguard against the obvious failure mode is blunt. In continuous models the latent tends to drift toward whatever the diffusion stage finds easy to predict, degenerating into a token in disguise — a continuous vector that still encodes words and never forms a real abstraction. Freezing the encoder during diffusion training removes the temptation. Allowed to adapt, it would trade semantic structure for a lower loss and slide back toward an easily predicted token form. The prior is made to fit the semantic space, not the other way around. A BERT-style mask loss adds a second constraint, preventing a semantic collapse during reconstruction; without it, the team reports, the latent does drift. The objective is also split into three subtasks that can each be inspected on its own, unlike a single next-word loss that leaves you unable to tell a comprehension failure from thin memory from a bad generation path.",
+    "The contrast with ELF, published by Kaiming He's group days earlier, is instructive. ELF skips the token layer entirely, runs at 105 million parameters, and was reported to outperform several established diffusion language models — the first serious evidence that the continuous route works. Architecturally it behaves like one worker refining a representation at original sequence length and committing to words at the very end; Cola DLM behaves like two departments, one deciding what to say and one deciding how to write it. Underneath, the concern is identical: put the modeling where language is best represented. The authors push further, arguing that a long-standing obstacle to unified multimodal models is that text is discrete while images, video and audio are naturally continuous. Bringing them into one latent world requires an interface that maps text into a continuous semantic latent, and Cola DLM, they suggest, is a candidate for the job — a bridge rather than one more entrant in a race. They are careful to call it an early attempt on a path worth continuing.",
+    "The work comes from ByteDance's Seed team with collaborators from the University of Hong Kong, Renmin University, Peking University, Beijing University of Posts and Telecommunications and the Australian National University. First author Hongcan Guo, a senior undergraduate in BUPT's AI school and a Seed intern since mid-2025, also wrote the blog. Corresponding author Yan Zeng leads the Seedance video-generation series, and much of the paper's layered-latent thinking echoes latent diffusion as it has long been practiced on video. The roster also includes Shen Nie, a researcher in Li Chongxuan's group at Renmin and first author of LLaDA, one of the discrete baselines Cola DLM measures itself against, alongside Hengshuang Zhao of HKU and Qiushan Guo, a contributor to ByteDance's Seedream image models. Taken together, they look less like a language-modeling group than a video-and-vision group asking again how text should be modeled at all."
+  ],
+  "translations": [
+    "字节跳动发布了Cola DLM——一个从不预测下一个token的20亿参数语言模型。模型权重、训练代码、论文与一篇长篇技术博客同时公开，而就在几天前，何恺明团队也交出了类似的结果。两支团队各自抵达同一点，并共同质疑一个已延续二十年的假设：语言模型必须建在离散token之上。",
+    "Cola DLM全称“连续潜空间扩散语言模型”（Continuous Latent Diffusion Language Model），在约2000 EFLOPs（一种训练算力度量）的受控预算下、以约20亿参数接受评测。在这组对照中，它的scaling趋势比自回归模型和主流离散扩散模型都更平稳。这一结果之所以重要，是因为扩散语言模型领域此前属于离散派：LLaDA、Dream-7B、MDLM等仍在token序列上加噪再去噪，而Cola DLM加噪的对象已不再是任何像文本的东西。",
+    "更能说明问题的是动机。作者表示，扩散从来不是目的，表征才是。在他们看来，token是tokenizer工程与领域演化路径的产物，只是语言的表层载体，而不是语义本身。两句意思相同的话，token数量可能相差很大，传统模型不得不把它们当成不同表达分别学习，在表层逐个token对齐。而若模型内部携带稳定的、抽象的语义状态，这些同义改写便无需分开存储，可以收敛到相近的内部表示。按这个读法，扩散过程不是在恢复token，而是在搬运一个潜变量先验。",
+    "落到机制上，这意味着把“意义”与“措辞”分开：一个潜变量先验生成底层语义，一个解码器把语义转成文字。扩散与flow matching全都发生在潜空间，而非token空间，token只在最后一步出现。团队也没有把扩散头直接接在词嵌入上——那样仍是一个token对应一个向量，本质还是token序列。他们专门搭建text VAE，产出的潜变量可以连续变化、可做概率建模，于是建模对象变成整段文本的语义状态，而不是下一个词。取代熟悉的“加噪—去噪”循环的，是block-causal扩散Transformer配合flow matching，直接学习一条从噪声通向意义的路径：块内并行组织局部语义，块间的因果顺序保证整体逻辑不乱。",
+    "针对显而易见的失败模式，他们的防线很直接。在连续模型中，潜变量容易漂向扩散阶段“好预测”的方向，退化为一个穿了马甲的token——表面是连续向量，骨子里仍在记词，从未形成真正的抽象。在扩散训练阶段冻结Encoder就断掉了这种诱惑：一旦允许它适应，它会为更低的loss牺牲语义结构，滑回易于预测的token形式。是先验去适配语义空间，而不是反过来。BERT-style的mask loss构成第二道约束，防止重建时出现语义坍塌；团队称没有它，潜变量确实会漂走。训练目标还被拆成三个可独立检查的子任务，而不像单一的“预测下一个词”损失那样，让理解失败、记忆不足与生成路径偏差混在一起无从分辨。",
+    "与何恺明团队几天前公布的ELF对照，很有启发。ELF彻底跳过token层，参数量仅1.05亿，却被报告胜过若干成熟的扩散语言模型——连续路线可行的第一份严肃证据。从架构气质看，ELF像一个人单干：在原始长度的表示上反复打磨，直到最后才落笔成词；Cola DLM则像两个部门：一个决定“要说什么”，一个决定“具体怎么写”。底层关切完全一致：把建模放在最适合语言本质的表示空间里。作者还推进一步，指出统一多模态长期受阻的一大障碍，是文本离散而图像、视频、音频天然连续。要让它们进入同一个潜空间，需要一个把文本映射为连续语义潜变量的接口，Cola DLM正是这个角色的候选——更像一座桥，而非赛道上的又一名选手。他们也谨慎地称，这只是这条路上的一次早期尝试。",
+    "该研究由字节Seed团队主导，合作者来自香港大学、中国人民大学、北京大学、北京邮电大学与澳大利亚国立大学。第一作者郭泓灿是北邮人工智能学院的大四本科生，2025年中起在Seed实习，这篇博客也出自他手。通讯作者曾妍是Seedance视频生成系列的负责人，论文中不少“分层潜变量”的思路，与视频领域长期实践的潜空间扩散相互呼应。名单里还有人大李崇轩组的聂申——离散扩散模型LLaDA的第一作者，而LLaDA正是Cola DLM重点对标的基线之一——以及香港大学的赵恒爽、参与字节Seedream图像模型的郭秋山。把这批人放在一起看，他们更像一支做视频与视觉生成的团队，回头重新问了一遍：文本究竟该如何建模。"
+  ],
+  "vocab": [
+    {
+      "word": "artifact",
+      "meaning": "产物；附带形成的副产品"
+    },
+    {
+      "word": "carrier",
+      "meaning": "载体；承载物"
+    },
+    {
+      "word": "converge",
+      "meaning": "收敛；趋于一致"
+    },
+    {
+      "word": "drift",
+      "meaning": "漂移；偏离"
+    },
+    {
+      "word": "collapse",
+      "meaning": "坍塌；崩溃"
+    },
+    {
+      "word": "safeguard",
+      "meaning": "防护措施；保障手段"
+    },
+    {
+      "word": "instructive",
+      "meaning": "有启发性的；有借鉴意义的"
+    },
+    {
+      "word": "obstacle",
+      "meaning": "障碍；阻碍"
+    },
+    {
+      "word": "interface",
+      "meaning": "接口；衔接层"
+    },
+    {
+      "word": "roster",
+      "meaning": "名单；成员阵容"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/11",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 72.1,
+  "levelMethod": "readen-source-cefr"
+}

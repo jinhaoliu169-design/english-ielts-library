@@ -1,0 +1,84 @@
+{
+  "id": "readen-96",
+  "readenId": "96",
+  "title": "California Makes Robotaxi Firms Answer for Cars That Block Rescuers",
+  "titleZh": "加州新规：无人出租车挡路，运营企业须担责",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "加州州长签署法案，要求无人出租车企业在其车辆故障或妨碍应急处置时派人到场协助，远程驾驶员还必须身在美国。若车辆阻碍救援超过 30 分钟，企业将面临罚款。",
+  "originalSummary": "California's governor has signed a bill that puts robotaxi operators on the hook when their cars break down or block emergency crews, requiring staff at the scene and remote drivers based in the US. Operators face fines if a car holds up responders for over 30 minutes.",
+  "wordCount": 465,
+  "declaredWordCount": 465,
+  "complete": true,
+  "createdAt": "2026-10-02T07:30:35.389Z",
+  "paragraphs": [
+    "California has put robotaxi operators on the hook for what their cars do at the scene of an emergency. Governor Gavin Newsom signed Senate Bill 1246, which requires companies whose driverless vehicles break down or get in the way of first responders to send staff to the scene and help police and firefighters deal with the situation. A car that holds up an emergency response for more than 30 minutes can now cost its operator money.",
+    "The rules follow a run of incidents that put driverless cars in the headlines across the state. Vehicles have stopped dead in busy streets, rolled into active crime scenes and, in several cases, interfered with officers and firefighters trying to do their jobs. Most of those episodes involved Waymo, the largest robotaxi operator in the country, whose commercial fleet in the United States numbers about 4,000 vehicles, roughly 1,200 of them in the San Francisco Bay Area.",
+    "Reporting earlier this year found that Waymo cars had repeatedly needed police officers or firefighters to climb in and drive them out of the way themselves. The pattern drew the attention of state and federal lawmakers, who began pressing for tighter oversight of the industry, with particular focus on how driverless cars behave around emergency personnel. The National Highway Traffic Safety Administration went as far as writing to developers of the technology and asking them to come up with solutions.",
+    "The measure reaches beyond the vehicle itself. Companies may intervene remotely in a car's operation only through drivers who are physically in the United States and hold an American license, a provision aimed at how firms take over when something goes wrong. After a system-wide failure, operators would also have to tell city and town governments where their vehicles are and what state they are in, and keep technical staff on the ground to handle crashes, blocked roads and the like.",
+    "Firms that fall short of these duties face consequences. The 30-minute threshold is the sharpest edge of the bill: a robotaxi that obstructs responders during an emergency for longer than that exposes its operator to a fine. Much of the enforcement machinery will be built later. The Department of Motor Vehicles, which regulates autonomous vehicles in the state, is due to write implementing rules, including how quickly a company must respond once it is told of a crash or a breakdown.",
+    "The law does not take effect until July 2028, so the current fleet will keep running under the existing arrangement in the meantime. When it arrives, it will cover operators across the state, not simply the largest. The point underneath the paperwork is hard to argue with: a car with nobody inside still has to answer to the people trying to clear the road, and autonomy does not come with a pass on that work."
+  ],
+  "translations": [
+    "加州让无人出租车运营企业为车辆在应急现场的表现承担法律责任。州长加文·纽森签署了参议院第 1246 号法案，要求无人驾驶车辆一旦发生故障或妨碍第一响应人员，企业必须派人赶到现场，协助警察和消防员处置。若车辆阻碍应急处置超过 30 分钟，运营方可能被处以罚款。",
+    "新规源于一系列让无人驾驶汽车屡屡登上当地新闻的事故。有车辆在繁忙路段中途停摆，有车辆驶入正在处置的案发现场，还有多起车辆干扰正在执行任务的警察和消防员。这些事件多数与美国最大的无人出租车运营商 Waymo 有关，其在美国的商业车队约有 4000 辆车，其中约 1200 辆在旧金山湾区运营。",
+    "今年早些时候的报道发现，Waymo 的车辆出问题后，多次需要警察或消防员亲自上车，把它们开离现场。这一情况引起州和联邦议员的关注，他们开始推动对该行业加强监管，重点之一就是无人驾驶汽车遇到应急人员时该如何应对。美国国家公路交通安全管理局甚至致函相关技术开发商，要求企业提出解决方案。",
+    "法案的触角不止于车辆本身。企业只能通过身在美国、持有美国驾照的远程驾驶员介入车辆操作，这一条款针对的正是车辆出问题后企业如何远程接管。若发生全系统故障，运营方还须向市、镇等地方政府通报车辆所在位置与运行状态，并在当地配备技术人员，处理车辆事故、道路堵塞等情况。",
+    "未履行这些义务的企业要承担后果。30 分钟是法案最锋利的一条线：无人出租车在紧急情况下阻碍应急人员超过这一时限，运营方就可能被罚。大量执行细节将在日后补足。负责监管自动驾驶车辆的加州机动车辆管理局将制定实施细则，其中包括企业接到事故或故障通知后必须在多长时间内作出响应。",
+    "该法要到 2028 年 7 月才生效，现有车队在这段时间里仍按旧有安排运行。正式落地后，它将覆盖全州的运营企业，而不只是最大的一家。条文背后的道理其实很难反驳：车里没有人，车仍然要向那些试图清空道路的人负责，自动驾驶并不能豁免这项工作。"
+  ],
+  "vocab": [
+    {
+      "word": "on the hook",
+      "meaning": "承担责任；被追责"
+    },
+    {
+      "word": "first responders",
+      "meaning": "第一响应人员（警察、消防、急救人员）"
+    },
+    {
+      "word": "interfered",
+      "meaning": "干扰；妨碍"
+    },
+    {
+      "word": "fleet",
+      "meaning": "车队"
+    },
+    {
+      "word": "oversight",
+      "meaning": "监管；监督"
+    },
+    {
+      "word": "intervene",
+      "meaning": "介入；干预"
+    },
+    {
+      "word": "provision",
+      "meaning": "条款；规定"
+    },
+    {
+      "word": "threshold",
+      "meaning": "门槛；临界点"
+    },
+    {
+      "word": "enforcement",
+      "meaning": "执法；执行"
+    },
+    {
+      "word": "autonomy",
+      "meaning": "自主性；自动驾驶能力"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/96",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 45.2,
+  "levelMethod": "readen-source-cefr"
+}

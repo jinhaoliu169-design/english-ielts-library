@@ -1,0 +1,86 @@
+{
+  "id": "readen-5479",
+  "readenId": "5479",
+  "title": "OpenAI's Security Model Found 948 Ways to Become Root on Linux",
+  "titleZh": "OpenAI 用 AI 在 Linux 内核里找出 948 个提权漏洞",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "OpenAI 用一套自动化流水线扫描 Linux 内核：筛选 280 万行代码，12 小时产出 2308 个候选漏洞，动态复现 1724 个，最终写出 948 个可用的本地提权利用程序，平均每个约 1279 美元。",
+  "originalSummary": "It sifted 2.8 million lines of kernel code, reproduced 1,724 of 2,308 candidates, and turned 948 into working privilege-escalation exploits — at about $1,279 each.",
+  "wordCount": 373,
+  "declaredWordCount": 373,
+  "complete": true,
+  "createdAt": "2026-11-05T00:31:31.647Z",
+  "paragraphs": [
+    "A security model built by OpenAI found 948 separate ways for a local user to become root on a Linux machine, after sifting about 2.8 million lines of kernel code. The company published the results on 4 November as a demonstration of what automated vulnerability hunting can now do.",
+    "The pipeline has five stages: find candidate code, reproduce the bug, judge whether it can be exploited, write a patch, and put the result in front of a human. In the discovery stage, one AI agent selected code worth auditing and a second analysed it, producing 2,308 distinct candidate flaws in twelve hours for $316,500 in API calls.",
+    "Reproduction is where most automated scans stop, and here it is where the numbers get interesting. Each candidate went into an isolated virtual machine, where the system wrote a proof of concept and watched what happened. Of the 2,308 candidates, 1,724 — about 75% — reproduced. Only 3.1% failed because the model had simply got the analysis wrong; the rest were blocked by permissions, timing or hard-to-trigger conditions.",
+    "The exploits that followed were tested against a kernel with the usual defences switched on, including SMEP, SMAP, KASLR and hardened usercopy. That produced 291 information-leak proofs of concept and 1,169 working local privilege escalations, narrowed to 948 distinct bugs after variant analysis.",
+    "The whole exercise cost $1.21 million in API credit, or about $1,279 per privilege-escalation exploit — not an optimised figure, the company notes, just what this configuration cost. For comparison, a similar run in July with an earlier model found and exploited 166 such bugs for $513,700. The kernel had been hardened in between, and the count still rose more than fivefold.",
+    "Patches came too, and they were the weakest part. Early fixes closed the specific proof of concept but drifted from the project's coding style, added unnecessary code or missed sibling bugs; more constraints and several rounds of iteration improved them. Some, OpenAI says, exposed problems in fixes human developers had already written.",
+    "The consequences are already landing upstream. In the ten days after the scan, 61 of the flaws were fixed in Linux, 43 more have staged patches, and 299 are in discussion. The company's conclusion is uncomfortable for anyone who defers updates: if a frontier model can find these bugs today, a weaker one may soon be able to use the ones already published."
+  ],
+  "translations": [
+    "OpenAI 构建的一个安全模型在筛过约 280 万行内核代码后，找到了 948 种让本地用户变成 Linux 系统 root 的不同方法。公司于 11 月 4 日公布了结果，用来展示自动化漏洞挖掘如今能做到什么程度。",
+    "这条流水线分五个阶段：找出候选代码、复现漏洞、判断能否利用、编写补丁，最后交给人类审阅。在发现阶段，一个 AI 智能体挑选值得审计的代码，另一个进行分析，12 小时内产出 2308 个互不重复的候选缺陷，API 调用花费 31.65 万美元。",
+    "复现是大多数自动化扫描止步的地方，也正是这组数字有意思的地方。每个候选漏洞都被放进一台隔离虚拟机，由系统编写概念验证程序并观察实际结果。2308 个候选中，1724 个——约 75%——成功复现。只有 3.1% 是因为模型判断错误而失败，其余则受权限、时序或难以触发的条件限制。",
+    "接下来的利用程序在开启了常规防护的内核上测试过，包括 SMEP、SMAP、KASLR 和加固的 usercopy。结果产生 291 个信息泄露的概念验证和 1169 个可用的本地提权利用程序，经变体分析后归并为 948 个不同漏洞。",
+    "整个测试消耗 121.34 万美元 API 额度，平均每个提权利用程序约 1279 美元——公司强调这不是优化后的成本，只是这套配置的实际花费。作为对比，7 月用较早模型做的类似测试发现并利用了 166 个此类漏洞，花费 51.37 万美元。其间内核经过了加固，数量却仍增长了五倍以上。",
+    "补丁也一并生成，而这是最薄弱的一环。早期的修复能堵住那个具体的概念验证，但偏离项目的编码风格、加入多余代码，或漏掉同类变体；增加约束条件并多轮迭代后质量有所改善。OpenAI 称，其中一些补丁还暴露了人类开发者此前写下的修复方案中的问题。",
+    "后果已经落到上游。扫描后的十天里，61 个漏洞在 Linux 中修复，43 个已有暂存补丁，299 个正在讨论中。公司的结论对任何拖延更新的人都不太友好：如果今天的前沿模型能找出这些漏洞，那么较弱的模型或许很快就能利用那些已经被公开的漏洞。"
+  ],
+  "vocab": [
+    {
+      "word": "privilege escalation",
+      "meaning": "权限提升"
+    },
+    {
+      "word": "kernel",
+      "meaning": "内核"
+    },
+    {
+      "word": "proof of concept",
+      "meaning": "概念验证程序"
+    },
+    {
+      "word": "reproduce",
+      "meaning": "复现"
+    },
+    {
+      "word": "harden",
+      "meaning": "加固"
+    },
+    {
+      "word": "patch",
+      "meaning": "补丁"
+    },
+    {
+      "word": "upstream",
+      "meaning": "上游"
+    },
+    {
+      "word": "variant",
+      "meaning": "变体"
+    },
+    {
+      "word": "exploit",
+      "meaning": "利用程序"
+    },
+    {
+      "word": "defer",
+      "meaning": "推迟；拖延"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5479",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 56.6,
+  "levelMethod": "readen-source-cefr"
+}

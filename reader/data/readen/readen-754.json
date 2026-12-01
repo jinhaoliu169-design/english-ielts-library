@@ -1,0 +1,84 @@
+{
+  "id": "readen-754",
+  "readenId": "754",
+  "title": "Fingerprints on the Terracotta Army Reveal Women and Young Workers",
+  "titleZh": "兵马俑上的指纹显示：制作者中也有女性与少年",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一号坑陶俑上留下的 79 枚指纹，首次以量化生物学证据勾勒出制作者构成：以成年男性为主，但也有女性与 15 岁以下少年。",
+  "originalSummary": "Seventy-nine fingerprints preserved in the clay of pit No. 1 offer the first quantitative biological evidence of who made the terracotta figures: mostly adult men, but also women and juveniles under 15.",
+  "wordCount": 561,
+  "declaredWordCount": 561,
+  "complete": true,
+  "createdAt": "2026-10-25T00:30:31.162Z",
+  "paragraphs": [
+    "The clay figures buried beside the First Emperor's tomb have been examined for decades, but they have never supplied a direct demographic record of the hands that shaped them. What is known about the workforce comes from written records and from inscriptions on other objects. A collaboration between the Emperor Qinshihuang's Mausoleum Site Museum and the School of Archaeology at Shandong University has now gone to the clay itself, extracting 79 independent fingerprints from 23 figures in excavation unit T23 of pit No. 1 and modelling them as a population. The study, announced in October, estimates that adult men made up about 45 per cent of those who left prints, adult women about 33 per cent and juveniles under 15 about 22 per cent — the first quantitative biological evidence that the terracotta army was the work mainly of adult men, but not of adult men alone.",
+    "The technique rests on a statistical correlation between the width of the ridges in a fingerprint and the age and sex of the person who left it. Adult men generally have wider ridge spacing than women and children. Used one print at a time, however, the measure is unreliable: the distributions for adult women and for juveniles between 12 and 16 overlap so heavily that a single impression cannot separate them, and the clay's shrinkage during firing distorts the spacing further.",
+    "To get around that, the team borrowed a Bayesian mixture model published by Burchill and colleagues in 2023, which pools many prints and treats the collection as a mixture of subgroups rather than judging each one in isolation. Super-depth-of-field three-dimensional photogrammetry produced 91 candidate prints. The researchers discarded duplicates — impressions on the same figure whose ridge measurements differed by less than 0.02 millimetres — and kept 79 independent samples, which were then calibrated against modern reference data.",
+    "Where the prints sit on the body is as telling as how many there are. Twenty-eight come from heads, 27 from armour and 16 from arms, together more than nine in ten of the sample. Seventy-three are surface prints, pressed into wet clay during shaping and trimming; the remaining six are relief prints, left by a gripping hand while clay studs, belts and other ornaments were attached. That pattern fits the workshop system the figures are thought to reflect, in which heads, arms and armour were moulded and assembled as separate components. A hand that touched a head at the prefabrication stage need not have followed that figure through the whole process, from digging the clay to opening the kiln.",
+    "The age profile adds a second layer. Male prints cluster around a peak age of about 20, and the female prints are also concentrated among young adults. The juvenile share is consistent with Qin dynasty records describing adolescents who assisted skilled artisans as apprentices. Read together, the numbers describe a workshop staffed by young adults of both sexes, with adolescents on the periphery of the skilled work.",
+    "The authors are careful about what the numbers can bear. These are population-level estimates for a group, not identifications of individual artisans, and T23 is a single excavation unit; the reference data and the sample both carry limits. The proportions should be read as an estimate from the material available. The more immediate value of the work is methodological: it establishes a way to ask demographic questions of fired clay, and the team frames it as groundwork for larger surveys in pit No. 2 and other burial pits."
+  ],
+  "translations": [
+    "埋在秦始皇陵旁的陶俑已被研究了几十年，但陶俑本身从未提供过关于塑造它们的双手的直接人口学记录。人们对手工业者群体的了解，主要来自文献记载和器物铭文。如今，秦始皇帝陵博物院与山东大学考古学院的一项合作研究转向陶土本身：研究者从一号坑 T23 探方的 23 件陶俑上提取了 79 枚独立指纹，并把它们作为一个群体来建模。这项于十月公布的研究估计，留下指纹的人中成年男性约占 45%，成年女性约占 33%，15 岁以下少年约占 22%——这是首次以量化生物学证据表明，兵马俑主要由成年男性制作，但并非只由成年男性完成。",
+    "这一方法依赖指纹脊线宽度与留下指纹者年龄、性别之间的统计关联。成年男性的脊线间距通常比女性和少年更宽。然而，若只看单枚指纹，这一指标并不可靠：成年女性与 12 至 16 岁少年的脊线宽度分布高度重叠，单次捺印无法把两者区分开；陶土在烧制过程中的收缩还会进一步扭曲间距。",
+    "为绕开这一难题，研究团队借用了 Burchill 等人 2023 年发表的贝叶斯混合模型：它把大量指纹汇总起来，将整个集合视为若干子群的混合，而不是孤立地判断每一枚。超景深三维摄影测量先获得 91 枚候选指纹；研究者剔除重复捺印——即同一件陶俑上脊线测量值相差小于 0.02 毫米的印痕——保留 79 枚独立样本，再用现代参考数据进行校准。",
+    "指纹在身体上的位置，和数量同样说明问题。28 枚来自头部，27 枚来自铠甲，16 枚来自手臂，三者合计超过样本的九成。其中 73 枚是表面指纹，是在塑造和修整湿胎时按压留下的；其余 6 枚是浮雕指纹，来自粘贴甲钉、腰带等泥饰时握持的手。这种分布与人们认为陶俑所反映的作坊体系相吻合：头、手臂和铠甲作为独立部件分别模制、组装。在预制阶段接触过头部的那只手，未必参与过这尊陶俑从取土到开窑的全过程。",
+    "年龄结构又添了一层信息。男性指纹集中在 20 岁左右的峰值，女性指纹同样集中于青年阶段。少年所占比例，与秦代文献中青少年作为学徒协助熟练工匠的记载相符。把这些数字放在一起，呈现出的是一间由青年男女组成的作坊，而少年处在技术工作的外围。",
+    "作者对数字能承载的结论相当谨慎。这些是针对群体的统计估计，而不是对某位工匠的身份指认；T23 只是一个探方，参考数据与样本本身也都有局限。这些比例应被理解为基于现有材料的估计。这项研究更直接的价值在方法层面：它建立了一套向烧制陶土提出人口学问题的方式，团队将其定位为在二号坑及其他陪葬坑开展更大规模调查的基础。"
+  ],
+  "vocab": [
+    {
+      "word": "terracotta",
+      "meaning": "赤陶的；陶质的"
+    },
+    {
+      "word": "ridge spacing",
+      "meaning": "脊线间距"
+    },
+    {
+      "word": "overlap",
+      "meaning": "重叠；部分重合"
+    },
+    {
+      "word": "shrinkage",
+      "meaning": "收缩；缩水"
+    },
+    {
+      "word": "calibrated",
+      "meaning": "校准；标定"
+    },
+    {
+      "word": "prefabrication",
+      "meaning": "预制；预先制作部件"
+    },
+    {
+      "word": "ornaments",
+      "meaning": "装饰物；饰件"
+    },
+    {
+      "word": "excavation",
+      "meaning": "发掘；挖掘"
+    },
+    {
+      "word": "apprentices",
+      "meaning": "学徒"
+    },
+    {
+      "word": "demographic",
+      "meaning": "人口学的；人口结构的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/754",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66,
+  "levelMethod": "readen-source-cefr"
+}

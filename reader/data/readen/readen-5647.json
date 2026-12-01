@@ -1,0 +1,69 @@
+{
+  "id": "readen-5647",
+  "readenId": "5647",
+  "title": "When the 11-plus test went to the dogs | Brief letters",
+  "titleZh": "",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "教育",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/education/2026/nov/08/when-the-11-plus-test-went-to-the-dogs",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "Brief letters: Intelligence test | Food shocks | Dylan’s papal visit | Huddersfield fans",
+  "originalSummary": "Brief letters: Intelligence test | Food shocks | Dylan’s papal visit | Huddersfield fans",
+  "wordCount": 272,
+  "declaredWordCount": 290,
+  "complete": true,
+  "createdAt": "2026-11-08T16:29:23.000Z",
+  "paragraphs": [
+    "Philip Allen’s suggestion (Letters, 5 November) that the cat is the odd one out between cat, dog and radio is questionable. It could be any. The dog is the only one that cannot lull you to sleep with lovely sound, the radio doesn’t have four legs and the cat doesn’t require a licence. If we are looking for people who can think originally, this sort of question is pernicious. Margaret Squires St Andrews, Fife",
+    "• Philip Allen’s letter explaining the connection between the dog licence and the 11-plus exam shows exactly what was wrong with the 11-plus intelligence test. Martin Kirk Botesdale, Suffolk",
+    "• Luca Cesari’s article (Pineapple on pizza is an insult to our great Italian cuisine – and here’s why we secretly love it, 7 November) reminded me of the shock in our Yorkshire village pub when I revealed that I added olive oil to mashed potatoes. People seemed genuinely upset by this, and it hasn’t been discussed since. David Coxell Ulley, South Yorkshire",
+    "• I liked the photograph of Pope Leo meeting Bob Dylan at the Vatican in your print edition (Knockin’ on heaven’s door, 5 November). And it seemed appropriate for Dylan to be dressed like a Traitor given that the pope is most definitely a Faithful. Mike Pender Cardiff",
+    "• I read, with interest and in agreement, Jon Hughes’s letter about Patrick Stewart’s support for Huddersfield Town (7 November), but must disagree with the headline. Surely the Terriers’ most famous fan was Harold Wilson? John Knape Newtownabbey, County Antrim",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [],
+  "vocab": [
+    {
+      "word": "suggestion",
+      "meaning": "建议"
+    },
+    {
+      "word": "questionable",
+      "meaning": "可疑的"
+    },
+    {
+      "word": "lull",
+      "meaning": "使安静"
+    },
+    {
+      "word": "licence",
+      "meaning": "执照"
+    },
+    {
+      "word": "originally",
+      "meaning": "有创意地"
+    },
+    {
+      "word": "pernicious",
+      "meaning": "有害的"
+    },
+    {
+      "word": "connection",
+      "meaning": "联系"
+    },
+    {
+      "word": "intelligence",
+      "meaning": "智力"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/education/2026/nov/08/when-the-11-plus-test-went-to-the-dogs",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5647",
+  "levelScore": 49.9,
+  "levelMethod": "readen-source-cefr"
+}

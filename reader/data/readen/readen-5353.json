@@ -1,0 +1,86 @@
+{
+  "id": "readen-5353",
+  "readenId": "5353",
+  "title": "A Probe Thinner Than a Hair Recorded Single Neurons in a Living Human Brain",
+  "titleZh": "一根比头发还细的探针，记下了活人脑中的单个神经元",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "伦敦一次分流手术中，医生短暂植入 Neuropixels 超细神经探针，首次在活人脑中记录到单个神经元对词语声音的反应。研究者强调它仍是科研工具，不是脑机接口或治疗设备。",
+  "originalSummary": "During a shunt operation in London, surgeons briefly inserted a Neuropixels probe and watched individual neurons respond to spoken words — a first for human research.",
+  "wordCount": 447,
+  "declaredWordCount": 447,
+  "complete": true,
+  "createdAt": "2026-11-03T04:31:47.449Z",
+  "paragraphs": [
+    "For the first time, researchers have recorded the activity of individual neurons in a living human brain while the person listened to spoken words, using a probe thinner than a human hair. The device, called Neuropixels, was reported in Nature on 2 November.",
+    "Neuropixels is a silicon shank about a centimetre long, studded with hundreds of electrode contacts. Pushed into brain tissue, it picks up the electrical spikes of many individual cells at once, rather than the blurred average that scalp electrodes record. The distinction matters: a summed signal tells you a region is busy, while single-unit recording tells you what the cells are doing.",
+    "The human work was done at the National Hospital for Neurology and Neurosurgery in London. A woman being treated for normal pressure hydrocephalus — a build-up of fluid that enlarges the brain's cavities and can disturb walking and thinking — was already scheduled for a shunt to drain it. Because her brain was going to be accessed anyway, she agreed to let surgeon Ahmed Toma insert a probe briefly, while researchers at the Francis Crick Institute watched the output in real time.",
+    "The team played a repeating list of words — blind spot, parking spot, piggy bank — and watched the traces shift with each sound. The question was how the brain represents the move from one stimulus to the next, and whether a word's familiarity, or how often it has been heard, changes the response.",
+    "Pierre Bourdillon, a neurosurgeon at the Rothschild Foundation Hospital in Paris, reached for an analogy: conventional recording is like planting one microphone at a busy crossroads and trying to follow individual conversations through the noise, whereas Neuropixels is closer to clipping a microphone to every person's collar. Neuroscience, he suggested, has only just reached the point where everyone can have one.",
+    "The hardware has scaled quickly. The first version, released in 2017 by the Howard Hughes Medical Institute's Janelia campus with the Belgian nanoelectronics institute imec, had 960 recording sites, of which 384 could be read at once. Version 2.0 in 2021 shrank the package and raised that to 5,120 sites and 1,536 readable channels. A 2025 study by the International Brain Laboratory ran 699 probes across 139 mice and 279 brain regions, logging more than 620,000 units and confirming some 75,700 cleanly isolated neurons. Roughly 1,700 laboratories now use the probes, in more than 20 species — zebra finches, bearded dragons and octopuses among them. At Stanford, neuroscientist Tirin Moore says his team now routinely records at least 100 primate neurons a day, against about 20 before the technology existed.",
+    "One caveat is worth keeping in view. Neuropixels is a research instrument, not a brain-computer interface and not a treatment. It may lay groundwork for both, but nothing in this experiment suggests the probe can yet treat disease."
+  ],
+  "translations": [
+    "研究人员首次在活人大脑中记录到单个神经元的活动——受试者当时正在听词，而所用探针比人的头发还细。这种名为 Neuropixels 的器件于 11 月 2 日登上《自然》。",
+    "Neuropixels 是一根约一厘米长的硅质细杆，杆身布满数百个电极触点。把它插入脑组织后，能一次捕捉许多单个细胞的电脉冲，而不是头皮电极记录到的那种模糊的平均值。这个区别很关键：叠加后的信号只能告诉你某个脑区很忙，单细胞记录则能告诉你这些细胞具体在做什么。",
+    "这项人体研究在伦敦的国家神经病学与神经外科医院完成。一名正在接受正常压力脑积水治疗的女患者原定要做分流手术——这种病是脑脊液积聚、使脑室扩大，并可能影响行走与思维。既然手术本来就要进入大脑，她同意让外科医生 Ahmed Toma 短暂植入一根探针，由弗朗西斯·克里克研究所的研究人员实时观察信号输出。",
+    "团队反复播放一组词——blind spot（盲点）、parking spot（停车位）、piggy bank（存钱罐），观察波形随每个声音如何变化。他们想弄清的是：大脑如何表征从一个刺激到下一个刺激的转换，以及一个词的熟悉程度、或者它被听到的频率，会不会改变这种反应。",
+    "巴黎罗斯柴尔德基金会医院的神经外科医生 Pierre Bourdillon 用了一个比喻：传统记录好比在繁忙的十字路口架一支麦克风，试图从嘈杂中分辨每个人的对话；而 Neuropixels 更接近于给每个人的衣领上都别一支麦克风。他认为，神经科学才刚走到「人人都能有一支」这一步。",
+    "硬件迭代得很快。2017 年发布的第一代由霍华德·休斯医学研究所珍利亚园区与比利时微电子研究中心 imec 合作开发，有 960 个记录位点，其中 384 个可同时读取。2021 年的 2.0 版缩小了体积，把位点增至 5120 个、可读通道增至 1536 个。2025 年，国际脑实验室用 699 根探针覆盖 139 只小鼠、279 个脑区，记录到逾 62 万个神经活动单元，确认了约 7.57 万个分离良好的单神经元。目前全球约 1700 个实验室在使用这类探针，研究对象超过 20 个物种——包括斑胸草雀、鬃狮蜥和章鱼。斯坦福的神经科学家 Tirin Moore 说，他的团队如今每天常规能记录至少 100 个灵长类神经元，而在该技术出现之前大约只有 20 个。",
+    "有一点需要始终记着：Neuropixels 是科研工具，既不是脑机接口，也不是治疗手段。它或许会为这两者打下基础，但这次实验没有任何迹象表明它已经能治病。"
+  ],
+  "vocab": [
+    {
+      "word": "probe",
+      "meaning": "探针"
+    },
+    {
+      "word": "electrode",
+      "meaning": "电极"
+    },
+    {
+      "word": "blurred",
+      "meaning": "模糊的"
+    },
+    {
+      "word": "cavity",
+      "meaning": "腔；腔隙"
+    },
+    {
+      "word": "shunt",
+      "meaning": "分流管"
+    },
+    {
+      "word": "stimulus",
+      "meaning": "刺激（物）"
+    },
+    {
+      "word": "analogy",
+      "meaning": "类比"
+    },
+    {
+      "word": "caveat",
+      "meaning": "注意事项；限定条件"
+    },
+    {
+      "word": "groundwork",
+      "meaning": "基础工作"
+    },
+    {
+      "word": "routinely",
+      "meaning": "常规地"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5353",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 64.7,
+  "levelMethod": "readen-source-cefr"
+}

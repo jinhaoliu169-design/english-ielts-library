@@ -1,0 +1,86 @@
+{
+  "id": "readen-733",
+  "readenId": "733",
+  "title": "China's First Fully Homegrown AI Weather Ensemble Goes Into Daily Service",
+  "titleZh": "中国首个完全自主的 AI 天气集合系统投入日常预报",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一套完全依托国产数据、算法与算力的 AI 集合天气预报系统已投入全国业务运行；研发方称，其全球有效预报时效达 11 天，概率预报精度优于欧洲中期天气预报中心的最新一代 AI 集合系统。",
+  "originalSummary": "A Chinese AI ensemble weather model built entirely on domestic data, algorithms and supercomputing has entered national operations, with its developers claiming 11-day global skill and stronger probabilistic scores than Europe's leading system.",
+  "wordCount": 455,
+  "declaredWordCount": 455,
+  "complete": true,
+  "createdAt": "2026-10-17T10:30:29.232Z",
+  "paragraphs": [
+    "China has begun running a homegrown artificial-intelligence weather model in its national forecasting operations, a system its developers describe as the country's first operational model of its kind to rest entirely on domestic data, algorithms and computing power. The model, called Fengqing, has cleared an operational review and now forms part of routine forecasting across the country.",
+    "Fengqing version 1.0 is a short- to medium-range ensemble system, which means it does not issue a single deterministic outlook. Instead it generates a spread of plausible futures, letting forecasters attach probabilities to the ways the atmosphere might evolve. Its architecture pairs a vision Transformer — the kind of neural network widely used for image recognition — with constraints drawn from atmospheric physics, so that predictions stay physically sensible while still being learned from large archives of past weather.",
+    "The headline claim is reach. The system produces useful global forecasts out to 11 days, and its developers say it outperforms the latest AI ensemble from the European Centre for Medium-Range Weather Forecasts on several core measures of forecast skill, probabilistic accuracy and control of spread error. That centre, Europe's main medium-range forecasting body, has long set the global benchmark for model performance.",
+    "Getting there took substantial hardware. Training and iteration ran on an AI-for-Science supercomputing cluster at the National Supercomputing Center in Tianjin, built around roughly 100,000 accelerators. The cluster handled the full pipeline: ingesting huge volumes of meteorological data, tuning the model and repeatedly testing its accuracy. The team says the core compute, the underlying algorithms and the data sources are all domestically produced, filling a long-standing gap in China's ability to run global medium-range ensemble forecasting on its own technology.",
+    "Speed is the second selling point. Conventional numerical weather prediction solves the equations governing the atmosphere step by step; Fengqing can churn through a global simulation of major weather variables in minutes, according to its developers. They argue that the system balances speed, accuracy and stability, sharpening warnings for extreme weather and improving judgments about medium- and long-range trends.",
+    "The practical value lies in the hazards it is meant to handle. By representing uncertainty in atmospheric motion, the ensemble is designed to give better probabilistic guidance on rainstorms, typhoons and severe convective storms — fast-developing events where a single forecast can go badly wrong and a range of scenarios is more useful than one number.",
+    "In routine use, the system is expected to support disaster prevention and relief, transport, energy scheduling, ecological protection and public services. The developers say they will continue to refine accuracy and lead time, and they place the project within a wider effort in Tianjin to connect supercomputing, AI and atmospheric science, with the city's national centre already supplying compute for research on Earth-system simulation and intelligent forecasting."
+  ],
+  "translations": [
+    "中国已开始在全国气象业务中运行一套自主研发的人工智能天气模型，研发团队称，这是中国首个完全依托国产数据、算法与算力的业务级此类模型。该模型名为“风清”，已通过业务化评审，目前纳入全国日常预报工作。",
+    "“风清”1.0 版属于集合预报系统，这意味着它并不给出单一的确定性预报，而是生成一组可能的大气演变情景，让预报员能够为不同结果赋予概率。其架构将视觉 Transformer——一类广泛用于图像识别的神经网络——与来自大气物理的约束条件相结合，使预报在从海量历史天气资料中学习的同时，仍保持物理上的合理性。",
+    "其最受关注的指标是预报时效。该系统可提供时效长达 11 天的全球有效预报，研发团队称，它在多项核心预报技巧指标、概率预报精度以及离散度误差控制上，优于欧洲中期天气预报中心（ECMWF）最新的人工智能集合预报系统。该中心是欧洲主要的中期天气预报机构，其模式长期被视为全球预报水平的参照。",
+    "做到这一点需要可观的算力支撑。训练与迭代在国家超级计算天津中心的一套 AI4S 超算集群上完成，该集群由约十万块加速卡构成。集群承担了全流程工作：摄取海量气象数据、调优模型并反复检验其精度。团队表示，核心算力、底层算法与数据源均为国产，补上了中国依靠自有技术开展全球中期集合预报的一块短板。",
+    "速度是第二大卖点。传统数值天气预报要一步一步求解大气方程，而“风清”据研发团队介绍能在几分钟内完成全球大范围主要气象要素的推演。他们认为，该系统兼顾了速度、精度与稳定性，可增强对极端天气的预警能力，并改善对中长期天气趋势的判断。",
+    "其实用价值体现在它要应对的灾害性天气上。通过刻画大气运动的不确定性，该集合系统旨在为暴雨、台风和强对流天气提供更可靠的概率预报指引——这类天气发展迅速，单一预报可能严重失准，一组情景比一个确定数值更有用。",
+    "投入日常运行后，该系统预计将服务于防灾减灾、交通运输、能源调度、生态保护与民生保障。研发团队表示将持续提升模型精度与预报时效，并将该项目置于天津推动超算、人工智能与大气科学融合的更大布局之中——该市的国家超算中心已在为地球系统模拟与智能预报研究提供算力。"
+  ],
+  "vocab": [
+    {
+      "word": "ensemble",
+      "meaning": "集合；集合预报"
+    },
+    {
+      "word": "deterministic",
+      "meaning": "确定性的"
+    },
+    {
+      "word": "probabilistic",
+      "meaning": "概率的；概率性的"
+    },
+    {
+      "word": "plausible",
+      "meaning": "看似合理的；可信的"
+    },
+    {
+      "word": "constraints",
+      "meaning": "约束条件；限制"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准；标杆"
+    },
+    {
+      "word": "convective",
+      "meaning": "对流的"
+    },
+    {
+      "word": "simulation",
+      "meaning": "模拟；仿真"
+    },
+    {
+      "word": "churn through",
+      "meaning": "快速处理；大量处理"
+    },
+    {
+      "word": "refine",
+      "meaning": "改进；完善"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/733",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 79.1,
+  "levelMethod": "readen-source-cefr"
+}

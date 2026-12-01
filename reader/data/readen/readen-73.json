@@ -1,0 +1,86 @@
+{
+  "id": "readen-73",
+  "readenId": "73",
+  "title": "Singapore Builds Its Own Dating App as Birth Rate Hits a Record Low",
+  "titleZh": "新加坡推官方婚恋平台应对生育率新低",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "新加坡政府科技局推出面向公务员的试点婚恋平台FirstDate，采用诺贝尔奖算法配对，以应对跌至历史新低的生育率。",
+  "originalSummary": "Singapore's GovTech has launched FirstDate, a pilot matchmaking service for civil servants built on the Nobel-winning Gale-Shapley algorithm, as the country's fertility rate falls to a record low.",
+  "wordCount": 457,
+  "declaredWordCount": 457,
+  "complete": true,
+  "createdAt": "2026-09-30T10:29:39.784Z",
+  "paragraphs": [
+    "Singapore's government technology agency has built a dating service of its own. FirstDate, a pilot matchmaking platform from GovTech, pairs single adults using an algorithm whose inventors won a Nobel prize in economics — an unusually direct piece of social engineering from a state trying to arrest a steep fall in births.",
+    "The service is open to singles aged 21 to 35, though for now only civil servants may apply, and the application window shuts on 5 October. Instead of browsing profile after profile, users fill in a questionnaire covering their interests, habits, values and preferences. Matches then arrive in rounds — one per cycle, with a cycle defined as the time both people need to accept a pairing and arrange to meet.",
+    "Each match comes with a compatibility score, a short introduction to the other person and a personal message. Recipients get three days to respond, and contact details are unlocked only when both sides agree. The design is a conscious departure from endless swiping, which tends to generate choices without producing decisions.",
+    "Underneath sits the Gale-Shapley algorithm, set out by Gale and Shapley in 1962 and recognised with the Nobel memorial prize in economics in 2012. One side makes offers in order of preference. The other holds on to the offer it likes best while turning down the rest, without committing. Rejected suitors then move down their own lists, and the rounds repeat until no further offers can be made. What emerges is a set of pairings described as stable: no two participants would both rather be matched with each other than with the partners they were given.",
+    "FirstDate came out of GovTech's annual hackathon earlier this year. It arrives against unforgiving demographic arithmetic. Singapore's population has just edged past six million, and its fertility rate dropped to a record low of 0.87 children per woman, below the 0.97 recorded in 2024 and close to South Korea's 0.8, the lowest anywhere. Demographers put the level needed to keep a population steady, in the absence of net migration, at 2.1.",
+    "Longer lifespans sharpen the squeeze. The city-state expects to be classed this year as \"super-aged\", United Nations shorthand for a country where more than 21 per cent of the population is 65 or older. By 2030, roughly one in four Singaporeans is projected to be past that threshold.",
+    "The pilot's reach is modest, confined as it is to public servants, and no app can promise to reverse a trend that has resisted policy for years. Its interest lies in the method. By capping the number of introductions and forcing users to rank what they want in advance, FirstDate tests a proposition the dating industry has largely avoided: that fewer, better-structured choices may work where infinite browsing has not. For governments watching their workforces shrink, that is a question worth an answer."
+  ],
+  "translations": [
+    "新加坡政府科技局（GovTech）推出了自己的婚恋服务。FirstDate是GovTech开发的一个试点婚恋匹配平台，它使用一种其发明者获得诺贝尔经济学奖的算法为单身成年人配对——这是一个国家为遏制出生率急剧下降而采取的异常直接的社会工程举措。",
+    "该服务面向21至35岁的单身人士，但目前只有公务员可以申请，申请窗口将于10月5日关闭。用户无需逐一浏览个人资料，而是填写一份涵盖兴趣、习惯、价值观和偏好的问卷。随后，匹配结果会按轮次送达——每个周期一个匹配，周期被定义为双方接受配对并安排见面所需的时间。",
+    "每个匹配结果都附带契合度评分、对方的简短介绍和一条个性化留言。接收者有三天时间回复，只有双方都同意后才会解锁联系方式。这种设计有意不同于无休止的滑动浏览，后者往往只产生选择，却不产生决定。",
+    "其底层是盖尔-沙普利算法，由盖尔和沙普利于1962年提出，并于2012年获得诺贝尔经济学奖。一方按照偏好顺序发出邀约。另一方则保留自己最喜欢的邀约，同时拒绝其余邀约，但不作承诺。被拒绝的求偶方随后转向自己名单上的下一位，如此循环，直到无法再发出邀约。最终形成的是一组被称为“稳定”的配对：没有任何两名参与者会同时更愿意彼此配对，而不是与各自被分配到的伴侣配对。",
+    "FirstDate源于GovTech今年早些时候举办的年度黑客松。它的问世正值人口数据严峻无情之际。新加坡人口刚刚超过600万，生育率降至每名妇女0.87个孩子的历史新低，低于2024年记录的0.97，并接近韩国0.8的全球最低水平。人口学家认为，在没有净移民的情况下，维持人口稳定所需的生育率为2.1。",
+    "更长的寿命加剧了这一压力。这个城市国家预计今年将被列为“超老龄化”社会，这是联合国对65岁及以上人口超过21%的国家的简称。到2030年，预计大约四分之一的新加坡人将超过这一年龄门槛。",
+    "该试点的覆盖范围有限，仅限于公务员；也没有任何应用能承诺扭转一个多年来抵御政策干预的趋势。其意义在于方法。通过限制推荐人数并迫使用户事先对自身需求进行排序，FirstDate检验了一个婚恋行业基本回避的命题：更少但结构更好的选择，或许能在无限浏览行不通的地方奏效。对于眼看着劳动力不断萎缩的各国政府来说，这是一个值得回答的问题。"
+  ],
+  "vocab": [
+    {
+      "word": "matchmaking",
+      "meaning": "婚恋匹配；牵线搭桥"
+    },
+    {
+      "word": "algorithm",
+      "meaning": "算法"
+    },
+    {
+      "word": "compatibility",
+      "meaning": "契合度；兼容性"
+    },
+    {
+      "word": "swiping",
+      "meaning": "滑动浏览"
+    },
+    {
+      "word": "demographic",
+      "meaning": "人口的；人口统计的"
+    },
+    {
+      "word": "fertility rate",
+      "meaning": "生育率"
+    },
+    {
+      "word": "edged past",
+      "meaning": "刚刚超过"
+    },
+    {
+      "word": "super-aged",
+      "meaning": "超老龄化的"
+    },
+    {
+      "word": "threshold",
+      "meaning": "门槛；临界值"
+    },
+    {
+      "word": "proposition",
+      "meaning": "主张；命题"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/73",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 50.2,
+  "levelMethod": "readen-source-cefr"
+}

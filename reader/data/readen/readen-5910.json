@@ -1,0 +1,74 @@
+{
+  "id": "readen-5910",
+  "readenId": "5910",
+  "title": "Hacked fridges and other dangers lurking in the ‘internet of shit’ | Letters",
+  "titleZh": "被黑冰箱与「垃圾互联网」中潜伏的其他危险 | 读者来信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/11/hacked-fridges-and-other-dangers-lurking-in-the-internet-of-shit",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信：在超市冰箱接连遭到网络攻击后，一位读者警告我们所有联网设备都存在风险",
+  "originalSummary": "Letter: One reader sounds a warning about all our devices that are connected to the internet, following a series of cyber-attacks on supermarket fridges",
+  "wordCount": 247,
+  "declaredWordCount": 257,
+  "complete": true,
+  "createdAt": "2026-11-11T17:26:27.000Z",
+  "paragraphs": [
+    "Well done to Alex Pearce for unplugging his fridge from the internet (Hot fridges, a fake nuclear alert and a $6bn heist: are we in the foothills of a hacking epidemic?, 8 November). My only question is why he didn’t do it a few weeks earlier, when the first round of hacked fridges were headline news for several days.",
+    "Your article notes that there are millions of devices connected to the internet. This sea of domestic and industrial controllers, known as the “internet of things” in marketing literature and the “internet of shit” by engineers, all have several things in common: their firmware is almost never upgraded, software security features are a fig leaf and the vast majority can run without an internet connection.",
+    "For many of these devices, it’s already too late – they are already part of a botnet used to attack other devices on the internet. AI does not bring anything novel, but has massively reduced the time required to find exploits that turn your shiny new toy into part of the problem.",
+    "Whether it’s a home security camera, industrial fridge or blast furnace, the advice of this software security specialist with a sideline in industrial controllers is the same: upgrade if you’re confident, unplug if you’re not. Don’t give your oven the wifi password. Name and address supplied",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "Alex Pearce 把自家冰箱断网，做得对（《发热的冰箱、虚假核警报与 $6bn 劫案：我们是否正处于黑客疫情的山脚？》，11 月 8 日）。我唯一的问题是，他为什么不在几周前就这么做——当时第一轮冰箱被黑事件连续几天占据头条。",
+    "你们的文章指出，有数百万台设备接入互联网。这片由家用和工业控制器组成的汪洋，在营销文献中被称为「物联网」，在工程师口中则被称为「垃圾互联网」。它们都有几个共同点：固件几乎从不升级，软件安全功能只是遮羞布，而且绝大多数设备没有网络连接也能照常运转。",
+    "对其中许多设备来说，已经太晚了——它们早已成为僵尸网络的一部分，被用来攻击互联网上的其他设备。AI 并没有带来什么新东西，却大幅缩短了寻找漏洞所需的时间，而这些漏洞会把你的崭新玩具变成问题的一部分。",
+    "无论是家用安防摄像头、工业冰箱还是高炉，我这个兼做工业控制器的软件安全专家的建议都一样：有把握就升级，没把握就拔掉网线。别把你的烤箱连上 wifi。姓名和地址已提供",
+    "• 对今天在《卫报》上读到的任何内容有看法？请把您的来信发给我们，我们会考虑在读者来信栏目刊登。"
+  ],
+  "vocab": [
+    {
+      "word": "unplug",
+      "meaning": "断开连接"
+    },
+    {
+      "word": "headline",
+      "meaning": "头条新闻"
+    },
+    {
+      "word": "firmware",
+      "meaning": "固件"
+    },
+    {
+      "word": "upgrade",
+      "meaning": "升级"
+    },
+    {
+      "word": "fig leaf",
+      "meaning": "遮羞布"
+    },
+    {
+      "word": "botnet",
+      "meaning": "僵尸网络"
+    },
+    {
+      "word": "exploit",
+      "meaning": "漏洞利用"
+    },
+    {
+      "word": "specialist",
+      "meaning": "专家"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/11/hacked-fridges-and-other-dangers-lurking-in-the-internet-of-shit",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5910",
+  "levelScore": 57.6,
+  "levelMethod": "readen-source-cefr"
+}

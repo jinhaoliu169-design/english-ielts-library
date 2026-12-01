@@ -1,0 +1,86 @@
+{
+  "id": "readen-5916",
+  "readenId": "5916",
+  "title": "Space Data Centres Are 10 to 20 Years From Viable, AWS's Chief Says",
+  "titleZh": "太空数据中心：AWS 说还要等二十年",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "AWS CEO 加曼称太空数据中心未来 10–20 年难具商业可行性：发射频次可能需每天一次、散热需靠辐射面、在轨维修几乎不可能。马斯克则称散热未必更难，背向太阳的铝制散热器每平方米可辐射约 1300 瓦。",
+  "originalSummary": "Launch cadence, radiators and unreachable hardware are the objections. Musk disagrees on cooling: aluminium radiators facing away from the sun shed about 1,300 W per square metre.",
+  "wordCount": 387,
+  "declaredWordCount": 387,
+  "complete": true,
+  "createdAt": "2026-11-12T04:31:57.884Z",
+  "paragraphs": [
+    "Space data centres — computing hardware in orbit, powered by sunlight — will not be economically or operationally viable for another 10 to 20 years, according to the head of Amazon's cloud business.",
+    "Matt Garman, chief executive of AWS, told the Sources podcast that the idea faces obstacles in launch cost, launch capacity, heat rejection and maintenance. Being technically possible, he argued, is not the same as being cheap enough to run at scale.",
+    "Transport comes first. What has to reach orbit is not only servers and GPUs but solar panels, radiators and communications gear. A GPU rack, he noted, could weigh a tonne; even if a rocket eventually carries 100 tonnes of payload, a large facility would need a great many launches — and commercial viability might require at least one launch a day.",
+    "Cooling is the constraint that surprises people. Space is close to a vacuum, so waste heat cannot be carried away by air the way it is in a terrestrial data centre. It has to be moved to a surface that radiates it away, and at hundreds of megawatts or a gigawatt the area, mass and cost of that radiator system become an engineering problem in their own right.",
+    "Maintenance is the third. On the ground, a failed server, power supply or GPU is a replacement job for a technician. In orbit it is much harder, and some failures could mean abandoning a satellite entirely; radiation adds a shielding requirement on top.",
+    "Elon Musk disagrees on the physics, at least on cooling. He has argued that radiating heat in space need not be harder than on the ground — what matters is the radiator's material, temperature and orientation — and that aluminium radiators facing away from the sun can shed about 1,300 watts per square metre.",
+    "Garman's remarks on demand need no rebuttal. AWS is installing a GPU every 14 seconds and still cannot keep up; he expects a capacity shortfall for another two years, and says the company could sell all of its 2027 accelerators today if it chose to, but is holding some back for customers who arrive later. Cheaper inference does not relieve the pressure either: each halving of cost, he says, has produced order-of-magnitude growth in use. Amazon expects about $220 billion of cash capital expenditure in 2026, and its free cash flow was negative $42.4 billion in the twelve months to 30 September."
+  ],
+  "translations": [
+    "太空数据中心——把计算设备送进轨道，用太阳能供电——在未来 10 到 20 年内都不会具备经济与运营上的可行性，亚马逊云计算业务负责人这样说。",
+    "AWS 首席执行官马特·加曼在 Sources 播客中表示，这个构想卡在发射成本、运力、散热与维护四道坎上。他认为，技术上做得到，不等于成本足以支撑规模化运行。",
+    "首先是运输。要送上轨道的不仅是服务器和 GPU，还有太阳能板、散热器和通信设备。他指出，一个 GPU 机架可能就重达一吨；即便未来火箭一次能送 100 吨有效载荷，大型设施也需要大量发射任务——而要具备商业可行性，发射频率可能至少得达到每天一次。",
+    "散热是那个让人意外的地方。太空接近真空，废热没法像在地面机房那样靠空气带走，必须先传到某个表面、再由它辐射出去；而到了数百兆瓦乃至吉瓦的规模，这套辐射系统的面积、重量与成本，本身就成了一道工程难题。",
+    "第三是维护。在地面，服务器、电源或 GPU 坏了，技术人员换掉就行。在轨道上要难得多，某些故障甚至可能意味着整颗卫星报废；此外太空辐射还要求额外的防护设计。",
+    "马斯克在物理层面不同意，至少对散热不同意。他说在太空散热未必比地面更难——关键在于散热器的材料、温度和朝向——并称背向太阳的铝制散热器每平方米可辐射约 1300 瓦。",
+    "加曼关于需求的那部分则无从反驳。AWS 每 14 秒就装一块 GPU，仍然跟不上需求；他预计产能缺口还会持续两年，并表示公司今天就能把 2027 年到位的全部加速器卖光，只是选择留一部分给后来出现的客户。更便宜的推理也不会缓解压力：他说，成本每降低一半，使用量就会出现数量级增长。亚马逊预计 2026 年现金资本支出约 2200 亿美元，而截至 9 月 30 日的十二个月里，自由现金流为净流出 424 亿美元。"
+  ],
+  "vocab": [
+    {
+      "word": "viable",
+      "meaning": "可行的"
+    },
+    {
+      "word": "payload",
+      "meaning": "有效载荷"
+    },
+    {
+      "word": "radiator",
+      "meaning": "散热器"
+    },
+    {
+      "word": "reject",
+      "meaning": "排出；散掉"
+    },
+    {
+      "word": "megawatt",
+      "meaning": "兆瓦"
+    },
+    {
+      "word": "gigawatt",
+      "meaning": "吉瓦"
+    },
+    {
+      "word": "radiation",
+      "meaning": "辐射"
+    },
+    {
+      "word": "shielding",
+      "meaning": "屏蔽；防护"
+    },
+    {
+      "word": "capex",
+      "meaning": "资本支出"
+    },
+    {
+      "word": "halving",
+      "meaning": "减半"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5916",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 67.6,
+  "levelMethod": "readen-source-cefr"
+}

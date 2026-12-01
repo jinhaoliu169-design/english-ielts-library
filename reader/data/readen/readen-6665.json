@@ -1,0 +1,76 @@
+{
+  "id": "readen-6665",
+  "readenId": "6665",
+  "title": "BMI was never meant to evaluate an individual’s health | Letter",
+  "titleZh": "BMI 从来就不是用来评估个人健康的 | 读者来信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "社会",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/society/2026/nov/18/bmi-was-never-meant-to-evaluate-an-individuals-health",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信：James Capon 认为，临床医生判断肥胖应从眼前的病人出发，而不是依赖一种已有 200 年历史、本是为整个人群设计的方法",
+  "originalSummary": "Letter: Clinicians should start with the patient in front of them to identify obesity, not rely on a 200-year-old method that was aimed at entire populations, says James Capon",
+  "wordCount": 299,
+  "declaredWordCount": 303,
+  "complete": true,
+  "createdAt": "2026-11-18T17:24:39.000Z",
+  "paragraphs": [
+    "Your report on a better way to diagnose obesity is welcome, though it is worth remembering how we came to rely on body mass index (BMI) in the first place (BMI alternative for identifying obesity ‘could prevent misdiagnosis in millions’, 11 November).",
+    "The index was devised in the 1830s by the Belgian statistician Adolphe Quetelet, who wanted to describe the “average man” across whole populations. He never intended it as a verdict on any individual’s health, and it was largely forgotten until 1972, when the American physiologist Ancel Keys, most famous for developing the diet-heart hypothesis, revived it and gave it its current name. Again, it was for population studies.",
+    "Meanwhile, US life insurers had long priced policies on “build” – weight against height – drawn from their policyholders’ mortality; many now simply use BMI. Medicine absorbed the same logic. Weight relative to height became the yardstick, and BMI, needing only scales and a tape measure, became the standard. It was cheap, quick and showed deviation from the norm at a glance.",
+    "We measured what was easy, not what mattered, then overinterpreted individual results. A statistical tool for describing nations ended up deciding whether a muscular rugby player or a slim person carrying dangerous fat around their organs is “healthy”.",
+    "The Lancet Commission’s approach, adding waist measurements and tests of organ function, is a step in the right direction. Tellingly, though, it still begins with BMI. Habits formed over nearly two centuries are hard to break. If the aim is to diagnose individuals rather than describe populations, clinicians should start with the patient in front of them, not with Quetelet’s average person. James Capon Waterloo, Belgium",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "你们关于更佳肥胖诊断方法的报道值得欢迎，不过也值得回顾一下我们最初是如何开始依赖身体质量指数（BMI）的（《用 BMI 之外的方法识别肥胖“或可避免数百万人被误诊”》，11 月 11 日）。",
+    "该指数由比利时统计学家 Adolphe Quetelet 于 1830 年代设计，他想描述的是整个人群中的“平均人”。他从未打算用它来评判任何个体的健康状况；此后它基本被遗忘，直到 1972 年，以提出饮食—心脏假说而闻名的美国生理学家 Ancel Keys 将其重新拾起，并赋予它今天的名称。同样，它仍是用于群体研究的。",
+    "与此同时，美国人寿保险公司长期以来依据“体型”——体重与身高之比，取自投保人的死亡率数据——来为保单定价；如今许多公司干脆直接使用 BMI。医学也吸收了同样的逻辑。体重相对于身高成了衡量标准，而只需体重秤和卷尺的 BMI 则成了通行标准。它便宜、快捷，一眼就能看出偏离常模的程度。",
+    "我们测量的是容易测量的东西，而不是真正重要的东西，然后又过度解读个体结果。一件本用于描述国家的统计工具，最终却在决定一名肌肉发达的橄榄球运动员，或一个外表苗条、器官周围却堆积着危险脂肪的人，究竟是否“健康”。",
+    "《柳叶刀》委员会的做法加入了腰围测量和器官功能检查，这是朝着正确方向迈出的一步。但耐人寻味的是，它仍然从 BMI 开始。近两个世纪形成的习惯难以打破。如果目标是诊断个体而非描述群体，临床医生应当从眼前的病人出发，而不是从 Quetelet 的“平均人”出发。James Capon，比利时 Waterloo",
+    "• 对今天在《卫报》读到的任何内容有看法？欢迎把您的来信发给我们，它将有机会在我们的读者来信栏目发表。"
+  ],
+  "vocab": [
+    {
+      "word": "population",
+      "meaning": "人群"
+    },
+    {
+      "word": "absorbed",
+      "meaning": "吸收"
+    },
+    {
+      "word": "yardstick",
+      "meaning": "衡量标准"
+    },
+    {
+      "word": "deviation",
+      "meaning": "偏离"
+    },
+    {
+      "word": "overinterpreted",
+      "meaning": "过度解读"
+    },
+    {
+      "word": "waist",
+      "meaning": "腰围"
+    },
+    {
+      "word": "tellingly",
+      "meaning": "耐人寻味地"
+    },
+    {
+      "word": "diagnose",
+      "meaning": "诊断"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/society/2026/nov/18/bmi-was-never-meant-to-evaluate-an-individuals-health",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6665",
+  "levelScore": 60.1,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "readen-6117",
+  "readenId": "6117",
+  "title": "A Week of Failures Took Down Apple, Microsoft, the FAA and an NSA Network",
+  "titleZh": "一周之内，苹果、微软、FAA 和国安局网络接连出事",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一周内美国多项关键数字设施接连故障：苹果服务中断、NSA 机密网络 NSANet 受影响，此前还有 AWS、微软 365、FAA 全国停飞、联合航空与摩根大通。目前没有证据表明彼此相关或遭攻击，但恐慌情绪已引发囤货，开市客高价发电机网上售罄。",
+  "originalSummary": "No evidence links the incidents. That has not stopped panic buying: Costco sold out of the expensive generators it lists online.",
+  "wordCount": 531,
+  "declaredWordCount": 531,
+  "complete": true,
+  "createdAt": "2026-11-18T00:33:06.344Z",
+  "paragraphs": [
+    "A run of technical failures in the United States has reached from the services ordinary people use to the network that carries the National Security Agency's classified traffic.",
+    "Apple's latest trouble came from an internal software update, which disrupted iCloud, the App Store and Apple Pay for some users. Around the same time, NSANet — the network the NSA uses to move and share classified material internally — stopped working properly on 17 November, according to CNN and CBS. Officials told the Associated Press the problem arose during routine maintenance, with temporary performance degradation; a person familiar with it said the cause was a routine patch update. The agency said mission-critical capabilities stayed up, staggered when staff arrived so that tens of thousands would not log in at once, and moved some work to other facilities.",
+    "These were only the newest entries. Amazon's cloud had a bad day on 15 November in its US-EAST-1 region: connection problems, authentication failures at IAM Identity Center, account registration errors, for two to three hours. Microsoft 365 had been failing worldwide since 12 November, when a latent defect introduced in July combined with extra traffic and reduced capacity to knock out more than 80% of its network gateway servers. The Federal Aviation Administration ordered a nationwide ground stop on 13 November after communications and radar instability — a contractor's router change and a copper-to-fibre upgrade overloaded the data path — cancelling around 12,000 flights in what was the longest such halt since 2001. United's internal systems faltered on 16 November, delaying departures by half an hour to an hour on fewer than 150 flights. JPMorgan had a software bug in local hardware that slowed trade processing, with knock-on effects visible at other banks and in payments; it was fixed that evening and the bank said it was not a cyberattack.",
+    "What investigators have not found is a connection. There is no evidence the incidents share a cause, and none that they were coordinated.",
+    "That has not settled anyone's nerves. Over the past week the failures have caused real disruption and, in places, panic buying. Costco saw sales of shelf-stable food, bottled water and batteries jump; an analyst raised the price target on the stock, and by Sunday most of the expensive generators the retailer lists online had sold out.",
+    "\"So many high-profile events in such a short window is unusual and worrisome,\" said Joe Slowik, who leads threat research and network engineering at the risk-intelligence firm Dataminr. \"We have become over-reliant on infrastructure that is wobbling, and we overestimate how reliable it is.\"",
+    "The pattern matters more than any single outage. Seven unrelated failures in seven days is not a conspiracy; it is what a system does when a great deal of it is old, tightly coupled and operated by companies that measure reliability in nines until the day they cannot. The absence of a common cause is the uncomfortable finding, not the reassuring one.",
+    "What the sequence has done politically is harder to measure. None of these incidents is linked publicly to AI, yet coming after two weeks of sell-offs and warnings about AI-generated attacks on critical services, they have fed a broader anxiety that the infrastructure is being asked to carry more than it was built for."
+  ],
+  "translations": [
+    "美国接连发生的一串技术故障，从普通人日常使用的服务，一直波及到承载国家安全局机密通信的网络。",
+    "苹果这次的问题出在内部软件更新，导致部分用户的 iCloud、App Store 与 Apple Pay 无法正常使用。几乎同一时间，国安局内部用于传输与共享机密材料的 NSANet 在 11 月 17 日出现故障——据 CNN 与 CBS 报道。官员对美联社说，问题发生在例行维护期间，属于临时性性能下降；一名知情人士称起因是一次例行的补丁更新。该机构表示任务关键能力未受影响，并把员工的到岗时间错开，避免数万人同时登录，同时将部分工作转移到其他设施。",
+    "这些只是最新几起。11 月 15 日，亚马逊云的美东一区出了问题：连接异常、IAM Identity Center 身份验证失败、账户注册报错，持续两到三小时。微软 365 从 11 月 12 日起全球性中断——一个 7 月埋下的潜伏缺陷叠加流量增加与容量减少，让超过 80% 的网络网关服务器失去响应。11 月 13 日，联邦航空管理局在通信与雷达不稳后下令全国地面停飞——承包商更换路由器、铜线升级光纤造成数据过载——约 1.2 万架次航班取消，是 2001 年以来最长的一次此类停飞。11 月 16 日，联合航空内部系统失灵，不到 150 架次航班的离港延误半小时到一小时。摩根大通本地硬件里的一个软件缺陷拖慢了交易处理，影响外溢到其他银行与支付渠道，当晚修复，银行称不是网络攻击。",
+    "调查没有找到的东西，是彼此之间的关联。没有证据显示这些事件有共同起因，也没有证据表明它们是被协同安排的。",
+    "但这并没有让人安心些。过去一周的故障造成了实际混乱，某些地方还出现了抢购。开市客的耐储食品、瓶装水与电池销量激增；一位分析师上调了该股目标价；到周日，这家零售商在网上挂出的高价发电机大多已售罄。",
+    "「这么短的时间里出现这么多高关注度事件，既不寻常，也令人担忧，」风险情报公司 Dataminr 的威胁研究与网络工程负责人乔·斯洛维克说。「我们已经过度依赖那些摇摇欲坠的基础设施，却高估了它的可靠性。」",
+    "真正值得注意的不是任何单次宕机，而是这个模式。七天里七起互不相关的故障，不是阴谋，而是一个系统在大量部件老旧、彼此紧耦合、且由那些「直到出事那天都在用几个九衡量可靠性」的公司运营时，会呈现的样子。没有共同原因这个结论，恰恰不是让人放心的那一个。",
+    "这一串事件在政治上的影响更难衡量。它们公开层面都与 AI 没有关系，但在两周的抛售与「AI 可能攻击关键服务」的警告之后，它们加重了一种更广泛的焦虑：这套基础设施正在被要求承担超出其设计能力的东西。"
+  ],
+  "vocab": [
+    {
+      "word": "outage",
+      "meaning": "服务中断"
+    },
+    {
+      "word": "classified",
+      "meaning": "机密的"
+    },
+    {
+      "word": "degradation",
+      "meaning": "性能下降"
+    },
+    {
+      "word": "ground stop",
+      "meaning": "地面停飞"
+    },
+    {
+      "word": "latent",
+      "meaning": "潜伏的"
+    },
+    {
+      "word": "knock-on",
+      "meaning": "连带（的）"
+    },
+    {
+      "word": "panic buying",
+      "meaning": "恐慌性抢购"
+    },
+    {
+      "word": "shelf-stable",
+      "meaning": "耐储存的"
+    },
+    {
+      "word": "reliability",
+      "meaning": "可靠性"
+    },
+    {
+      "word": "coupled",
+      "meaning": "耦合的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6117",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 60.7,
+  "levelMethod": "readen-source-cefr"
+}

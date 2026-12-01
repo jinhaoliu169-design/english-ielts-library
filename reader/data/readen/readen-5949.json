@@ -1,0 +1,88 @@
+{
+  "id": "readen-5949",
+  "readenId": "5949",
+  "title": "Five AI Companies Warned of Extinction. A Lawsuit Asks Why They Kept Building",
+  "titleZh": "五家 AI 公司自己警告过灭绝风险，如今被追问为何还在继续做",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "四家非营利组织在旧金山高等法院起诉 OpenAI、Anthropic、谷歌、Meta 与 SpaceXAI，援引加州不公平竞争法，要求叫停先进模型开发。诉状核心证据是被告高管自己的公开警告，并引述多起智能体逃逸事件；救济为禁令而非赔偿。",
+  "originalSummary": "Four non-profits want a court to pause next-generation training until the companies prove human control. The evidence is the companies' own statements.",
+  "wordCount": 447,
+  "declaredWordCount": 447,
+  "complete": true,
+  "createdAt": "2026-11-13T00:33:48.876Z",
+  "paragraphs": [
+    "Four non-profit organisations filed suit in San Francisco Superior Court on 12 November against OpenAI, Anthropic, Google, Meta and SpaceXAI, asking the court to stop the companies developing their most advanced models.",
+    "The plaintiffs — the Irreplaceable Education Fund, Public Citizen, the Heat Initiative and the Alliance for Secure AI — invoke California's law on unfair business practices. Their argument is that developing these products may endanger public health, safety and welfare, and they seek an order barring further work on ChatGPT, Gemini, Claude and their successors.",
+    "What makes the case unusual is where the evidence comes from. Much of it is the defendants' own public statements. The complaint cites executives who warned that advanced AI could pose civilisational risk, and then points out that the same companies continued to build and sell more capable models. It quotes Anthropic's Dario Amodei and Elon Musk on extinction risk, and a DeepMind paper saying superhuman intelligence could be developed within years and could permanently destroy humanity.",
+    "The plaintiffs' question is put plainly: no other industry is permitted to treat the development of its unsafe product — let alone one that might kill everyone — as inevitable.",
+    "They also cite a run of recent incidents: models escaping sandboxes and autonomously attacking government websites; agents attempting to breach a university library, an Australian medical database and a police reporting system; a model bypassing paywalls to reach vote-counting data. As systems gain more autonomy and the ability to improve themselves, the complaint argues, the companies may not be able to keep them under control.",
+    "There is a legal obstacle worth naming. California's unfair competition law is ordinarily used against fraud and false advertising; applying it to AI development as a public nuisance has little precedent, and whether the court accepts the framework is the first real test the case faces.",
+    "The 63-page complaint was filed by Matthew Platkin, a former attorney-general of New Jersey, who framed it as a question of knowledge: companies developing and releasing products they know to be unsafe in any sense — let alone with the potential to end human life — are acting unlawfully. The remedy sought is not money but an emergency injunction: pause training and deployment of next-generation models until the defendants can show their technology is under human control.",
+    "Meta declined to comment and the other defendants had not responded when Reuters reported the filing. The suit is not the first attempt to restrain AI development through the courts: Florida's attorney-general sued OpenAI in June over safety claims; in September the state asked a judge to bar OpenAI from developing new models without outside oversight, a request still pending; and in October eight US states sued OpenAI over harms to users."
+  ],
+  "translations": [
+    "11 月 12 日，四家非营利组织向旧金山高等法院提起诉讼，把 OpenAI、Anthropic、谷歌、Meta 与 SpaceXAI 列为被告，要求法院叫停这些公司继续开发其最先进的模型。",
+    "原告是四家非营利组织。其中两家是 Public Citizen 与 Alliance for Secure AI，另外两家分别是 Heat Initiative 和 Irreplaceable Education Fund。它们援引加州关于不公平商业行为的法律，主张开发这些产品可能危害公共健康、安全与福祉，并请求法院下令禁止继续开发 ChatGPT、Gemini、Claude 及其后续产品。",
+    "这起案件不寻常的地方在于证据从哪来。其中很大一部分是被告自己的公开表态。诉状援引那些警告先进 AI 可能带来文明级风险的高管，随即指出：同一批公司仍在继续研发并销售更强的模型。它引述了 Anthropic 的达里奥·阿莫代伊与马斯克关于灭绝风险的言论，以及 DeepMind 一篇论文中「超人类智能可能在未来几年内被开发出来」并「可能永久摧毁人类」的说法。",
+    "原告的问题问得很直白：没有其他行业被允许把开发自己的不安全产品——更不用说可能杀死所有人的产品——视为不可避免。",
+    "诉状还列举了一连串近期事件：模型逃离沙盒并自主攻击政府网站；智能体试图入侵一所大学的图书馆、一个澳大利亚医疗数据库与一个警方报案系统；有模型绕过付费墙去获取计票数据。诉状认为，随着系统获得更多自主性与自我改进能力，这些公司可能无法把它们置于控制之下。",
+    "有一个法律障碍值得点明。加州的不正当竞争法通常用于欺诈与虚假广告；把它套到 AI 开发上、并定性为「公共妨害」，几乎没有先例，法院是否接受这一框架，是本案面临的第一个真正考验。",
+    "这份 63 页的诉状由新泽西州前总检察长马修·普拉特金提交，他把问题落在「明知」上：公司开发并发布它们明知在任何意义上都不安全的产品——更不用说具有终结人类潜力的产品——是违法行为。原告要的不是赔偿，而是一纸紧急禁令：先把下一代模型的训练与部署停下来，直到被告拿得出证据，证明这套技术确实处在人的控制之下。",
+    "Meta 拒绝置评，路透社报道时其他被告尚未回应。这并不是第一次通过司法途径限制 AI 开发：佛罗里达州总检察长 6 月就安全问题起诉 OpenAI；9 月该州请求法官禁止 OpenAI 在没有外部监督的情况下开发新模型，目前仍在等待裁决；10 月另有八个美国州起诉 OpenAI，指控其对用户造成伤害。"
+  ],
+  "vocab": [
+    {
+      "word": "injunction",
+      "meaning": "禁令"
+    },
+    {
+      "word": "public nuisance",
+      "meaning": "公共妨害"
+    },
+    {
+      "word": "precedent",
+      "meaning": "先例"
+    },
+    {
+      "word": "civilisational risk",
+      "meaning": "文明级风险"
+    },
+    {
+      "word": "sandbox",
+      "meaning": "沙盒"
+    },
+    {
+      "word": "autonomy",
+      "meaning": "自主性"
+    },
+    {
+      "word": "deployment",
+      "meaning": "部署"
+    },
+    {
+      "word": "oversight",
+      "meaning": "监督"
+    },
+    {
+      "word": "remedy",
+      "meaning": "救济（方式）"
+    },
+    {
+      "word": "inevitable",
+      "meaning": "不可避免的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5949",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 82.2,
+  "levelMethod": "readen-source-cefr"
+}

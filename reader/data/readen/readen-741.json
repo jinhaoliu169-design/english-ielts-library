@@ -1,0 +1,84 @@
+{
+  "id": "readen-741",
+  "readenId": "741",
+  "title": "Intel Asks the FCC for Room to Keep Its Fab Robots Running",
+  "titleZh": "芯片厂离不开的搬运机器人，英特尔寻求 FCC 放行",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "英特尔申请有条件豁免，希望继续使用被列入禁令的进口自动导引车，并称短期内没有可替代的本土设备，一旦停摆将直接削弱其美国芯片产能。",
+  "originalSummary": "Intel wants a conditional exemption from the FCC's ban on imported advanced robots, warning that the machines hauling material through its US chip plants have no ready domestic substitute. A stoppage, the company says, would immediately cut into American semiconductor output.",
+  "wordCount": 497,
+  "declaredWordCount": 497,
+  "complete": true,
+  "createdAt": "2026-10-20T04:30:36.555Z",
+  "paragraphs": [
+    "Intel has asked US regulators to exempt the robots that shuttle materials around its American chip plants from a broad ban on imported advanced machinery, warning that losing them would put domestic semiconductor output at risk. In a petition filed on 16 October and made public on Monday, the company argued that the automated guided vehicles, or AGVs, working inside its fabrication sites should be carved out of restrictions the Federal Communications Commission drew up earlier this year.",
+    "Those restrictions took shape in July, when the FCC put foreign-made advanced robots on its covered list: the register of equipment judged a national security risk and therefore barred from import or sale in the United States. Wi-Fi routers and drones appear on the same list. The rule stops short of forcing companies to tear out machines already installed on American soil, but it does deny them hardware, software and firmware updates, which in practice leaves existing fleets frozen where they stand.",
+    "Intel told the commission it cannot be sure whether upgrading its AGVs would breach the rules, and said it was applying for a conditional exemption as a precaution so that the equipment can keep operating. The vehicles move materials between tools inside a fab, work the company described as critical to national security. According to the petition, no domestic supplier yet offers a mature alternative that clears Intel's requirements, and qualifying a replacement would take years. A stoppage, it warned, would immediately blunt the company's manufacturing capacity in the United States. Intel also took aim at the rationale behind the ban, insisting that the routine maintenance meant to extend the life of its mainstay AGVs would not create cyber vulnerabilities, the very danger the restrictions were meant to address.",
+    "The hardware Intel relies on is largely Japanese. Murata Machinery and Daifuku are the leading suppliers, while manufacturers in South Korea and Taiwan are working to break into the market. Intel is unlikely to be the only company seeking relief: TSMC, Micron, GlobalFoundries, Samsung and Texas Instruments all run US plants and may eventually need comparable waivers.",
+    "The case also shows how the covered list has become one of Washington's favorite levers for pulling technology investment onshore. Rather than leaning on conventional import controls, the FCC now uses the roster to nudge companies toward American-made equipment. Its method has changed, too. Earlier actions named individual firms, among them the telecom equipment makers Huawei and ZTE and the security software vendor Kaspersky; in more recent rounds the agency has banned whole product categories instead of singling out the companies it distrusts. An FCC commissioner has also called for the import-ban process to be more transparent.",
+    "Exemptions of this kind are not unprecedented. Netgear, the router maker, won one in April after the Pentagon concluded that its products posed no threat to national security. AT&T, Verizon and a broadband industry group were likewise cleared to carry out hardware upgrades on consumer Wi-Fi routers. Intel's shares closed 2.4 percent higher on Monday."
+  ],
+  "translations": [
+    "英特尔已请求美国监管机构把在其美国芯片工厂内运送物料的机器人，从一项针对进口先进机械的广泛禁令中豁免，并警告说一旦失去这些设备，美国本土的半导体产出将面临风险。在一份10月16日提交、本周一对外公开的请愿书中，该公司主张，在其晶圆厂内作业的自动导引车（AGV）应被排除在美国联邦通信委员会今年早些时候制定的限制措施之外。",
+    "这些限制成形于今年7月，当时FCC把境外制造的先进机器人列入“管控清单”——这份清单收录被判定构成国家安全风险的设备，相关产品因此被禁止在美进口或销售。Wi-Fi路由器和无人机同在清单之上。该规定并未强制企业拆除已经安装在美国境内的机器，但企业无法再获得硬件、软件与固件更新，实际上等于让现有设备停在原地、无法升级。",
+    "英特尔向委员会表示，它无法确定对AGV进行升级是否会违反规定，因此出于审慎考虑申请有条件豁免，以便设备能够继续运行。这些车辆在工厂内负责在各台设备之间运送物料，公司称这项工作对国家安全至关重要。请愿书称，目前没有本土供应商能提供满足英特尔要求的成熟替代方案，而让替代设备通过验证需要数年时间。公司警告，一旦运行中断，将立刻削弱其在美国的制造产能。英特尔还质疑禁令背后的逻辑，坚称用于延长主力AGV寿命的常规维护不会制造网络安全隐患——而这正是限制措施本要防范的风险。",
+    "英特尔所依赖的设备主要来自日本。村田机械与大福公司是主要供应商，韩国与中国台湾地区的厂商也在努力切入这一市场。寻求豁免的恐怕不止英特尔一家：台积电、美光、格芯、三星电子和德州仪器都在美国运营工厂，未来或许同样需要类似的豁免。",
+    "这一事件也显示，“管控清单”已成为华盛顿推动技术投资回流本土的常用手段之一。FCC如今不再依赖传统的进口管制办法，而是借这份清单把企业推向美国制造的设备。它的手法也发生了变化：早先的行动针对具体企业，包括通信设备厂商华为、中兴以及安全软件商卡巴斯基；而在最近几轮中，该机构改为禁止整类产品，而非只挑出它不信任的个别公司。一位FCC委员也已呼吁，进口禁令的流程应当更加透明。",
+    "此类豁免并非没有先例。路由器厂商网件（Netgear）在4月获得豁免，此前美国国防部认定其产品不构成国家安全威胁。AT&T、Verizon以及一个宽带行业组织同样获批，可对消费级Wi-Fi路由器进行硬件升级。英特尔股价周一收盘上涨2.4%。"
+  ],
+  "vocab": [
+    {
+      "word": "carved out",
+      "meaning": "被排除在…之外；单独豁免"
+    },
+    {
+      "word": "barred",
+      "meaning": "被禁止的"
+    },
+    {
+      "word": "firmware",
+      "meaning": "固件"
+    },
+    {
+      "word": "breach",
+      "meaning": "违反；触犯"
+    },
+    {
+      "word": "fab",
+      "meaning": "晶圆厂；芯片制造厂"
+    },
+    {
+      "word": "blunt",
+      "meaning": "削弱；使减弱"
+    },
+    {
+      "word": "rationale",
+      "meaning": "理由；根本原因"
+    },
+    {
+      "word": "waivers",
+      "meaning": "豁免；豁免许可"
+    },
+    {
+      "word": "levers",
+      "meaning": "杠杆；抓手"
+    },
+    {
+      "word": "roster",
+      "meaning": "名录；清单"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/741",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66.3,
+  "levelMethod": "readen-source-cefr"
+}

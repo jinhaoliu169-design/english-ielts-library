@@ -1,0 +1,86 @@
+{
+  "id": "readen-4505",
+  "readenId": "4505",
+  "title": "Microsoft's Magnetic USB-C Port Lands Itself, Thanks to a 0.7 mm Nudge",
+  "titleZh": "只挪动 0.7 毫米，微软磁吸 USB-C 接口就能自己归位",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软称，把磁铁位置挪动 0.7 毫米后，内置磁吸 USB-C 接口从“还得最后推一把”变成自动吸附到位。为打磨这一手感，团队做了数百个原型、约 300 次迭代。",
+  "originalSummary": "Microsoft says shifting the magnets behind its built-in USB-C port by 0.7 millimetres turned a fiddly connection into one that pulls itself into place. The team worked through hundreds of prototypes and roughly 300 rounds of iteration to get the feel right.",
+  "wordCount": 543,
+  "declaredWordCount": 543,
+  "complete": true,
+  "createdAt": "2026-10-30T10:32:46.443Z",
+  "paragraphs": [
+    "Moving two magnets by less than a millimetre was enough to change the way a laptop feels in the hand. Marcus Ash, who leads design and development for Windows and Devices at Microsoft, says the adjustment — 0.7 millimetres, no more — turned the connector on the Surface Laptop Ultra from something that needed a final shove into something that finds its own way home. The machine carries what the company calls the first built-in magnetic USB-C port, a small piece of engineering its designers have spent an unusual amount of time explaining.",
+    "The port itself is deliberately ordinary. It is a standard USB-C socket, not a proprietary plug, and the cable is reversible, so it can also charge a phone or any other device that takes the same connector. That was the constraint the team set from the start: the shape of the universal connector was the one thing they were not allowed to alter. Everything around it — the housing, the magnets, the way the plug meets the chassis — was open to revision.",
+    "Most of that revision stayed invisible. Ash says his favourite change among hundreds of prototypes came down to shifting the magnets by 0.7 millimetres. In earlier versions, anyone who brought the cable close still had to add a nudge of their own to seat it. After the shift, the magnets do the work, drawing the plug into the correct position as it approaches, and the small move redrew the path along which the connector is pulled. Precise alignment is no longer required; the plug corrects itself.",
+    "Microsoft added other cues for the same reason. A chime sounds and an LED lights up when the connection is made, so that a user can tell the machine is charging instead of wondering whether the plug went in far enough. The aim is reassurance — removing the doubt that makes people tug at a cable to check it is seated.",
+    "Getting that feel into a product built by the million took rather longer than the change suggests. Ash says the team worked through magnet size, position, holding force and the way the cable lines up, then leaned on simulation and repeated manufacturing runs to carry the result from prototype to production. Jit Hirani, Surface's chief designer, has put the wider effort at roughly 300 rounds of iteration during the development of the laptop.",
+    "Durability got a programme of its own. The port was put through thousands of insert and removal cycles, pulled at an angle rather than straight out, and loaded the way a cable is loaded when someone walks into it and the plug takes the strain. Ash says the work spread across industrial design, mechanical engineering, reliability and manufacturing — disciplines that rarely share a credit line — for an interaction most buyers will notice only when it goes wrong.",
+    "Whether any of this matters is a fair question. A port that needs a second push is not a crisis, and magnetic charging is not new to laptops. What is different here is that the magnet sits inside a standard port that still accepts ordinary cables, which makes the gesture forgiving without locking owners into a single charger. It is a modest gain, and the kind of detail that separates a machine people tolerate from one they like."
+  ],
+  "translations": [
+    "把两块磁铁挪动不到一毫米，就足以改变一台笔记本握在手里的感觉。负责微软 Windows 与设备部门设计与研发的马库斯·阿什表示，这 0.7 毫米的微调，让 Surface Laptop Ultra 上的接口从“还得最后推一把”变成了“自己找得到位置”。这台机器搭载的是微软所称的全球首款内置磁吸式 USB-C 接口——一个设计师花了格外多时间解释的小小工程细节。",
+    "接口本身刻意做得平常。它是一个标准的 USB-C 插口，而不是专有插头；线缆可以正反插，因此也能给手机或任何采用同款接口的设备充电。这正是团队从一开始就定下的前提：通用接口的形状，是他们唯一不能改动的东西。除此之外——外壳、磁铁、插头与机身的结合方式——都可以重新设计。",
+    "这些改动大多看不见。阿什说，在数百个原型里，他最喜欢的那一处，只是把磁铁位置挪了 0.7 毫米。在早先的版本里，即便把线缆凑近，使用者仍要自己补一点推力才能插到位。挪过之后，磁铁接管了这件事，插头靠近时会被带到正确的位置；这微小的位移也重画了接头的受力与吸附路径。于是不再需要精准对准，插头会自己校正。",
+    "出于同样的考虑，微软还加了别的提示。接通的瞬间会有提示音，指示灯也会亮起，让使用者能确认机器正在充电，而不必怀疑插头有没有插到底。目的是给人确定感——消掉那种让人忍不住去拽一下线缆、确认是否插牢的疑虑。",
+    "要把这种手感复现到百万台量产机上，花的功夫远不止那点改动。阿什说，团队围绕磁铁的尺寸、位置、吸力以及线缆的对齐方式反复试验，再借助仿真与一轮轮制造迭代，把结果从原型带进量产。Surface 首席设计师吉特·希拉尼则把整台笔记本开发期间的投入概括为大约 300 次迭代。",
+    "耐用性另有专门的一套测试。这个接口经历了数千次插拔，被以倾斜角度而非直直地拉拽，也承受过模拟“有人绊到线缆、插头吃住全部拉力”的受力。阿什说，这项工作横跨工业设计、机械工程、可靠性与制造等多个环节——这些专业很少出现在同一份功劳簿上——而换来的，是多数买家只有在出问题时才会留意的交互体验。",
+    "这一切是否重要，值得一问。一个需要再推一下的接口算不上危机，磁吸充电在笔记本上也不是新鲜事。此处的不同在于，磁铁被放进了标准接口内部，而它照样接受普通线缆——这让插接变得宽容，又不把用户锁在专用充电器上。收益不算大，但正是这类细节，把“能用就行”的机器和“用着顺手”的机器区分开来。"
+  ],
+  "vocab": [
+    {
+      "word": "millimetre",
+      "meaning": "毫米"
+    },
+    {
+      "word": "connector",
+      "meaning": "接头；连接器"
+    },
+    {
+      "word": "reversible",
+      "meaning": "可正反插的；可逆的"
+    },
+    {
+      "word": "alignment",
+      "meaning": "对准；对齐"
+    },
+    {
+      "word": "prototype",
+      "meaning": "原型；样机"
+    },
+    {
+      "word": "iteration",
+      "meaning": "迭代"
+    },
+    {
+      "word": "durability",
+      "meaning": "耐用性"
+    },
+    {
+      "word": "strain",
+      "meaning": "拉力；张力"
+    },
+    {
+      "word": "chime",
+      "meaning": "提示音；铃声"
+    },
+    {
+      "word": "forgiving",
+      "meaning": "宽容的；容错的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4505",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 46.4,
+  "levelMethod": "readen-source-cefr"
+}

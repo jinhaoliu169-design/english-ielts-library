@@ -1,0 +1,28 @@
+{
+  "id": "49865233-f7c6-4c71-910b-fa41bf4acff2",
+  "title": "China Tests Gravity-Defying Airborne Wind Turbine System",
+  "titleZh": "中国研究人员测试了一种新型的空中风力涡轮机系统，该系统通过氦气飞艇悬浮在2000米高空发电，标志着可再生能源技术的创新进展。",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "Scientific American",
+  "reference": "Scientific American",
+  "sourceUrl": "https://englio.ai/article/49865233-f7c6-4c71-910b-fa41bf4acff2",
+  "sourceHome": "https://www.scientificamerican.com/",
+  "summary": "中国研究人员测试了一种新型的空中风力涡轮机系统，该系统通过氦气飞艇悬浮在2000米高空发电，标志着可再生能源技术的创新进展。",
+  "wordCount": 198,
+  "declaredWordCount": 238,
+  "complete": true,
+  "createdAt": "2026-02-24T08:28:59.558696+00:00",
+  "paragraphs": [
+    "This gravity-defying machine appears to work much like a ground-based wind turbine—but in the air. The future of renewable energy might be in the sky.",
+    "Researchers in China have reportedly tested a new, gravity-defying wind turbine system that they say could generate power from the airspace above cities. The turbine is called the S2000 Stratosphere Airborne Wind Energy System, or SAWES.",
+    "Held up by what is essentially a helium blimp, the machine reportedly generated 385 kilowatts of electricity from 2,000 meters (more than 6,500 feet) above the city of Yibin in China’s province of Sichuan, according to a recent Euronews report.",
+    "\"Traditional wind turbines operate by rotating their blades when wind strikes them, thereby generating electricity,” said Weng Hanke, co-founder and chief technology officer of the turbine’s maker, Beijing Linyi Yunchuan Energy Technology, to Euronews. “This generator functions similarly, except that power generation occurs not at ground level but in the air.”",
+    "As the blades spin, cables carry electricity to the ground. Researchers reportedly conducted similar tests last September, and the machine is still a prototype.",
+    "Although China is the world’s largest emitter of carbon dioxide, the country is also the global leader in renewable energy, especially wind and solar."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 27.88,
+  "levelMethod": "full-text-cefr-v1"
+}

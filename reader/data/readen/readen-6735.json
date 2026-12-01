@@ -1,0 +1,84 @@
+{
+  "id": "readen-6735",
+  "readenId": "6735",
+  "title": "A Sodium Cloud Around Europa Points to a Salty Ocean Below",
+  "titleZh": "木卫二周围的钠云，指向冰下的咸水海洋",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "波士顿大学牵头团队分析跨越 20 多年的观测，发现木卫二周围一片延伸至其半径约 30 倍的稀薄钠云长期稳定，且不随木卫一火山活动变化，支持钠来自木卫二自身咸水环境而非邻近卫星。研究强调，钠云不等于探测到海洋，更不是发现生命。",
+  "originalSummary": "It stretches about 30 Europa radii into space and does not follow the volcanoes on Io. The authors are careful: this is not a detection of the ocean.",
+  "wordCount": 313,
+  "declaredWordCount": 313,
+  "complete": true,
+  "createdAt": "2026-11-21T04:32:08.919Z",
+  "paragraphs": [
+    "A team led by Boston University has found a thin cloud of sodium atoms around Europa, one of Jupiter's moons, stretching about 30 times its own radius out into space. The work drew on more than 20 years of observations and was published in the Journal of Geophysical Research: Space Physics.",
+    "Europa is a little smaller than our Moon and covered in ice. There is strong evidence of a salty ocean beneath that ice, which is why scientists treat it as one of the best places to look for conditions that could support life.",
+    "Sodium is one half of the salt we eat, sodium chloride. Following it shows how material from Europa's surface — and possibly from the ocean underneath — gets into the space around it.",
+    "The cloud is stretched out from east to west, and it stayed fairly steady over the whole period. The team says the evidence points to Europa itself as the source. The alternative was the volcanoes on Io, the neighbouring moon, which is the most volcanically active body in the solar system and throws sodium into the space around Jupiter.",
+    "That idea had been taken seriously. If Io's sodium fell onto Europa, it would leave a salty layer. But data from the Keck Observatory in Hawaii show that Europa's cloud did not change much when Io's volcanoes did, which weakens the explanation.",
+    "Spotting the cloud at all is difficult. Sunlight bouncing off Europa's bright ice drowns the faint signal from the gas. So the team observed while the moon was in Jupiter's shadow, where the sodium glows faintly as electrons excite it. They combined that with data going back to 1999, linking the sodium near the surface with the sodium high above it for the first time. One caution comes with the result: a sodium cloud is not a direct detection of an ocean, and it is certainly not evidence of life."
+  ],
+  "translations": [
+    "波士顿大学牵头的一个团队在木星卫星木卫二周围发现了一片稀薄的钠原子云，向外延伸约相当于木卫二半径的 30 倍。这项工作用了二十多年的观测资料，发表在《地球物理研究杂志：空间物理》上。",
+    "木卫二比我们的月球略小，表面覆盖着冰。有充分证据表明冰层之下存在咸水海洋，所以科学家把它视为寻找宜居条件最好的地方之一。",
+    "钠是我们吃的食盐——氯化钠——的组成元素。追踪它能看出木卫二表面的物质，以及可能来自下方海洋的物质，是怎么进入周围空间的。",
+    "这片云沿东西方向拉长，在整个观测期内保持相对稳定。团队说，证据指向来源就是木卫二本身。另一种可能是邻近的木卫一上的火山——那是太阳系里火山活动最剧烈的天体，会把钠抛进木星周围的空间。",
+    "这个解释此前被认真对待过：如果木卫一的钠落到木卫二上，会留下一层盐。但夏威夷凯克天文台的数据显示，木卫一火山活动变化时，木卫二的钠云并没有明显变化，这就削弱了那种解释。",
+    "要看见这片云本身就很难。木卫二明亮冰面反射的阳光，会把气体那点微弱信号淹没。所以团队选择在木卫二进入木星阴影时观测——在那里，电子激发钠原子会发出微光。他们把它与最早可追溯到 1999 年的数据结合起来，第一次把近表面的钠与高空的钠联系起来。这个结果带一句提醒：一片钠云不等于直接探测到海洋，更不是生命的证据。"
+  ],
+  "vocab": [
+    {
+      "word": "moon",
+      "meaning": "卫星"
+    },
+    {
+      "word": "radius",
+      "meaning": "半径"
+    },
+    {
+      "word": "sodium",
+      "meaning": "钠"
+    },
+    {
+      "word": "beneath",
+      "meaning": "在……之下"
+    },
+    {
+      "word": "salty",
+      "meaning": "咸的"
+    },
+    {
+      "word": "volcano",
+      "meaning": "火山"
+    },
+    {
+      "word": "faint",
+      "meaning": "微弱的"
+    },
+    {
+      "word": "shadow",
+      "meaning": "阴影"
+    },
+    {
+      "word": "observe",
+      "meaning": "观测"
+    },
+    {
+      "word": "detection",
+      "meaning": "探测"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6735",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 46,
+  "levelMethod": "readen-source-cefr"
+}

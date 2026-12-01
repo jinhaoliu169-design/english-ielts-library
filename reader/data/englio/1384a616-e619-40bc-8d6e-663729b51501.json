@@ -1,0 +1,24 @@
+{
+  "id": "1384a616-e619-40bc-8d6e-663729b51501",
+  "title": "New Immune System Discovery Could Lead to Natural Antibiotics",
+  "titleZh": "以色列科学家发现免疫系统新组成部分，该发现可能为对抗传染病提供新的天然抗生素来源，并有助于开发新的治疗策略。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "健康",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/1384a616-e619-40bc-8d6e-663729b51501",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "以色列科学家发现免疫系统新组成部分，该发现可能为对抗传染病提供新的天然抗生素来源，并有助于开发新的治疗策略。",
+  "wordCount": 140,
+  "declaredWordCount": 121,
+  "complete": true,
+  "createdAt": "2026-03-19T02:20:08.73541+00:00",
+  "paragraphs": [
+    "Scientists have found a new part of our immune system. It could help our body fight disease. Researchers in Israel told the BBC the discovery \"could provide an untapped source of natural antibiotics\". Dr Yifat Merbl said: \"These findings pave the way for [new] strategies in the fight against infectious diseases.\" The \"new\" part of the immune system is from a bodily function that recycles proteins. It can produce chemicals that kill bacteria and viruses.",
+    "The researchers focused on amino acid compounds that keep our immune system strong. These could provide new therapies for infectious diseases and compromised immunity. They could defend against bacteria and halt their growth. Dr Merbl said: \"We discovered a novel mechanism of immunity that is allowing us to have a defence against bacterial infection.\" She added: \"It's happening throughout our body, in all the cells.\""
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 19.47,
+  "levelMethod": "full-text-cefr-v1"
+}

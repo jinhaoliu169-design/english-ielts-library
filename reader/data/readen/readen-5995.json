@@ -1,0 +1,130 @@
+{
+  "id": "readen-5995",
+  "readenId": "5995",
+  "title": "A global Microsoft 365 outage has hit millions – what happened and when will it be fixed?",
+  "titleZh": "Microsoft 365 全球大范围宕机，影响数百万人——发生了什么？何时能修好？",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/australia-news/2026/nov/13/global-microsoft-outage-what-happened-and-why",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "此次故障影响到企业、政府机构，甚至这家科技公司自己的员工",
+  "originalSummary": "Problem affects businesses, government agencies and even tech firm’s own employees",
+  "wordCount": 1239,
+  "declaredWordCount": 1291,
+  "complete": true,
+  "createdAt": "2026-11-13T16:44:35.000Z",
+  "paragraphs": [
+    "Millions of people were unable to access their emails, Teams chats or meetings on Thursday night and Friday after a Microsoft 365 outage brought down services across the globe.",
+    "The outage has lasted for more than 21 hours, with meaningful signs of recovery visible beginning shortly before midday GMT on Friday. It affected businesses, government agencies and even Microsoft employees all over the world. Those reporting issues have included the US House of Representatives, an Australian spy agency, airlines in India, European government agencies, and police services, ambulances and hospitals in the UK.",
+    "Microsoft is still investigating the cause of the outage, which it has said is not a cyber-attack but a configuration error. While the effects of the incident are global, they are also patchy; some users are still able to access some aspects of Microsoft’s service, and service is resuming in some parts of the world faster than in others. Microsoft said it continued to see improvements, with “email queues significantly reduced and approaching normal levels”, but some users may still experience issues.",
+    "Experts say that the outage has laid bare the dangerous dependence of countries such as the UK on a few US tech companies.",
+    "What happened and why – and what does it say about online services in 2026?",
+    "At about 6pm GMT on Thursday, the outage website Down Detector showed an increase in users reporting issues with Microsoft 365, the suite of cloud software that includes Teams, Word Excel, PowerPoint and Outlook.",
+    "The outage has lasted for more than 21 hours at the time of reporting, with significant recovery beginning at 11:20 GMT on Friday, according to data shared by the research firm Infoblox.",
+    "By Friday morning, Microsoft had narrowed down most of the problems to Microsoft Exchange, the email service behind Outlook. Teams meetings and chats had returned to service.",
+    "By midday UK time, Microsoft said there was “encouraging recovery progress in Europe”, improvements in North America and Asia Pacific, and Japan was “stable”.",
+    "Microsoft has said that this was not the result of a cyber-attack, though suspicions were high because of a number of cyber-attacks that have hit organisations in Europe in recent weeks. So far, the problem appeared to be a configuration update that resulted in some servers becoming overloaded and taken offline, Microsoft indicated.",
+    "When the company attempted to apply a fix, servers that had come back online again became unresponsive when traffic began returning to them.",
+    "As some servers went down, traffic was funnelled on to the remaining servers, causing traffic problems for those remaining online.",
+    "To understand what was bringing down the servers, the company began limiting the traffic that could reach affected servers in specific locations, and on some servers rolled back to an earlier software configuration to see if it fixed the problem.",
+    "More details are likely to emerge over the coming weeks. “We don’t know what actually went wrong, and that will take weeks to discover,” said Steven Murdoch, a professor of security engineering at University College London. “The people who are working on it are too busy fixing to understand or report on the cause.”",
+    "Murdoch said there was likely to be a proper postmortem on an outage of this size, but not for a few weeks.",
+    "An outage that runs for so long for a service as critical as Microsoft 365 is unusual. The company has not said why it has lasted this long, but a clue might be in its updates: as servers returned to being unresponsive after being fixed, engineers had to work through alternative solutions, taking longer than expected to get servers back up and running.",
+    "Murdoch said an outage of this size was usually “the result of some surprising interaction between systems. Each of the systems is normally quite well understood but interactions between them are complex and frequently the cause of large outages like this.",
+    "“It’s very hard to build a complex system without there being some risk of some failure.”",
+    "In the UK, police services, the Bank of England, vital health services – such as ambulances and the NHS – and schools have been affected. In Australia, many people who rely on Microsoft 365 were reporting being unable to access their inboxes, including at councils, state and federal government agencies, courts and schools.",
+    "Across Europe, government agencies in the Netherlands, Belgium, Germany and France reported issues, with a French municipality instructing residents to phone instead in case of need.",
+    "In Japan, government services and private companies were widely affected, with some employees saying they were switching back to sending faxes. The shipping company Sagawa Express said it was unable to accept online reservations for some of its services at airports and railway stations, while Taisho, a big pharmaceutical company, said it was having to handle orders by phone.",
+    "In the US, a court in Maine, the US House of Representatives, and cities in Colorado and Florida were among those reporting issues.",
+    "The UK government said it was “working closely” with Microsoft to assess any impact on government services, adding that there were “robust contingency plans in place to minimise disruption”.",
+    "The NHS, which in England has a five-year deal to use Microsoft 365, said a range of services had been disrupted.",
+    "The Indian airlines IndiGo and Akasa Air said their email support services were affected, and Taiwanese security firms, life insurers and investment trust companies said fund management services had been disrupted.",
+    "UK politicians and experts have said that outages such as this underscored the world’s reliance on cloud services provided by a few massive US tech companies – Amazon, Google and Microsoft. This reliance has been a growing source of unease through each high-profile outage. It has grown more pronounced because of the hostility of the Trump administration towards Europe, which has prompted some governments to consider alternatives to US software.",
+    "As the name Microsoft 365 implies, the world has quickly become accustomed to online services being available 24/7. Given software is no longer solely downloaded to individual PCs but is also stored on a server owned by a company, outages such as this will happen. Most of the time they are brief but sometimes they are not.",
+    "Outages in recent years from telecommunications providers, from the PHP incident to the Crowdstrike incident, show just how varied the sources and causes of a massive outage can be.",
+    "There are many different pieces of the puzzle keeping services online – but the effect of one of those services going down is much greater than it ever has been.",
+    "Mark Gregory, an associate professor at Australia’s RMIT University, said it was important for organisations to thoroughly test updates before rolling them out to the live network. That was in addition to the extra security testing companies must carry out to ensure their services are protected from threat actors armed with AI tools that can find vulnerabilities quicker than ever before.",
+    "Gregory said companies that relied on services such as Microsoft 365 should have backup options such as Google’s Gmail in the event of an outage. Others have suggested the free and open-source Office alternative LibreOffice.",
+    "Around the world, it has become increasingly clear that many companies – and government services – do not have good backups, with businesses resorting to faxes and phones.",
+    "The Forrester analyst Dario Maisto said the outage “represents the perfect quasi-natural experiment for stress testing an organisation’s – and even an entire continent’s – digital sovereignty posture”, forcing governments to consider what might happen if mailing services and key tools such as Copilot were interrupted."
+  ],
+  "translations": [
+    "周四夜间到周五，Microsoft 365 故障导致全球服务中断，数百万人无法访问自己的电子邮件、Teams 聊天或会议。",
+    "宕机持续了 21 个多小时，周五格林尼治时间正午前不久才开始出现明显的恢复迹象。企业、政府机构，甚至微软自己的员工，世界各地都受到了影响。报告问题的包括美国众议院、澳大利亚一家情报机构、印度多家航空公司、欧洲多国政府机构，以及英国的警察部门、救护车服务和医院。",
+    "微软仍在调查故障原因，并称这不是网络攻击，而是配置错误。这起事件的影响是全球性的，但分布并不均匀：一些用户仍能使用微软服务的部分功能，世界某些地区的服务恢复得比其他地区更快。微软表示情况持续好转，“邮件队列大幅缩短，正接近正常水平”，但部分用户可能仍会遇到问题。",
+    "专家表示，这次宕机暴露了英国等国对少数几家美国科技公司的危险依赖。",
+    "到底发生了什么，为什么会发生？这对 2026 年的在线服务意味着什么？",
+    "周四格林尼治时间约 18 时，宕机监测网站 Down Detector 上报告 Microsoft 365 出问题的用户开始增多。Microsoft 365 是一套云软件，包含 Teams、Word、Excel、PowerPoint 和 Outlook。",
+    "据研究公司 Infoblox 分享的数据，截至报道时宕机已持续 21 个多小时，明显恢复始于周五格林尼治时间 11 时 20 分。",
+    "到周五上午，微软已把大部分问题定位到 Microsoft Exchange——Outlook 背后的邮件服务。Teams 的会议和聊天功能已恢复。",
+    "到英国时间正午，微软称“欧洲的恢复进展令人鼓舞”，北美和亚太地区有所改善，日本则“稳定”。",
+    "微软表示这不是网络攻击造成的，不过由于最近几周欧洲多家机构遭到多起网络攻击，外界一度高度怀疑。微软暗示，目前看来问题出在一次配置更新，导致部分服务器过载并下线。",
+    "当公司尝试实施修复时，已经恢复在线的服务器在流量重新涌来时又变得无响应。",
+    "随着一些服务器下线，流量被汇聚到其余服务器上，又给那些仍在线上的服务器带来了流量问题。",
+    "为弄清是什么拖垮了服务器，公司开始限制特定地点受影响服务器所能接收的流量，并在部分服务器上回滚到较早的软件配置，看是否能解决问题。",
+    "更多细节可能会在未来几周浮现。“我们并不知道到底哪里出了错，弄清这一点需要数周时间，”伦敦大学学院（University College London）安全工程学教授 Steven Murdoch 说。“正在处理此事的人忙于修复，没空去理解或报告原因。”",
+    "Murdoch 表示，像这样规模的宕机很可能会有一次正式的复盘，但要等上几周。",
+    "对 Microsoft 365 这样关键的服务来说，宕机持续这么久并不寻常。公司没有说明为何持续这么长时间，但线索也许就在它的更新通报里：修好的服务器又重新变得无响应，工程师不得不逐一尝试其他方案，让服务器恢复运行所花的时间超出预期。",
+    "Murdoch 说，这种规模的宕机通常是“系统之间某种出人意料的相互作用造成的。每个系统本身通常都被理解得相当清楚，但它们之间的相互作用很复杂，而且常常是这类大规模宕机的成因。",
+    "“要构建一个复杂系统而又不存在某种故障风险，是非常困难的。”",
+    "在英国，警察部门、英格兰银行、救护车和 NHS 等关键医疗服务以及学校都受到影响。在澳大利亚，许多依赖 Microsoft 365 的人报告无法访问邮箱，涉及地方政府、州和联邦政府机构、法院和学校。",
+    "在整个欧洲，荷兰、比利时、德国和法国的政府机构都报告了问题，法国一个市镇还告知居民如有需要改用电话联系。",
+    "在日本，政府服务和私营企业普遍受到影响，一些员工说他们又改回用传真。物流公司佐川急便（Sagawa Express）表示无法接受机场和车站部分服务的在线预约，大型制药企业大正（Taisho）则表示只能通过电话处理订单。",
+    "在美国，缅因州一家法院、美国众议院以及科罗拉多州和佛罗里达州的一些城市都在报告问题之列。",
+    "英国政府表示正与微软“密切合作”，评估对政府服务的任何影响，并称“已制定有力的应急方案，把中断降到最低”。",
+    "英格兰的 NHS 签有为期五年的 Microsoft 365 使用协议，其表示一系列服务受到干扰。",
+    "印度航空公司 IndiGo 和 Akasa Air 表示其邮件支持服务受到影响；台湾的证券公司、寿险公司和投资信托公司则表示基金管理服务受到干扰。",
+    "英国政界人士和专家表示，这样的宕机凸显了世界对 Amazon、Google 和 Microsoft 等少数几家美国巨型科技公司所提供云服务的依赖。每一次备受关注的宕机都让这种依赖日益令人不安。而 Trump 政府对欧洲的敌意使这一问题更加突出，已促使一些政府考虑美国软件的替代方案。",
+    "正如 Microsoft 365 这个名字所示，世界已经很快习惯于在线服务全天候可用。既然软件不再只是下载到个人电脑上，还存放在某家公司拥有的服务器上，这样的宕机就难免发生。多数时候它们很短暂，但有时并非如此。",
+    "近年来电信运营商的宕机，从 PHP 事件到 Crowdstrike 事件，都表明大规模宕机的来源和成因可以多么五花八门。",
+    "维持服务在线需要许多不同的环节拼在一起，但其中任何一个服务倒下所造成的影响，都比以往任何时候都大得多。",
+    "澳大利亚 RMIT 大学副教授 Mark Gregory 表示，各机构在把更新推送到生产网络之前必须彻底测试，这一点很重要。除此之外，企业还必须开展额外的安全测试，以确保其服务不受持有 AI 工具的威胁行为者侵害——这些工具能比以往任何时候都更快地找到漏洞。",
+    "Gregory 说，依赖 Microsoft 365 这类服务的公司应当备有 Google Gmail 等备用方案，以应对宕机。也有人建议使用免费开源的 Office 替代品 LibreOffice。",
+    "在世界各地，越来越多的事实表明，许多公司乃至政府服务都没有好的备份方案，企业只能退回到传真和电话。",
+    "Forrester 分析师 Dario Maisto 表示，这次宕机“堪称一场完美的准自然实验，用来压力测试一个组织——乃至整个大洲——的数字主权姿态”，迫使各国政府思考：如果邮件服务和 Copilot 等关键工具中断，会发生什么。"
+  ],
+  "vocab": [
+    {
+      "word": "outage",
+      "meaning": "宕机"
+    },
+    {
+      "word": "configuration",
+      "meaning": "配置"
+    },
+    {
+      "word": "patchy",
+      "meaning": "不均衡"
+    },
+    {
+      "word": "dependence",
+      "meaning": "依赖"
+    },
+    {
+      "word": "unresponsive",
+      "meaning": "无响应"
+    },
+    {
+      "word": "funnel",
+      "meaning": "汇集"
+    },
+    {
+      "word": "postmortem",
+      "meaning": "事后分析"
+    },
+    {
+      "word": "contingency",
+      "meaning": "应急预案"
+    }
+  ],
+  "author": "Josh Taylor, Aisha Down and Mark Sweney",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/australia-news/2026/nov/13/global-microsoft-outage-what-happened-and-why",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5995",
+  "levelScore": 47.7,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,98 @@
+{
+  "id": "readen-5958",
+  "readenId": "5958",
+  "title": "Why the Microsoft 365 outage is different and why it takes so long to restore email services",
+  "titleZh": "微软 365 这次故障为何与以往不同，邮件服务为何要修这么久",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/why-the-microsoft-365-outage-is-different-and-why-it-takes-so-long-to-restore-email-services-296628",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "当一个邮件服务宕机时，其他服务并不会停止向该服务的用户发信。结果是大量流量堵在一起，需要很久才能疏通。",
+  "originalSummary": "When one email service goes down, others don’t stop trying to send emails to users of the affected service. The result is snarled traffic that takes time to clear up.",
+  "wordCount": 771,
+  "declaredWordCount": 786,
+  "complete": true,
+  "createdAt": "2026-11-13T19:45:57.000Z",
+  "paragraphs": [
+    "The Microsoft services outage that began on Nov. 12, 2026, is not like other internet outages. The failure affected the Microsoft 365 suite of productivity services, including the video conferencing and collaboration platform Teams, AI assistant Copilot and, significantly, the Outlook email service.",
+    "Microsoft reported on Nov. 13 that the company is “continuing to see improvements in service availability” but that “some users may still experience intermittent access issues or delayed email delivery.”",
+    "Despite decades of predictions about its decline, email remains a central pillar of how organizations function. Password resets, invoices, legal notices and cybersecurity incident response coordination all depend on it. The Microsoft 365 outage affected businesses, governments and schools around the world.",
+    "When most people think about cloud outages, they picture a broken website or a stalled app. When the service going down includes email, however, the mechanics of the failure and how to recover from it are different from those of almost every other cloud service.",
+    "Unlike modern web apps or authentication gatekeepers, email wasn’t designed to fail fast, meaning to immediately halt when a problem arises.",
+    "When a typical cloud service breaks, it acts like a closed door. If an authentication provider or a cloud application goes down, users are immediately locked out and see an error message. Access stops. When people cannot get into the system, they are not actively generating new work or adding heavy processing loads to the broken servers. Once engineers fix the underlying bug and unlock the door, traffic can resume and the service often recovers fairly quickly.",
+    "Email does not have a closed door. It is built on an older, decentralized “store-and-forward” architecture designed to never lose a message, even when the destination is unreachable.",
+    "Because email is a network of thousands of independent systems, an outage at one major provider does not stop users on other platforms from hitting “send.” During major email disruptions like the one that hit Microsoft, millions of outside users on Gmail, corporate servers or other platforms could still compose and send emails to affected accounts without seeing an immediate error message.",
+    "From the sender’s perspective, everything works normally. Their email provider accepts the message, attempts to hand it off to the downed provider, realizes the destination isn’t answering, and quietly holds onto the message in an outbound queue to try again later.",
+    "One way to think about email traffic in outages is to imagine a multilane interstate highway where an accident blocks two lanes of traffic. Drivers miles away don’t stop leaving their driveways just because there is a wreck up ahead; they keep entering the highway system. Soon, traffic backs up so severely that metered on-ramps have to stop letting new cars merge onto the interstate. Before long, that gridlock spills backward onto local feeder roads and city streets, choking traffic miles away from the actual crash site.",
+    "In this analogy, a downed email provider is the crash. Every other email server around the world is an on-ramp or a feeder road. While the outage lasts, millions of messages continue to pile up in queues across the internet, with unaffected servers repeatedly resending email to see whether traffic is moving yet.",
+    "When engineers finally fix the root cause of an email outage, it is the equivalent of tow trucks clearing the wreckage from the highway. The road is technically open again, but traffic does not instantly return to normal speed.",
+    "First, the massive backlog of vehicles already stuck on the main highway has to start moving. Only after that congestion clears can the on-ramps start letting queued-up cars merge back in, which in turn slowly relieves the gridlock on the surrounding local roads.",
+    "Similarly, when a major email provider comes back online, it is immediately hit with a tidal wave of pent-up messages and retry attempts from every other mail server on the internet. Processing those queues without overwhelming the newly restored servers takes time – typically hours to days.",
+    "Because organizations have largely outsourced their email to a small number of global providers, an outage doesn’t just disrupt one company; it can stall entire sectors at once, cutting off the communication tool teams rely on to coordinate their emergency response.",
+    "And for everyday users, this unique architecture explains why email failures feel so drawn out: Even hours after a provider officially announces a problem is fixed, messages can still arrive out of order or trickle in slowly as the digital traffic jam finally clears.",
+    "Doug Jacobson does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "2026年11月12日开始的微软服务故障与普通的互联网故障不一样。这次故障波及 Microsoft 365 办公套件，包括视频会议与协作平台 Teams、AI 助手 Copilot，以及非常关键的 Outlook 邮件服务。",
+    "微软在11月13日表示，公司「持续看到服务可用性有所改善」，但「部分用户可能仍会遇到间歇性访问问题或邮件延迟送达」。",
+    "尽管几十年来一直有人预言电子邮件会衰落，它仍是组织运转的核心支柱之一。重置密码、发票、法律通知、网络安全事件的应急协调，全都要靠它。这次 Microsoft 365 故障影响了全球的企业、政府和学校。",
+    "大多数人想到云服务故障时，脑子里浮现的是打不开的网站或卡住的 App。但当出问题的是邮件服务时，故障的机理和恢复方式与几乎所有其他云服务都不同。",
+    "与现代网页应用或身份认证网关不同，电子邮件在设计上并不「快速失败」——也就是出问题时立刻停住。",
+    "典型的云服务出故障时就像一扇关上的门。认证服务或云应用一挂，用户立刻被挡在外面并看到报错。访问就此中断。进不了系统的人不会继续产生新任务，也不会给已经出问题的服务器增加沉重负载。等工程师修好底层缺陷、把门打开，流量就能恢复，服务通常也恢复得相当快。",
+    "电子邮件没有这样一扇门。它建立在更古老的、去中心化的「存储转发」架构之上，设计目标是即使收件方暂时不可达，也绝不丢失邮件。",
+    "由于电子邮件是由成千上万个独立系统组成的网络，某一家大型服务商出故障，并不会阻止其他平台上的用户按下「发送」。在这次类似微软故障的重大邮件中断期间，Gmail、企业邮件服务器或其他平台上的数百万外部用户仍可撰写并发送邮件，而且不会立刻看到报错。",
+    "在发件人看来，一切正常。他们的邮件服务商接收了这封信，尝试投递给那家宕机的服务商，发现对方没有应答，于是悄悄把邮件留在发件队列里，稍后再试。",
+    "理解故障期间的邮件流量，可以想象一条多车道的州际公路：一场事故占用了两条车道。几英里外的司机不会因为前方出了车祸就不出门，他们照旧驶上高速。很快，车流堵得厉害，入口匝道不得不停止放行，不让新车汇入。没多久，拥堵又倒灌回地方支路和城市街道，把离事故现场几英里外的地方也堵死。",
+    "在这个比喻里，宕机的邮件服务商就是那场车祸。全世界每一台其他邮件服务器都是入口匝道或支路。故障持续期间，数百万封邮件不断堆积在互联网各处的队列里，未受影响的服务器一遍遍重发，看看路是不是通了。",
+    "等工程师终于修好邮件故障的根因，相当于拖车把高速上的残骸清走。路名义上重新开放了，但车流不会立刻恢复到正常速度。",
+    "首先，已经堵在主干道上的庞大车流要先动起来。只有这股拥堵散去，匝道才能重新放行排队等候的车辆，进而慢慢缓解周边道路的堵局。",
+    "同样地，一家大型邮件服务商恢复上线时，立刻会被互联网上所有其他邮件服务器积压的消息和重试请求淹没。要在不压垮刚刚恢复的服务器的情况下消化这些队列，需要时间——通常是几小时到几天。",
+    "由于各类机构大多把邮件外包给了为数不多的几家全球服务商，一次故障不只影响一家公司，还可能让整个行业同时停摆，切断团队在应急协调时赖以沟通的工具。",
+    "而对普通用户来说，这种独特的架构正好解释了邮件故障为什么显得格外漫长：即使服务商宣布问题已修复，几小时之后，邮件仍可能乱序到达或缓慢滴入，直到这场数字堵车终于疏通。",
+    "Doug Jacobson 不为本文涉及的任何公司或组织工作、不担任顾问、不持有股份，也未接受其资助，除学术职务外没有需要披露的相关关联。"
+  ],
+  "vocab": [
+    {
+      "word": "outage",
+      "meaning": "中断"
+    },
+    {
+      "word": "intermittent",
+      "meaning": "间歇的"
+    },
+    {
+      "word": "pillar",
+      "meaning": "支柱"
+    },
+    {
+      "word": "decentralized",
+      "meaning": "去中心化的"
+    },
+    {
+      "word": "queue",
+      "meaning": "队列"
+    },
+    {
+      "word": "gridlock",
+      "meaning": "交通堵塞"
+    },
+    {
+      "word": "backlog",
+      "meaning": "积压"
+    },
+    {
+      "word": "outsource",
+      "meaning": "外包"
+    }
+  ],
+  "author": "Doug Jacobson, University Professor of Electrical and Computer Engineering, Iowa State University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/why-the-microsoft-365-outage-is-different-and-why-it-takes-so-long-to-restore-email-services-296628",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5958",
+  "levelScore": 68,
+  "levelMethod": "readen-source-cefr"
+}

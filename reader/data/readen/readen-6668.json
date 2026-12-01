@@ -1,0 +1,74 @@
+{
+  "id": "readen-6668",
+  "readenId": "6668",
+  "title": "Why Palantir’s health tech is not the right fit for the NHS | Letter",
+  "titleZh": "为什么 Palantir 的医疗技术不适合 NHS | 读者来信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/technology/2026/nov/18/why-palantirs-health-tech-is-not-the-right-fit-for-the-nhs",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "读者来信：Caroline Mitchell 教授指出，这家美国公司的健康数据系统建立在以保险为基础的医疗模式之上，而非英国这种以患者为中心的全民医疗服务",
+  "originalSummary": "Letter: The US firm’s health data system is based on an insurance model of healthcare, not the patient-centred universal service we have in Britain, says Prof Caroline Mitchell",
+  "wordCount": 270,
+  "declaredWordCount": 272,
+  "complete": true,
+  "createdAt": "2026-11-18T17:24:21.000Z",
+  "paragraphs": [
+    "The news that NHS England may have overstated the benefits of Palantir for improving efficiency will surprise few frontline clinicians (NHS England deletes ‘misleading’ claim 137 trusts benefiting from Palantir AI tools, 12 November)",
+    "Too often, global digital policy assumes that software designed for the fragmented, insurance-based US healthcare system can simply be adapted to a universal public service elsewhere. A legitimate concern is that algorithms underpinning AI decision-making may be immature in the NHS context, having been developed primarily for a very different US healthcare system.",
+    "A consultant in a local trust recently described having to work across seven bolt-on software systems for a single consultation, including one focused on billing functions. A senior US hospital administrator explained that the primary purpose of most US health data systems was to record care for reimbursement. He was astounded that, by contrast, NHS general practice records are designed to support lifelong patient care and safe prescribing, with an NHS app similarly focused on a coded healthcare rather than how much of an insurance allowance had been used up that year.",
+    "We should also ask why the NHS needs a US firm to manage its data when the UK has a strong record of healthcare-software innovation. Emis, developed with GP leadership, transformed primary care IT decades ago. Software built for an insurance market may simply not be the best fit for universal healthcare systems. Prof Caroline Mitchell GP, Sheffield, and professor of general practice research, Keele University",
+    "• Have an opinion on anything you’ve read in the Guardian today? Please email us your letter and it will be considered for publication in our letters section."
+  ],
+  "translations": [
+    "NHS England 可能夸大了 Palantir 在提升效率方面的益处的消息，不会让多少一线临床医生感到意外（《NHS England 删除“误导性”说法：137 家信托机构受益于 Palantir 的 AI 工具》，11 月 12 日）",
+    "全球数字政策往往想当然地认为，为分散的、以保险为基础的美国医疗体系设计的软件，可以直接移植到别处的全民公共服务中。一个合理的担忧是，支撑 AI 决策的算法在 NHS 的语境下可能并不成熟，因为它们主要是为一种差别很大的美国医疗体系开发的。",
+    "本地一家信托机构的一位顾问医生最近描述，为了一次门诊，他不得不在七个外挂的软件系统之间来回操作，其中一个专门负责计费功能。一位美国医院的高级管理者解释说，美国大多数健康数据系统的首要目的是记录诊疗以便报销。令他惊讶的是，相比之下，NHS 的全科诊疗记录旨在支持终身的患者照护和安全用药，NHS 的应用程序同样聚焦于编码化的医疗记录，而不是当年保险额度用了多少。",
+    "我们也应当问一问：在英国拥有强大的医疗软件创新传统的情况下，NHS 为什么需要一家美国公司来管理它的数据？数十年前，在全科医生主导下开发的 Emis 就改变了基层医疗信息化。为保险市场打造的软件，也许根本就不最适合全民医疗体系。Caroline Mitchell 教授，Sheffield 全科医生，Keele University 全科医学研究教授",
+    "• 对今天在《卫报》读到的任何内容有看法？欢迎把您的来信发给我们，它将有机会在我们的读者来信栏目发表。"
+  ],
+  "vocab": [
+    {
+      "word": "overstated",
+      "meaning": "夸大"
+    },
+    {
+      "word": "fragmented",
+      "meaning": "碎片化的"
+    },
+    {
+      "word": "adapt",
+      "meaning": "改造"
+    },
+    {
+      "word": "legitimate",
+      "meaning": "合理的"
+    },
+    {
+      "word": "consultant",
+      "meaning": "顾问医生"
+    },
+    {
+      "word": "reimbursement",
+      "meaning": "报销"
+    },
+    {
+      "word": "astounded",
+      "meaning": "震惊"
+    },
+    {
+      "word": "universal",
+      "meaning": "全民的"
+    }
+  ],
+  "author": "",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/technology/2026/nov/18/why-palantirs-health-tech-is-not-the-right-fit-for-the-nhs",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6668",
+  "levelScore": 75.6,
+  "levelMethod": "readen-source-cefr"
+}

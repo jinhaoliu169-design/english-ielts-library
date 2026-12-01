@@ -1,0 +1,84 @@
+{
+  "id": "readen-5848",
+  "readenId": "5848",
+  "title": "Waymo Said the Fix Worked. Its Cars Still Passed Stopped School Buses",
+  "titleZh": "Waymo 的软件说修好了，校车还在被超",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国 NHTSA 对 Waymo 2895 辆车展开召回整改效果调查：2025 年 12 月因超越停靠校车召回并更新软件，但多数违规发生在更新之后。奥斯汀学区记录 19 起违规，亚特兰大 6 起。",
+  "originalSummary": "NHTSA is auditing 2,895 vehicles after violations kept happening past the December recall — a hard question for software-defined driving: how do you know a fix is a fix?",
+  "wordCount": 281,
+  "declaredWordCount": 281,
+  "complete": true,
+  "createdAt": "2026-11-10T00:32:13.744Z",
+  "paragraphs": [
+    "America's road safety regulator has opened an investigation into whether Waymo's software fix actually worked, after its robotaxis repeatedly drove past stopped school buses. The audit covers 2,895 vehicles.",
+    "The behaviour in question is specific. When a school bus has its red lights flashing and its stop arm out, traffic in both directions is required to stop. The rule exists because children crossing in front of the bus are outside the driver's line of sight. Waymo vehicles reportedly slow down, sometimes stop, and then proceed anyway.",
+    "What makes the timing awkward is that Waymo recalled more than 3,000 vehicles with its fifth-generation system in December 2025 over exactly this problem, and said the fix had been installed on every affected car by mid-November. The regulator notes that most of the violations happened after that date.",
+    "School districts have been counting. Austin Independent School District logged 19 violations, one of them a car that briefly stopped and then drove on while children were still crossing. Atlanta's public schools recorded six.",
+    "It is not the company's only problem. In January a Waymo struck a child near an elementary school in Santa Monica, California, which is the subject of a separate investigation.",
+    "The question the regulator is really asking is a hard one for the industry: when a driving system is fixed in software, how do you know it is fixed? A recall notice is a claim, and a software fix can only be verified by measurement — the same behaviour, counted again after the update. Violations after the update are evidence that the claim, in this case, was wrong — and that whatever the system learned about school buses did not generalise to how they behave on real roads."
+  ],
+  "translations": [
+    "美国道路交通安全监管机构已对 Waymo 的软件修复是否真的有效展开调查，起因是它的无人驾驶出租车屡次超越停靠中的校车。此次审查覆盖 2895 辆车。",
+    "被质疑的行为很具体。当校车闪起红灯、伸出停车警示牌时，双向车道都必须停车。这条规则之所以存在，是因为穿过车头的孩子落在驾驶员的视线之外。据报道，Waymo 车辆会减速、有时会停下，然后仍然继续通过。",
+    "尴尬的是时间点：2025 年 12 月，Waymo 正因为同一问题召回了 3000 多辆搭载第五代系统的车辆，并表示到 11 月中旬已在所有受影响车辆上完成修复。而监管机构指出，多数违规发生在那个日期之后。",
+    "学区一直在记录。奥斯汀独立学区记录了 19 起违规，其中一次是一辆车短暂停顿后、在学生仍在过马路时继续行驶；亚特兰大公立学校记录了 6 起。",
+    "这也不是该公司唯一的麻烦。今年 1 月，一辆 Waymo 在加州圣莫尼卡一所小学附近撞到一名儿童，这是另一项独立调查的对象。",
+    "监管机构真正在问的问题，对整个行业都很难：当一套驾驶系统是用软件修复的，你怎么知道它修好了？召回通知本身只是一个声明，而软件修复只能靠测量来验证：更新之后，把同样的行为再数一遍。更新之后仍发生的违规，正是这个声明在此案中为假的证据——也说明系统关于校车学到的那些，没能推广到校车在真实道路上的行为方式。"
+  ],
+  "vocab": [
+    {
+      "word": "regulator",
+      "meaning": "监管机构"
+    },
+    {
+      "word": "audit",
+      "meaning": "审查；稽核"
+    },
+    {
+      "word": "stop arm",
+      "meaning": "停车警示牌"
+    },
+    {
+      "word": "proceed",
+      "meaning": "继续前进"
+    },
+    {
+      "word": "recall",
+      "meaning": "召回"
+    },
+    {
+      "word": "violation",
+      "meaning": "违规"
+    },
+    {
+      "word": "generalise",
+      "meaning": "泛化；推广"
+    },
+    {
+      "word": "awkward",
+      "meaning": "尴尬的"
+    },
+    {
+      "word": "log",
+      "meaning": "记录"
+    },
+    {
+      "word": "claim",
+      "meaning": "声明；主张"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5848",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 40.1,
+  "levelMethod": "readen-source-cefr"
+}

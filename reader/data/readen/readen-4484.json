@@ -1,0 +1,84 @@
+{
+  "id": "readen-4484",
+  "readenId": "4484",
+  "title": "Google's Genie 4 Builds Playable Worlds From a Prompt, and Now Adds Sound",
+  "titleZh": "谷歌 Genie 4：一句话生成可玩世界，还带上了声音",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "谷歌 DeepMind 发布 Genie 4 世界模型：一句提示词即可生成可实时编辑的交互场景，并同步产出音乐、环境音与对话。发布背后，是 Runway 等对手的追赶与该赛道愈演愈烈的并购整合。",
+  "originalSummary": "Google DeepMind's Genie 4 turns a text prompt into an interactive world that can be edited while it runs, and it now produces synchronized music, ambience and dialogue. The release lands in a field that rivals and acquirers are converging on fast.",
+  "wordCount": 623,
+  "declaredWordCount": 623,
+  "complete": true,
+  "createdAt": "2026-10-28T00:30:33.653Z",
+  "paragraphs": [
+    "Google DeepMind has unveiled Genie 4, its newest world model, which turns a short text prompt into an interactive scene that a user can walk through and reshape while it runs. Released on Tuesday as a research preview, the model also produces sound in step with what happens on screen: music, background ambience and dialogue that reacts to the person exploring it. Beyond fidelity, the change that matters is control — the scene keeps running while the user reworks it.",
+    "Genie 3, shown as a research preview a little more than a year ago, is the reference point. Genie 4 is sharper, but the larger shift is that it accepts free-form edits: weather, camera angle, new characters and objects can all be adjusted in real time without restarting the simulation. A single scene now holds together for up to two minutes, twice as long as its predecessor, and the physics is more convincing, with virtual figures that move and look closer to real people.",
+    "Google has also drawn Genie 4 closer to Gemini. The larger model acts as a director, planning the sequence, inspecting the frames that come back and delegating the visual work, while Genie renders what happens next. In an experiment linked to the company's robotics work, the Gemini 4 Argon model split a task into stages and had Genie 4 simulate each one live — an approach that could let engineers test how a machine will behave in software before trying it on hardware. Tejas Kulkarni, a research director at Google, expects hybrids of this kind to become routine, with Gemini writing the code and text that Genie reads as it runs, modelling reality at several levels of abstraction at once.",
+    "The launch lands in a crowded field that is consolidating fast. Runway brought out its second world model, GWM Worlds 2, a few months earlier; it is interactive too, and it can generate audio. Money has followed the technology: World Labs, the startup founded by Fei-Fei Li, has been acquired by AMD, Amazon is in talks to buy Decart, and Rivian has just bought Third Dimension to build simulation capacity in-house for testing driver-assistance systems. Genie 4 is Google's bid to stay in front of that pack.",
+    "Google frames games, interactive learning and robotics as the main commercial outlets. For learning, it sketches a user stepping inside a painting of a historical scene and talking to the figures about the events it records. Early testers, though, have found an outlet Google did not lead with: film prototyping. Diego Rivas, a DeepMind engineer, argues that real-time generation earns its keep wherever a creative thread has to stay intact — the first spark of an idea, storyboarding, and every stage that depends on fast iteration. Google's Veo model, which turns text, images or video prompts into short high-definition clips with synchronized sound, has been gaining ground among filmmakers, and Rivas suggested that Gemini Omni, a multimodal model able to generate video from images, audio and text, could eventually turn such prototypes into production assets, though he conceded that capability is still some way off.",
+    "The team is careful to present the model as unfinished. Throughout the briefing Rivas stressed how early Genie 4 is, and said nobody can yet describe what the finished product will feel like. Flaws remain: the longer a simulation runs, the more details and objects drift, and the engineers have not found a dependable way to keep audio accurate while keeping text inside the world legible. The research preview is open to trusted testers now. In the coming weeks access is due to widen to Google AI Ultra subscribers, to users of the Genie project — a tool that builds interactive worlds from text or image prompts — and to early partners on the Gemini API and in Google AI Studio."
+  ],
+  "translations": [
+    "谷歌 DeepMind 发布了最新世界模型 Genie 4：输入一句简短的文字提示，就能得到一个可以走进去、并在运行过程中被随手改造的交互场景。该模型于周二以研究预览的形式亮相，还会同步生成与画面相匹配的声音，包括音乐、环境音，以及会随探索者反应变化的对话。比起画面保真度，更关键的改变是控制权——场景一直在跑，用户可以边看边改。",
+    "一年多前以研究预览形式示人的 Genie 3 是参照系。Genie 4 的画面更锐利，但更大的变化在于它接受自由形式的编辑：天气、机位、新出现的人物与物体，都能在不重启模拟的情况下实时调整。单个场景如今可连续保持最多两分钟，是前代的两倍；物理表现也更可信，虚拟人物的动作与外形都更接近真人。",
+    "谷歌还把 Genie 4 与 Gemini 拉得更近。更大的模型充当导演——规划步骤、检查回传的画面帧，再把视觉部分交给 Genie 渲染。在与公司机器人业务相关的一项实验中，Gemini 4 Argon 模型把任务拆成若干阶段，由 Genie 4 逐一实时仿真；这种做法有望让工程师先在软件里验证机器的行为，再上真机测试。谷歌研究总监特贾斯·库尔卡尼预计，这类混合模型会越来越常见：Gemini 编写代码与文本，Genie 在运行时实时读取，并在多个抽象层级上同时对现实建模。",
+    "此次发布落在一条拥挤且正在快速整合的赛道上。几个月前，Runway 推出了自家第二款世界模型 GWM Worlds 2，同样可交互，也能生成音频。资金随之而来：李飞飞创立的世界实验室已被 AMD 收购，亚马逊正在洽谈收购 Decart，Rivian 则刚买下 Third Dimension，以便在内部搭建用于测试辅助驾驶系统的仿真能力。Genie 4 是谷歌在这场竞赛中继续领跑的最新一招。",
+    "谷歌把游戏、交互式学习和机器人列为主要的商业出口。在交互式学习方面，它设想用户走进一幅描绘历史场景的画作，与画中人物聊起画里记录的事件。不过首批测试者找到了一个谷歌并未主推的用途：电影原型制作。DeepMind 工程师迭戈·里瓦斯认为，实时生成的价值在需要保持创作线索连贯的地方尤为突出——从最初的想法火花、分镜脚本，到每一个依赖快速迭代的环节。谷歌的 Veo 模型能把文字、图片或视频提示词变成带同步声音的高清短片，在影视创作者中人气渐涨；里瓦斯表示，能根据图片、音频和文本生成视频的多模态模型 Gemini Omni 未来有望把这些原型转成正式制作素材，但他也承认这项能力离落地尚有一段距离。",
+    "团队谨慎地把这款模型描述为尚未完成。整场简报会上，里瓦斯反复强调 Genie 4 还处在很早期的阶段，并称目前没人能说清最终成品会是什么体验。短板依然存在：模拟运行得越久，细节和物体越容易偏移；工程师也没能找到可靠办法，既保证音频准确，又让虚拟世界里的文字清晰可辨。研究预览现已向可信测试者开放，未来几周将陆续扩大到谷歌 AI Ultra 订阅用户、Genie 项目（一项根据文本或图片提示词生成可交互世界的工具）的使用者，以及 Gemini API 与谷歌 AI Studio 的早期合作方。"
+  ],
+  "vocab": [
+    {
+      "word": "unveil",
+      "meaning": "发布；揭晓"
+    },
+    {
+      "word": "in step with",
+      "meaning": "与…同步；与…步调一致"
+    },
+    {
+      "word": "ambience",
+      "meaning": "环境氛围；背景音"
+    },
+    {
+      "word": "fidelity",
+      "meaning": "保真度；还原度"
+    },
+    {
+      "word": "predecessor",
+      "meaning": "前代产品；前任"
+    },
+    {
+      "word": "abstraction",
+      "meaning": "抽象；抽象层级"
+    },
+    {
+      "word": "consolidating",
+      "meaning": "整合；合并"
+    },
+    {
+      "word": "drift",
+      "meaning": "漂移；逐渐偏移"
+    },
+    {
+      "word": "legible",
+      "meaning": "清晰可辨的；易读的"
+    },
+    {
+      "word": "concede",
+      "meaning": "承认；让步"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4484",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 52,
+  "levelMethod": "readen-source-cefr"
+}

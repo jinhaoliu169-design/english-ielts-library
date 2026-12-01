@@ -1,0 +1,104 @@
+{
+  "id": "readen-6083",
+  "readenId": "6083",
+  "title": "‘Strict liability’: The legal standard that could help rein in AI",
+  "titleZh": "“严格责任”：一项可能有助于约束人工智能的法律标准",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/strict-liability-the-legal-standard-that-could-help-rein-in-ai-295390",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "在法庭上以“严格责任”追究人工智能的责任，可以把风险从公众转移给那些追逐巨额利润的公司。",
+  "originalSummary": "Making AI accountable for “strict liability” in court would shift risk from the public to the companies seeking fortunes.",
+  "wordCount": 943,
+  "declaredWordCount": 958,
+  "complete": true,
+  "createdAt": "2026-11-17T13:41:07.000Z",
+  "paragraphs": [
+    "Some people have begun using the legal system to rein in AI companies and the harms they are creating. Cases are mounting.",
+    "In October 2026, the parents of Bowen Wan sued OpenAI, charging that it’s ChatGPT agent may have instructed their daughter to stop taking her medication, leading to her death. In 2024, a mother sued the Character.AI company, claiming that its chatbot’s interactions with her son contributed to his suicide. The state of Kentucky later filed suit, claiming that Character.AI’s software exposed minors to self-harm and psychological manipulation.",
+    "Social media companies, powered by artificial intelligence, are also facing lawsuits about injuries they purportedly caused.",
+    "Regulating AI was a hot issue during the 2026 midterms, too. Several candidates who won their races have a regulation agenda.",
+    "I am a former litigator and a professor of business law, and all this action signals to me that people are looking to the law to protect them from AI harm.",
+    "But what is the legal liability of AI software? An answer may be found in a principle known as strict liability. Applied properly, strict liability could restrain the risky parts of the AI industry and still allow it to provide the tools the public wants.",
+    "Tort law protects people from negligence, such as who is responsible if you slip and fall in a store. Strict liability is part of tort law, but it is used to hold a person or company responsible for harm even if they were not at fault, not negligent or had no intent of creating trouble.",
+    "Two types of strict liability matter for AI. One addresses abnormally dangerous activity, such as blasting with dynamite or transporting radioactive material. The other addresses when a product hurts someone using it.",
+    "AI programs likely fit the abnormally dangerous standard. The touchstone case was tried in the U.K. in 1868. In the decision, the court stated that if someone has “anything” under their power that is “likely to do mischief if it escapes, [he] must keep it in at his peril” and is “answerable for all the damage which is the natural consequence of its escape.” The defendant is liable even if they used “the utmost care to prevent the harm.”",
+    "An attorney could pursue this avenue if a company builds AI software that is supposed to stay in a sandbox – a place isolated from the rest of a computer or network – but loses control of it. The AI industry’s recent admissions that the software creates all sorts of risks would make such cases stronger. When Anthropic filed for its initial public offering in October, numerous pages of the document detailed extraordinary risks that its frontier AI models could pose.",
+    "One hitch in applying this type of strict liability is that an activity must not be in common usage. Lawyers could make a strong case against so-called rogue AI that runs wild and isn’t available to most people.",
+    "Applying the danger standard could still fail to rein in AI companies or reward victims appropriately. In 1929, aviation was seen as abnormally dangerous. But damages were capped at US$8,300, which was not a large deterrent.",
+    "Attitudes changed in 1999, when the Montreal Convention standardized strict liability rules for international flights worldwide. It raised statutory damages and eliminated caps for negligence claims. Perhaps the most powerful tool in aviation liability today is for an authority to ground a company’s aircraft, which happened to Boeing after two fatal crashes with its 737 MAX planes.",
+    "Strict product liability is the other strategy for holding AI companies responsible for harm. In years past, courts tended to not see software as a product because it is intangible. But that view is shifting. In recent lawsuits alleging that social media hurt people, courts did see social media as a product and concluded that strict liability was applicable. Cases against Facebook have fallen into this category.",
+    "Character.AI’s recent bankruptcy filing came in part because of a lawsuit in which the court treated the software as a product. “Design defects” is the part of the doctrine gaining traction. To use this, a plaintiff shows that the product posed a foreseeable risk to someone using it. So far, the doctrine has worked when applied to the lack of guardrails in chatbots.",
+    "Pursuing strict liability could still run into snags. A court might order that AI software be turned off, or “grounded,” until it is improved. But as AI software creeps closer to being an operating system and is evermore embedded in everyone’s daily activities, it becomes difficult to suspend its use.",
+    "AI software by its nature is constantly “learning” and therefore changing. It is impossible for a company to promise that AI software will absolutely behave a certain way. In many cases, AI software is inherently incapable of supporting a guarantee about design safety. Still, strict liability is a way to hold the maker responsible, “even when those products evolve in ways not specifically desired or foreseeable by their manufacturers,” according to a Brookings Institution report.",
+    "I believe that if people are going to accept AI software as a boon to society, tough rules and sharp deterrents are needed. A strict liability system would shift risk from society to the companies seeking vast revenues.",
+    "The next steps will be sorting out whether to treat all or some AI software as a product, and whether the technology is ultrahazardous. If it is treated as that dangerous, AI can develop with incentives to reduce harms and ensure that people injured are compensated.",
+    "Deven Desai owns shares in Google, Inc. He received unrestricted research gifts from Google, Inc. and Facebook, Inc. a decade ago. He has not been employed by Google since 2010."
+  ],
+  "translations": [
+    "一些人已开始借助法律体系来约束人工智能公司及其造成的损害。相关案件正不断增多。",
+    "2026年10月，Bowen Wan的父母起诉OpenAI，指控其ChatGPT智能体可能指示他们的女儿停止服药，导致她死亡。2024年，一位母亲起诉Character.AI公司，称其聊天机器人与她儿子的互动促成了儿子的自杀。肯塔基州随后提起诉讼，指称Character.AI的软件使未成年人接触到自残内容并遭受心理操控。",
+    "由人工智能驱动的社交媒体公司，也正因其据称造成的伤害而面临诉讼。",
+    "在2026年中期选举中，人工智能监管同样是个热门议题。几位赢得选举的候选人都有监管议程。",
+    "我做过诉讼律师，现在是商法教授。在我看来，这一系列活动表明，人们正指望法律来保护自己免受人工智能伤害。",
+    "但人工智能软件的法律责任究竟是什么？答案或许就在“严格责任”这一原则之中。如果运用得当，严格责任既能约束人工智能行业中的高风险环节，又能让它继续提供公众想要的工具。",
+    "侵权法保护人们免受过失之害，比如你在商店滑倒摔伤时该由谁负责。严格责任是侵权法的一部分，但它的用途是让个人或公司对损害负责——即便他们没有过错、没有过失，也没有制造麻烦的意图。",
+    "与人工智能相关的严格责任有两类。一类针对异常危险活动，例如用炸药爆破或运输放射性物质；另一类针对产品伤害使用者的情况。",
+    "人工智能程序很可能符合“异常危险”的标准。这一领域的基准判例是1868年在英国审理的。判决中，法院指出，如果某人掌控的“任何物品”一旦逸出“就可能造成危害，他就必须自担风险将其管住”，并且“对逸出自然造成的一切损害负责”。即便被告已“尽最大谨慎防止损害”，仍须承担责任。",
+    "如果一家公司开发的人工智能软件本应被限制在“沙箱”——一个与计算机或网络其余部分隔离的地方——之中，却失去了对它的控制，律师就可以走这条路径。人工智能行业近来承认这类软件会制造各种风险，这会让此类案件更有分量。Anthropic在10月提交首次公开募股文件时，其中许多页详细描述了其前沿人工智能模型可能带来的非同寻常的风险。",
+    "适用这类严格责任的一个障碍是：该活动必须不属于日常普遍使用之列。对于所谓失控横行、且并非大众可得的“流氓人工智能”，律师可以提出有力的主张。",
+    "但适用危险标准仍可能既约束不住人工智能公司，也无法让受害者得到相称的赔偿。1929年，航空业曾被视为异常危险。可当时损害赔偿被限定在8300美元，并不足以形成有力威慑。",
+    "1999年，态度发生了转变：《蒙特利尔公约》为全球国际航班统一了严格责任规则。它提高了法定赔偿额，并取消了过失索赔的赔偿上限。如今航空责任中最有力的工具，或许是监管机构让一家公司的飞机停飞——波音在其737 MAX发生两起致命坠机后便遭遇了这种情况。",
+    "严格产品责任是让企业为人工智能造成的损害负责的另一条路径。过去，法院倾向于不把软件视为产品，因为它没有实体形态。但这种看法正在改变。在近期指控社交媒体伤害用户的诉讼中，法院确实把社交媒体视为产品，并认定严格责任可以适用。针对Facebook的案件就属于这一类。",
+    "Character.AI近来的破产申请，部分原因就是一场法院将软件视为产品的诉讼。“设计缺陷”是这一理论中日渐获得认可的部分。原告要援引它，需证明产品对使用者构成了可预见的风险。迄今为止，该理论在针对聊天机器人缺乏防护机制的案件中颇具效力。",
+    "追究严格责任仍可能遇到障碍。法院可能下令在人工智能软件改进之前将其关停，或者说“停飞”。但随着人工智能软件越来越接近成为一种操作系统，并日益嵌入每个人的日常活动，要暂停它的使用就变得困难了。",
+    "人工智能软件本质上在不断“学习”，因而也在不断变化。公司不可能承诺人工智能软件一定会以某种方式运行。在很多情况下，人工智能软件本身就无法支撑关于设计安全的保证。尽管如此，据布鲁金斯学会（Brookings Institution）的一份报告，严格责任仍是一种让制造商担责的方式——即便“这些产品以其制造商并未特别期望、也无法预见的方式演化”时也是如此。",
+    "我认为，如果人们要接受人工智能软件成为社会的福音，就需要有严格的规则和有力的威慑。严格责任制度会把风险从社会转移给那些追逐巨额收入的公司。",
+    "接下来的问题是：把全部还是部分人工智能软件当作产品来对待，以及这项技术是否属于极度危险之列。如果它被认定具有那样的危险性，人工智能的发展就会带有减少损害、并确保受害者获得赔偿的动力。",
+    "Deven Desai持有Google, Inc.的股份。十年前，他曾接受Google, Inc.和Facebook, Inc.提供的无限制研究资助。自2010年起，他未再受雇于Google。"
+  ],
+  "vocab": [
+    {
+      "word": "liability",
+      "meaning": "法律责任"
+    },
+    {
+      "word": "abnormally",
+      "meaning": "异常地"
+    },
+    {
+      "word": "negligence",
+      "meaning": "过失"
+    },
+    {
+      "word": "deterrent",
+      "meaning": "威慑"
+    },
+    {
+      "word": "applicable",
+      "meaning": "适用的"
+    },
+    {
+      "word": "doctrine",
+      "meaning": "学说"
+    },
+    {
+      "word": "plaintiff",
+      "meaning": "原告"
+    },
+    {
+      "word": "foreseeable",
+      "meaning": "可预见的"
+    }
+  ],
+  "author": "Deven Desai, Professor of Business Law and Ethics; Associate Director for Law, Policy, and Ethics at the Machine Learning Center, Georgia Institute of Technology",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/strict-liability-the-legal-standard-that-could-help-rein-in-ai-295390",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6083",
+  "levelScore": 53.5,
+  "levelMethod": "readen-source-cefr"
+}

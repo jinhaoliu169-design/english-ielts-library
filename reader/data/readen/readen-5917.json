@@ -1,0 +1,84 @@
+{
+  "id": "readen-5917",
+  "readenId": "5917",
+  "title": "To Turn Off Bing's AI Answers, Set Bing as Your Default Search Engine",
+  "titleZh": "想关掉必应的 AI 答案，得先把必应设成默认搜索",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "微软为必应提供两种关闭 AI 答案的方式：一是浏览器扩展 Bing AI Search Choice（Chrome/Edge 预览），但安装时会自动把必应设为默认搜索引擎；二是每次搜索手动加「-ai」运算符。文章追问：这样的基础功能为何需要扩展而非内置设置。",
+  "originalSummary": "Microsoft offers a switch, an extension and a “-ai” operator. Only the extension works across all searches — and installing it takes over the browser's default.",
+  "wordCount": 307,
+  "declaredWordCount": 307,
+  "complete": true,
+  "createdAt": "2026-11-12T10:31:51.980Z",
+  "paragraphs": [
+    "Microsoft has spent years adding AI to Bing, including generated answers beside the usual results. Not everyone wants them. This week the company offered two ways to turn the answers off — and attached a condition to one of them that is hard to justify.",
+    "Microsoft's own blog concedes the point: its research found that users want to decide whether AI is part of a search. Some prefer a short generated summary; others would rather scan results, compare sources and make up their own mind.",
+    "The first route is an extension called Microsoft Bing AI Search Choice, in preview for Chrome and Edge. It puts a single switch in the browser that turns AI answers on or off for all Bing searches, rather than query by query.",
+    "The catch is that installing the extension sets Bing as the browser's default search engine. For someone who wants to control AI on Bing and has no intention of leaving their current search engine, that is a demand with no connection to the problem being solved.",
+    "Which raises the more interesting question: why does this need an extension at all? A permanent toggle in Bing's own settings would do it, and a control on the results page would be easier still to find. The second method makes the oddity clearer — appending “-ai” to a query, as in “best laptops 2026 -ai”, returns results without generated answers, but only for that one search.",
+    "Google has had its own version of this argument. It said schools that switched AI features off might also lose access to ordinary Google Search; after criticism it clarified that schools can enable search on its own, while still not offering a way to turn off AI Overviews or AI Mode inside results. Microsoft, to its credit, has given Bing users a switch. It could have given them a setting."
+  ],
+  "translations": [
+    "微软多年来一直在给必应加 AI，包括在普通搜索结果旁边显示生成的答案。并不是所有人都想要。本周公司给出了两种关闭方式——而其中一种附带的条件很难说得过去。",
+    "微软自己的博客也承认了这一点：研究显示，用户希望自己决定搜索里要不要 AI。有人喜欢直接看一段生成的摘要；也有人更愿意浏览结果、比较来源、自己判断。",
+    "第一种方式是一个叫 Microsoft Bing AI Search Choice 的扩展，目前面向 Chrome 与 Edge 预览。它在浏览器里放一个开关，一次性决定所有必应搜索是否显示 AI 答案，而不是每次搜索都要调。",
+    "问题在于：安装这个扩展会把必应设为浏览器的默认搜索引擎。对只想控制必应上 AI、并不打算换掉现有搜索的人来说，这是一个与要解决的问题毫无关系的附加要求。",
+    "于是更有意思的问题来了：这件事为什么需要一个扩展？在必应自己的设置里加一个永久开关就够了，放在结果页上更好找。第二种方式让这份奇怪更明显——在查询后加「-ai」，比如「best laptops 2026 -ai」，就能拿到不含生成答案的结果，但只对那一次搜索有效。",
+    "谷歌在这件事上有过自己的版本。它曾说，学校若关闭 AI 功能，可能连普通谷歌搜索也用不了；遭到批评后澄清学校可以单独启用搜索，但仍未提供在结果页里关闭 AI 概览或 AI 模式的选项。微软至少给了必应用户一个开关——它本可以给他们一个设置项。"
+  ],
+  "vocab": [
+    {
+      "word": "toggle",
+      "meaning": "开关"
+    },
+    {
+      "word": "extension",
+      "meaning": "浏览器扩展"
+    },
+    {
+      "word": "default",
+      "meaning": "默认的"
+    },
+    {
+      "word": "preview",
+      "meaning": "预览版"
+    },
+    {
+      "word": "append",
+      "meaning": "添加；附加"
+    },
+    {
+      "word": "operator",
+      "meaning": "运算符"
+    },
+    {
+      "word": "concede",
+      "meaning": "承认"
+    },
+    {
+      "word": "justify",
+      "meaning": "论证其合理性"
+    },
+    {
+      "word": "oddity",
+      "meaning": "奇怪之处"
+    },
+    {
+      "word": "permanent",
+      "meaning": "永久的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5917",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 26.7,
+  "levelMethod": "readen-source-cefr"
+}

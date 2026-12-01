@@ -1,0 +1,86 @@
+{
+  "id": "readen-5350",
+  "readenId": "5350",
+  "title": "Apple Warns German Officials Their iPhones May Be Hit by Mercenary Spyware",
+  "titleZh": "苹果向德国官员发出预警：iPhone 可能已遭商业间谍软件入侵",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "苹果已通知德国部分政府工作人员与议员，其 iPhone 可能被商业间谍软件盯上。德国联邦信息安全局建议收到警告者按设备已被入侵来应对。",
+  "originalSummary": "Apple has told government employees and lawmakers in Germany that their iPhones may have been targeted with mercenary spyware. The country's federal cyber security agency says recipients should assume their devices are already compromised.",
+  "wordCount": 501,
+  "declaredWordCount": 501,
+  "complete": true,
+  "createdAt": "2026-11-03T00:31:23.542Z",
+  "paragraphs": [
+    "Apple has warned government employees and lawmakers in Germany that their iPhones may have been targeted with mercenary spyware, a disclosure that has pushed the country's federal cyber security agency to treat the devices as possibly already compromised.",
+    "Karsten Wildberger, the minister responsible for digital affairs, confirmed that Apple had told the government some devices might have been attacked. He said the Federal Office for Information Security, known by its German initials BSI, responded quickly and sent written notices to everyone known to have received an alert. The notifications began on 29 October, according to German television reporting, and warned of possible targeting by what Apple calls mercenary spyware — the industry term for intrusion tools built by private vendors and sold to governments and other well-funded clients.",
+    "Officials have disclosed little beyond the warnings themselves. The government has not said how many people were contacted, nor named them or the departments they work for, and a spokesperson would not say whether Chancellor Friedrich Merz was among the targets. The BSI told recipients that the reason for Apple's alert and the background to it remain unclear. Because a threat notification is not proof that an intrusion succeeded, the agency advised them to assume, for safety's sake, that a breach had already occurred.",
+    "Should such spyware take hold, the damage can be extensive. The BSI says an attacker could sidestep the handset's built-in protections and read messages, including those in encrypted chat apps, gather call records, contacts, calendar entries and location data, and even turn on the microphone and camera without the owner noticing.",
+    "The agency describes attacks of this kind as typically relying on highly sophisticated commercial spyware, with state actors among the principal forces behind them. Pegasus, the tool developed by Israel's NSO Group, is the most cited example. German officials have not blamed any country or organisation for this incident, and have not confirmed which product was used. The Financial Times reported that security officials consider state involvement all but certain while keeping the operator's identity out of public view. The paper said the campaign used a zero-click technique, which compromises a device without any action by its owner — potentially with no more than the target's phone number, and no malicious link to tap or file to open.",
+    "The alerts extend beyond Germany. Radwan Mortada, a filmmaker based in Beirut, wrote on X that he had received a new warning saying Apple had detected another attack against his device, years after he was targeted in 2021. According to the notice he shared, Apple said the latest batch of threat notifications had gone to users in 99 countries.",
+    "For the people on the receiving end, the practical advice is uncomfortable: there is no confirmation of an attack, no public explanation of who might be responsible, and no obvious way to prove a device is clean. Warnings of this sort rarely come with much detail, because the signals behind them are closely guarded, which leaves recipients and the agencies advising them working from limited information."
+  ],
+  "translations": [
+    "苹果已警告德国部分政府工作人员和议员，其 iPhone 可能被商业间谍软件盯上；这一情况促使德国联邦信息安全局按设备或已被入侵来处置。",
+    "负责数字事务的部长卡斯滕·维尔德贝格证实，苹果已告知德国政府部分设备可能遭到攻击。他表示，德国联邦信息安全局（BSI）反应迅速，已向所有已知收到警告的人员发出书面通知。据德国电视台报道，相关通知自 10 月 29 日起发出，提示设备可能成为苹果所称“商业间谍软件”的攻击目标——这是对由私营厂商开发、出售给政府及其他资金充裕客户的入侵工具的行业称呼。",
+    "除警告本身，官方披露的信息很少。德国政府没有说明有多少人收到通知，也未公布其姓名或所属部门；一名发言人拒绝说明总理弗里德里希·默茨是否在目标之列。BSI 告知收到警告者，苹果发出警报的原因及其背景仍不清楚。由于威胁通知并不能证明入侵已经得手，该机构建议他们出于安全考虑，假定已经发生入侵。",
+    "一旦此类间谍软件得手，造成的损害可能相当广泛。BSI 表示，攻击者可能绕过手机自带的安全防护，读取消息（包括加密聊天应用中的内容），获取通话记录、联系人、日历条目和位置数据，甚至可在机主毫无察觉的情况下开启麦克风和摄像头。",
+    "该机构称，此类攻击通常依赖高度复杂的商业间谍软件，国家行为体是主要幕后力量之一。以色列 NSO 集团开发的 Pegasus（飞马）是被引用最多的案例。德国官方尚未将此事归咎于任何国家或组织，也未确认使用的是哪款产品。《金融时报》报道称，安全官员认为国家力量的参与几乎可以肯定，但未公开操作者身份。该报称，此次行动采用了“零点击”手法，即无需设备所有者任何操作即可入侵——可能仅凭目标的电话号码，既无需点击恶意链接，也无需打开文件。",
+    "这些警报并不限于德国。常驻贝鲁特的电影制作人拉德万·莫尔塔达在 X 上写道，他收到了新的警告，称苹果检测到针对其设备的又一次攻击，而他在 2021 年就曾被盯上。根据他分享的通知，苹果称最新一批威胁通知已发送给 99 个国家的用户。",
+    "对收到警告的人来说，实际的建议并不令人安心：攻击未获证实，幕后是谁没有公开解释，也没有明显办法证明设备是干净的。这类警告本就很少附带细节，因为其背后的信号受到严密保护，收到通知的人和为其提供建议的机构都只能依据有限的信息行事。"
+  ],
+  "vocab": [
+    {
+      "word": "mercenary spyware",
+      "meaning": "商业间谍软件（雇佣式间谍软件）"
+    },
+    {
+      "word": "compromised",
+      "meaning": "已被入侵的，已被攻陷的"
+    },
+    {
+      "word": "intrusion",
+      "meaning": "入侵，侵入"
+    },
+    {
+      "word": "breach",
+      "meaning": "安全漏洞；被突破"
+    },
+    {
+      "word": "sidestep",
+      "meaning": "绕过，回避"
+    },
+    {
+      "word": "sophisticated",
+      "meaning": "复杂精密的，高级的"
+    },
+    {
+      "word": "all but certain",
+      "meaning": "几乎可以肯定"
+    },
+    {
+      "word": "operator",
+      "meaning": "操作者，实施方"
+    },
+    {
+      "word": "zero-click",
+      "meaning": "零点击的"
+    },
+    {
+      "word": "disclosed",
+      "meaning": "披露，公开"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5350",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 52.4,
+  "levelMethod": "readen-source-cefr"
+}

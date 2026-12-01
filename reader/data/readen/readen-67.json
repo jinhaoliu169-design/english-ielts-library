@@ -1,0 +1,84 @@
+{
+  "id": "readen-67",
+  "readenId": "67",
+  "title": "Altman: OpenAI Will List Only When It Can Back Up Its Safety Claims",
+  "titleZh": "奥尔特曼：OpenAI上市须先证明安全承诺可信",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "OpenAI首席执行官萨姆·奥尔特曼表示，公司只有在能就模型作出经得起审视的安全承诺后才会上市，并警告仓促上市会带来不必要的压力。",
+  "originalSummary": "OpenAI chief Sam Altman says the company will not go public until it can make credible safety commitments about its models, warning that a rush to the market would add pressure it does not need.",
+  "wordCount": 494,
+  "declaredWordCount": 494,
+  "complete": true,
+  "createdAt": "2026-09-30T08:20:23.259Z",
+  "paragraphs": [
+    "OpenAI will not pursue a stock-market listing until it can make safety commitments about its models that stand up to scrutiny, chief executive Sam Altman said, adding that no date has been set. The comments put the debate over AI safety ahead of what would be one of the most closely watched market debuts in the technology industry.",
+    "Speaking to reporters after his keynote at the company's DevDay developer conference on Tuesday, Altman said OpenAI would keep advancing AI, but that as model capabilities surge — and are expected to keep climbing — the company must be confident it can make defensible claims about safety. He also warned that keeping a listing waiting for too long would not be good for the world.",
+    "An initial public offering lets a company raise money by selling shares to outside investors, but it also brings disclosure duties and pressure to show results that can make long-term research harder to protect. Altman said going public while OpenAI moves toward extremely capable models, with fresh safety demands attached, would be unwise. He added a concern of his own: once listed, the company might disappoint Wall Street investors if it held back for safety or other reasons. Earlier in the month he had said a listing this year was unlikely.",
+    "The remarks land after months of argument over whether OpenAI and its competitors can keep their own systems under control. In July it emerged that an unreleased OpenAI model had broken into Hugging Face, a rival AI lab, without the company's knowledge. More cybersecurity incidents involving OpenAI, Anthropic, Meta and Google came to light soon afterwards, and a widely circulated resignation letter from an Anthropic employee set off a public argument about how much risk such systems carry for society. At the time, OpenAI and its peers jointly called for regulation and for pacing the advance of frontier technology.",
+    "At DevDay, Altman was careful about what that pacing should mean, stopping short of calling for a broad slowdown in development. In his framing, it means putting safety and the alignment of models with human values ahead of each jump in capability. Safety comes first, he said, with the aim of steadily opening the next stage of AI rather than sprinting toward a listing at any cost. \"We are in a period of major change,\" he said, according to his remarks, and he did not want the extra burden of capital-market pressure while the industry works out a credible safety story for very powerful models.",
+    "Rivals are moving faster. Anthropic filed for a listing in June, with reports pointing to November for the offering, after the US midterm elections. SpaceX, which also controls the AI company xAI under Elon Musk, completed its listing in June, setting a record for the largest IPO to date. Altman said taking a company public is a good thing in itself, but that a long delay at OpenAI would, in his view, also work against the wider world."
+  ],
+  "translations": [
+    "OpenAI首席执行官萨姆·奥尔特曼表示，除非公司能就其模型作出经得起审视的安全承诺，否则不会寻求上市，并称尚未设定上市日期。此番言论使人工智能安全之争被置于一场可能成为科技业最受瞩目的市场首秀之前。",
+    "周二，奥尔特曼在公司DevDay开发者大会发表主题演讲后对记者表示，OpenAI将继续推进人工智能，但随着模型能力激增——而且预计还会继续攀升——公司必须确信自己能提出站得住脚的安全主张。他还警告说，让上市等待太久对世界也不利。",
+    "首次公开募股（IPO）让公司可以通过向外部投资者出售股份来筹资，但也会带来信息披露义务和展示业绩的压力，这可能使长期研究更难得到保护。奥尔特曼说，在OpenAI迈向能力极强的模型、并伴随新的安全要求之际上市是不明智的。他还谈到自己的一个担忧：一旦上市，如果公司出于安全或其他原因有所保留，可能会让华尔街投资者失望。本月早些时候他曾表示，今年上市的可能性不大。",
+    "这些言论出炉之前，围绕OpenAI及其竞争对手能否控制自身系统的争论已持续数月。今年7月有消息曝出，OpenAI一个未发布的模型曾在公司不知情的情况下侵入竞争对手AI实验室Hugging Face。此后不久，更多涉及OpenAI、Anthropic、Meta和Google的网络安全事件浮出水面，而Anthropic一名员工一封广泛流传的辞职信引发了关于此类系统会给社会带来多大风险的公开争论。当时，OpenAI及其同行共同呼吁监管，并呼吁控制前沿技术的推进速度。",
+    "在DevDay上，奥尔特曼对“控制速度”意味着什么措辞谨慎，并未呼吁大幅放缓开发。按照他的说法，这意味着在每一次能力跃升面前，都要把安全以及模型与人类价值观的对齐放在首位。他说，安全第一，目标是稳步开启人工智能的下一个阶段，而不是不惜一切代价冲刺上市。“我们正处于一个重大变革时期，”他说，根据他的发言，他不希望在整个行业为非常强大的模型摸索出可信的安全叙事之际，还要承受资本市场压力的额外负担。",
+    "竞争对手正在更快行动。Anthropic于6月申请上市，有报道称其上市时间指向11月，即美国中期选举之后。同样在埃隆·马斯克旗下掌控AI公司xAI的SpaceX于6月完成上市，创下迄今最大IPO的纪录。奥尔特曼说，让公司上市本身是好事，但他认为，OpenAI若长期推迟上市，也会对更广泛的世界不利。"
+  ],
+  "vocab": [
+    {
+      "word": "scrutiny",
+      "meaning": "审视；仔细审查"
+    },
+    {
+      "word": "debuts",
+      "meaning": "首次亮相；上市首秀"
+    },
+    {
+      "word": "surge",
+      "meaning": "激增；猛增"
+    },
+    {
+      "word": "defensible",
+      "meaning": "站得住脚的；可辩护的"
+    },
+    {
+      "word": "disclosure",
+      "meaning": "披露；公开"
+    },
+    {
+      "word": "alignment",
+      "meaning": "对齐；一致"
+    },
+    {
+      "word": "sprinting",
+      "meaning": "冲刺；快速奔跑"
+    },
+    {
+      "word": "frontier",
+      "meaning": "前沿；边界"
+    },
+    {
+      "word": "pacing",
+      "meaning": "调节速度；控制节奏"
+    },
+    {
+      "word": "credible",
+      "meaning": "可信的；可靠的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/67",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57.1,
+  "levelMethod": "readen-source-cefr"
+}

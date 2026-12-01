@@ -1,0 +1,26 @@
+{
+  "id": "d7c57bcc-5a41-4f25-a2b1-5380b3801593",
+  "title": "Teenagers and Chimpanzees: A Study on Risky Behavior",
+  "titleZh": "",
+  "level": "A1",
+  "levelZh": "A1",
+  "topic": "社会",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/d7c57bcc-5a41-4f25-a2b1-5380b3801593",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "一项关于乌干达黑猩猩的研究解释了青少年冒险行为的原因，研究表明年轻黑猩猩和人类青少年都倾向于冒险，研究人员建议增加儿童在公园玩耍的机会以促进运动技能发展。",
+  "wordCount": 89,
+  "declaredWordCount": 102,
+  "complete": true,
+  "createdAt": "2026-02-24T00:33:10.518683+00:00",
+  "paragraphs": [
+    "Teenagers do crazy things. They take more risks. Some cause injuries. A study of chimpanzees may explain risky behaviour in children.",
+    "Researchers studied 100 chimpanzees in Uganda. The researchers looked at how the chimps moved through trees. The youngest chimps did more dangerous things.",
+    "Children and young chimpanzees take risks. However, parents stop children from doing risky things. Teenagers have more freedom. They want to try risky things.",
+    "Researchers want children to play more in parks. This will help children to develop motor skills. It will also make them stronger."
+  ],
+  "levelOriginal": "A2",
+  "levelScore": 9.37,
+  "levelMethod": "full-text-cefr-v1"
+}

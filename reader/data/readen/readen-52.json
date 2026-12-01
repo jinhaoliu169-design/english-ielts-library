@@ -1,0 +1,82 @@
+{
+  "id": "readen-52",
+  "readenId": "52",
+  "title": "In F1's Thinner Margins, Finishing Has Become the Whole Argument",
+  "titleZh": "F1的胜负余量越来越小，能完赛才是真正的胜负手",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "四连胜让安东内利在车手积分榜上领先队友拉塞尔43分，差距已接近两个分站冠军。冲刺赛周末只留一小时练习，还要带着没上过赛道的升级件比赛，能否完赛因此成了最大的变数。",
+  "originalSummary": "Four straight wins have given Kimi Antonelli a 43-point cushion over Mercedes teammate George Russell, close to two race victories. With sprint weekends leaving one practice hour and untested upgrade parts, simply reaching the finish has become the swing factor.",
+  "wordCount": 329,
+  "declaredWordCount": 329,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.658Z",
+  "paragraphs": [
+    "Four straight wins have carried Andrea Kimi Antonelli to a 43-point lead in the Formula 1 drivers' championship, and the man closest to him shares his garage. George Russell, his Mercedes teammate, is nearly two race victories adrift of a 19-year-old in only his second season — a gap that cannot be blamed on the equipment, because the equipment is identical.",
+    "A teammate is the cleanest benchmark the sport offers: the same chassis, the same engine, the same engineers and the same stream of data. When one driver pulls 43 points clear under those conditions, the gap is hard to file under luck. With 25 points for a win, Russell does not merely need to out-score his rival; he needs to start reclaiming whole weekends.",
+    "Canada made that harder for everyone. The race was another sprint weekend, a format that folds three days of preparation into a single practice hour before the competitive running begins. Teams arrive with upgrade packages — parts signed off in simulation but never raced — and that lone session is their only chance to validate the hardware against a real circuit. Get it wrong and the mistake travels with you all weekend.",
+    "The venue supplies the rest. The Canadian round is staged on an artificial island built for Expo 67, and it has long ranked among the season's better afternoons; this year's edition held up, with duels throughout the field. Compressed schedules tend to encourage exactly that: fewer laps to dial in a set-up, and more of the outcome resting on the drivers.",
+    "Which is where reliability re-enters the argument. A car that stops is a weekend written off, and between teammates the cost doubles: a retirement takes 25 points away from one driver and hands 25 to the other — a swing no amount of pace recovers quickly. Antonelli has banked four wins in a row while the gap stretched toward two victories. For Russell the route back begins with finishing, the one variable a compressed calendar with freshly delivered parts cannot promise."
+  ],
+  "translations": [
+    "四连胜把安德烈亚·基米·安东内利送上了F1车手积分榜的头名，领先43分，而离他最近的人就坐在同一间车房里。队友乔治·拉塞尔落后这位年仅19岁、才进入第二个赛季的年轻人将近两个分站冠军的分数——这样的差距怪不得赛车，因为两人的赛车完全相同。",
+    "队友是这项运动里最干净的参照：同样的底盘、同样的引擎、同样的工程师、同样的数据流。在这样的条件下被队友甩开43分，很难用运气来解释。一个分站冠军值25分，所以拉塞尔要做的不是多抢几分，而是开始整场整场地往回拿。",
+    "加拿大站让所有人的处境都更难了。这又是一个冲刺赛周末，这种赛制把三天的准备压缩成一个小时的练习，随后就直接进入正式比赛节奏。车队带来的升级件——那些在模拟里过了关、却从未真正跑过赛道的东西——只有这一次机会在真实赛道上验证。一旦搞错，这个错误会跟着你过完整个周末。",
+    "场地本身也贡献了看点。加拿大站办在一座为1967年世博会而建的人工岛上，长期以来都是赛季里最好看的几站之一；今年这届没有让人失望，全场各处都有精彩的缠斗。被压缩的赛程恰恰容易催生这种场面：调校的时间更少，结果更多落在车手身上。",
+    "而这正是可靠性重新回到讨论里的地方。车一停，整个周末就作废；在队友之间，代价还要翻倍：一次退赛让一方少拿25分，同时把这25分送给另一方——这样的此消彼长，再快的圈速也补不回来。安东内利已经连下四城，差距被拉到接近两个分站冠军。对拉塞尔来说，追回来的路要从“跑完”开始，而被压缩的赛程和刚送到的新部件，恰恰保证不了这一个变量。"
+  ],
+  "vocab": [
+    {
+      "word": "adrift",
+      "meaning": "落后；被甩开"
+    },
+    {
+      "word": "identical",
+      "meaning": "完全相同的"
+    },
+    {
+      "word": "benchmark",
+      "meaning": "基准；参照标准"
+    },
+    {
+      "word": "reclaiming",
+      "meaning": "夺回；收回"
+    },
+    {
+      "word": "upgrade",
+      "meaning": "升级件；升级套件"
+    },
+    {
+      "word": "validate",
+      "meaning": "验证；证实有效"
+    },
+    {
+      "word": "duels",
+      "meaning": "对决；缠斗"
+    },
+    {
+      "word": "dial in",
+      "meaning": "精细调校；调准"
+    },
+    {
+      "word": "reliability",
+      "meaning": "可靠性"
+    },
+    {
+      "word": "swing",
+      "meaning": "（分数的）此消彼长；摆幅"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/52",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 41.4,
+  "levelMethod": "readen-source-cefr"
+}

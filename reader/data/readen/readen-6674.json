@@ -1,0 +1,86 @@
+{
+  "id": "readen-6674",
+  "readenId": "6674",
+  "title": "Nvidia Says Rental Prices for Its Older GPUs Have Doubled",
+  "titleZh": "英伟达说旧款 GPU 的租金已经翻倍",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "英伟达在财报电话会上披露，AI 推理需求上升推动各代 GPU 租赁价格上涨：Hopper 多年期续约最高达原价两倍，B300 较发布时涨超 60%。CFO 克雷斯称今年 5 月以来词元价格下降近 60%，反而刺激了用量；算力已满负荷。",
+  "originalSummary": "Cheaper tokens have raised demand, and Nvidia says its compute is fully used. Older Hopper chips now renew at up to twice the old rate.",
+  "wordCount": 320,
+  "declaredWordCount": 320,
+  "complete": true,
+  "createdAt": "2026-11-19T04:33:33.942Z",
+  "paragraphs": [
+    "Nvidia says the price of renting its chips has gone up, and not only for the newest ones. On its earnings call, the company reported that rental rates have risen across several generations of GPU as demand for AI inference keeps growing.",
+    "Multi-year renewals of Hopper chips, which are a generation old, now cost up to twice what they did before. The newer Blackwell B300 rents for more than 60% above its launch price.",
+    "Colette Kress, Nvidia's chief financial officer and interim chief executive, gave the explanation the company is pushing: since May, the price of AI tokens has fallen by nearly 60%, which has pushed usage and demand for compute up rather than down. She said the compute Nvidia supplies to large cloud providers and to newer cloud companies is now running at full capacity.",
+    "That is the odd shape of this market. Cheaper output does not shrink the bill for hardware; it expands the number of people who want it. Falling token prices have so far meant more demand for the machines that make them.",
+    "The increases are not limited to data centres. Card makers Gigabyte and Asus have applied new cost prices in November across most models, with RTX 5080 cards up by 1,000 yuan and RTX 5060 cards up by about 150.",
+    "There is a second pressure for buyers in China. According to the Financial Times, Nvidia has asked its data centre and cloud partners worldwide to sell at least 51% of their services to customers outside China. The instruction was given verbally by sales staff, applies to contracts signed in future, and does not affect existing rental agreements.",
+    "The same report says a B300 rack system that sells for about $600,000 internationally was quoted in China last month at 18.5 million yuan. Restricting overseas cloud partners may narrow the route by which Chinese firms reach advanced Nvidia hardware — which, if it holds, is a price story and a supply story at the same time."
+  ],
+  "translations": [
+    "英伟达说，租用它的芯片变贵了，而且不只是最新那几代。在财报电话会上，公司表示随着 AI 推理需求持续增长，多代 GPU 的租赁价格都在上涨。",
+    "已经落后一代的 Hopper 芯片，多年期续约的价格现在最高是原来的两倍。更新的 Blackwell B300，租金比发布时高出 60% 以上。",
+    "首席财务官兼临时首席执行官科莱特·克雷斯给出了公司想强调的解释：自今年 5 月以来，AI 词元的价格下降了近 60%，这反而把使用量和算力需求推高了，而不是压低。她说，英伟达提供给大型云厂商与新兴云公司的算力，目前都处于满负荷运行。",
+    "这就是这个市场奇怪的形状。产出变便宜，并不会让硬件的账单变小；它会让想要它的人变多。词元降价到目前为止，意味着制造词元的机器需求更大。",
+    "涨价不只发生在数据中心。显卡厂商技嘉与华硕在 11 月对大部分型号执行了新的成本价，RTX 5080 上涨 1000 元，RTX 5060 上涨约 150 元。",
+    "对中国买家还有第二重压力。据《金融时报》报道，英伟达已要求全球的数据中心与云服务伙伴，把至少 51% 的服务卖给中国以外的客户。这一要求由销售人员口头传达，适用于今后签订的合同，不影响现有租赁协议。",
+    "同一篇报道称，一套国际售价约 60 万美元的 B300 机架系统，上个月在中国报价达到 1850 万元人民币。限制海外云伙伴，可能收窄中国企业获得英伟达先进硬件的渠道——如果这一做法持续，它同时是一个价格故事和一个供给故事。"
+  ],
+  "vocab": [
+    {
+      "word": "rental",
+      "meaning": "租金"
+    },
+    {
+      "word": "renewal",
+      "meaning": "续约"
+    },
+    {
+      "word": "generation",
+      "meaning": "代（产品）"
+    },
+    {
+      "word": "inference",
+      "meaning": "推理"
+    },
+    {
+      "word": "capacity",
+      "meaning": "（满）负荷"
+    },
+    {
+      "word": "token",
+      "meaning": "词元"
+    },
+    {
+      "word": "contract",
+      "meaning": "合同"
+    },
+    {
+      "word": "quote",
+      "meaning": "报价"
+    },
+    {
+      "word": "supply",
+      "meaning": "供给"
+    },
+    {
+      "word": "narrow",
+      "meaning": "收窄"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6674",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 40.5,
+  "levelMethod": "readen-source-cefr"
+}

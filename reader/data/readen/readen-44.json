@@ -1,0 +1,82 @@
+{
+  "id": "readen-44",
+  "readenId": "44",
+  "title": "US Grant Overhaul Would Let Political Appointees Cancel Funding at Will",
+  "titleZh": "美国科研资助改革拟让政治任命官员随时撤资",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "其他",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国管理与预算办公室已将一项拟议规则送入正式联邦规则制定程序，该规则将让政治任命官员对科研资助拥有最终决定权。规则还允许任何机构以含糊的“国家利益”为由随时取消拨款。",
+  "originalSummary": "The Office of Management and Budget has moved a proposed rule into formal federal rulemaking that would give political appointees the final say over research grants. It would also let any agency cancel a grant at any time on 'national interest' grounds.",
+  "wordCount": 315,
+  "declaredWordCount": 315,
+  "complete": true,
+  "createdAt": "2026-06-01T09:35:50.566Z",
+  "paragraphs": [
+    "A proposed federal rule would hand political appointees the final say over which research projects the US government funds — and let any agency cancel a grant at any time if it concludes the work is not in the national interest. The measure comes from the Office of Management and Budget, which has moved it into the formal rulemaking process rather than leaving it as a stand-alone executive order.",
+    "The shift would invert a long-standing arrangement. Today, scientists outside government review grant applications and rate their scientific quality and feasibility, and subject-matter experts inside the funding agencies use those ratings to decide where the money goes. That division of labor is widely credited with helping the United States become a scientific superpower.",
+    "Under the draft, political appointees would make the final call, and the text explicitly tells them not to \"routinely defer\" to peer reviewers. Peer review would remain part of the process, but as a secondary consideration rather than the foundation of a funding decision.",
+    "The rule reaches well beyond the question of who decides. It would bar grants on a set of culture-war topics, restrict international collaborations, and block federal money from paying for activities such as publishing papers or attending conferences. It also adds a sweeping provision: agencies could cancel an award at any point on the assertion that a project is not in the national interest.",
+    "The procedural route matters because the administration has lost a string of court cases over its executive orders, which judges can vacate when the government fails to offer a strong justification. An executive order, in other words, does not circumvent legal requirements. Formal rules face public comment and other hurdles, but once finalized they are harder to undo than an executive order. For researchers and the institutions that employ them, the practical result is that funding decisions would rest on political discretion rather than specialist judgment."
+  ],
+  "translations": [
+    "一项拟议中的联邦规则将把美国科研资助的最终决定权交给政治任命官员，并允许任何机构在认定某项研究不符合国家利益时随时取消拨款。该措施出自美国管理与预算办公室（OMB），它已被推入正式规则制定程序，而不再只是一纸行政命令。",
+    "此举将颠覆长期以来的安排。目前，政府以外的科学家负责评审资助申请，评定其科学质量与可行性；资助机构内部的领域专家则依据这些评分决定经费去向。这一分工被普遍认为帮助美国成为科学超级大国。",
+    "按照草案，政治任命官员将拥有最终决定权，文本还明确要求他们不要“例行服从”同行评审人的意见。同行评审仍会留在流程中，但只作为次要参考，而不再是资助决定的基础。",
+    "该规则的影响远不止“谁来拍板”。它将禁止为一系列文化战议题提供资助，限制国际科研合作，并禁止联邦资金用于论文发表、参加会议等活动。它还写入了一条宽泛的条款：机构可随时以“不符合国家利益”为由取消已批出的项目。",
+    "走正式程序之所以关键，是因为政府已因多道行政命令在法院接连败诉——当政府拿不出充分理由时，法官可以将其作废。换言之，行政命令并不能绕开法律要求。正式规则要经过公开征求意见等关卡，但一旦定稿，就比行政命令更难推翻。对科研人员及其所在机构而言，实际结果是：资助决定将取决于政治裁量，而非专业判断。"
+  ],
+  "vocab": [
+    {
+      "word": "grant",
+      "meaning": "拨款；资助金"
+    },
+    {
+      "word": "peer review",
+      "meaning": "同行评审"
+    },
+    {
+      "word": "appointee",
+      "meaning": "被任命者；政治任命官员"
+    },
+    {
+      "word": "feasibility",
+      "meaning": "可行性"
+    },
+    {
+      "word": "defer",
+      "meaning": "听从；服从"
+    },
+    {
+      "word": "circumvent",
+      "meaning": "规避；绕开"
+    },
+    {
+      "word": "vacate",
+      "meaning": "撤销；废止"
+    },
+    {
+      "word": "rulemaking",
+      "meaning": "规则制定"
+    },
+    {
+      "word": "assertion",
+      "meaning": "断言；声称"
+    },
+    {
+      "word": "discretion",
+      "meaning": "自由裁量权"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/44",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 47,
+  "levelMethod": "readen-source-cefr"
+}

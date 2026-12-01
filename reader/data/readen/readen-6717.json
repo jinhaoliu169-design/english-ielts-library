@@ -1,0 +1,86 @@
+{
+  "id": "readen-6717",
+  "readenId": "6717",
+  "title": "Ubisoft Created an AI Studio Weeks After Cutting 166 Jobs",
+  "titleZh": "育碧成立 AI 子公司，几周前刚裁了 166 人",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "育碧成立专注游戏生成式 AI 的子公司 Motherbrain，方向包括有记忆的智能 NPC 与能管理大型世界的「AI 游戏主持人」，即此前 Teammates 项目的团队。财报显示，截至 9 月底的半财年集团员工减少近 1100 人；成立消息公布前不久，蒙特利尔与魁北克刚裁撤 166 个岗位。",
+  "originalSummary": "Motherbrain builds generative AI for games, including NPCs with memory. Group headcount fell by nearly 1,100 in the half year to September.",
+  "wordCount": 358,
+  "declaredWordCount": 358,
+  "complete": true,
+  "createdAt": "2026-11-20T04:32:43.281Z",
+  "paragraphs": [
+    "Ubisoft has set up a subsidiary called Motherbrain to work on artificial intelligence for games. It will build generative AI for gameplay and support the company's own development teams, the firm said in its results for the first half of its 2026–2027 financial year.",
+    "Motherbrain is not a new team. Yves Guillemot, Ubisoft's co-founder and chief executive, said it is the group behind Teammates, Ubisoft's first generative AI project that people could actually try. Teammates, shown at the end of 2025, let players speak to AI-driven characters by voice and had those characters respond to what was said.",
+    "The research directions listed in the results are specific: new kinds of player experience, non-player characters that remember earlier interactions, and an AI “game master” able to run large, systemic game worlds. The team will support Ubisoft's own studios, and the company says it will also work for outside developers and with some technology partners.",
+    "The new subsidiary sits inside a reorganisation. Since January 2026 Ubisoft has been splitting its business into Creative Houses, each responsible for a kind of game and its associated properties. The company says the new model is now fully in place, with Motherbrain folded in as a dedicated AI unit.",
+    "The timing is what readers will notice. Shortly before Motherbrain was announced, Ubisoft confirmed 166 job cuts in Montreal and Quebec. The same results show group headcount falling by nearly 1,100 in the half year to the end of September.",
+    "Ubisoft has not said whether Motherbrain's technology will ship as a product in its own right or be built into other games; the company says the team will focus on its own technology in support of creators.",
+    "Two facts can both be true here: a company can genuinely invest in new tooling and also shrink its workforce in the same half year. What the sequence invites is the question staff have been asking across the industry — whether AI is the reason for the cuts or the story told about them. Ubisoft has not offered a causal link, and it does not have to. But announcing an AI unit weeks after cutting jobs is a choice about which news arrives first."
+  ],
+  "translations": [
+    "育碧成立了一家叫 Motherbrain 的子公司，专做游戏领域的人工智能。公司在 2026–2027 财年上半年财报中表示，该团队将开发用于游戏玩法的生成式 AI，并支持自家的开发团队。",
+    "Motherbrain 并不是新团队。育碧联合创始人兼首席执行官伊夫·吉勒莫说，它就是 Teammates 背后的那支队伍——那是育碧第一个玩家能实际体验的生成式 AI 项目。Teammates 于 2025 年底公开，让玩家用语音与 AI 驱动的角色对话，角色会针对谈话内容作出回应。",
+    "财报列出的研究方向很具体：新的玩家体验、能记住先前互动的非玩家角色，以及一个能够管理大型系统化游戏世界的「AI 游戏主持人」。团队将为育碧自家工作室提供支持，公司也表示会服务外部开发者，并与部分技术企业合作。",
+    "这家新子公司落在一场重组里。自 2026 年 1 月起，育碧把业务拆成多个「创意工作室」，各自负责一类游戏及相关 IP。公司称新模式已全面落实，Motherbrain 作为专门的 AI 部门被纳入其中。",
+    "读者会注意到的是时间点。Motherbrain 公布前不久，育碧刚确认在蒙特利尔与魁北克裁撤 166 个岗位。同一份财报还显示，截至 9 月底的半个财年里，集团员工减少了近 1100 人。",
+    "育碧没有说明 Motherbrain 的技术会作为独立产品推出，还是整合进其他游戏；公司称该团队将专注于自有技术，为创作者提供支持。",
+    "这两件事可以同时为真：一家公司可以在同一半年里真的投入新工具，也真的缩减人手。但这组顺序会引出整个行业员工一直在问的问题——AI 是裁员的原因，还是关于裁员的说法。育碧没有给出因果，也不需要给。但在裁员几周后宣布一个 AI 部门，是一个关于「哪条消息先到」的选择。"
+  ],
+  "vocab": [
+    {
+      "word": "subsidiary",
+      "meaning": "子公司"
+    },
+    {
+      "word": "generative AI",
+      "meaning": "生成式 AI"
+    },
+    {
+      "word": "non-player character",
+      "meaning": "非玩家角色"
+    },
+    {
+      "word": "headcount",
+      "meaning": "员工人数"
+    },
+    {
+      "word": "lay off",
+      "meaning": "裁撤"
+    },
+    {
+      "word": "reorganisation",
+      "meaning": "重组"
+    },
+    {
+      "word": "creative house",
+      "meaning": "创意工作室"
+    },
+    {
+      "word": "causal",
+      "meaning": "因果的"
+    },
+    {
+      "word": "in its own right",
+      "meaning": "作为独立存在"
+    },
+    {
+      "word": "workforce",
+      "meaning": "员工队伍"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6717",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 45.3,
+  "levelMethod": "readen-source-cefr"
+}

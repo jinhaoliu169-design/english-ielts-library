@@ -1,0 +1,74 @@
+{
+  "id": "readen-6742",
+  "readenId": "6742",
+  "title": "‘Napping together on the reeds, the swans appeared luminous’: Noah Forster’s best phone picture",
+  "titleZh": "“两只天鹅依偎在芦苇上打盹，通体仿佛在发光”：Noah Forster 最满意的一张手机照片",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/21/noah-forster-photographer-best-phone-picture-swans",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "这位摄影师希望，这张两只鸟相依而眠的私密照片能让人们想起自己心里那个特别的人。",
+  "originalSummary": "The photographer hopes his intimate photograph of two sleeping birds will remind others of their special person",
+  "wordCount": 259,
+  "declaredWordCount": 263,
+  "complete": true,
+  "createdAt": "2026-11-21T11:00:57.000Z",
+  "paragraphs": [
+    "Twenty-one-year-old Noah Forster had always thought swans were beautiful, but it was his girlfriend Cecilia is the one who made him really notice them. The pair began dating two years ago, but now live 70 miles apart; he is a welder in Newark-on-Trent, she is studying law in Leeds.",
+    "Related: ‘They looked like two curtain-twitchers, though not very subtle ones’: Peter Crome’s best phone picture",
+    "“The distance can be difficult, but we try to talk as much as possible,” Forster says. “It’s taken me a while to save up for a driver’s licence and car, so I have a daily walk from my home and across the River Trent to get the 6am train to work. We like to send photos of our day to each other, and I took this photo on an exceptionally cold and frosty morning in November, walking across the river to get to work. I saw these swans near the castle. Napping together on the reeds, they appeared luminous.”",
+    "“Me and you,” he wrote in a message to Cecilia, attaching the image. “I know she loves swans, but I also knew she was most likely sleeping herself!” he says.",
+    "Later, Cecilia encouraged him to submit the photo to be considered for the Smart Shot column. “I decided to keep the name of the image the same as the caption I sent to her, because it represents the calm and peaceful feeling you have when you are with someone you trust. I hope it makes others think about their special person who they feel safe with.”"
+  ],
+  "translations": [
+    "21 岁的 Noah Forster 一直觉得天鹅很美，但真正让他注意到天鹅的，是他的女朋友 Cecilia。两人两年前开始交往，如今相隔 70 英里；他是 Newark-on-Trent 的一名焊工，她在 Leeds 读法律。",
+    "相关阅读：“它们像两个爱扒着窗帘张望的邻居，只是不太低调”：Peter Crome 最满意的一张手机照片",
+    "“异地确实不容易，但我们尽量多聊天，”Forster 说。“我攒了好一阵子钱才考到驾照、买上车，所以每天都要从家走到 River Trent 边，坐早上 6 点的火车去上班。我们喜欢互发各自一天的照片。这张是我在 11 月一个特别冷、结着霜的早晨拍的，当时我正过河去上班。我在城堡附近看到了这两只天鹅。它们一起在芦苇上打盹，看起来像在发光。”",
+    "“我和你。”他在发给 Cecilia 的消息里这样写，并附上了这张照片。“我知道她喜欢天鹅，但我也知道她那会儿多半自己还在睡觉！”他说。",
+    "后来，Cecilia 鼓励他把这张照片投出去，参选 Smart Shot 栏目。“我决定照片的名字就用当初发给她的那句配文，因为它代表着和信任的人在一起时那种平静安宁的感觉。我希望它能让大家想起那个让自己感到安心的特别之人。”"
+  ],
+  "vocab": [
+    {
+      "word": "welder",
+      "meaning": "焊工"
+    },
+    {
+      "word": "distance",
+      "meaning": "距离"
+    },
+    {
+      "word": "save up",
+      "meaning": "攒钱"
+    },
+    {
+      "word": "exceptionally",
+      "meaning": "异常地"
+    },
+    {
+      "word": "luminous",
+      "meaning": "发光的"
+    },
+    {
+      "word": "caption",
+      "meaning": "配文"
+    },
+    {
+      "word": "submit",
+      "meaning": "提交"
+    },
+    {
+      "word": "trust",
+      "meaning": "信任"
+    }
+  ],
+  "author": "Grace Holliday",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/21/noah-forster-photographer-best-phone-picture-swans",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6742",
+  "levelScore": 27.4,
+  "levelMethod": "readen-source-cefr"
+}

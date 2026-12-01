@@ -1,0 +1,86 @@
+{
+  "id": "readen-4507",
+  "readenId": "4507",
+  "title": "DNA Rewritten Inside the Body in a First for Gene Editing",
+  "titleZh": "基因编辑首次在患者体内直接改写 DNA",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国生物技术公司 Prime Medicine 宣布，已在威尔逊病患者体内完成基因编辑，为全球首例。首批临床试验结果预计 2027 年公布。",
+  "originalSummary": "Prime Medicine says it has treated a Wilson's disease patient by editing DNA inside the body, a first for the field. The first batch of trial results is not expected until 2027.",
+  "wordCount": 395,
+  "declaredWordCount": 395,
+  "complete": true,
+  "createdAt": "2026-10-31T00:31:21.245Z",
+  "paragraphs": [
+    "Gene editing has crossed a threshold that once seemed remote: the editing now happens inside a patient, not in a laboratory dish. Prime Medicine, a US biotechnology company, said it had used its prime editing platform to rewrite DNA in the liver of a person with Wilson's disease, the first time the technique has been tried directly in a human body. The first batch of clinical trial results is expected in 2027.",
+    "Wilson's disease is an inherited disorder of copper metabolism, passed down in an autosomal recessive pattern. Patients cannot rid themselves of excess copper, which builds up in the liver, the brain and the cornea. Existing medicines ease the symptoms but do not cure the condition, and they require lifelong treatment. A liver transplant remains the only cure, and it is limited by the supply of donor organs and by the risks of major surgery.",
+    "In the global trial, the team set out to overwrite the faulty genetic instructions in liver cells, an edit performed inside the body rather than in cells removed from it and returned later. The first participant was treated in early October. Data on safety and efficacy are not expected until next year.",
+    "Prime Medicine describes its proprietary Prime Editing platform as a versatile gene-editing technology. The prime editor is designed to make the right change at the right place in the genome while minimizing unwanted alterations to DNA. The company says the approach could repair nearly every type of mutation and work across many tissues, organs and cell types.",
+    "Mohammed Asmal, the company's chief medical officer, said in a press release that the treatment had the potential to offer patients a one-time cure, ideally before irreversible damage to the liver and nervous system occurs.",
+    "The claim is still unproven. Editing DNA inside a living body raises hard questions about precision and reach: how much of the liver the edit actually touches, how long the change lasts, and whether the body tolerates the editing machinery at all. Early trial readouts will be watched closely by researchers working on other organs and other mutations.",
+    "Wilson's disease affects relatively few people, but the implications stretch further. A therapeutic approach that corrects a mutation at its source, rather than managing its consequences, could in principle be aimed at other inherited conditions. For now, that promise rests on data that will take years to arrive."
+  ],
+  "translations": [
+    "基因编辑跨过了一道曾显得遥远的门槛：编辑如今发生在患者体内，而不是实验室的培养皿里。美国生物技术公司 Prime Medicine 表示，已利用其先导编辑平台改写一名威尔逊病患者肝脏中的 DNA，这是该技术首次直接在人体内尝试。首批临床试验结果预计于 2027 年公布。",
+    "威尔逊病是一种遗传性铜代谢障碍，以常染色体隐性方式遗传。患者无法排出多余的铜，铜便沉积在肝脏、大脑和角膜。现有药物只能缓解症状，不能治愈该病，且需要终身治疗。肝移植仍是唯一的治愈手段，但受限于供体器官的供给以及大手术的风险。",
+    "在这项全球临床试验中，团队的目标是改写肝细胞中有缺陷的遗传指令。这次编辑在体内完成，而不是在取出体外、之后再回输的细胞中进行。首位参与者在 10 月初接受了治疗。安全性和有效性的数据预计要到明年才会出炉。",
+    "Prime Medicine 将其专有的先导编辑平台描述为一种多功能的基因编辑技术。先导编辑器旨在基因组中的正确位置做出正确的改动，同时尽量减少对 DNA 的不必要修改。该公司称，这一方法有望修复几乎所有类型的基因突变，并适用于多种组织、器官和细胞类型。",
+    "公司首席医疗官穆罕默德·阿斯马尔在新闻稿中表示，该疗法有潜力为患者提供一次性治愈，理想情况下是在肝脏和神经系统出现不可逆损伤之前。",
+    "这一说法目前仍未得到证实。在活体内编辑 DNA，在精确度和覆盖范围上都提出了难题：编辑究竟触及多少肝脏组织、改动能维持多久，以及人体是否耐受这套编辑工具。早期试验数据将受到研究其他器官和其他突变的科研人员的密切关注。",
+    "威尔逊病患者人数相对较少，但其影响不止于此。一种从源头纠正突变、而非控制其后果的治疗思路，原则上可以针对其他遗传病。不过眼下，这一前景仍取决于需要数年才能拿到的数据。"
+  ],
+  "vocab": [
+    {
+      "word": "irreversible",
+      "meaning": "不可逆的"
+    },
+    {
+      "word": "transplant",
+      "meaning": "移植；移植手术"
+    },
+    {
+      "word": "lifelong",
+      "meaning": "终身的"
+    },
+    {
+      "word": "inherited",
+      "meaning": "遗传的；继承的"
+    },
+    {
+      "word": "metabolism",
+      "meaning": "新陈代谢"
+    },
+    {
+      "word": "proprietary",
+      "meaning": "专有的"
+    },
+    {
+      "word": "versatile",
+      "meaning": "多功能的；用途广泛的"
+    },
+    {
+      "word": "mutation",
+      "meaning": "突变"
+    },
+    {
+      "word": "therapeutic",
+      "meaning": "治疗的；有治疗作用的"
+    },
+    {
+      "word": "efficacy",
+      "meaning": "疗效；功效"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4507",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 62.2,
+  "levelMethod": "readen-source-cefr"
+}

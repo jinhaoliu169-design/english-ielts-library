@@ -1,0 +1,86 @@
+{
+  "id": "readen-4498",
+  "readenId": "4498",
+  "title": "Ultrasound, No Scalpel: A New Brain Interface Aims to Wake Dormant Minds",
+  "titleZh": "不用手术刀：超声脑机接口尝试唤醒沉睡的意识",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "一种无需开颅、无需植入电极的超声脑机接口在深圳亮相，初步临床研究显示它有望改善部分慢性意识障碍患者的意识水平。研究者称，同一技术还可针对癫痫、抑郁症等疾病调整干预策略。",
+  "originalSummary": "A non-invasive ultrasound brain-computer interface unveiled in Shenzhen needs no surgery or implanted electrodes, and an early trial suggests it can improve consciousness in patients unresponsive for months. The same tool can be tuned for epilepsy and depression.",
+  "wordCount": 518,
+  "declaredWordCount": 518,
+  "complete": true,
+  "createdAt": "2026-10-30T00:31:12.975Z",
+  "paragraphs": [
+    "A brain-computer interface usually brings to mind surgeons, drills and wires threaded into grey matter. A research team in southern China is offering a different picture: a device that never breaks the skin, communicates with the brain through ultrasound, and is being tested as a way to rouse patients who have been unresponsive for months.",
+    "The technology was presented in Shenzhen at the Guangdong-Hong Kong-Macao Greater Bay Area International Brain-Computer Interface Industry Innovation Conference, held alongside the country's first Guangming Brain Science and Technology Week. Among the groups behind the work is the Shenzhen Institute of Advanced Technology, part of the Chinese Academy of Sciences.",
+    "The protocol itself is deliberately modest. Patients receive three sessions a week, twenty minutes at a time, for four weeks. There is no craniotomy and no electrode array; ultrasound is directed into the brain and used to nudge neural activity rather than to read it out. In the researchers' framing, the purpose is not to steer a cursor or a robotic arm but to restore circuitry that has fallen quiet.",
+    "The most striking evidence so far comes from a preliminary clinical study run with Kunming Medical University. Of 24 patients with chronic disorders of consciousness, the condition once widely described as a vegetative state, 13 showed clear improvement in conscious behaviour. One had been in a coma for three months after a cerebral haemorrhage; after thirty days of ultrasound treatment the patient regained awareness and later could hold a conversation, eat unaided and walk with assistance.",
+    "Those results support a broader argument: that a brain-computer interface may matter more for what it writes into the brain than for what it reads out. By delivering precisely timed modulation, ultrasound may engage the brain's own plasticity, its capacity to rewire itself, and rebuild pathways that injury or illness has damaged or silenced. The approach has already been applied in intervention studies for epilepsy and depression.",
+    "Different disorders call for different settings, and the team describes the technique as customizable. In epilepsy, where a patch of cortex fires in uncontrolled high-frequency bursts, the analogy is a circuit stuck in a short; ultrasound is used to calm the over-excited region. In depression, the fault lies in an unbalanced emotional regulation loop, which the same tool can adjust. For disorders of consciousness, the damage sits in the links between the thalamus and the cortex, leaving the wider network silent; repeated gentle sessions are meant to coax those connections back into communication, and with them the patient's hold on the body.",
+    "Brain-computer interfaces are generally sorted into three families: invasive, semi-invasive and non-invasive. The ultrasound method belongs to the last and marks a new route within it, one that sidesteps the surgical risks of implanted arrays while still reaching structures well below the skull. For now the work remains early-stage: small cohorts, preliminary findings, and open questions about how long any recovered awareness lasts. But the direction is clear. If ultrasound can become a reliable way to speak to the brain from outside the skull, the most valuable conversation it enables may be the one a patient resumes with the world."
+  ],
+  "translations": [
+    "提起脑机接口，人们脑海里浮现的往往是外科医生、颅骨钻和穿入灰质的导线。而中国南方的一支研究团队给出了另一幅图景：一台从不破皮的设备，用超声波与大脑对话，正被尝试用于唤醒那些已数月没有反应的患者。",
+    "这项技术在深圳举行的粤港澳大湾区国际脑机接口产业创新大会上亮相，会议与国内首个光明大脑科技周同期举办。参与研发的团队之一是中国科学院深圳先进技术研究院。",
+    "干预方案本身刻意保持克制：患者每周接受三次治疗，每次二十分钟，连续四周。整个过程不需要开颅，也没有电极阵列；超声波被导入大脑，用来轻微推动神经活动，而不是把信号读出来。在研究者的表述里，目的不是操控光标或机械臂，而是修复那些已经沉寂下去的神经回路。",
+    "目前最引人注目的证据来自与昆明医科大学合作的一项初步临床研究。24 名慢性意识障碍患者中，有 13 人出现了明确的意识行为改善——这种状态过去常被称作“植物人”。其中一位患者在脑出血后昏迷了三个月，接受三十天超声治疗后恢复了意识，此后能够对话、自主进食，并能在辅助下行走。",
+    "这些结果支撑着一个更宏观的判断：脑机接口向大脑写入什么，或许比它从大脑读出什么更重要。通过给出时间精准的调控，超声波有可能调动大脑自身的可塑性，也就是重新布线自身的能力，并重建因损伤或疾病而受损、沉寂的通路。该方法此前已在癫痫和抑郁症的干预研究中得到应用。",
+    "不同的疾病需要不同的参数，团队称这项技术可以“定制”。在癫痫中，某片脑区以不受控的高频爆发异常放电，好比电路持续短路，超声波被用来平复这片过度兴奋的区域。在抑郁症中，问题出在情绪调控环路失衡，同一套工具可以对其加以调节。而在意识障碍中，损伤位于丘脑与大脑皮层之间的连接，整个网络因此陷入沉寂；反复而温和的干预，意在让这些连接重新开始通信，也让患者重新找回对身体的控制。",
+    "脑机接口通常被分为侵入式、半侵入式和非侵入式三类。超声方法属于最后一类，并在其中开辟出一条新路径：它避开了植入阵列带来的手术风险，同时仍能触及颅骨深处的结构。眼下这项工作仍处早期：样本量小、结论初步，恢复的意识能维持多久也还是未知数。但方向已经清楚。如果超声波能成为一种可靠的方式，从颅骨之外与大脑交谈，那么它所带来的最有价值的一场对话，也许是患者与世界重新开始的那一场。"
+  ],
+  "vocab": [
+    {
+      "word": "rouse",
+      "meaning": "唤醒；使活跃起来"
+    },
+    {
+      "word": "unresponsive",
+      "meaning": "无反应的；无应答的"
+    },
+    {
+      "word": "protocol",
+      "meaning": "方案；规程"
+    },
+    {
+      "word": "craniotomy",
+      "meaning": "开颅术"
+    },
+    {
+      "word": "modulation",
+      "meaning": "调控；调制"
+    },
+    {
+      "word": "plasticity",
+      "meaning": "可塑性"
+    },
+    {
+      "word": "customizable",
+      "meaning": "可定制的；可按需调整的"
+    },
+    {
+      "word": "coax",
+      "meaning": "诱导；耐心地引导"
+    },
+    {
+      "word": "sidestep",
+      "meaning": "避开；回避"
+    },
+    {
+      "word": "cohort",
+      "meaning": "一批受试者；队列"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4498",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 73.1,
+  "levelMethod": "readen-source-cefr"
+}

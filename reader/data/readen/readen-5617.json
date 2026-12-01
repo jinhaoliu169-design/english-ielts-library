@@ -1,0 +1,84 @@
+{
+  "id": "readen-5617",
+  "readenId": "5617",
+  "title": "Mercedes Is Dropping Level 3, Because Asking a Driver to Stay Ready Is the Hard Part",
+  "titleZh": "奔驰把 L3 撤了：它让车开车，却让人盯着",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "奔驰 CTO 布尔策承认 L3 推进过早：Drive Pilot 限速 64km/h、仅限特定路段，实用性有限。奔驰改为优先做更完整的 L2（MB.DRIVE ASSIST PRO），并计划跳过 L3 直接攻 L4，后者预计 2030 年后量产。",
+  "originalSummary": "Drive Pilot topped out at 64 km/h and only on approved roads. Mercedes now sells a broader Level 2 suite and aims straight at Level 4 after 2030.",
+  "wordCount": 326,
+  "declaredWordCount": 326,
+  "complete": true,
+  "createdAt": "2026-11-07T10:31:46.806Z",
+  "paragraphs": [
+    "Mercedes-Benz was among the first carmakers to put a Level 3 automated driving system on sale in the United States. Its newest S-Class in that market does not have one — and the company's chief technology officer says that is the lesson.",
+    "“Sometimes launching technology too early means you then have to go back and research what customers actually need,” Jörg Burzer said at a media roundtable, according to Road & Track. The original system was practical only in a narrow sense, he argued, so the priority now is a more complete Level 2 suite, with Level 4 as the eventual target and Level 3 skipped.",
+    "Drive Pilot, approved for US use in 2023, was the first such system to let a driver stop watching the road under defined conditions. Its ceiling was 64 km/h, which confined it largely to traffic jams, and it worked only on approved stretches of road. That is a real capability and a poor fit for most motorway driving.",
+    "The replacement is a Level 2 system called MB.DRIVE ASSIST PRO, which Mercedes says handles more of a journey from start to finish: lane changes, junctions, turns, and recognising traffic lights, on highways and in cities. The new S-Class carries up to 27 sensors to support it. Drivers still have to watch the road and be ready to take over.",
+    "Whether that is genuinely more useful, or simply easier to sell, is a fair question — but the industry logic is sound. Level 3 sits in an awkward middle: the car does the work, yet the driver must stay available to intervene, which is a hard state to ask a human to hold for long. Level 2 is honest about the division of labour; Level 4 removes the driver entirely.",
+    "Burzer expects Level 4 in production after 2030, rolled out gradually rather than everywhere at once. The gap between the first Level 3 approval and that date will be roughly a decade, which says something about how much harder the last step is than the announcement."
+  ],
+  "translations": [
+    "奔驰是最早在美国销售 L3 级自动驾驶系统的车企之一，但它在美国市场最新的 S 级上已经没有这项配置——公司首席技术官说，这就是教训。",
+    "「有时候技术推出得太早，反而意味着你得回头去研究客户到底需要什么。」约尔格·布尔策在一场媒体圆桌会议上说。他认为原系统只在很窄的意义上实用，所以现在的优先级是更完整的 L2 方案，最终目标是 L4，而 L3 被跳过。",
+    "2023 年在美国获批的 Drive Pilot，是首个允许驾驶员在特定条件下不必注视道路的系统。它的上限是 64 公里/小时，基本只能用于拥堵路段，而且只在获批路段可用。这确实是一项真实能力，但对大多数高速公路驾驶来说并不合用。",
+    "接替它的是名为 MB.DRIVE ASSIST PRO 的 L2 系统。奔驰称它能承担更多全程驾驶操作：变道、通过路口、转弯，以及识别交通信号灯，高速公路和城市道路都能用。新款 S 级最多配备 27 个传感器来支撑这些功能。驾驶员仍需注视路况并随时准备接管。",
+    "这套系统是否真的更有用，还是只是更好卖，是个合理的问题——但行业逻辑是成立的。L3 处在一个尴尬的中间地带：车在干活，人却必须随时待命准备干预，而这种状态很难让人长时间保持。L2 对分工是诚实的；L4 则干脆把驾驶员拿掉。",
+    "布尔策预计 L4 要到 2030 年之后才会量产，并且会逐步推广而非一次性铺开。从首个 L3 获批到那个时间点，中间大约隔了十年——这多少说明了最后一步比发布会难多少。"
+  ],
+  "vocab": [
+    {
+      "word": "level 3",
+      "meaning": "L3 级（自动驾驶）"
+    },
+    {
+      "word": "ceiling",
+      "meaning": "上限"
+    },
+    {
+      "word": "confine",
+      "meaning": "局限于"
+    },
+    {
+      "word": "suite",
+      "meaning": "套件；组合"
+    },
+    {
+      "word": "junction",
+      "meaning": "路口；交汇处"
+    },
+    {
+      "word": "intervene",
+      "meaning": "介入；接管"
+    },
+    {
+      "word": "roll out",
+      "meaning": "逐步推广"
+    },
+    {
+      "word": "division of labour",
+      "meaning": "分工"
+    },
+    {
+      "word": "eventual",
+      "meaning": "最终的"
+    },
+    {
+      "word": "take over",
+      "meaning": "接管"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5617",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 41.4,
+  "levelMethod": "readen-source-cefr"
+}

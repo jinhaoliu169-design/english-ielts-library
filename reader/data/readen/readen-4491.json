@@ -1,0 +1,86 @@
+{
+  "id": "readen-4491",
+  "readenId": "4491",
+  "title": "AI's Power Boom Could Erase Fifteen Years of US Climate Progress",
+  "titleZh": "AI 用电潮或令美国电网十五年减排努力付诸东流",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "塞拉俱乐部内部测算显示，为 AI 数据中心配套建设的燃气电厂可能让美国电力行业 2030 年碳排放较 2025 年高出约 42%，抹去过去十五年的减排成果。",
+  "originalSummary": "An internal Sierra Club analysis estimates that gas plants built to feed AI data centers could push US power-sector carbon emissions about 42% above the 2025 level by 2030, wiping out fifteen years of decline.",
+  "wordCount": 436,
+  "declaredWordCount": 436,
+  "complete": true,
+  "createdAt": "2026-10-29T00:31:41.730Z",
+  "paragraphs": [
+    "The race to build power plants for artificial-intelligence data centers is on track to undo fifteen years of climate progress in the electricity sector of the United States. The forecast, if it holds, would reverse a long decline in emissions from electricity generation. An internal analysis by the Sierra Club estimates that the country's power-sector carbon dioxide emissions will reach 2.1 billion tonnes in 2030 once planned AI projects are counted, which is 618 million tonnes, or roughly 42%, above the 2025 level.",
+    "The figure is a sharp revision for analysts who have watched the buildout gather speed. Jeremy Fisher, the Sierra Club's chief climate and energy adviser, said a forecast prepared only eighteen months earlier would have put the scale of construction, and its emissions impact, at a quarter to half of what is now expected. In effect, the outlook has grown roughly two- to four-fold in a year and a half.",
+    "Much of the new capacity will run on natural gas. Faced with vast demand from data centers, many developers are turning to gas-fired plants, drawing power from the public grid while also building generation of their own. The group expects most of the added emissions by 2030 to come from facilities that are not connected to the grid at all, because technology companies often prefer to build their own supply rather than wait through long interconnection queues. Fisher puts that off-grid share above 460 million tonnes, about as much as Mexico emits in a year.",
+    "Even the grid-connected portion is substantial. New generating units that do connect to the public network would lift emissions 10% above the 2030 baseline on their own, an increase of 154 million tonnes, before any self-supplied capacity is added.",
+    "Helen Kou, an analyst at BloombergNEF, said emissions are likely to run above this year's pace if new facilities lean heavily on gas. How far they climb is hard to pin down: forecasts for the sector diverge so widely that the span between the highest and lowest estimates covers more electricity than California and Florida consume combined.",
+    "The Sierra Club's numbers combine public filings with buildout projections from other organizations, including the Environmental Integrity Project's tally of the plants planned through 2030 and their expected emissions. A separate analysis by Earthjustice and the Better Data Center Project found that as much as 80% of the energy such facilities need could come from natural gas.",
+    "That dependence carries costs beyond the carbon ledger. On-site plants add local air pollution as well as greenhouse gases, and they are hardening resistance to data-center construction in communities around the country. The friction is likely to sharpen as the technology industry's appetite for electricity keeps rising."
+  ],
+  "translations": [
+    "为人工智能数据中心建设发电厂的热潮，正朝着抹去美国电力行业十五年减排成果的方向推进。若这一预测成真，发电环节长期下行的排放趋势将被扭转。塞拉俱乐部的一份内部测算估计，如果把规划中的 AI 项目计算在内，美国电力行业 2030 年的二氧化碳排放量将达到 21 亿吨，比 2025 年高出 6.18 亿吨，增幅约 42%。",
+    "对一路看着这轮建设提速的分析人士来说，这个数字是一次大幅上修。塞拉俱乐部气候与能源首席顾问杰里米·费舍尔表示，如果只在一年半前做预测，对建设规模及其排放影响的估计可能只有现在的四分之一到一半。换句话说，一年半之间，预期规模大约变成了一年半前的两到四倍。",
+    "新增装机大部分将以天然气为燃料。面对数据中心的巨大用电需求，许多开发商转向燃气电厂，既从公共电网取电，也自建发电设施。该组织预计，到 2030 年大部分新增排放将来自完全没有接入电网的设施，因为科技公司往往宁愿自建电源，也不愿在漫长的并网队列中等待。费舍尔估计，这部分离网排放将超过 4.6 亿吨，大致相当于墨西哥一年的排放量。",
+    "即便是接入电网的那一部分也相当可观。仅这些新接入公共电网的发电机组，就会使 2030 年基准情景下的排放量提高 10%，即增加 1.54 亿吨，而这还没有算上任何自建供电设施。",
+    "彭博新能源财经分析师海伦·寇表示，如果新设施大量依赖天然气，排放量很可能高于今年的水平。至于会高出多少，很难确定：该行业的预测分歧如此之大，以至于最高与最低估算之间的跨度所对应的电量，超过了加利福尼亚州和佛罗里达州的用电总和。",
+    "塞拉俱乐部的数字综合了公开申报文件与其他机构的建设预测，其中包括环境保全项目对 2030 年前计划建设的电厂数量及其预期排放的统计。环保组织 Earthjustice 与 Better Data Center Project 所做的另一份分析发现，这类设施所需能源中可能有高达 80% 来自天然气。",
+    "这种依赖带来的代价不止于碳账本。自备电厂在排放温室气体的同时也加重了当地空气污染，并正在加深各地社区对数据中心建设的抵触。随着科技行业对电力的需求持续上升，这种摩擦很可能进一步加剧。"
+  ],
+  "vocab": [
+    {
+      "word": "on track",
+      "meaning": "在正轨上；有望"
+    },
+    {
+      "word": "undo",
+      "meaning": "抵消；使前功尽弃"
+    },
+    {
+      "word": "buildout",
+      "meaning": "大规模建设；扩建"
+    },
+    {
+      "word": "interconnection",
+      "meaning": "并网；互联"
+    },
+    {
+      "word": "off-grid",
+      "meaning": "离网的；未接入电网的"
+    },
+    {
+      "word": "baseline",
+      "meaning": "基准线；基线"
+    },
+    {
+      "word": "lean heavily on",
+      "meaning": "倚重；依赖"
+    },
+    {
+      "word": "diverge",
+      "meaning": "出现分歧；相去甚远"
+    },
+    {
+      "word": "span",
+      "meaning": "跨度；区间"
+    },
+    {
+      "word": "tally",
+      "meaning": "统计；计数"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/4491",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 50.9,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "readen-130",
+  "readenId": "130",
+  "title": "A Chip Behind the Retina Lets a Stargardt's Patient Read Again",
+  "titleZh": "视网膜后的一枚芯片，让斯塔加特病患者重获阅读能力",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "Science Corporation 已将 PRIMA 芯片植入首位斯塔加特病患者体内，患者从看见单个字母进步到读出单词。这家由 Neuralink 前总裁马克斯·霍达克掌舵的公司认为，恢复视力是脑机接口走向市场最快的路径。",
+  "originalSummary": "Science Corporation has implanted its PRIMA chip in the first Stargardt's patient, who went from seeing one letter to reading words. The company, led by ex-Neuralink president Max Hodak, sees restored sight as the fastest route to market for brain-computer interfaces.",
+  "wordCount": 677,
+  "declaredWordCount": 677,
+  "complete": true,
+  "createdAt": "2026-10-14T00:30:48.191Z",
+  "paragraphs": [
+    "Science Corporation has placed its experimental vision chip in the eye of the first patient with Stargardt disease to receive one, and the result it is highlighting is modest but striking: after a single rehabilitation session the patient could see a letter, and by the second could read words. Max Hodak, the company's chief executive and a former president and co-founder of Neuralink, announced the implant on stage at TechCrunch Disrupt as part of a larger push into brain-computer interfaces. The device is called PRIMA.",
+    "The surgery takes about an hour. A chip is slipped to the back of the eye, where light-sensitive cells have died, and the patient wears glasses fitted with a camera that streams the outside world to it. In effect, the implant stands in for the photoreceptors that are gone. What that produces is not normal sight. Hodak likens it to looking through a drinking straw: a small patch of black-and-white vision at the center of the field, sharp and high in contrast, room enough for a few letters at a time but no substitute for color or peripheral vision.",
+    "Stargardt disease erodes the outer retina, where photoreceptors gradually die off, but the inner retina, which passes visual signals toward the brain, can survive. Patients develop a blind spot at the center of their vision that widens over time. Roughly 150,000 people worldwide have lost their sight to the condition, and there is no cure. That anatomy is what makes the repair conceivable. Hodak argues that the retina belongs to the central nervous system and that, to the brain, vision is simply electrical potential traveling along the optic nerve, nothing more. Get the nerve to send the right signals and sight can be rebuilt. By that reasoning, cochlear implants, retinal prosthetics and motor prosthetics are all brain-computer interfaces, not merely tools for steering a cursor.",
+    "Europe has already cleared PRIMA for commercial use in people blinded by geographic atrophy, a late stage of age-related macular degeneration. Science Corporation believes the same hardware can serve a wider set of conditions, Stargardt disease among them. The first Stargardt's patient was operated on in May at the Sydney Eye Hospital in Australia; the clinical trial is still running.",
+    "The chip now in use measures 2 millimeters by 2 millimeters. Widening the field of view is the next problem, and it is largely an engineering one: a bigger implant has to follow the curvature of the eyeball, and the electrodes must get smaller if the device is to approach the resolution of a healthy eye. Hodak says the company has a clear technical path, that a next-generation device is in development and should reach human trials next year, and that within five years it hopes to come close to natural vision.",
+    "Science Corporation was founded in 2021, after Hodak left Neuralink, with plans for advanced neural engineering and brain-computer interfaces. Vision came first because the company wanted to prove the technology works and to build a business model around it. Its brain implants differ from Neuralink's in where they sit: the sensors are placed inside the skull, against the surface of the brain, rather than threaded into the tissue. The company says the approach could be used for a range of neurological conditions, including monitoring neural activity in patients with brain tumors.",
+    "The longer-term ambitions run well beyond the eye. Science Corporation has not named its first clinical target in the brain, describing it only as a neurodegenerative disease most people would recognize, and it is also studying stroke. One idea is to bridge two distant regions of the brain so that, where tissue has died, the link effectively adds a cortical area, something conventional electrodes cannot achieve. Hodak's stated endgame is to understand how the brain produces consciousness and to learn to build artificial brains. Nearer at hand, he expects brain-computer interfaces to become ordinary: the company is not designing for healthy 40-year-olds, but he thinks most people in their sixties and seventies will want one. The aim, he says, is not merely to extend lifespan but to extend healthspan."
+  ],
+  "translations": [
+    "Science Corporation 已将一枚实验性视力芯片植入首位斯塔加特病患者眼内。公司强调的效果看似有限，却足以令人震动：第一次康复训练时患者能看见单个字母，到第二次已能读出单词。公司首席执行官马克斯·霍达克在 TechCrunch Disrupt 大会舞台上公布了这一进展。他曾任 Neuralink 总裁，也是该公司的联合创始人。这枚芯片名为 PRIMA，被公司视为其脑机接口布局的一部分。",
+    "手术约需一小时。芯片被送入眼球后部感光细胞已经凋亡的位置，患者再戴上一副装有摄像头的眼镜，由摄像头把外界画面传给芯片。本质上，这枚植入物替代了失去的感光细胞。但它带来的并不是正常视觉。霍达克形容，患者的感受就像透过一根吸管看东西：视野中心只有一小块黑白画面，成像锐利、对比度高，一次能容纳几个字母，却无法替代彩色视觉与周边视野。",
+    "斯塔加特病侵蚀视网膜外层，那里的感光细胞会逐步凋亡；而负责把视觉信号传向大脑的视网膜内层有可能存活。患者的视野中心会出现暗点，并随时间不断扩大。全球约 15 万人因此失明，目前尚无根治手段。正是这样的解剖结构让修复成为可能。霍达克认为，视网膜属于中枢神经系统，而对大脑来说，视觉不过是沿视神经传递的电位，仅此而已。只要让视神经送出正确的信号，视觉就能重建。按这套逻辑，人工耳蜗、视网膜假体和运动假体都属于脑机接口，而不只是操控光标的工具。",
+    "在欧洲，PRIMA 已获批商用，用于因地图样萎缩而失明的患者——这是年龄相关性黄斑变性的晚期阶段。公司认为，同一套硬件还能覆盖更多疾病，斯塔加特病就在其中。首例斯塔加特病患者于 5 月在澳大利亚悉尼眼科医院接受手术，相关临床试验仍在进行。",
+    "目前使用的芯片尺寸为 2 毫米乘 2 毫米。扩大视野是下一个要解决的问题，而这主要是工程问题：更大的植入体必须贴合眼球的曲面，电极也得做得更小，才有可能接近健康眼睛的分辨率。霍达克说，公司已经找到清晰的技术路线，下一代产品正在研发，预计明年进入人体试验；五年之内，他们希望让视力接近天然水平。",
+    "Science Corporation 成立于 2021 年，霍达克离开 Neuralink 后创办了它，最初的计划就是研发先进的神经工程与脑机接口。公司先从视力入手，是为了验证技术可行性，并搭建可持续的商业模式。它的脑植入物与 Neuralink 的区别在于位置：传感器被放进颅骨之内、贴附于大脑表面，而不是植入脑组织深处。公司称，这一方案有望用于多种神经系统疾病，例如监测脑肿瘤患者的神经活动。",
+    "更长远的目标远超眼睛本身。Science Corporation 尚未公开其首个脑部临床适应症，只说那是一种大众耳熟能详的神经退行性疾病；公司同时也在研究脑卒中的应用。一种设想是在大脑两个相距较远的区域之间建立连接，在组织已经坏死的部位，这条通路相当于新增了一块皮层区域，而这是传统电极做不到的。霍达克所说的终极目标是弄清大脑如何产生意识，并学会打造人工构造的大脑。更近一些的目标，是让脑机接口变得寻常：公司眼下并不是为健康的 40 岁人群设计产品，但他认为人到六七十岁时大多会需要一枚。他说，他们要做的不仅是延长寿命，更是延长健康生存期。"
+  ],
+  "vocab": [
+    {
+      "word": "implant",
+      "meaning": "植入物；植入装置"
+    },
+    {
+      "word": "retina",
+      "meaning": "视网膜"
+    },
+    {
+      "word": "photoreceptors",
+      "meaning": "感光细胞"
+    },
+    {
+      "word": "geographic atrophy",
+      "meaning": "地图样萎缩"
+    },
+    {
+      "word": "optic nerve",
+      "meaning": "视神经"
+    },
+    {
+      "word": "prosthetics",
+      "meaning": "假体；修复装置"
+    },
+    {
+      "word": "curvature",
+      "meaning": "曲率；弯曲程度"
+    },
+    {
+      "word": "electrodes",
+      "meaning": "电极"
+    },
+    {
+      "word": "neurodegenerative",
+      "meaning": "神经退行性的"
+    },
+    {
+      "word": "healthspan",
+      "meaning": "健康寿命"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/130",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 67.1,
+  "levelMethod": "readen-source-cefr"
+}

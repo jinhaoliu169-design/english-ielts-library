@@ -1,0 +1,32 @@
+{
+  "id": "readen-5116",
+  "readenId": "5116",
+  "title": "Listener Questions on AI Bias, Money Supply, and Chicken Frenzies",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "其他",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "本期节目回答听众关于AI面试官偏见、M2货币供应量以及超市烤鸡抢购热潮的问题，涉及科技、经济和社会现象。",
+  "originalSummary": "本期节目回答听众关于AI面试官偏见、M2货币供应量以及超市烤鸡抢购热潮的问题，涉及科技、经济和社会现象。",
+  "wordCount": 42,
+  "declaredWordCount": 42,
+  "complete": true,
+  "createdAt": "2026-02-24T04:00:00.000Z",
+  "paragraphs": [
+    "You asked, we answered.",
+    "On today’s show, we tackle questions from our dear listeners on whether AI interviewers are biased, what the heck M2 money supply is, and what’s up with the frenzied mobs fighting for rotisserie chickens at the grocery store."
+  ],
+  "translations": [],
+  "vocab": [],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5116",
+  "levelScore": 22.5,
+  "levelMethod": "readen-source-cefr"
+}

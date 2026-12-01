@@ -1,0 +1,108 @@
+{
+  "id": "readen-6637",
+  "readenId": "6637",
+  "title": "A convincing vegan meat alternative needs both taste and texture – here’s how food scientists manufacture them",
+  "titleZh": "一款以假乱真的纯素肉类替代品，需要兼顾味道与口感——食品科学家是如何制造它们的",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "The Conversation",
+  "reference": "The Conversation",
+  "sourceUrl": "https://theconversation.com/a-convincing-vegan-meat-alternative-needs-both-taste-and-texture-heres-how-food-scientists-manufacture-them-296038",
+  "sourceHome": "https://theconversation.com/",
+  "summary": "从 Tofurky 到 Impossible Burger，科学家运用多种制造和加工技术，把植物蛋白变成肉类替代品。",
+  "originalSummary": "From Tofurky to Impossible Burgers, scientists use a range of manufacturing and processing techniques to turn plant-based proteins into meat alternatives.",
+  "wordCount": 863,
+  "declaredWordCount": 887,
+  "complete": true,
+  "createdAt": "2026-11-18T19:31:51.000Z",
+  "paragraphs": [
+    "This Thanksgiving, you may sit down to a table laden with mashed potatoes, cranberry sauce, vegetables and a golden-brown turkey. And, if you have any vegetarians or vegans in your family, you may even see a plant-based meat alternative. But how do food scientists make something taste and look similar to turkey entirely from plants?",
+    "Plant-based meat alternatives have become an increasingly prominent part of the food industry, driven partly by concerns about the sustainability of conventional meat production and the search for additional protein sources. One life-cycle assessment found that plant-based patties had a 77% lower climate impact than the Brazilian beef patties examined, although the results varied depending on the production systems and environmental measures considered.",
+    "But making a convincing meat alternative is not as simple as replacing animal protein with plant protein. How do you turn ingredients from peas, soybeans or wheat into something that looks, tastes and feels like meat?",
+    "When people think about protein, foods such as chicken, beef, eggs and milk often come to mind. However, plants are also important sources of protein. Soybeans, peas, wheat, lentils and other legumes contain proteins that can be extracted and used in food products.",
+    "Soy and pea proteins are widely used in plant-based meat alternatives. Wheat protein, or gluten, can also contribute to their structure and chewy texture. Researchers are also exploring other sources, including fava beans and mung beans, to expand the range of ingredients available.",
+    "But plant proteins behave differently. Some absorb more water, while others bind fat or form structures that hold ingredients together. These properties influence how a food feels when you bite into it. Choosing a protein therefore involves understanding how it behaves during processing, not just its nutritional value.",
+    "Think about biting into a piece of roasted turkey breast. Its texture comes from the arrangement of muscle fibers, along with connective tissue, water and fat. Together, these components create firmness, juiciness and the chewing experience you associate with meat.",
+    "Plant proteins have structures that are different from animal muscle proteins. Mixing pea or soy protein with water does not automatically create meatlike fibers. Food scientists use processing methods that organize these proteins into structures that more closely resemble muscle.",
+    "Flavor matters, too. Fat adds juiciness and carries flavor compounds, while heating creates familiar roasted and savory aromas. A convincing meat alternative must bring together the right ingredients and processing conditions to reproduce these qualities.",
+    "One widely used method is extrusion. Protein-rich ingredients are mixed with water and pushed through a machine that applies heat and pressure while mixing the material. These forces unfold the proteins and help them interact.",
+    "As the mixture cools, the proteins form aligned, fibrous structures that resemble some features of meat. High-moisture extrusion uses more water during processing, which produces fibrous products with a more meatlike texture.",
+    "The final structure depends on factors such as the protein source, moisture content, temperature and processing conditions. These factors influence how proteins interact and form the fibrous structures found in plant-based meat alternatives.",
+    "Manufacturers can also add fats, starches, flavorings and other ingredients to improve the eating experience. Small changes in formulation or processing can make a considerable difference, affecting whether a product is firmer, softer, chewier or better at retaining moisture.",
+    "Another emerging approach is 3D food printing. Like a conventional 3D printer, a food printer builds an object layer by layer, depositing edible materials according to a digital design.",
+    "Our research explores protein-based food inks: mixtures designed to flow through a printer nozzle and hold their shape once deposited. Developing the right formulation is challenging because the material must be fluid enough to print but still firm enough to retain its shape. Researchers are applying similar principles to explore printing plant-based meat alternatives.",
+    "Instead of relying only on conventional manufacturing methods, 3D printing could allow researchers to control how different ingredients are arranged. For example, you could potentially deposit protein-rich materials and fat-containing ingredients in specific patterns to create different structures and textures.",
+    "Recent research on the 3D-printing of plant-protein-based meat analogs highlights how the formulation of the food ink and printing conditions influence how accurately a product can be printed and whether it holds its shape. However, a printed product that looks like meat must still deliver the expected texture, flavor and eating experience.",
+    "Plant-based meat alternatives are not necessarily intended to replace traditional meat. They offer consumers additional choices, but making them appealing, affordable and consistent remains a challenge. Scientists continue to study how proteins, ingredients and processing work together to create the textures and flavors people enjoy.",
+    "The next time you see a plant-based burger or turkey alternative, remember that making it involves much more than replacing animal protein with plant protein. Technologies such as extrusion and 3D food printing are helping scientists explore new ways to turn plant ingredients into meatlike foods.",
+    "Rohit Singh is affiliated with West Virginia University.",
+    "Jacek Jaczynski receives funding from USDA and is affiliated with West Virginia University.",
+    "Veera Vijay Basamshetty does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+  ],
+  "translations": [
+    "这个感恩节，你或许会坐到一张摆满土豆泥、蔓越莓酱、蔬菜和一只金褐色火鸡的餐桌旁。如果你家里有素食者或纯素食者，你甚至可能看到一款植物基肉类替代品。但食品科学家究竟如何完全用植物做出在味道和外观上都类似火鸡的东西？",
+    "植物基肉类替代品在食品行业中日益占据重要地位，部分原因在于人们对传统肉类生产可持续性的担忧，以及寻找更多蛋白质来源的需求。一项生命周期评估发现，植物基肉饼的气候影响比所研究的巴西牛肉饼低77%，不过结果会因所考虑的生产体系和环境指标而有所不同。",
+    "但要做出一款以假乱真的肉类替代品，并不只是把动物蛋白换成植物蛋白那么简单。你如何把豌豆、大豆或小麦原料变成看起来、尝起来、吃起来都像肉的东西？",
+    "提到蛋白质，人们常想到鸡肉、牛肉、鸡蛋和牛奶等食物。然而，植物也是重要的蛋白质来源。大豆、豌豆、小麦、扁豆和其他豆类所含的蛋白质可以被提取出来，用于食品加工。",
+    "大豆蛋白和豌豆蛋白被广泛用于植物基肉类替代品。小麦蛋白（即面筋）也有助于形成其结构和耐嚼的口感。研究人员还在探索其他来源，包括蚕豆和绿豆，以扩大可用的原料范围。",
+    "但植物蛋白的特性各不相同。有些吸水更多，有些则能结合脂肪，或形成把原料黏合在一起的结构。这些特性会影响食物咬下去时的口感。因此，选择蛋白质不仅要看其营养价值，还要了解它在加工过程中的表现。",
+    "想象咬一口烤火鸡胸肉。它的口感来自肌肉纤维的排列，以及结缔组织、水分和脂肪。这些成分共同造就了紧实感、多汁感，以及你与肉类联系在一起的那种咀嚼体验。",
+    "植物蛋白的结构与动物肌肉蛋白不同。把豌豆蛋白或大豆蛋白与水混合，并不会自动形成类似肉的纤维。食品科学家采用加工方法，把这些蛋白组织成更接近肌肉的结构。",
+    "风味同样重要。脂肪带来多汁感并承载风味化合物，而加热会产生熟悉的烘烤和鲜香气息。一款以假乱真的肉类替代品必须把合适的原料与加工条件结合起来，才能重现这些特质。",
+    "一种广泛使用的方法是挤压成型（extrusion）。富含蛋白质的原料与水混合，被推过一台机器；机器在搅拌物料的同时施加热量和压力。这些作用力使蛋白质展开，并促使它们相互作用。",
+    "随着混合物冷却，蛋白质形成排列有序的纤维状结构，具备肉类的某些特征。高水分挤压在加工过程中使用更多水，能产出纤维状、口感更接近肉类的产品。",
+    "最终结构取决于蛋白质来源、含水量、温度和加工条件等因素。这些因素会影响蛋白质如何相互作用，并形成植物基肉类替代品中的纤维状结构。",
+    "生产商还可以添加脂肪、淀粉、调味料和其他成分来改善食用体验。配方或加工上的微小变化就能带来相当大的差异，影响产品是更紧实、更柔软、更耐嚼，还是更能保持水分。",
+    "另一种新兴方法是3D食品打印。与传统3D打印机一样，食品打印机按照数字设计逐层堆叠可食用材料，从而构建出物体。",
+    "我们的研究探索以蛋白质为基础的食品墨水：这种混合物要能流过打印机喷嘴，并在沉积后保持形状。开发合适的配方颇具挑战，因为材料必须足够流动以便打印，同时又必须足够坚挺以保持形状。研究人员正运用类似原理，探索打印植物基肉类替代品。",
+    "3D打印不必只依赖传统制造方法，它可以让研究人员控制不同原料的排列方式。例如，你有可能按特定图案沉积富含蛋白质的材料和含脂肪的成分，从而形成不同的结构和口感。",
+    "近期关于植物蛋白基肉类类似物3D打印的研究突出表明，食品墨水的配方和打印条件会影响产品打印的精确度以及能否保持形状。然而，一款看起来像肉的打印产品，还必须带来预期的口感、风味和食用体验。",
+    "植物基肉类替代品未必是要取代传统肉类。它们为消费者提供了更多选择，但要让其有吸引力、价格可负担且品质稳定，仍是一项挑战。科学家仍在研究蛋白质、原料和加工如何共同作用，创造出人们喜欢的口感和风味。",
+    "下次你看到植物基汉堡或火鸡替代品时，请记住：制作它远不只是把动物蛋白换成植物蛋白。挤压成型和3D食品打印等技术，正帮助科学家探索把植物原料变成类肉食品的新方法。",
+    "Rohit Singh 就职于西弗吉尼亚大学（West Virginia University）。",
+    "Jacek Jaczynski 接受美国农业部（USDA）的资助，并就职于西弗吉尼亚大学（West Virginia University）。",
+    "Veera Vijay Basamshetty 不为任何可能从本文获益的公司或组织工作、提供咨询、持有股份或接受资助，除其学术职务外，未披露其他相关隶属关系。"
+  ],
+  "vocab": [
+    {
+      "word": "extract",
+      "meaning": "提取"
+    },
+    {
+      "word": "texture",
+      "meaning": "口感"
+    },
+    {
+      "word": "absorb",
+      "meaning": "吸收"
+    },
+    {
+      "word": "nutritional",
+      "meaning": "营养的"
+    },
+    {
+      "word": "resemble",
+      "meaning": "类似"
+    },
+    {
+      "word": "unfold",
+      "meaning": "展开"
+    },
+    {
+      "word": "emerging",
+      "meaning": "新兴的"
+    },
+    {
+      "word": "consistent",
+      "meaning": "稳定的"
+    }
+  ],
+  "author": "Rohit Singh, Postdoctoral Researcher in Food Materials Science, West Virginia University",
+  "license": "CC BY-ND 4.0",
+  "sourceArticleUrl": "https://theconversation.com/a-convincing-vegan-meat-alternative-needs-both-taste-and-texture-heres-how-food-scientists-manufacture-them-296038",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6637",
+  "levelScore": 64.1,
+  "levelMethod": "readen-source-cefr"
+}

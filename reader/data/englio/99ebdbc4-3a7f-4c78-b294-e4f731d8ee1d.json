@@ -1,0 +1,29 @@
+{
+  "id": "99ebdbc4-3a7f-4c78-b294-e4f731d8ee1d",
+  "title": "NASA Targets April Launch for Artemis II Moon Mission",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "https://englio.ai/article/99ebdbc4-3a7f-4c78-b294-e4f731d8ee1d",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "美国宇航局在完成飞行准备评审后，计划最早于4月1日发射阿耳忒弥斯二号任务，将四名宇航员送往月球并返回，这将是自1972年阿波罗17号以来首次载人月球任务。",
+  "wordCount": 293,
+  "declaredWordCount": 251,
+  "complete": true,
+  "createdAt": "2026-03-19T02:21:37.803754+00:00",
+  "paragraphs": [
+    "ORLANDO — After a critical pre-flight review, NASA is targeting a launch of Artemis II as early as April 1 to send four astronauts on a 10-day mission around the moon and back.",
+    "The decision Thursday came after an in-depth flight readiness review, where managers met to discuss the mission. \"All the teams polled 'go' to launch and fly Artemis II around the moon,\" said Lori Glaze, of NASA's Exploration Systems Development Mission Directorate.",
+    "The crew — NASA astronaut Reid Wiseman, Victor Glover and Christina Koch, along with Canadian Space Agency astronaut Jeremy Hansen — were at the flight readiness review.",
+    "NASA had planned to launch the mission earlier this month, but following a successful fueling test in February, engineers discovered an issue with the rocket's helium system, which regulates the pressures in the vehicle's fuel tanks. Mission managers decided to roll the rocket back into the Vehicle Assembly Building at the Kennedy Space Center for repairs.",
+    "Technicians were able to repair the helium issue by replacing a seal. With the issue now fixed, ground teams plan to move the rocket back to its launch pad on Thursday. \"Keep in mind we still have work to go. There are still things that need to be done within the VAB and out at the pad,\" said Glaze. \"And as always, we'll always be guided by what the hardware is telling us and we will launch when we are ready.\"",
+    "Planning for an April 1 launch, the crew will enter quarantine at NASA's Johnson Space Center in Houston on March 18, and make the trip to Florida on March 27.",
+    "Artemis II has six days at the start of the month to launch: April 1-6. Once the mission does launch, it will mark the first human mission to the moon since Apollo 17 in 1972."
+  ],
+  "levelOriginal": "B2",
+  "levelScore": 21.64,
+  "levelMethod": "full-text-cefr-v1"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "readen-6021",
+  "readenId": "6021",
+  "title": "Kindness of strangers: I was stranded, dressed as a flapper, on a freezing night. Then a cheerful taxi driver pulled over",
+  "titleZh": "陌生人的善意：寒夜里我穿着 flapper 礼服被困路边，一位开朗的出租车司机停下了车",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/16/kindness-of-strangers-taxi-driver-changed-my-tyre",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "我的轮胎爆了，于是他替我换了胎。我要付钱时，他说：“别犯傻了，亲爱的。”",
+  "originalSummary": "My tyre was blown so he changed it for me. When I offered payment he said, ‘Don’t be ridiculous, love’",
+  "wordCount": 316,
+  "declaredWordCount": 336,
+  "complete": true,
+  "createdAt": "2026-11-15T14:00:19.000Z",
+  "paragraphs": [
+    "I had to fight not to lose control of the car. I was in my early 20s and driving home from a fancy dress party when bang – my tyre suddenly blew. I managed to wrestle my Toyota Corolla to a stop without crashing and sat there, heart pounding, as I wondered what to do next.",
+    "Related: The kindness of strangers: I was crying on a sofa in Ikea. Then a small gesture reminded me that love is possible",
+    "It was 1982 in Canberra; a foggy, bitterly cold night in the middle of winter. I was wearing a silly flapper dress and high heels – I’m not sure I’d even packed a jacket! I had a spare tyre in the back but little idea how to change it. My options were to make the one-hour walk home alone or wait to see if another car passed and could offer me a ride. For 30 minutes I sat in the driver’s seat helplessly, unsure what to do.",
+    "The roads in Canberra were always empty at that hour. There was nothing in the way of public transport and taxis were rarer than hen’s teeth – New York City this was not! So it felt heaven sent when I eventually saw a taxi approach, light on to signal it was available.",
+    "I flagged the taxi down and asked for a ride home, explaining that I’d call a tow truck and come back for my car in the morning. He had another idea – and offered to change my tyre for me.",
+    "So in the middle of a freezing winter’s night, this cheerful, older taxi driver hopped out to change my tyre. He waited to see me drive off safely before leaving and refused my offer of payment for helping. I believe his words were: “Don’t be ridiculous, love!”",
+    "If I ever see that taxi driver again, I’d love to give him a great big hug."
+  ],
+  "translations": [
+    "我拼命才没让车子失控。那时我二十出头，正从一场化装舞会开车回家，突然砰的一声——轮胎爆了。我好不容易才把 Toyota Corolla 控制住停下来，没撞上车，然后坐在那里，心怦怦直跳，不知接下来该怎么办。",
+    "相关报道：陌生人的善意：我在宜家的沙发上哭泣，然后一个微小的举动让我想起爱是可能的",
+    "那是 1982 年的 Canberra，隆冬时节一个起雾、冷得刺骨的夜晚。我穿着一条傻气的 flapper 裙和高跟鞋——我都不确定自己有没有带外套！后备箱里有个备胎，但我几乎不知道怎么换。我的选择要么是独自走一小时回家，要么等着看有没有别的车经过、能捎我一程。我在驾驶座上无助地坐了 30 分钟，不知所措。",
+    "那个点的 Canberra 道路总是空荡荡的。公共交通基本没有，出租车比凤毛麟角还稀少——这里可不是 New York City！所以当我终于看到一辆出租车驶来、亮着顶灯表示可以载客时，那感觉像是上天派来的。",
+    "我拦下出租车，请司机载我回家，并解释说我会叫拖车，第二天早上再来取车。他有别的想法——主动提出帮我换轮胎。",
+    "于是，在寒冬深夜，这位开朗的年长出租车司机跳下车替我换轮胎。他一直等到看着我安全驶离才离开，还拒绝了我为帮忙而给的钱。我记得他的原话是：“别犯傻了，亲爱的！”",
+    "如果还能再见到那位出租车司机，我很想给他一个大大的拥抱。"
+  ],
+  "vocab": [
+    {
+      "word": "wrestle",
+      "meaning": "奋力控制"
+    },
+    {
+      "word": "bitterly",
+      "meaning": "刺骨地"
+    },
+    {
+      "word": "helplessly",
+      "meaning": "无助地"
+    },
+    {
+      "word": "flag down",
+      "meaning": "拦下"
+    },
+    {
+      "word": "tow truck",
+      "meaning": "拖车"
+    },
+    {
+      "word": "cheerful",
+      "meaning": "开朗的"
+    },
+    {
+      "word": "refuse",
+      "meaning": "拒绝"
+    },
+    {
+      "word": "ridiculous",
+      "meaning": "荒唐的"
+    }
+  ],
+  "author": "Carole Edmunds as told to Katie Cunningham",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/16/kindness-of-strangers-taxi-driver-changed-my-tyre",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/6021",
+  "levelScore": 33.1,
+  "levelMethod": "readen-source-cefr"
+}

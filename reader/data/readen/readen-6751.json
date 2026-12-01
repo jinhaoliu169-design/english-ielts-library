@@ -1,0 +1,88 @@
+{
+  "id": "readen-6751",
+  "readenId": "6751",
+  "title": "China Is Changing What the Letters on Its Train Numbers Mean",
+  "titleZh": "火车车次前面的字母，要改意思了",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "社会",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "中国铁路实施车次编排改革：T、K 原意为「快速」「特快」，1997 年、2000 年大提速时启用，现因速度等级体系变化改用高速列车；普速列车按 160/140/120 公里划分并启用 Z、N、V 三个新字头。铁路部门解释了选字母的四点考虑，以及 Z 字头读音从「直」改为英文字母的原因。",
+  "originalSummary": "T and K used to mean fast and express. They are moving to high-speed services, and three new letters take over the slow ones.",
+  "wordCount": 385,
+  "declaredWordCount": 385,
+  "complete": true,
+  "createdAt": "2026-11-22T04:31:47.371Z",
+  "paragraphs": [
+    "China Railway has reorganised the letters at the front of its train numbers. The change has left passengers with questions, and the railway has published answers to the main ones.",
+    "The letters T and K were introduced during the big speed-ups of 1997 and 2000. They stood for “fast” and “express”, and marked the quickest passenger services of the time, running at up to 140 km/h.",
+    "That no longer describes much. China now runs trains at 350, 300, 200 to 250, 160, 140 and 120 km/h or less, so labels meaning “fast” and “express” tell a passenger nothing about where a train sits in that order. There is a second reason too: the numbers available for G-prefixed high-speed trains have run short. Moving T and K onto high-speed services adds room.",
+    "For conventional trains, the railway divided services by speed — 160, 140 and 120 km/h — and picked three unused letters for them: Z, N and V. The reasons given for those letters are more interesting than the change itself.",
+    "First, history. Z and N have been used before, so passengers will find them familiar. Second, shape: O looks like a zero, I looks like a one, and A could be confused with Gate A at a station. Z, N and V do not have that problem. Third, sound: E sounds like the number one, R like two, and W takes too many syllables to say. Z, N and V are easier to make out in a station announcement. Fourth, precision: dispatching, coordination between station and train, water supply and emergency work all need a number that can be read aloud without ambiguity.",
+    "Under the 2026 rules, Z, N and V are now spoken as English letters and correspond to 160, 140 and 120 km/h. High-speed prefixes keep their existing readings, to reduce the change passengers have to absorb.",
+    "The one reading that had to change is Z. It used to be read “zhi”, for direct express. Now the letter marks a speed class rather than a kind of service, and “zhi” no longer fits what the train is.",
+    "For passengers who do not read English, the railway points to the other channels that carry the same information: the 12306 app sends train number, seat, origin and arrival, departure time and platform; station screens show them in Chinese; on-board announcements are in Chinese; and staff are on hand to help."
+  ],
+  "translations": [
+    "中国铁路对车次前面的字母做了重新编排。这项改动让旅客生出不少疑问，铁路部门公布了主要问题的解答。",
+    "T 与 K 是在 1997 年与 2000 年两次大提速中启用的，意思是「快速」与「特快」，代表当时最快的旅客列车，最高时速 140 公里。",
+    "现在这已经说明不了什么。中国如今有 350、300、200 至 250、160、140 以及 120 公里以下等速度等级，所以「快速」「特快」这样的标签并不能告诉旅客这趟车排在哪一档。还有第二个原因：G 字头高速列车可用的号段已经不够了。把 T 与 K 挪给高速列车，能腾出空间。",
+    "对普速列车，铁路按速度把它们分成 160、140、120 公里三档，并挑了三个没用过的字母：Z、N、V。给出这些字母的理由，比改动本身更有意思。",
+    "第一是历史。Z 与 N 以前用过，旅客比较熟悉。第二是字形：O 和数字 0 像，I 和数字 1 像，A 又容易和车站的 A 检票口混淆；Z、N、V 没有这个问题。第三是读音：E 听起来像数字 1，R 像 2，W 的音节又太多。Z、N、V 在车站广播里更容易听清。第四是精确：调度、站车联控、上水吸污、应急保障，都需要一个能念清楚、不带歧义的车次。",
+    "按照 2026 年的规定，Z、N、V 现在按英文字母读音，分别对应 160、140、120 公里/小时。高速列车的字头沿用原有读音，以减少旅客需要适应的变化。",
+    "唯一不得不改的是 Z。它原来读「直」，指直达特快。现在这个字母标的是速度等级而不是列车种类，「直」已经和它代表的东西对不上了。",
+    "对不懂英语的旅客，铁路指向了其他同样承载这些信息的渠道：12306 会推送车次、座位号、始发与到达站、开车时间与检票口；车站电子屏用中文显示；车上广播用中文；现场也有工作人员提供帮助。"
+  ],
+  "vocab": [
+    {
+      "word": "train number",
+      "meaning": "车次"
+    },
+    {
+      "word": "prefix",
+      "meaning": "字头；前缀"
+    },
+    {
+      "word": "speed-up",
+      "meaning": "提速"
+    },
+    {
+      "word": "express",
+      "meaning": "特快"
+    },
+    {
+      "word": "conventional",
+      "meaning": "普速的"
+    },
+    {
+      "word": "syllable",
+      "meaning": "音节"
+    },
+    {
+      "word": "ambiguous",
+      "meaning": "有歧义的"
+    },
+    {
+      "word": "dispatch",
+      "meaning": "调度"
+    },
+    {
+      "word": "announcement",
+      "meaning": "广播"
+    },
+    {
+      "word": "legible",
+      "meaning": "易于辨认的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6751",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 21.4,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "readen-6721",
+  "readenId": "6721",
+  "title": "The IEA Says Data Centres Will Double Their Power Use by 2030",
+  "titleZh": "国际能源署：到 2030 年数据中心用电量将翻倍",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "环境",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "国际能源署预计到 2030 年全球数据中心年耗电约达 1 万亿千瓦时、较现在翻倍，电网负担加重可能推迟部分新建项目。部分地区排队等接入电网的数据中心用电需求已超过当地最高负荷；到 2035 年最高负荷将增长 40%–50%，需新建 2600 万公里输电线路。",
+  "originalSummary": "Around 1,000 TWh a year by 2030. In some regions, projects queued for a grid connection already exceed local peak demand.",
+  "wordCount": 363,
+  "declaredWordCount": 363,
+  "complete": true,
+  "createdAt": "2026-11-20T10:32:41.129Z",
+  "paragraphs": [
+    "The International Energy Agency expects the world's data centres to use about twice as much electricity by 2030 as they do now — roughly 1,000 terawatt hours a year — and warns that the strain on power grids could delay some new projects.",
+    "The forecast rests on what the agency calls its stated policies scenario, which counts measures governments have announced as well as those already law. On top of insufficient grid capacity, it names tight supply chains and opposition from local residents as things that could slow construction.",
+    "The queue is already visible. Texas, Virginia, Finland and the United Kingdom all have large numbers of projects waiting to be built. In some areas, the combined demand of data centres waiting for a grid connection is larger than the highest load the local network has ever had to carry.",
+    "Without upgrades, the agency says, networks become more congested and supply becomes less reliable. New projects may wait longer to connect, and generators may be forced to cut output when the grid cannot take what they produce.",
+    "The numbers for the grid itself are large. Peak demand is expected to rise 40% to 50% by 2035. Meeting that under the stated policies scenario would mean building 26 million kilometres of new transmission line and replacing or refurbishing about 16 million kilometres of existing line — while supplies of copper, cable and transformers are already tight.",
+    "Counting only policies now in force, the agency expects global grid investment to rise 75% over the next decade, making networks one of the largest investment themes in energy. Renewable generation is expected to grow 85% more in the next ten years than in the last, with solar becoming the world's largest source of electricity in the late 2030s.",
+    "The wider trend is electrification. Electricity's share of final energy consumption should rise from 23% to almost 30% by 2035. The agency argues that the energy crisis of 2026 may push countries to electrify faster and depend less on imported oil and gas — which lowers one risk and raises another, since it means relying on a grid that works.",
+    "Fatih Birol, the agency's executive director, made the point that the pressure of the moment should not hide the choices that will decide energy security for decades."
+  ],
+  "translations": [
+    "国际能源署预计，到 2030 年全球数据中心的用电量将约为现在的两倍——每年约 1 万亿千瓦时——并警告电网承受的压力可能推迟部分新建项目。",
+    "这一预测基于该机构所称的「既定政策情景」，其中既算上已经立法的措施，也算上各国已宣布的政策。除电网容量不足之外，它还点出供应链紧张与当地居民反对，都可能拖慢建设。",
+    "排队的项目已经看得见。得克萨斯、弗吉尼亚、芬兰与英国都有大量项目等待建设。在一些地区，等着接入电网的数据中心，其用电需求总和已经超过当地电网历史上承担过的最高负荷。",
+    "该机构说，如果不升级电网，网络会更拥堵，供电也更不可靠。新项目接入要等更久；当电网吃不下时，发电企业可能被迫削减出力。",
+    "电网本身的数字很大。到 2035 年，最高用电负荷预计增长 40% 至 50%。在既定政策情景下，这意味着新建 2600 万公里输电线路，并更换或翻新约 1600 万公里既有线路——而铜、线缆与变压器的供应本已紧张。",
+    "只算现行政策，该机构预计未来十年全球电网投资将增长 75%，使电网成为能源领域最大的投资主题之一。可再生能源发电量在未来十年的增量，预计比过去十年高 85%；到 2030 年代后期，太阳能将成为全球最大的电力来源。",
+    "更大的趋势是电气化。到 2035 年，电力在终端能源消费中的占比应从 23% 升到接近 30%。该机构认为，2026 年的能源危机可能促使各国加快电气化、减少对进口石油与天然气的依赖——这降低了一种风险，又抬高了另一种，因为它意味着依赖一张必须始终运转的电网。",
+    "该机构署长法提赫·比罗尔指出，当下的压力不该掩盖那些将决定未来几十年能源安全的选择。"
+  ],
+  "vocab": [
+    {
+      "word": "grid",
+      "meaning": "电网"
+    },
+    {
+      "word": "terawatt hour",
+      "meaning": "太瓦时"
+    },
+    {
+      "word": "scenario",
+      "meaning": "情景"
+    },
+    {
+      "word": "capacity",
+      "meaning": "容量"
+    },
+    {
+      "word": "peak demand",
+      "meaning": "最高负荷"
+    },
+    {
+      "word": "transmission line",
+      "meaning": "输电线路"
+    },
+    {
+      "word": "refurbish",
+      "meaning": "翻新"
+    },
+    {
+      "word": "curtail",
+      "meaning": "削减（出力）"
+    },
+    {
+      "word": "electrification",
+      "meaning": "电气化"
+    },
+    {
+      "word": "renewable",
+      "meaning": "可再生的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6721",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 45.7,
+  "levelMethod": "readen-source-cefr"
+}

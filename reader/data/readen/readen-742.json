@@ -1,0 +1,84 @@
+{
+  "id": "readen-742",
+  "readenId": "742",
+  "title": "Palm-Sized Drone Hits 500 km/h to Reclaim the Guinness Speed Record",
+  "titleZh": "巴掌大无人机飙出 500 公里时速，重夺吉尼斯速度纪录",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "吉尼斯世界纪录确认，徐阳的微型四轴飞行器 PROWESS-V3 以 500.01 公里的时速刷新纪录，起飞重量不到 246 克。这是他第二次拿下这一头衔。",
+  "originalSummary": "Guinness World Records has ratified a 500.01 km/h run by Xu Yang's PROWESS-V3, a micro quadcopter weighing under 246 grams that outpaces a Formula One car. It is the second time the Chinese builder has held the title.",
+  "wordCount": 430,
+  "declaredWordCount": 430,
+  "complete": true,
+  "createdAt": "2026-10-20T10:30:34.241Z",
+  "paragraphs": [
+    "A palm-sized quadcopter built by Chinese hobbyist Xu Yang has been ratified by Guinness World Records as the fastest remote-controlled micro drone ever flown, after a timed run in which it reached 500.01 km/h. The machine, called PROWESS-V3, weighs less than 246 grams at take-off, yet it outpaces a Formula One car by a wide margin. The confirmation hands Xu the title for the second time, and it takes back a crown he had briefly lost to a younger team of builders.",
+    "The weight class is what makes the result hard to believe. In record-keeping terms, a micro drone is any multirotor whose total weight stays at or below 250 grams, so every gram spent on the structure is a gram unavailable for motors, propellers and battery. Designers therefore have to chase power efficiency and flight stability at the same time, on an airframe with almost no margin for either.",
+    "Xu first set the mark in May 2025, when the undergraduate at the Chinese University of Hong Kong (Shenzhen) flew a self-designed craft called PROWESS at 340.78 km/h. He built the machine himself while studying in the university's School of Science and Engineering. In late 2025, three 16-year-old students, inspired by that first record, refined a version of the airframe and pushed the number up to 358.36 km/h.",
+    "PROWESS-V3 reclaims the record through materials as much as through aerodynamics. Its core structure is made from carbon-fibre-reinforced nylon carrying a 30 percent fibre load, while the fuselage and tail are printed in low-density ABS through a nozzle just 0.25 mm across. The approach strips mass from parts that do not need to be heavy, leaving more of the weight budget for the components that generate thrust. Lightweight composites are routine in high-performance drones, but the savings matter far more at this scale, because the frame is a large share of everything the motors have to lift.",
+    "Preparation for the attempt was just as obsessive. Xu built a temperature-controlled insulated box that warms the battery to precisely 50 °C before launch, on the principle that a hotter cell releases stronger current and therefore more power. He also designed a launch stand fitted with cooling fans, so that the electronics inside the airframe would not overheat while the craft was still sitting on the ground.",
+    "Xu now says he will not push the design any faster for the time being. He plans to wait for the next challenger and is curious to see how far the limits of micro drones can eventually be taken, adding that he is confident 500 km/h will be difficult to surpass in the near future."
+  ],
+  "translations": [
+    "中国爱好者徐阳打造的一架巴掌大小的四轴飞行器，近日获得吉尼斯世界纪录核准，成为迄今飞得最快的遥控微型无人机——在一次计时飞行中，它的时速达到 500.01 公里。这台名为 PROWESS-V3 的飞行器起飞重量不到 246 克，速度却把 F1 赛车远远甩开。核准结果意味着徐阳第二次拿到这一头衔，也把此前被一支更年轻的团队短暂夺走的纪录收了回来。",
+    "真正让这个成绩难以想象的是重量级别。按纪录的口径，微型无人机指总重量不超过 250 克的任何多旋翼飞行器，因此花在机体结构上的每一克，都是从电机、螺旋桨和电池那里匀出来的。设计者只能同时追求动力效率与飞行稳定性，而这两项在如此轻的机架上都没有多少余地。",
+    "徐阳第一次创下纪录是在 2025 年 5 月，当时他是香港中文大学（深圳）的本科生，用自主设计的飞行器 PROWESS 飞出 340.78 公里的时速。那台机器是他在该校理工学院就读期间自己动手做的。2025 年末，三名 16 岁中学生受他首个纪录的启发，对机体做了一版改良，把数字推到 358.36 公里。",
+    "PROWESS-V3 夺回头衔，靠的不只是气动设计，还有材料。它的核心结构采用纤维含量 30% 的碳纤维增强尼龙，机身与机尾则用 0.25 毫米极细喷嘴打印的低密度 ABS。这种思路是从并不需要强度的部件里抽走重量，把有限的重量额度留给产生推力的部件。轻质复合材料在高性能无人机上并不稀奇，但在这样的尺度上省下的每一克都更值钱，因为机架占去了电机必须抬起的全部重量的很大一部分。",
+    "冲击纪录前的准备同样讲究到极致。徐阳做了一个温控保温盒，在起飞前把电池精确加热到 50 摄氏度，依据是电芯越热，能放出的电流越强，功率也就越大。他还做了一个带散热风扇的起降底座，让机舱内的电子设备在地面等待时不会过热。",
+    "徐阳表示，短期内他不打算再把 PROWESS 做得更快。他准备静候下一位挑战者，也很想看看微型无人机的极限最终能被推到哪里；他同时表示，500 公里的时速在近期内恐怕很难被超越。"
+  ],
+  "vocab": [
+    {
+      "word": "ratified",
+      "meaning": "正式核准；批准"
+    },
+    {
+      "word": "quadcopter",
+      "meaning": "四轴飞行器"
+    },
+    {
+      "word": "outpaces",
+      "meaning": "速度超过；跑赢"
+    },
+    {
+      "word": "margin",
+      "meaning": "差距；幅度"
+    },
+    {
+      "word": "airframe",
+      "meaning": "机体；机身骨架"
+    },
+    {
+      "word": "fuselage",
+      "meaning": "机身"
+    },
+    {
+      "word": "nozzle",
+      "meaning": "喷嘴"
+    },
+    {
+      "word": "obsessive",
+      "meaning": "极致的；过分讲究细节的"
+    },
+    {
+      "word": "reclaims",
+      "meaning": "夺回；重新获得"
+    },
+    {
+      "word": "thrust",
+      "meaning": "推力"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/742",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 51.3,
+  "levelMethod": "readen-source-cefr"
+}

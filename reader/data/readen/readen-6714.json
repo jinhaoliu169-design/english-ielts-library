@@ -1,0 +1,88 @@
+{
+  "id": "readen-6714",
+  "readenId": "6714",
+  "title": "A UK Court Says the Government Must Admit It Asked Apple for a Backdoor",
+  "titleZh": "英国一家法庭判了：政府得承认自己要求过苹果开后门",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "英国调查权力法庭裁定，政府必须承认曾向苹果发出「技术能力通知」，要求开放加密用户数据；法庭驳回内政部保密申请。裁决指出，政府「既不确认也不否认」的政策已被媒体披露与在华盛顿的讨论打破，此时再主张保密不切实际。",
+  "originalSummary": "The tribunal rejected the Home Office's bid to keep the order secret. Its own ruling notes that anyone paying attention already knew.",
+  "wordCount": 391,
+  "declaredWordCount": 391,
+  "complete": true,
+  "createdAt": "2026-11-20T00:32:32.522Z",
+  "paragraphs": [
+    "A British court has ruled that the government must admit it issued a secret order requiring Apple to give it access to users' encrypted data. The decision clears the way for a public fight between the Home Office and the company over privacy.",
+    "On Thursday the Investigatory Powers Tribunal rejected the Home Office's request to keep its actions secret. The government had tried to force Apple to build what critics call a backdoor, a route into user data that gets around the encryption protecting it.",
+    "The tribunal found that the Home Office had not shown that confirming the existence of a technical capability notice would damage national security. That means the legal challenge brought by Apple and by non-profit groups will be argued largely in public, which is unusual for this court. Two groups involved, Privacy International and Liberty, had already complained to the tribunal about secret orders. A legal advocate at Privacy International called the ruling a significant victory for accountability, transparency and cyber security.",
+    "The background is a sequence of notices and retreats. In July, Apple sued the government again after a second technical capability notice. A year earlier the government had withdrawn a similar demand after a dispute with the United States.",
+    "These notices are issued under the Investigatory Powers Act, which forbids anyone who receives one from admitting that it exists. A notice can compel a company to hand over access to customer data even where strong encryption protects it.",
+    "What undid the secrecy was the government's own behaviour. The tribunal noted that ministers had followed a policy of neither confirming nor denying such orders, yet news of the notice had already appeared in the press, and the government had discussed it with American officials in Washington. Taken together, the tribunal wrote, those departures from the policy meant anyone paying even slight attention to the subject already knew a notice had been served on Apple.",
+    "The tribunal was blunt about the alternative argument too: that formally confirming the order now would harm national security or hand useful information to malicious actors. By this point, it said, that claim looked unrealistic.",
+    "Caroline Wilson Palow, legal director at Privacy International, said the ruling was a major victory for transparency and effective oversight, and that governments should not treat a policy of neither confirming nor denying as an impenetrable wall."
+  ],
+  "translations": [
+    "英国一家法院裁定，政府必须承认曾发出秘密命令，要求苹果让它能够访问用户的加密数据。这项裁决为内政部与这家公司在隐私问题上的公开对峙铺平了道路。",
+    "周四，调查权力法庭驳回了内政部要求对其行动保密的申请。政府此前试图迫使苹果建立批评者所称的「后门」——一条绕过加密保护、通到用户数据的路径。",
+    "法庭认定，内政部未能证明确认一份「技术能力通知」的存在会损害国家安全。这意味着由苹果与多家非营利组织提起的法律挑战，将基本在公开场合进行——这对这个法庭来说并不常见。参与其中的 Privacy International 与 Liberty 此前已就秘密命令向该法庭申诉。Privacy International 的一位法律倡导者称，这项裁决在问责、透明度与网络安全上都是一次重大胜利。",
+    "背景是一连串的通知与退让。今年 7 月，苹果在收到第二份技术能力通知后再次起诉政府。一年前，政府曾在与美国发生争议后撤回了一项类似要求。",
+    "这类通知依据《调查权力法案》发出，该法禁止任何收到通知的人承认它存在。通知可以强制企业交出客户数据的访问权限，即使这些数据受强加密保护。",
+    "真正击穿保密的是政府自己的行为。法庭指出，部长们一直奉行对这类命令「既不确认也不否认」的政策，但该通知的消息已经出现在媒体上，政府还在华盛顿与美国官员讨论过它。法庭写道，综合起来，这些对政策的偏离意味着——任何对这个话题略有留意的人，早就知道苹果收到了一份通知。",
+    "对另一套说辞，法庭也说得直白：现在正式确认该命令会损害国家安全，或把有用的信息交给恶意行为者。法庭说，到了这个地步，这个说法已经显得不切实际。",
+    "Privacy International 法律总监卡罗琳·威尔逊·帕洛说，这项裁决是透明度与有效监督的一次重大胜利；政府不该把「既不确认也不否认」当成一堵密不透风的墙。"
+  ],
+  "vocab": [
+    {
+      "word": "tribunal",
+      "meaning": "法庭"
+    },
+    {
+      "word": "backdoor",
+      "meaning": "后门"
+    },
+    {
+      "word": "encrypted",
+      "meaning": "加密的"
+    },
+    {
+      "word": "secret",
+      "meaning": "秘密的"
+    },
+    {
+      "word": "compel",
+      "meaning": "强制"
+    },
+    {
+      "word": "withdraw",
+      "meaning": "撤回"
+    },
+    {
+      "word": "departure",
+      "meaning": "偏离"
+    },
+    {
+      "word": "acknowledge",
+      "meaning": "承认"
+    },
+    {
+      "word": "oversight",
+      "meaning": "监督"
+    },
+    {
+      "word": "national security",
+      "meaning": "国家安全"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6714",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 66,
+  "levelMethod": "readen-source-cefr"
+}

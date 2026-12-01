@@ -1,0 +1,88 @@
+{
+  "id": "readen-6739",
+  "readenId": "6739",
+  "title": "A Physics Model Found a Planet Hiding in Old Webb Telescope Data",
+  "titleZh": "一个物理模型，在旧的韦布数据里找出了一颗被漏掉的行星",
+  "level": "C1",
+  "levelZh": "C1",
+  "topic": "科技",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "美国西北大学团队开发 FLIP 方法：为望远镜建立数字孪生，模拟星光经镜面与光学组件后在探测器上的分布并做减法，把暗弱行星探测灵敏度提高 2–15 倍。用该法从韦布旧数据中分离出行星 51 Eridani b（信噪比约 6.3），此前常规方法未能识别。研究发表于《自然》。",
+  "originalSummary": "FLIP simulates how starlight moves through the telescope and subtracts it. Its authors are firm that this is physics, not machine learning.",
+  "wordCount": 528,
+  "declaredWordCount": 528,
+  "complete": true,
+  "createdAt": "2026-11-21T10:33:10.029Z",
+  "paragraphs": [
+    "A team at Northwestern University has developed a way to process images from the James Webb Space Telescope that pulled a giant planet out of data where the usual method had failed to find it. The work appeared in Nature on 4 November.",
+    "The planet, 51 Eridani b, had already been found from the ground. But the glare of its host star had kept it hidden in a set of Webb infrared observations. The new processing found it, and improves sensitivity to faint planets by a factor of two to fifteen.",
+    "The difficulty is contrast. Even a bright young giant planet can be about 100,000 times dimmer than its star. Starlight passing through the optics spreads into a bright halo, and the planet's faint signal sits inside it.",
+    "Telescopes use a coronagraph to block the star, but some light always leaks around the edges. For about 20 years the standard fix has been to observe a second star, then subtract its image from the first. That works only as long as the telescope is perfectly stable, which it is not: small shifts, tilts and temperature changes move the light around, and the leftover difference is often enough to hide a planet.",
+    "The new method, called Physics-based Learning for Imaging Planets, or FLIP, stops depending on reference stars. Instead it builds a digital twin of the telescope and simulates how starlight travels through its mirrors and optics to the detector, reconstructing the halo from the physics.",
+    "The team then tunes millions of parameters in that model, using automatic differentiation and gradient optimisation, until the simulation matches what the telescope actually recorded. Distortions, tiny displacements and other imperfections are modelled rather than hoped away, and the reconstructed starlight is subtracted from the image.",
+    "The authors are careful about one point: FLIP uses computational tools similar to those used to train AI models, but it does not use AI to find planets. Jason Wang, an assistant professor at Northwestern and a co-author, said the physics of how light moves through the telescope is understood, so there is no need for a model to work out what the image shows. They tested it on Webb data for three stars: HIP 65426 and 51 Eridani, both with known planets, and TYC 5899, which had none. FLIP beat the conventional method on all of them. For 51 Eridani the observation was at 4.3 micrometres — a wavelength that matters for studying carbon dioxide in an atmosphere, and one where that gas absorbs strongly, making an already faint signal fainter. In the F430M filter, where the old method found nothing, FLIP reached a signal-to-noise ratio of about 6.3.",
+    "The implication is larger than one planet. Wang said data already taken may contain useful planets that nobody had a good enough tool to extract. It also matters for the Habitable Worlds Observatory NASA is planning, which aims to image Earth-like planets around Sun-like stars. Those are dimmer than giants, and may require the optics to hold steady to within a picometre — perhaps 100 to 1,000 times more stable than Webb. Methods like FLIP might make up for some of that instability, though the team says the computing cost needs work and the approach needs testing on more telescopes."
+  ],
+  "translations": [
+    "美国西北大学的团队开发出一种处理詹姆斯·韦布空间望远镜图像的方法，从常规方法没能找出行星的数据里分离出了一颗巨行星。研究于 11 月 4 日发表在《自然》上。",
+    "这颗行星叫 51 Eridani b，此前已由地面望远镜发现。但宿主恒星的强光让它在韦布的一组红外观测里始终藏着。新的处理方法找到了它，并把对暗弱行星的探测灵敏度提高了 2 到 15 倍。",
+    "难的是对比度。即使是一颗明亮的年轻巨行星，也可能比它的恒星暗约 10 万倍。穿过光学系统的星光会摊成一片明亮的光晕，而行星那点微弱信号就落在这片光晕里。",
+    "望远镜用日冕仪挡住恒星，但总有光从边缘漏过去。大约二十年来的标准做法是观测另一颗恒星，再把它的图像从目标图像里减掉。这只有在望远镜完全稳定时才成立，而它不是：微小的位移、倾斜与温度变化都会挪动光线，剩下的差值往往足以把行星藏住。",
+    "新方法叫 FLIP，不再依赖参考星。它改为给望远镜建一个数字孪生，模拟星光如何经镜面与光学组件抵达探测器，用物理规律重建那片光晕。",
+    "随后团队用自动微分与梯度优化，调整模型里数百万个参数，直到模拟结果贴合探测器真正记录到的东西。光学畸变、微小位移以及其他不完美都被建模，而不是指望它们不存在；重建出的星光再从图像中被减掉。",
+    "作者特别强调一点：FLIP 用的计算工具与训练 AI 模型相似，但它并没有用 AI 去找行星。共同作者、西北大学助理教授 Jason Wang 说，光如何穿过望远镜这件事的物理过程是已知的，所以不需要让模型去猜图像里发生了什么。他们用三颗恒星的韦布数据做了测试：HIP 65426 与 51 Eridani 都有已知行星，TYC 5899 此前没有。FLIP 在三者上都胜过常规方法。对 51 Eridani 的观测在 4.3 微米——这个波段对研究大气中的二氧化碳很重要，而二氧化碳会强烈吸收这一波长，让本就微弱的信号更弱。在常规方法一无所获的 F430M 滤镜数据里，FLIP 达到了约 6.3 的信噪比。",
+    "意义不止一颗行星。Wang 说，已经拍下的数据里可能就藏着有用的行星，只是此前没有足够好用的工具把它们提取出来。这对美国宇航局正在规划的「宜居世界天文台」也有影响——它的目标之一是直接拍摄类太阳恒星周围的类地行星。那些行星比巨行星更暗，可能需要光学系统稳定到皮米级，也许比韦布稳定 100 到 1000 倍。像 FLIP 这样的方法或许能补偿一部分不稳定，不过团队说计算成本还要优化，也需要在更多望远镜上验证。"
+  ],
+  "vocab": [
+    {
+      "word": "exoplanet",
+      "meaning": "系外行星"
+    },
+    {
+      "word": "glare",
+      "meaning": "强光"
+    },
+    {
+      "word": "coronagraph",
+      "meaning": "日冕仪"
+    },
+    {
+      "word": "halo",
+      "meaning": "光晕"
+    },
+    {
+      "word": "subtract",
+      "meaning": "减去"
+    },
+    {
+      "word": "digital twin",
+      "meaning": "数字孪生"
+    },
+    {
+      "word": "simulate",
+      "meaning": "模拟"
+    },
+    {
+      "word": "sensitivity",
+      "meaning": "灵敏度"
+    },
+    {
+      "word": "signal-to-noise",
+      "meaning": "信噪比"
+    },
+    {
+      "word": "stable",
+      "meaning": "稳定的"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/6739",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 57.9,
+  "levelMethod": "readen-source-cefr"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "readen-5862",
+  "readenId": "5862",
+  "title": "I have noticed a pattern with product ratings that could lead to biased reviews. Is it legal?",
+  "titleZh": "我注意到产品评分中存在一种可能导致评价偏颇的模式。这合法吗？",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "生活",
+  "source": "The Guardian",
+  "reference": "The Guardian",
+  "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/11/product-ratings-biased-reviews-is-it-legal-australia-consumer-affairs",
+  "sourceHome": "https://www.theguardian.com/",
+  "summary": "消费者事务与政策专业人士 Kat George 写道，你注意到的这种做法俗称“评价筛选”（review gating）。而且，它并不合法",
+  "originalSummary": "The practice you’ve noticed is colloquially known as ‘review gating’, writes consumer affairs and policy professional Kat George . And no, it isn’t legal",
+  "wordCount": 555,
+  "declaredWordCount": 570,
+  "complete": true,
+  "createdAt": "2026-11-10T14:00:54.000Z",
+  "paragraphs": [
+    "I have noticed that when I get an email inviting me to review a product or service I have purchased online or physically, if I select a high rating I am taken to Google to write a review. However, if I select a low rating, I am then told “We are sorry” etc and asked what is wrong. I am not taken to Google to write a review. This would lead to very biased reviews. Is this practice legal? – Tom, Queensland",
+    "Kat says: Screening reviews and sorting feedback based on a consumer’s initial sentiment is known colloquially online as “review gating”. It’s a dark pattern that is common enough that Google has banned it outright. And while the Australian consumer law doesn’t name the practice explicitly, it is clearly prohibited under laws relating to business reviews and false and misleading practices.",
+    "In early 2026, Google made some pointed changes to its Maps User Generated Content policy. The new policy states that Google does not allow businesses to “discourage or prohibit negative reviews, or selectively solicit positive reviews from customers”. What you have described sounds like businesses doing both of those things.",
+    "Google also has real consequences for businesses that are found to be in breach of its policy, so your experience is worth reporting directly to Google. Penalties include removing reviews that breach the policy, placing restrictions and alerts on business profiles, limiting the business’s eligibility to receive new reviews and temporarily hiding historical reviews.",
+    "Related: Choice Shonky awards 2026: From ticket sellers and Virgin flight credits to a 25-hour laundry cycle",
+    "You can report suspicious reviews to Google directly through the Google Map review function, which can be done by clicking the three dots next to a review, then hitting “report review” on the Google Maps website or app. You can also report a business by hitting “suggest an edit” on their Google Maps listing, then selecting “Report business conduct”.",
+    "The Australian consumer law also prohibits review-gating practices, although not explicitly. Review gating falls under making “false and misleading representations”, which are illegal.",
+    "The Australian Competition and Consumer Commission says a business may mislead consumers if it suppresses negative reviews. What you have described certainly sounds like a means of suppressing negative reviews and promoting positive ones.",
+    "An example given by the ACCC highlights a 2020 case involving Healthengine, which admitted to not publishing a large volume of negative reviews submitted between 2015 and 2018. It also admitted to editing out negative aspects from published reviews and misrepresenting why ratings weren’t published for some health providers to consumers.",
+    "Further, the ACCC has previously reported that 37% of online businesses (in a sweep of 130) were manipulating online reviews. These businesses were found to have created fake positive reviews for themselves, or scrubbed negative reviews.",
+    "Given the ACCC’s interest in this issue, it’s also worth reporting businesses there as well, which you can do via the online form on its website. While the ACCC won’t take action in your individual matter, if multiple reports are made about the same issue or business it may be able to identify a systemic issue warranting action.",
+    "Ultimately, the practice you have described is clearly illegal, so it’s well worth making it known to Google and the regulator.",
+    "If you’re having trouble using the form, click here. Read terms of service here and privacy policy here"
+  ],
+  "translations": [
+    "我注意到，当我收到邀请我为在网上或线下购买的产品或服务写评价的邮件时，如果我选择高分，就会被引导到 Google 写评价。但如果我选择低分，就会被告知“我们很抱歉”之类的话，并被问哪里出了问题，而不会被引导到 Google 写评价。这会导致评价严重偏颇。这种做法合法吗？——Tom，昆士兰",
+    "Kat 说：根据消费者的初始情绪筛选评价、对反馈进行分类，在网上被通俗地称为“评价筛选”（review gating）。这是一种常见的“暗黑模式”，Google 已明令禁止。虽然澳大利亚消费者法没有明确点出这种做法，但根据有关商业评价以及虚假和误导性行为的法律，它显然是被禁止的。",
+    "2026 年初，Google 对其地图用户生成内容政策做出了一些有针对性的修改。新政策规定，Google 不允许商家“劝阻或禁止负面评价，或有选择性地向顾客索取正面评价”。你所描述的情况听起来正是商家同时做了这两件事。",
+    "对于被认定违反其政策的商家，Google 也会施加实实在在的后果，因此你的经历值得直接向 Google 举报。处罚措施包括删除违反政策的评价、对商家档案施加限制并添加警示、限制商家获得新评价的资格，以及暂时隐藏历史评价。",
+    "相关报道：Choice Shonky 2026 年度劣质奖：从票务销售商、Virgin 航班代金券到长达 25 小时的洗衣程序",
+    "你可以直接通过 Google 地图的评价功能向 Google 举报可疑评价：在 Google 地图网站或应用上，点击评价旁边的三个点，然后点击“举报评价”。你也可以在商家的 Google 地图列表上点击“建议修改”，然后选择“举报商家行为”来举报商家。",
+    "澳大利亚消费者法同样禁止评价筛选做法，尽管并未明确点名。评价筛选属于作出“虚假和误导性陈述”，而这是非法的。",
+    "澳大利亚竞争与消费者委员会（ACCC）表示，商家如果压制负面评价，就可能误导消费者。你所描述的情况，听起来确实是一种压制负面评价、推高正面评价的手段。",
+    "ACCC 给出的一个例子是 2020 年涉及 Healthengine 的案件。该公司承认，未发布 2015 年至 2018 年间提交的大量负面评价；它还承认，从已发布的评价中删去了负面内容，并就某些医疗服务提供者的评分为何未发布向消费者作了不实说明。",
+    "此外，ACCC 此前报告称，在抽查的 130 家在线商家中，有 37% 在操纵在线评价。这些商家被发现为自己制造虚假好评，或删除负面评价。",
+    "鉴于 ACCC 对此问题的关注，也值得向其举报相关商家，你可以通过其网站上的在线表格进行举报。虽然 ACCC 不会就你的个案采取行动，但如果针对同一问题或同一商家有多份举报，它可能能够识别出值得采取行动的系统性问题。",
+    "归根结底，你所描述的做法显然是非法的，因此非常值得让 Google 和监管机构知晓。",
+    "如果你在使用表格时遇到问题，请点击此处。在此阅读服务条款，在此阅读隐私政策"
+  ],
+  "vocab": [
+    {
+      "word": "biased",
+      "meaning": "有偏见的"
+    },
+    {
+      "word": "screen",
+      "meaning": "筛选"
+    },
+    {
+      "word": "sentiment",
+      "meaning": "情绪"
+    },
+    {
+      "word": "explicitly",
+      "meaning": "明确地"
+    },
+    {
+      "word": "prohibit",
+      "meaning": "禁止"
+    },
+    {
+      "word": "solicit",
+      "meaning": "征求"
+    },
+    {
+      "word": "breach",
+      "meaning": "违反"
+    },
+    {
+      "word": "suppress",
+      "meaning": "压制"
+    }
+  ],
+  "author": "Kat George",
+  "license": "Guardian Open Platform (Developer)",
+  "sourceArticleUrl": "https://www.theguardian.com/lifeandstyle/2026/nov/11/product-ratings-biased-reviews-is-it-legal-australia-consumer-affairs",
+  "via": "https://readen.cn/articles",
+  "readenArticleUrl": "https://readen.cn/articles/5862",
+  "levelScore": 48.3,
+  "levelMethod": "readen-source-cefr"
+}

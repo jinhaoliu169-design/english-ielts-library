@@ -1,0 +1,24 @@
+{
+  "id": "a1bf6032-fc97-43f1-8767-e4a344f61ce0",
+  "title": "Ape Imagination: Testing Kanzi's Pretend Play Abilities",
+  "titleZh": "本文介绍了科学家通过假装茶会测试猿类Kanzi的想象力，探讨动物是否也具备类似人类的想象能力，并关联到人类认知进化研究。",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "科技",
+  "source": "NPR",
+  "reference": "NPR",
+  "sourceUrl": "https://englio.ai/article/a1bf6032-fc97-43f1-8767-e4a344f61ce0",
+  "sourceHome": "https://www.npr.org/",
+  "summary": "本文介绍了科学家通过假装茶会测试猿类Kanzi的想象力，探讨动物是否也具备类似人类的想象能力，并关联到人类认知进化研究。",
+  "wordCount": 109,
+  "declaredWordCount": 196,
+  "complete": true,
+  "createdAt": "2026-02-24T03:36:20.181684+00:00",
+  "paragraphs": [
+    "Picture this: You're at a pretend tea party. But instead of sitting across from toddlers in tiaras, you're clinking cups with Kanzi—an ape with the incredible ability to communicate with humans. NPR science correspondent Nate Rott talked to some scientists who did exactly that.",
+    "But these scientists weren't just having pretend tea parties with Kanzi for fun. They were trying to test the limits of his imagination – because humans' ability to imagine, to play out \"pretend\" scenarios in our heads and guess at the potential consequences of our actions…is key to how we live our lives. And we might not be the only animals to do it!"
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 20.69,
+  "levelMethod": "full-text-cefr-v1"
+}

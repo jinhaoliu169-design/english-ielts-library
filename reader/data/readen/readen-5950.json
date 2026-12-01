@@ -1,0 +1,84 @@
+{
+  "id": "readen-5950",
+  "readenId": "5950",
+  "title": "Binance Replaced the $6.3 Billion. It Did Not Get It Back",
+  "titleZh": "补足不等于追回：币安把 63.4 亿美元填回去了",
+  "level": "B2",
+  "levelZh": "B2",
+  "topic": "经济",
+  "source": "",
+  "reference": "",
+  "sourceUrl": "",
+  "sourceHome": "",
+  "summary": "币安宣布已用自有资金完成 63.4 亿美元被盗资产的补足，不转嫁给用户：动用了 SAFU 基金、超出风控要求的合约保险基金与公司自有资金，并承诺把 SAFU 补回约 10 亿美元。11 月 12 日 08:00 完成覆盖 198 种代币的新 PoR 快照。",
+  "originalSummary": "The exchange refilled affected balances with its own funds — safety fund, excess insurance fund and company money — and published a new proof-of-reserves snapshot.",
+  "wordCount": 279,
+  "declaredWordCount": 279,
+  "complete": true,
+  "createdAt": "2026-11-13T00:33:50.049Z",
+  "paragraphs": [
+    "Binance says it has finished replenishing every digital asset affected by last month's security incident, and has published a new proof-of-reserves snapshot to go with the announcement.",
+    "The amount involved was about $6.34 billion. The exchange says the loss is being carried by the platform rather than passed to users. According to its earlier notice, the hot wallet was attacked between 29 and 30 October 2026, and roughly $6.34 billion in assets was moved through unauthorised operations.",
+    "The refill drew on three sources: part of the Secure Asset Fund for Users, the portion of the futures insurance fund that sits above the level required by its risk framework, and company funds. Binance has also committed to topping the user safety fund back up to about $1 billion so that it keeps its intended size as an emergency reserve.",
+    "The new proof-of-reserves snapshot was taken at 08:00 Beijing time on 12 November and covers 198 tokens. The full zero-knowledge proof is expected to take 40 to 50 hours to generate, after which holders of affected tokens can verify independently that their balances are backed at least one to one.",
+    "One distinction matters more than the headline. Replenishment is not recovery. What Binance has done is buy back the affected tokens with its own money so that customer balances are whole; it has not established that the assets the attacker moved have been retrieved. As of 3 November, about $2.85 billion had reportedly been frozen or intercepted, with the exact figure still being reconciled.",
+    "Withdrawals are still being restored in stages. The company says it will keep strengthening its security infrastructure, and that a small number of affected tokens which are no longer supported will go through the delisting process — with holders still compensated."
+  ],
+  "translations": [
+    "币安表示，上月安全事件中受影响的所有数字资产已全部补足，并同时公布了新的储备金证明快照。",
+    "涉及金额约 63.4 亿美元。该交易所称损失由平台承担，不转嫁给用户。按其此前公告，热钱包在 2026 年 10 月 29 日至 30 日期间遭到攻击，约 63.4 亿美元资产通过未经授权的操作被转走。",
+    "补足动用了三个来源：用户安全资产基金（SAFU）的一部分、超出风险框架要求水平的那部分合约保险基金，以及公司自有资金。币安还承诺把用户安全基金补回约 10 亿美元，以维持其作为应急储备金的既定规模。",
+    "新的储备金证明快照于北京时间 11 月 12 日 08:00 生成，覆盖 198 种代币。完整的零知识证明预计需要 40 至 50 小时生成，之后持有受影响代币的用户可以独立核实自己的余额至少有 1:1 的储备支持。",
+    "有一个区别比标题更重要：补足不等于追回。币安所做的，是用自己的钱把受影响的代币买回来，让客户余额完整；它并没有证明攻击者转走的资产已被追回。截至 11 月 3 日，据报约 28.5 亿美元已被冻结或拦截，具体数字仍在核对中。",
+    "提现仍在分阶段恢复。公司表示将继续加强安全基础设施，少量已停止支持的受影响代币将按流程下架——持有这些代币的用户仍会获得补偿。"
+  ],
+  "vocab": [
+    {
+      "word": "replenish",
+      "meaning": "补足"
+    },
+    {
+      "word": "hot wallet",
+      "meaning": "热钱包"
+    },
+    {
+      "word": "proof of reserves",
+      "meaning": "储备金证明"
+    },
+    {
+      "word": "zero-knowledge proof",
+      "meaning": "零知识证明"
+    },
+    {
+      "word": "intercept",
+      "meaning": "拦截"
+    },
+    {
+      "word": "reconcile",
+      "meaning": "核对"
+    },
+    {
+      "word": "insurance fund",
+      "meaning": "保险基金"
+    },
+    {
+      "word": "delisting",
+      "meaning": "下架"
+    },
+    {
+      "word": "recovery",
+      "meaning": "追回"
+    },
+    {
+      "word": "reserve",
+      "meaning": "储备金"
+    }
+  ],
+  "author": "",
+  "license": "",
+  "sourceArticleUrl": "https://readen.cn/articles/5950",
+  "via": "",
+  "readenArticleUrl": "",
+  "levelScore": 49.2,
+  "levelMethod": "readen-source-cefr"
+}

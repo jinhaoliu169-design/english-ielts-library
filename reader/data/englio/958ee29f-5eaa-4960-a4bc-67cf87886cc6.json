@@ -1,0 +1,24 @@
+{
+  "id": "958ee29f-5eaa-4960-a4bc-67cf87886cc6",
+  "title": "Palestinians Return to Gaza City After Ceasefire",
+  "titleZh": "",
+  "level": "B1",
+  "levelZh": "B1",
+  "topic": "政治",
+  "source": "BNE",
+  "reference": "BNE",
+  "sourceUrl": "https://englio.ai/article/958ee29f-5eaa-4960-a4bc-67cf87886cc6",
+  "sourceHome": "https://englio.ai/explore",
+  "summary": "以色列和哈马斯停火后，50万巴勒斯坦人返回加沙城。协议包括以色列军队撤离部分加沙地区，哈马斯释放48名人质，以及近2000名巴勒斯坦囚犯获释。尽管基础设施严重受损，居民情绪复杂，既有宽慰也有谨慎。",
+  "wordCount": 151,
+  "declaredWordCount": 156,
+  "complete": true,
+  "createdAt": "2026-03-19T02:19:40.310473+00:00",
+  "paragraphs": [
+    "Half a million Palestinians are returning to Gaza City following the ceasefire between Israel and Hamas. The truce was because of talks between Israel, Hamas, the USA, and Arab nations. It was orchestrated by Donald Trump. Stage one of the deal involves the Israeli army leaving a large section of Gaza, and for Hamas to release 48 Israeli hostages. The end of fighting means hundreds of thousands of Palestinians can go to Gaza City, most of which is in ruins.",
+    "Emotions are still running high. Alongside the release of the hostages, nearly 2,000 Palestinian prisoners will be freed. The relative of a hostage told reporters: \"I have yet to process it all. I am naturally happy that this nightmare may soon be over.\" Gaza City residents are relieved, despite having almost no infrastructure, no electricity, and no running water. However, one resident was cautious after having moved 20 times in the past two years."
+  ],
+  "levelOriginal": "B1",
+  "levelScore": 18.42,
+  "levelMethod": "full-text-cefr-v1"
+}

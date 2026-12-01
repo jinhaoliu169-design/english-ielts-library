@@ -1,0 +1,118 @@
+html {
+  color-scheme: light;
+  background: #fff;
+  color: #111;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 32px 20px 56px;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 30px;
+}
+
+h2 {
+  margin-top: 34px;
+  font-size: 20px;
+}
+
+p {
+  margin: 8px 0 0;
+}
+
+a {
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  background: #f0f0f0;
+}
+
+a:focus-visible {
+  outline: 2px solid #111;
+  outline-offset: 2px;
+}
+
+.download-all {
+  margin-top: 24px;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+table {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid #ccc;
+}
+
+th {
+  font-weight: 650;
+}
+
+td:first-child {
+  font-family: ui-monospace, "Cascadia Mono", monospace;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.file-name {
+  width: 58%;
+}
+
+.open {
+  white-space: nowrap;
+}
+
+.back {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 620px) {
+  main {
+    padding: 24px 16px 44px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  th,
+  td {
+    padding: 9px 7px;
+  }
+
+  .hide-mobile {
+    display: none;
+  }
+}

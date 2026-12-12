@@ -1463,7 +1463,9 @@ async function authenticateStaticAccount(email, password) {
 async function initializeAccountSession() {
   if (isStaticPublicHost()) {
     const record = readStaticAccount();
-    if (record && storageScope === record.id) {
+    if (record) {
+      storageScope = record.id;
+      sessionStorage.setItem(STORAGE_SCOPE_SESSION_KEY, record.id);
       state.currentUser = {
         id: record.id,
         email: record.email,
@@ -1474,9 +1476,6 @@ async function initializeAccountSession() {
         localOnly: true,
       };
       await activateAccountStorage(state.currentUser, null, { reload: false });
-    } else if (storageScope !== "guest") {
-      sessionStorage.removeItem(STORAGE_SCOPE_SESSION_KEY);
-      storageScope = "guest";
     }
     updateAuthUi();
     return;

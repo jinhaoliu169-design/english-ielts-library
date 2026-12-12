@@ -57,6 +57,7 @@ const STORAGE = {
 
 const STORAGE_SCOPE_SESSION_KEY = "margin_account_storage_scope";
 const ACCOUNT_MIGRATION_NOTICE_KEY = "margin_account_migration_notice_v1";
+const STATIC_ACCOUNT_STORAGE_KEY = "margin_static_account_v1";
 let storageScope = readStorageScope();
 
 const PAGE_SIZE = 55;
@@ -1373,7 +1374,90 @@ function updateAuthUi() {
   els.authButton.setAttribute("aria-label", user ? `账户：${displayName || user.email}` : "登录或注册");
 }
 
+function isStaticPublicHost() {
+  return /\.github\.io$/i.test(location.hostname);
+}
+
+function readStaticAccount() {
+  try {
+    return JSON.parse(localStorage.getItem(STATIC_ACCOUNT_STORAGE_KEY) || "null");
+  } catch {
+    return null;
+  }
+}
+
+function writeStaticAccount(record) {
+  localStorage.setItem(STATIC_ACCOUNT_STORAGE_KEY, JSON.stringify(record));
+}
+
+async function staticPasswordHash(password, salt) {
+  const bytes = new TextEncoder().encode(`${salt}:${password}`);
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  return [...new Uint8Array(digest)]
+    .map((value) => value.toString(16).padStart(2, "0"))
+    .join("");
+}
+
+async function authenticateStaticAccount(email, password) {
+  const normalizedEmail = String(email || "").trim().toLowerCase();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail)) {
+    throw new Error("请输入有效邮箱。");
+  }
+  if (String(password || "").length < 8) {
+    throw new Error("密码至少需要 8 位。");
+  }
+  let record = readStaticAccount();
+  if (!record) {
+    const salt = crypto.randomUUID();
+    record = {
+      id: `local-${crypto.randomUUID()}`,
+      email: normalizedEmail,
+      displayName: normalizedEmail.split("@")[0],
+      salt,
+      passwordHash: await staticPasswordHash(password, salt),
+      profile: {},
+      createdAt: Date.now(),
+    };
+    writeStaticAccount(record);
+  } else {
+    if (record.email !== normalizedEmail) {
+      throw new Error(`这台浏览器已绑定 ${record.email}，请使用该邮箱登录。`);
+    }
+    const digest = await staticPasswordHash(password, record.salt);
+    if (digest !== record.passwordHash) throw new Error("密码不正确。");
+  }
+  return {
+    id: record.id,
+    email: record.email,
+    displayName: record.displayName,
+    avatar: record.avatar || "",
+    profile: record.profile || {},
+    role: "member",
+    localOnly: true,
+  };
+}
+
 async function initializeAccountSession() {
+  if (isStaticPublicHost()) {
+    const record = readStaticAccount();
+    if (record && storageScope === record.id) {
+      state.currentUser = {
+        id: record.id,
+        email: record.email,
+        displayName: record.displayName,
+        avatar: record.avatar || "",
+        profile: record.profile || {},
+        role: "member",
+        localOnly: true,
+      };
+      await activateAccountStorage(state.currentUser, null, { reload: false });
+    } else if (storageScope !== "guest") {
+      sessionStorage.removeItem(STORAGE_SCOPE_SESSION_KEY);
+      storageScope = "guest";
+    }
+    updateAuthUi();
+    return;
+  }
   try {
     const response = await fetch("/api/auth/me", { cache: "no-store" });
     if (!response.ok) throw new Error("auth unavailable");
@@ -1425,7 +1509,11 @@ function showAuthGuestView() {
   const kicker = document.querySelector("#auth-kicker");
   const description = document.querySelector("#auth-description");
   if (kicker) kicker.textContent = "ELEVEN ACCOUNT";
-  if (description) description.textContent = "登录后同步阅读进度、生词、标记和问答记录。";
+  if (description) {
+    description.textContent = isStaticPublicHost()
+      ? "公共静态站使用本机账号；阅读进度、生词和标记只保存在当前浏览器。"
+      : "登录后同步阅读进度、生词、标记和问答记录。";
+  }
   setAuthMode(state.authMode);
   loadAuthProviders();
 }
@@ -1745,6 +1833,16 @@ async function removeAiCredentialConfig() {
 async function loadAuthProviders() {
   const buttons = [...document.querySelectorAll("[data-oauth-provider]")];
   const note = document.querySelector("#auth-provider-note");
+  if (isStaticPublicHost()) {
+    buttons.forEach((button) => {
+      button.disabled = true;
+      button.hidden = true;
+    });
+    const socialSection = document.querySelector(".social-login-section");
+    if (socialSection) socialSection.hidden = true;
+    if (note) note.textContent = "公共静态站使用本机账号，数据只保存在当前浏览器。";
+    return;
+  }
   try {
     const response = await fetch("/api/auth/providers", { cache: "no-store" });
     const payload = await response.json().catch(() => ({}));
@@ -1856,6 +1954,29 @@ async function saveUserProfile() {
       els.profileError.textContent = "请输入显示名称。";
       els.profileError.hidden = false;
     }
+    return;
+  }
+  if (isStaticPublicHost()) {
+    const record = readStaticAccount();
+    if (!record) return;
+    const updatedRecord = {
+      ...record,
+      displayName,
+      avatar,
+      profile: profileFields,
+      updatedAt: Date.now(),
+    };
+    writeStaticAccount(updatedRecord);
+    state.currentUser = {
+      ...state.currentUser,
+      displayName,
+      avatar,
+      profile: profileFields,
+    };
+    state.pendingAvatar = undefined;
+    updateAuthUi();
+    showAuthAccountView();
+    showToast("本机资料已保存。", { icon: "i-check", duration: 1800 });
     return;
   }
   const button = document.querySelector('[data-action="save-profile"]');
@@ -2097,6 +2218,12 @@ async function submitAuthForm() {
   }
   if (els.authError) els.authError.hidden = true;
   try {
+    if (isStaticPublicHost()) {
+      const user = await authenticateStaticAccount(email, password);
+      const reloading = await activateAccountStorage(user, null);
+      if (!reloading) location.reload();
+      return;
+    }
     const response = await fetch(`/api/auth/${state.authMode}`, {
       method: "POST",
       headers: { "Content-Type": "application/json; charset=utf-8" },
@@ -2121,6 +2248,13 @@ async function submitAuthForm() {
 }
 
 async function logoutAccount() {
+  if (isStaticPublicHost()) {
+    sessionStorage.removeItem(STORAGE_SCOPE_SESSION_KEY);
+    storageScope = "guest";
+    state.currentUser = null;
+    location.reload();
+    return;
+  }
   try {
     await fetch("/api/auth/logout", { method: "POST" });
   } catch {
@@ -15871,7 +16005,7 @@ function renderSettings() {
             </div>
             <div class="settings-about-list">
               <div><span>界面版本</span><strong>2026.11</strong></div>
-              <div><span>数据模式</span><strong>${state.currentUser ? "账号同步" : "本地保存"}</strong></div>
+              <div><span>数据模式</span><strong>${state.currentUser ? (state.currentUser.localOnly ? "本机账号" : "账号同步") : "本地保存"}</strong></div>
               <div><span>外刊库存</span><strong>${state.magazines.length} 篇</strong></div>
               <div><span>书库库存</span><strong>${state.books.length} 本</strong></div>
             </div>

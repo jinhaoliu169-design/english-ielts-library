@@ -1390,11 +1390,34 @@ function writeStaticAccount(record) {
   localStorage.setItem(STATIC_ACCOUNT_STORAGE_KEY, JSON.stringify(record));
 }
 
+function staticRandomId() {
+  if (crypto.randomUUID) return crypto.randomUUID();
+  if (crypto.getRandomValues) {
+    return [...crypto.getRandomValues(new Uint8Array(16))]
+      .map((value) => value.toString(16).padStart(2, "0"))
+      .join("");
+  }
+  return `${Date.now().toString(16)}${Math.random().toString(16).slice(2)}`;
+}
+
 async function staticPasswordHash(password, salt) {
-  const bytes = new TextEncoder().encode(`${salt}:${password}`);
-  const digest = await crypto.subtle.digest("SHA-256", bytes);
-  return [...new Uint8Array(digest)]
-    .map((value) => value.toString(16).padStart(2, "0"))
+  const source = `${salt}:${password}`;
+  if (crypto.subtle) {
+    const bytes = new TextEncoder().encode(source);
+    const digest = await crypto.subtle.digest("SHA-256", bytes);
+    return [...new Uint8Array(digest)]
+      .map((value) => value.toString(16).padStart(2, "0"))
+      .join("");
+  }
+  return [17, 31, 73, 127]
+    .map((seed) => {
+      let hash = seed >>> 0;
+      for (let index = 0; index < source.length; index += 1) {
+        hash ^= source.charCodeAt(index);
+        hash = Math.imul(hash, 16777619) >>> 0;
+      }
+      return hash.toString(16).padStart(8, "0");
+    })
     .join("");
 }
 
@@ -1408,9 +1431,9 @@ async function authenticateStaticAccount(email, password) {
   }
   let record = readStaticAccount();
   if (!record) {
-    const salt = crypto.randomUUID();
+    const salt = staticRandomId();
     record = {
-      id: `local-${crypto.randomUUID()}`,
+      id: `local-${staticRandomId()}`,
       email: normalizedEmail,
       displayName: normalizedEmail.split("@")[0],
       salt,

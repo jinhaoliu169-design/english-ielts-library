@@ -58,6 +58,10 @@ const STORAGE = {
 const STORAGE_SCOPE_SESSION_KEY = "margin_account_storage_scope";
 const ACCOUNT_MIGRATION_NOTICE_KEY = "margin_account_migration_notice_v1";
 const STATIC_ACCOUNT_STORAGE_KEY = "margin_static_account_v1";
+const STATIC_OWNER_EMAIL_HASHES = new Set([
+  "eedbdf5712f2f51f3dbb0db6f4edc0a278ba60d76b21586d155f631a877b9bc7",
+  "c7c3280636c5ac4bb74d5e76496ae4a5dfcbc0aa61c75a3092350cb04cc69df1",
+]);
 let storageScope = readStorageScope();
 
 const PAGE_SIZE = 55;
@@ -1421,6 +1425,19 @@ async function staticPasswordHash(password, salt) {
     .join("");
 }
 
+async function staticRoleForEmail(email) {
+  const normalizedEmail = String(email || "").trim().toLowerCase();
+  if (!crypto.subtle) return "member";
+  const digest = await crypto.subtle.digest(
+    "SHA-256",
+    new TextEncoder().encode(normalizedEmail),
+  );
+  const hash = [...new Uint8Array(digest)]
+    .map((value) => value.toString(16).padStart(2, "0"))
+    .join("");
+  return STATIC_OWNER_EMAIL_HASHES.has(hash) ? "owner" : "member";
+}
+
 async function authenticateStaticAccount(email, password) {
   const normalizedEmail = String(email || "").trim().toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail)) {
@@ -1432,6 +1449,7 @@ async function authenticateStaticAccount(email, password) {
   let record = readStaticAccount();
   if (!record) {
     const salt = staticRandomId();
+    const role = await staticRoleForEmail(normalizedEmail);
     record = {
       id: `local-${staticRandomId()}`,
       email: normalizedEmail,
@@ -1439,6 +1457,7 @@ async function authenticateStaticAccount(email, password) {
       salt,
       passwordHash: await staticPasswordHash(password, salt),
       profile: {},
+      role,
       createdAt: Date.now(),
     };
     writeStaticAccount(record);
@@ -1449,13 +1468,18 @@ async function authenticateStaticAccount(email, password) {
     const digest = await staticPasswordHash(password, record.salt);
     if (digest !== record.passwordHash) throw new Error("密码不正确。");
   }
+  const role = await staticRoleForEmail(record.email);
+  if (record.role !== role) {
+    record = { ...record, role };
+    writeStaticAccount(record);
+  }
   return {
     id: record.id,
     email: record.email,
     displayName: record.displayName,
     avatar: record.avatar || "",
     profile: record.profile || {},
-    role: "member",
+    role,
     localOnly: true,
   };
 }
@@ -1464,6 +1488,7 @@ async function initializeAccountSession() {
   if (isStaticPublicHost()) {
     const record = readStaticAccount();
     if (record) {
+      const role = await staticRoleForEmail(record.email);
       storageScope = record.id;
       sessionStorage.setItem(STORAGE_SCOPE_SESSION_KEY, record.id);
       state.currentUser = {
@@ -1472,7 +1497,7 @@ async function initializeAccountSession() {
         displayName: record.displayName,
         avatar: record.avatar || "",
         profile: record.profile || {},
-        role: "member",
+        role,
         localOnly: true,
       };
       await activateAccountStorage(state.currentUser, null, { reload: false });

@@ -58,6 +58,7 @@ const STORAGE = {
 const STORAGE_SCOPE_SESSION_KEY = "margin_account_storage_scope";
 const ACCOUNT_MIGRATION_NOTICE_KEY = "margin_account_migration_notice_v1";
 const STATIC_ACCOUNT_STORAGE_KEY = "margin_static_account_v1";
+const STATIC_ACCOUNT_SIGNED_OUT_KEY = "margin_static_account_signed_out_v1";
 const STATIC_OWNER_EMAIL_HASHES = new Set([
   "eedbdf5712f2f51f3dbb0db6f4edc0a278ba60d76b21586d155f631a877b9bc7",
   "c7c3280636c5ac4bb74d5e76496ae4a5dfcbc0aa61c75a3092350cb04cc69df1",
@@ -1494,6 +1495,7 @@ async function authenticateStaticAccount(email, password) {
     record = { ...record, role };
     writeStaticAccount(record);
   }
+  localStorage.removeItem(STATIC_ACCOUNT_SIGNED_OUT_KEY);
   return {
     id: record.id,
     email: record.email,
@@ -1508,7 +1510,9 @@ async function authenticateStaticAccount(email, password) {
 async function initializeAccountSession() {
   if (isStaticPublicHost()) {
     const record = readStaticAccount();
-    if (record) {
+    const signedOut =
+      localStorage.getItem(STATIC_ACCOUNT_SIGNED_OUT_KEY) === "true";
+    if (record && !signedOut) {
       const role = await staticRoleForEmail(record.email);
       storageScope = record.id;
       sessionStorage.setItem(STORAGE_SCOPE_SESSION_KEY, record.id);
@@ -2317,6 +2321,7 @@ async function submitAuthForm() {
 
 async function logoutAccount() {
   if (isStaticPublicHost()) {
+    localStorage.setItem(STATIC_ACCOUNT_SIGNED_OUT_KEY, "true");
     sessionStorage.removeItem(STORAGE_SCOPE_SESSION_KEY);
     storageScope = "guest";
     state.currentUser = null;

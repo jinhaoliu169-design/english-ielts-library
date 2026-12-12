@@ -7,7 +7,7 @@ import {
   retractDetail,
   syncDockActive,
   syncGlassFilterCapsules,
-} from "./motion.js?v=20261213-dockactive1";
+} from "./motion.js?v=20261202-audiofix4";
 import { createWordNetwork } from "./word-network.js?v=20261126-ai7";
 
 const STORAGE = {
@@ -92,7 +92,6 @@ const STATIC_OWNER_EMAIL_HASHES = new Set([
   "c7c3280636c5ac4bb74d5e76496ae4a5dfcbc0aa61c75a3092350cb04cc69df1",
 ]);
 let firebaseAuthPromise = null;
-let magazineSearchTimer = 0;
 let storageScope = readStorageScope();
 
 const PAGE_SIZE = 55;
@@ -676,7 +675,6 @@ const state = {
   magazineTopic: "all",
   magazineLength: "all",
   magazineVisible: 36,
-  magazineFilterOpen: false,
   magazineLookup: null,
   magazineLinkDraft: null,
   magazineLinks: safeRead(STORAGE.magazineLinks, []),
@@ -1415,8 +1413,6 @@ function updateAuthUi() {
 function isStaticPublicHost() {
   return (
     STATIC_PUBLIC_HOSTS.has(location.hostname.toLowerCase()) ||
-    location.hostname === "127.0.0.1" ||
-    location.hostname === "localhost" ||
     /\.github\.io$/i.test(location.hostname)
   );
 }
@@ -2629,10 +2625,6 @@ function applyInterfacePreferences() {
 }
 
 function setView(view) {
-  if (view !== "magazines" && state.magazineFilterOpen) {
-    state.magazineFilterOpen = false;
-    document.body.classList.remove("magazine-sheet-open");
-  }
   state.view = view;
   document.body.dataset.view = view;
   document.querySelectorAll("[data-nav]").forEach((link) => {
@@ -4564,7 +4556,6 @@ function removeEpubBook(id) {
 }
 
 async function syncImportsFromServer(localImports = []) {
-  if (isStaticPublicHost()) return localImports;
   const response = await fetch("/api/imports?include_deleted=1");
   if (!response.ok) throw new Error("文章列表读取失败。");
   const payload = await response.json();
@@ -5151,12 +5142,11 @@ function magazineLookupMarkup(lookup) {
   `;
 }
 
-function magazineCardMarkup(article, compact = false, featured = false, index = 0) {
+function magazineCardMarkup(article, compact = false) {
   const source = String(article.reference || article.source || "").trim();
   const sourceUrl = String(article.sourceHome || article.sourceUrl || "").trim();
   return `
-    <article class="magazine-card ${compact ? "is-compact" : ""} ${featured ? "is-featured" : ""}" style="--card-index:${Math.min(index, 12)}">
-      ${featured ? `<span class="magazine-featured-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>` : ""}
+    <article class="magazine-card ${compact ? "is-compact" : ""}">
       <div class="magazine-card-top">
         <span class="magazine-level ${article.level.toLowerCase()}">${escapeHtml(article.levelZh)}</span>
         ${source ? `<span>${escapeHtml(source)}</span>` : ""}
@@ -5232,7 +5222,11 @@ function magazineLengthBucket(words) {
   return "long";
 }
 
-function magazineFilterOptions() {
+function renderMagazines() {
+  wordNetworkController?.destroy();
+  wordNetworkController = null;
+  const query = state.magazineQuery.trim().toLowerCase();
+  const levels = ["A1", "A2", "B1", "B2", "C1", "C2"];
   const preferredSources = [
     "VOA Learning",
     "VOA News",
@@ -5247,37 +5241,17 @@ function magazineFilterOptions() {
     "YouTube",
     "Englio",
   ];
-  const availableSources = [
-    ...new Set(state.magazines.map((article) => article.reference).filter(Boolean)),
-  ];
+  const availableSources = [...new Set(state.magazines.map((article) => article.reference).filter(Boolean))];
   const sources = [
     ...preferredSources.filter((source) => availableSources.includes(source)),
     ...availableSources.filter((source) => !preferredSources.includes(source)).sort(),
   ];
   const preferredTopics = ["经济", "政治", "社会", "科技", "娱乐", "文化", "教育", "健康", "体育", "环境", "生活", "其他"];
-  const availableTopics = [
-    ...new Set(state.magazines.map((article) => article.topic).filter(Boolean)),
-  ];
+  const availableTopics = [...new Set(state.magazines.map((article) => article.topic).filter(Boolean))];
   const topics = [
     ...preferredTopics.filter((topic) => availableTopics.includes(topic)),
     ...availableTopics.filter((topic) => !preferredTopics.includes(topic)).sort(),
   ];
-  return {
-    sources,
-    topics,
-    levels: ["all", "A1", "A2", "B1", "B2", "C1", "C2"],
-    lengths: [
-      ["all", "不限篇幅"],
-      ["quick", "速读 · 150 词以下"],
-      ["short", "短篇 · 150–350 词"],
-      ["medium", "中篇 · 350–700 词"],
-      ["long", "长篇 · 700 词以上"],
-    ],
-  };
-}
-
-function filteredMagazineData(options = magazineFilterOptions()) {
-  const query = state.magazineQuery.trim().toLowerCase();
   const filtered = state.magazines.filter((article) => {
     const levelMatch = state.magazineLevel === "all" || article.level === state.magazineLevel;
     const sourceMatch =
@@ -5293,131 +5267,16 @@ function filteredMagazineData(options = magazineFilterOptions()) {
         .some((value) => String(value).toLowerCase().includes(query));
     return levelMatch && sourceMatch && topicMatch && lengthMatch && queryMatch;
   });
-  return {
-    ...options,
-    filtered,
-    visible: filtered.slice(0, state.magazineVisible),
-  };
-}
-
-function activeMagazineFilters() {
-  const filters = [];
-  if (state.magazineLevel !== "all") filters.push({ key: "level", label: `难度 · ${state.magazineLevel}` });
-  if (state.magazineSource !== "all") {
-    filters.push({ key: "source", label: `来源 · ${magazineSourceLabel(state.magazineSource)}` });
-  }
-  if (state.magazineTopic !== "all") filters.push({ key: "topic", label: `分类 · ${state.magazineTopic}` });
-  if (state.magazineLength !== "all") {
-    const lengthLabel = {
-      quick: "速读",
-      short: "短篇",
-      medium: "中篇",
-      long: "长篇",
-    }[state.magazineLength] || state.magazineLength;
-    filters.push({ key: "length", label: `篇幅 · ${lengthLabel}` });
-  }
-  if (state.magazineQuery.trim()) {
-    filters.push({ key: "query", label: `搜索 · ${state.magazineQuery.trim()}` });
-  }
-  return filters;
-}
-
-function magazineFilterSummaryMarkup() {
-  const filters = activeMagazineFilters();
-  return `
-    <span class="magazine-filter-summary-label">当前条件</span>
-    <div class="magazine-active-filter-list">
-      ${
-        filters.length
-          ? filters.map((filter) => `<span>${escapeHtml(filter.label)}</span>`).join("")
-          : `<span class="is-empty">全部文章</span>`
-      }
-    </div>
-    ${
-      filters.length
-        ? `<button class="magazine-active-clear" type="button" data-action="clear-magazine-filters">一键清空</button>`
-        : ""
-    }
-  `;
-}
-
-function magazineEditorialRowsMarkup(articles) {
-  if (!articles.length) {
-    return `<div class="magazine-no-result"><strong>没有找到匹配的外刊</strong><p>减少一个筛选条件，或换一个标题、主题、来源再试。</p></div>`;
-  }
-  const rows = [];
-  for (let index = 0; index < articles.length; index += 3) {
-    const group = articles.slice(index, index + 3);
-    rows.push(`
-      <section class="magazine-editorial-row" aria-label="第 ${Math.floor(index / 3) + 1} 组精读文章">
-        ${magazineCardMarkup(group[0], false, true, index)}
-        ${
-          group.length > 1
-            ? `<div class="magazine-secondary-stack">${group
-                .slice(1)
-                .map((article, nestedIndex) => magazineCardMarkup(article, false, false, index + nestedIndex + 1))
-                .join("")}</div>`
-            : ""
-        }
-      </section>
-    `);
-  }
-  return `<div class="magazine-editorial-list">${rows.join("")}</div>`;
-}
-
-function magazineResultsMarkup(data) {
-  return `
-    <div class="magazine-results-status" aria-live="polite">
-      <p><strong>${data.filtered.length}</strong> 篇文章</p>
-      <span>${data.visible.length < data.filtered.length ? `当前显示 ${data.visible.length} 篇` : "已显示全部结果"}</span>
-    </div>
-    ${magazineEditorialRowsMarkup(data.visible)}
-    ${
-      data.filtered.length > data.visible.length
-        ? `<div class="magazine-load-more"><button class="button-secondary" type="button" data-action="load-more-magazines">再看 ${Math.min(36, data.filtered.length - data.visible.length)} 篇</button></div>`
-        : ""
-    }
-  `;
-}
-
-function magazineFilterSelectMarkup(key, label, options) {
-  const activeValue = {
-    level: state.magazineLevel,
-    source: state.magazineSource,
-    topic: state.magazineTopic,
-    length: state.magazineLength,
-  }[key];
-  return `
-    <label class="magazine-filter-select">
-      <span>${label}</span>
-      <select data-magazine-select-filter="${key}" aria-label="${label}筛选">
-        ${options
-          .map(
-            ([value, text]) =>
-              `<option value="${escapeHtml(value)}" ${value === activeValue ? "selected" : ""}>${escapeHtml(text)}</option>`,
-          )
-          .join("")}
-      </select>
-    </label>
-  `;
-}
-
-function magazineFilterGroupMarkup(key, label, dataAttribute, options) {
-  const activeValue = {
-    level: state.magazineLevel,
-    source: state.magazineSource,
-    topic: state.magazineTopic,
-    length: state.magazineLength,
-  }[key];
-  return `
-    <section class="magazine-filter-group">
-      <h3>${label}</h3>
-      <div class="magazine-filter-chip-grid">
+  const visible = filtered.slice(0, state.magazineVisible);
+  const filterRowMarkup = (capsuleKey, label, dataAttribute, options, activeValue) => `
+    <div class="magazine-filter-line">
+      <strong>${label}</strong>
+      <div class="magazine-filter-options explore-filter-options" data-capsule-key="${capsuleKey}">
         ${options
           .map(
             ([value, text]) => `
               <button
-                class="explore-filter-chip ${value === activeValue ? "is-active" : ""}"
+                class="explore-filter-chip ${activeValue === value ? "is-active" : ""}"
                 type="button"
                 ${dataAttribute}="${escapeHtml(value)}"
               >${escapeHtml(text)}</button>
@@ -5425,136 +5284,8 @@ function magazineFilterGroupMarkup(key, label, dataAttribute, options) {
           )
           .join("")}
       </div>
-    </section>
+    </div>
   `;
-}
-
-function syncMagazineFilterControls() {
-  document.querySelectorAll("[data-magazine-select-filter]").forEach((select) => {
-    const key = select.dataset.magazineSelectFilter;
-    const value = {
-      level: state.magazineLevel,
-      source: state.magazineSource,
-      topic: state.magazineTopic,
-      length: state.magazineLength,
-    }[key];
-    if (value !== undefined) select.value = value;
-  });
-  [
-    ["data-magazine-level", "magazineLevel"],
-    ["data-magazine-source", "magazineSource"],
-    ["data-magazine-topic", "magazineTopic"],
-    ["data-magazine-length", "magazineLength"],
-  ].forEach(([attribute, stateKey]) => {
-    document.querySelectorAll(`[${attribute}]`).forEach((button) => {
-      button.classList.toggle("is-active", button.getAttribute(attribute) === state[stateKey]);
-    });
-  });
-  const summary = document.querySelector("[data-magazine-filter-summary]");
-  if (summary) summary.innerHTML = magazineFilterSummaryMarkup();
-  const filterPanel = document.querySelector(".magazine-filter-panel");
-  const trigger = document.querySelector("[data-action='toggle-magazine-filters']");
-  const drawer = document.querySelector("#magazine-filter-drawer");
-  const activeCount = activeMagazineFilters().filter((item) => item.key !== "query").length;
-  filterPanel?.classList.toggle("is-open", state.magazineFilterOpen);
-  trigger?.classList.toggle("has-active", activeCount > 0);
-  trigger?.setAttribute("aria-expanded", String(state.magazineFilterOpen));
-  const badge = trigger?.querySelector(".magazine-filter-count");
-  if (badge) {
-    badge.textContent = String(activeCount);
-    badge.hidden = activeCount === 0;
-  }
-  drawer?.setAttribute("aria-hidden", String(!state.magazineFilterOpen));
-  if (drawer && state.magazineFilterOpen && !drawer.open) {
-    drawer.showModal();
-  } else if (drawer && !state.magazineFilterOpen && drawer.open) {
-    drawer.close();
-  }
-  document.body.classList.toggle("magazine-sheet-open", state.magazineFilterOpen);
-  const applyButton = drawer?.querySelector("[data-action='apply-magazine-filters']");
-  if (applyButton) {
-    const count = filteredMagazineData().filtered.length;
-    applyButton.textContent = `查看 ${count} 篇文章`;
-  }
-}
-
-function refreshMagazineResults({ animate = true } = {}) {
-  if (state.view !== "magazines") return;
-  const data = filteredMagazineData();
-  const region = document.querySelector("#magazine-results-region");
-  if (region) {
-    region.innerHTML = magazineResultsMarkup(data);
-    if (animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      region.classList.remove("is-refreshing");
-      requestAnimationFrame(() => region.classList.add("is-refreshing"));
-      window.setTimeout(() => region.classList.remove("is-refreshing"), 340);
-    }
-  }
-  const resultCount = document.querySelector("#magazine-search-result");
-  if (resultCount) resultCount.textContent = `${data.filtered.length} 篇`;
-  const searchClear = document.querySelector("[data-action='clear-magazine-search']");
-  if (searchClear) searchClear.hidden = !state.magazineQuery;
-  syncMagazineFilterControls();
-}
-
-function setMagazineFilter(key, value) {
-  const keyMap = {
-    level: ["magazineLevel", "all"],
-    source: ["magazineSource", "all"],
-    topic: ["magazineTopic", "all"],
-    length: ["magazineLength", "all"],
-  };
-  const target = keyMap[key];
-  if (!target) return;
-  state[target[0]] = value || target[1];
-  state.magazineVisible = 36;
-  refreshMagazineResults();
-}
-
-function toggleMagazineFilterSheet(force) {
-  state.magazineFilterOpen =
-    typeof force === "boolean" ? force : !state.magazineFilterOpen;
-  syncMagazineFilterControls();
-  if (state.magazineFilterOpen) {
-    requestAnimationFrame(() => {
-      document.querySelector("#magazine-filter-drawer [data-action='close-magazine-filters']")?.focus();
-    });
-  } else {
-    document.querySelector("[data-action='toggle-magazine-filters']")?.focus();
-  }
-}
-
-function clearMagazineFilters({ includeQuery = true } = {}) {
-  state.magazineLevel = "all";
-  state.magazineSource = "all";
-  state.magazineTopic = "all";
-  state.magazineLength = "all";
-  if (includeQuery) {
-    state.magazineQuery = "";
-    const input = document.querySelector("#magazine-search-input");
-    if (input) input.value = "";
-  }
-  state.magazineVisible = 36;
-  refreshMagazineResults();
-}
-
-function renderMagazines() {
-  wordNetworkController?.destroy();
-  wordNetworkController = null;
-  const data = filteredMagazineData();
-  const activeFilterCount = activeMagazineFilters().filter((item) => item.key !== "query").length;
-  const levelOptions = [
-    ["all", "全部难度"],
-    ...data.levels.slice(1).map((level) => [level, level]),
-  ];
-  const sourceOptions = [
-    ["all", "全部来源"],
-    ...data.sources.map((source) => [source, magazineSourceLabel(source)]),
-  ];
-  const topicOptions = [
-    ["all", "全部分类"],
-    ...data.topics.map((topic) => [topic, topic]),
-  ];
   els.main.innerHTML = `
     <section class="magazine-view">
       <header class="magazine-hero">
@@ -5606,78 +5337,60 @@ function renderMagazines() {
 
       <section class="magazine-lookup-card magazine-search-card">
         <form class="magazine-lookup-form" id="magazine-search-form" role="search">
-          <svg aria-hidden="true"><use href="#i-search"></use></svg>
+          <svg><use href="#i-search"></use></svg>
           <input id="magazine-search-input" type="search" value="${escapeHtml(state.magazineQuery)}" placeholder="搜索标题、主题、来源或摘要" autocomplete="off" aria-label="搜索外刊" />
-          <span class="magazine-search-result" id="magazine-search-result" aria-live="polite">${data.filtered.length} 篇</span>
-          <button class="magazine-search-clear" type="button" data-action="clear-magazine-search" aria-label="清除搜索" ${state.magazineQuery ? "" : "hidden"}>
-            <svg aria-hidden="true"><use href="#i-x"></use></svg>
-          </button>
-          <button class="magazine-search-submit" type="submit">搜索</button>
+          ${state.magazineQuery ? `<button class="magazine-search-clear" type="button" data-action="clear-magazine-search">清空</button>` : `<span class="magazine-search-result">${filtered.length} 篇</span>`}
         </form>
-        <p class="magazine-lookup-tip">已收录 ${state.magazines.length} 篇完整正文；输入时即时筛选。</p>
+        <p class="magazine-lookup-tip">已收录 ${state.magazines.length} 篇完整正文；重复文章与截断内容已排除。</p>
       </section>
 
-      <section class="magazine-filter-panel ${state.magazineFilterOpen ? "is-open" : ""}" aria-label="外刊筛选">
-        <div class="magazine-filter-toolbar">
-          <div class="magazine-filter-selects">
-            ${magazineFilterSelectMarkup("level", "难度", levelOptions)}
-            ${magazineFilterSelectMarkup("source", "来源", sourceOptions)}
-            ${magazineFilterSelectMarkup("topic", "分类", topicOptions)}
-            ${magazineFilterSelectMarkup("length", "篇幅", data.lengths)}
-          </div>
-          <button class="magazine-filter-trigger ${activeFilterCount ? "has-active" : ""}" type="button" data-action="toggle-magazine-filters" aria-expanded="${state.magazineFilterOpen}" aria-controls="magazine-filter-drawer">
-            <svg aria-hidden="true"><use href="#i-filter"></use></svg>
-            <span>筛选</span>
-            <b class="magazine-filter-count" ${activeFilterCount ? "" : "hidden"}>${activeFilterCount}</b>
-          </button>
-        </div>
-        <div class="magazine-filter-summary" data-magazine-filter-summary>${magazineFilterSummaryMarkup()}</div>
-        <dialog class="magazine-filter-drawer" id="magazine-filter-drawer" aria-labelledby="magazine-filter-title">
-          <header>
-            <div>
-              <span>FILTER LIBRARY</span>
-              <h2 id="magazine-filter-title">筛选外刊</h2>
-            </div>
-            <button type="button" data-action="close-magazine-filters" aria-label="关闭筛选">
-              <svg aria-hidden="true"><use href="#i-x"></use></svg>
-            </button>
-          </header>
-          <div class="magazine-filter-drawer-body">
-            ${magazineFilterGroupMarkup(
-              "level",
-              "难度",
-              "data-magazine-level",
-              [["all", "不限"], ...data.levels.slice(1).map((level) => [level, level])],
-            )}
-            ${magazineFilterGroupMarkup(
-              "source",
-              "来源",
-              "data-magazine-source",
-              [["all", "不限"], ...data.sources.map((source) => [source, magazineSourceLabel(source)])],
-            )}
-            ${magazineFilterGroupMarkup(
-              "topic",
-              "分类",
-              "data-magazine-topic",
-              [["all", "不限"], ...data.topics.map((topic) => [topic, topic])],
-            )}
-            ${magazineFilterGroupMarkup(
-              "length",
-              "篇幅",
-              "data-magazine-length",
-              data.lengths,
-            )}
-          </div>
-          <footer>
-            <button class="button-secondary" type="button" data-action="clear-magazine-filters">清空筛选</button>
-            <button class="button-primary" type="button" data-action="apply-magazine-filters">查看 ${data.filtered.length} 篇文章</button>
-          </footer>
-        </dialog>
+      <section class="magazine-filter-panel" aria-label="外刊筛选">
+        ${filterRowMarkup(
+          "level",
+          "难度",
+          "data-magazine-level",
+          [["all", "全部"], ...levels.map((level) => [level, level])],
+          state.magazineLevel,
+        )}
+        ${filterRowMarkup(
+          "source",
+          "来源",
+          "data-magazine-source",
+          [["all", "全部"], ...sources.map((source) => [source, magazineSourceLabel(source)])],
+          state.magazineSource,
+        )}
+        ${filterRowMarkup(
+          "topic",
+          "分类",
+          "data-magazine-topic",
+          [["all", "全部"], ...topics.map((topic) => [topic, topic])],
+          state.magazineTopic,
+        )}
+        ${filterRowMarkup(
+          "length",
+          "篇幅",
+          "data-magazine-length",
+          [
+            ["all", "全部"],
+            ["quick", "速读（150词以下）"],
+            ["short", "短篇（150–350词）"],
+            ["medium", "中篇（350–700词）"],
+            ["long", "长篇（700词以上）"],
+          ],
+          state.magazineLength,
+        )}
+        <p class="magazine-count">共 <strong>${filtered.length}</strong> 篇文章 · 全部为完整正文</p>
       </section>
-
-      <div class="magazine-results-region ${state.magazineFilterOpen ? "is-filter-open" : ""}" id="magazine-results-region">
-        ${magazineResultsMarkup(data)}
-      </div>
+      ${
+        visible.length
+          ? `<div class="magazine-grid">${visible.map((article) => magazineCardMarkup(article)).join("")}</div>`
+          : `<div class="magazine-no-result"><strong>没有找到匹配的外刊</strong><p>换一个标题、主题或来源再试。</p></div>`
+      }
+      ${
+        filtered.length > visible.length
+          ? `<div class="magazine-load-more"><button class="button-secondary" type="button" data-action="load-more-magazines">再看 ${Math.min(36, filtered.length - visible.length)} 篇</button></div>`
+          : ""
+      }
 
       <p class="magazine-copyright-note">
         站内收录 ${state.magazines.length || 820} 篇完整外刊正文，按原始媒体来源署名。旧版未经核验或不完整的外刊内容已全部移除。
@@ -5704,11 +5417,6 @@ function renderMagazines() {
       window.setTimeout(mountWordNetwork, 120);
     }
   }
-  syncMagazineFilterControls();
-  document.querySelector("#magazine-filter-drawer")?.addEventListener("cancel", (event) => {
-    event.preventDefault();
-    toggleMagazineFilterSheet(false);
-  });
   requestAnimationFrame(() => syncGlassFilterCapsules(els.main));
 }
 
@@ -18403,22 +18111,34 @@ function bindEvents() {
     }
     const magazineLevel = event.target.closest("[data-magazine-level]");
     if (magazineLevel) {
-      setMagazineFilter("level", magazineLevel.dataset.magazineLevel);
+      animateGlassFilterSelection(magazineLevel);
+      state.magazineLevel = magazineLevel.dataset.magazineLevel || "all";
+      state.magazineVisible = 36;
+      renderMagazines();
       return;
     }
     const magazineSource = event.target.closest("[data-magazine-source]");
     if (magazineSource) {
-      setMagazineFilter("source", magazineSource.dataset.magazineSource);
+      animateGlassFilterSelection(magazineSource);
+      state.magazineSource = magazineSource.dataset.magazineSource || "all";
+      state.magazineVisible = 36;
+      renderMagazines();
       return;
     }
     const magazineTopic = event.target.closest("[data-magazine-topic]");
     if (magazineTopic) {
-      setMagazineFilter("topic", magazineTopic.dataset.magazineTopic);
+      animateGlassFilterSelection(magazineTopic);
+      state.magazineTopic = magazineTopic.dataset.magazineTopic || "all";
+      state.magazineVisible = 36;
+      renderMagazines();
       return;
     }
     const magazineLength = event.target.closest("[data-magazine-length]");
     if (magazineLength) {
-      setMagazineFilter("length", magazineLength.dataset.magazineLength);
+      animateGlassFilterSelection(magazineLength);
+      state.magazineLength = magazineLength.dataset.magazineLength || "all";
+      state.magazineVisible = 36;
+      renderMagazines();
       return;
     }
     const modernLevel = event.target.closest("[data-modern-level]");
@@ -18760,7 +18480,7 @@ function bindEvents() {
         break;
       case "load-more-magazines":
         state.magazineVisible += 36;
-        refreshMagazineResults();
+        renderMagazines();
         break;
       case "focus-magazine-search": {
         const input = document.querySelector("#magazine-search-input");
@@ -18771,30 +18491,7 @@ function bindEvents() {
       case "clear-magazine-search":
         state.magazineQuery = "";
         state.magazineVisible = 36;
-        {
-          const input = document.querySelector("#magazine-search-input");
-          if (input) {
-            input.value = "";
-            input.focus();
-          }
-        }
-        refreshMagazineResults();
-        break;
-      case "toggle-magazine-filters":
-        toggleMagazineFilterSheet();
-        break;
-      case "close-magazine-filters":
-        toggleMagazineFilterSheet(false);
-        break;
-      case "apply-magazine-filters":
-        toggleMagazineFilterSheet(false);
-        document.querySelector("#magazine-results-region")?.scrollIntoView({
-          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-          block: "start",
-        });
-        break;
-      case "clear-magazine-filters":
-        clearMagazineFilters({ includeQuery: true });
+        renderMagazines();
         break;
       case "open-magazine-link-dialog":
         {
@@ -19574,14 +19271,6 @@ function bindEvents() {
   });
 
   document.addEventListener("click", (event) => {
-    if (
-      event.target instanceof HTMLDialogElement &&
-      event.target.id === "magazine-filter-drawer" &&
-      state.magazineFilterOpen
-    ) {
-      toggleMagazineFilterSheet(false);
-      return;
-    }
     if (event.target.closest(".reader-filter-wrap")) return;
     const popover = document.querySelector("#reader-filter-popover");
     if (!popover || popover.hidden) return;
@@ -19592,10 +19281,6 @@ function bindEvents() {
 
   document.addEventListener("change", (event) => {
     const settingId = event.target.id;
-    if (event.target.matches?.("[data-magazine-select-filter]")) {
-      setMagazineFilter(event.target.dataset.magazineSelectFilter, event.target.value);
-      return;
-    }
     if (settingId === "reader-page-width") {
       applyReaderPageWidth(event.target.value);
     }
@@ -19683,16 +19368,6 @@ function bindEvents() {
 
   document.addEventListener("input", (event) => {
     const settingId = event.target.id;
-    if (settingId === "magazine-search-input") {
-      window.clearTimeout(magazineSearchTimer);
-      const value = event.target.value.trim();
-      magazineSearchTimer = window.setTimeout(() => {
-        if (state.view !== "magazines") return;
-        state.magazineQuery = value;
-        state.magazineVisible = 36;
-        refreshMagazineResults();
-      }, 180);
-    }
     if (settingId === "settings-ui-volume") {
       const volume = Math.max(0, Math.min(1, Number(event.target.value) / 100));
       localStorage.setItem("margin_ui_sound_volume_v1", String(volume));
@@ -19921,7 +19596,7 @@ function bindEvents() {
       event.preventDefault();
       state.magazineQuery = event.target.querySelector("#magazine-search-input")?.value.trim() || "";
       state.magazineVisible = 36;
-      refreshMagazineResults();
+      renderMagazines();
       return;
     }
     if (event.target.id !== "dict-search-form") return;
@@ -19938,30 +19613,6 @@ function bindEvents() {
   });
 
   document.addEventListener("keydown", (event) => {
-    if (state.view === "magazines" && state.magazineFilterOpen) {
-      if (event.key === "Escape") {
-        event.preventDefault();
-        toggleMagazineFilterSheet(false);
-        return;
-      }
-      if (event.key === "Tab") {
-        const drawer = document.querySelector("#magazine-filter-drawer");
-        const focusable = Array.from(
-          drawer?.querySelectorAll("button:not([disabled]), select:not([disabled]), [href], [tabindex]:not([tabindex='-1'])") || [],
-        ).filter((element) => element.offsetParent !== null);
-        if (focusable.length) {
-          const first = focusable[0];
-          const last = focusable[focusable.length - 1];
-          if (event.shiftKey && document.activeElement === first) {
-            event.preventDefault();
-            last.focus();
-          } else if (!event.shiftKey && document.activeElement === last) {
-            event.preventDefault();
-            first.focus();
-          }
-        }
-      }
-    }
     const privateRenameInput = event.target.closest?.("[data-private-rename-input]");
     if (privateRenameInput) {
       if (event.key === "Enter" && !event.isComposing) {

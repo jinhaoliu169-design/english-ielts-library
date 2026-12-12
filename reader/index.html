@@ -26,8 +26,7 @@
     <link rel="stylesheet" href="home-intro.css?v=20261130-reader6" />
     <link rel="stylesheet" href="light-theme.css?v=20261130-settings3" />
     <link rel="stylesheet" href="neutral-theme.css?v=20261202-drag1" />
-    <link rel="stylesheet" href="magazine-polish.css?v=20261213-magazine1" />
-    <link rel="modulepreload" href="app.js?v=20261213-magazine1" />
+    <link rel="modulepreload" href="app.js?v=20261213-firebaseauth2" />
   </head>
   <body>
     <div class="site-wallpaper" id="site-wallpaper" aria-hidden="true" hidden></div>
@@ -128,7 +127,7 @@
         if (appLoaded) return;
         appLoaded = true;
         legacyMigration.finally(() => {
-          import("./app.js?v=20261213-magazine1").catch((error) => {
+          import("./app.js?v=20261213-firebaseauth2").catch((error) => {
             intro?.classList.remove("is-active", "is-animating", "is-leaving");
             document.body.classList.remove("home-intro-lock");
             if (bootScreen) {

@@ -16,16 +16,16 @@
     <title>Eleven.com</title>
     <link rel="stylesheet" href="styles.css?v=20261130-reader7" />
     <link rel="stylesheet" href="ielts.css?v=20261202-drag1" />
-    <link rel="stylesheet" href="premium.css?v=20261130-settings3" />
+    <link rel="stylesheet" href="premium.css?v=20261213-firebaseauth1" />
     <link rel="stylesheet" href="motion.css?v=20261130-settings3" />
     <link rel="stylesheet" href="word-network.css?v=20261130-settings3" />
     <link rel="stylesheet" href="selection-toolbar.css?v=20261130-settings3" />
     <link rel="stylesheet" href="englio-word-panel.css?v=20261202-rootfix6" />
-    <link rel="stylesheet" href="account.css?v=20261130-reader6" />
+    <link rel="stylesheet" href="account.css?v=20261212-emailverify1" />
     <link rel="stylesheet" href="home-intro.css?v=20261130-reader6" />
     <link rel="stylesheet" href="light-theme.css?v=20261130-settings3" />
     <link rel="stylesheet" href="neutral-theme.css?v=20261202-drag1" />
-    <link rel="modulepreload" href="app.js?v=20261212-emailfix2" />
+    <link rel="modulepreload" href="app.js?v=20261213-firebaseauth1" />
   </head>
   <body>
     <div class="site-wallpaper" id="site-wallpaper" aria-hidden="true" hidden></div>
@@ -126,7 +126,7 @@
         if (appLoaded) return;
         appLoaded = true;
         legacyMigration.finally(() => {
-          import("./app.js?v=20261212-emailfix2").catch((error) => {
+          import("./app.js?v=20261213-firebaseauth1").catch((error) => {
             intro?.classList.remove("is-active", "is-animating", "is-leaving");
             document.body.classList.remove("home-intro-lock");
             if (bootScreen) {
@@ -569,8 +569,12 @@
             <span>确认密码</span>
             <input id="auth-password-confirm" type="password" autocomplete="new-password" minlength="8" placeholder="再次输入密码" />
           </label>
+          <p class="email-verification-note" id="email-verification-note" aria-live="polite" hidden>
+            注册后会发送验证邮件。请先到邮箱点击验证链接，再回来登录。
+          </p>
           <p class="auth-error" id="auth-error" role="alert" hidden></p>
           <button class="button-primary auth-submit" type="submit">登录</button>
+          <button class="auth-forgot-password" id="forgot-password" type="button">忘记密码？发送重置邮件</button>
         </form>
       </div>
       <section class="account-profile-view" id="auth-account-view" hidden>

@@ -59,6 +59,15 @@ const STORAGE_SCOPE_SESSION_KEY = "margin_account_storage_scope";
 const ACCOUNT_MIGRATION_NOTICE_KEY = "margin_account_migration_notice_v1";
 const STATIC_ACCOUNT_STORAGE_KEY = "margin_static_account_v1";
 const STATIC_ACCOUNT_SIGNED_OUT_KEY = "margin_static_account_signed_out_v1";
+const FIREBASE_WEB_VERSION = "12.7.0";
+const FIREBASE_CONFIG = Object.freeze({
+  apiKey: "AIzaSyAM1GIveK81za9wxaf0lCr6goxhIl3QlcM",
+  authDomain: "eleven120-reader.firebaseapp.com",
+  projectId: "eleven120-reader",
+  storageBucket: "eleven120-reader.firebasestorage.app",
+  messagingSenderId: "431417841705",
+  appId: "1:431417841705:web:b91efb15ac1310d593e438",
+});
 const STATIC_PUBLIC_HOSTS = new Set([
   "eleven120.top",
   "www.eleven120.top",
@@ -82,6 +91,7 @@ const STATIC_OWNER_EMAIL_HASHES = new Set([
   "094c4636d2b354f0194b9207dce3e33a07e6dcaee86735629bdb2677be6de2c5",
   "c7c3280636c5ac4bb74d5e76496ae4a5dfcbc0aa61c75a3092350cb04cc69df1",
 ]);
+let firebaseAuthPromise = null;
 let storageScope = readStorageScope();
 
 const PAGE_SIZE = 55;
@@ -728,6 +738,8 @@ const els = {
   authAvatar: document.querySelector("#auth-avatar"),
   authUserIcon: document.querySelector("#auth-user-icon"),
   authError: document.querySelector("#auth-error"),
+  emailVerificationNote: document.querySelector("#email-verification-note"),
+  forgotPassword: document.querySelector("#forgot-password"),
   authGuestView: document.querySelector("#auth-guest-view"),
   authAccountView: document.querySelector("#auth-account-view"),
   profileAvatarImage: document.querySelector("#profile-avatar-image"),
@@ -1425,16 +1437,142 @@ function rejectKnownEmailTypo(email) {
   throw new Error(`邮箱域名可能写错了，应该是 @${correctedDomain}。`);
 }
 
+async function firebaseAuthClient() {
+  if (!firebaseAuthPromise) {
+    firebaseAuthPromise = Promise.all([
+      import(`https://www.gstatic.com/firebasejs/${FIREBASE_WEB_VERSION}/firebase-app.js`),
+      import(`https://www.gstatic.com/firebasejs/${FIREBASE_WEB_VERSION}/firebase-auth.js`),
+    ])
+      .then(([appModule, authModule]) => {
+        const app =
+          appModule.getApps().find((candidate) => candidate.name === "eleven-reader-auth") ||
+          appModule.initializeApp(FIREBASE_CONFIG, "eleven-reader-auth");
+        return { ...authModule, auth: authModule.getAuth(app) };
+      })
+      .catch((error) => {
+        firebaseAuthPromise = null;
+        throw error;
+      });
+  }
+  return await firebaseAuthPromise;
+}
+
+function firebaseAuthErrorMessage(error) {
+  const messages = {
+    "auth/email-already-in-use": "这个邮箱已经注册，请直接登录；忘记密码可以点击“忘记密码”。",
+    "auth/invalid-email": "邮箱格式不正确。",
+    "auth/invalid-credential": "邮箱或密码不正确。",
+    "auth/user-not-found": "这个邮箱尚未注册。",
+    "auth/wrong-password": "密码不正确。",
+    "auth/weak-password": "密码至少需要 8 位。",
+    "auth/too-many-requests": "尝试次数过多，请稍后再试。",
+    "auth/network-request-failed": "无法连接邮箱验证服务，请检查网络后重试。",
+    "auth/operation-not-allowed": "邮箱登录服务尚未启用。",
+  };
+  return messages[error?.code] || error?.message || "邮箱验证服务暂时不可用。";
+}
+
+async function sendFirebaseVerification(user) {
+  const client = await firebaseAuthClient();
+  await client.sendEmailVerification(user, {
+    url: "https://eleven120.top/reader/",
+    handleCodeInApp: false,
+  });
+}
+
+async function localPasswordMatches(email, password) {
+  const record = readStaticAccount();
+  if (!record || normalizedEmailAddress(record.email) !== normalizedEmailAddress(email)) {
+    return false;
+  }
+  return (await staticPasswordHash(password, record.salt)) === record.passwordHash;
+}
+
+async function registerFirebaseAccount(email, password) {
+  const client = await firebaseAuthClient();
+  try {
+    const credential = await client.createUserWithEmailAndPassword(client.auth, email, password);
+    await sendFirebaseVerification(credential.user);
+    await client.signOut(client.auth);
+    return { verificationSent: true };
+  } catch (error) {
+    if (error?.code !== "auth/email-already-in-use") {
+      throw new Error(firebaseAuthErrorMessage(error));
+    }
+    try {
+      const credential = await client.signInWithEmailAndPassword(client.auth, email, password);
+      await client.reload(credential.user);
+      if (credential.user.emailVerified) {
+        await client.signOut(client.auth);
+        return { alreadyVerified: true };
+      }
+      await sendFirebaseVerification(credential.user);
+      await client.signOut(client.auth);
+      return { verificationSent: true };
+    } catch (loginError) {
+      throw new Error(firebaseAuthErrorMessage(loginError));
+    }
+  }
+}
+
+async function loginFirebaseAccount(email, password) {
+  const client = await firebaseAuthClient();
+  try {
+    const credential = await client.signInWithEmailAndPassword(client.auth, email, password);
+    await client.reload(credential.user);
+    if (!credential.user.emailVerified) {
+      await sendFirebaseVerification(credential.user);
+      await client.signOut(client.auth);
+      return { verificationSent: true };
+    }
+    return { user: credential.user };
+  } catch (error) {
+    const canMigrateLegacyAccount =
+      (error?.code === "auth/user-not-found" || error?.code === "auth/invalid-credential") &&
+      await localPasswordMatches(email, password);
+    if (!canMigrateLegacyAccount) {
+      throw new Error(firebaseAuthErrorMessage(error));
+    }
+    try {
+      const credential = await client.createUserWithEmailAndPassword(client.auth, email, password);
+      await sendFirebaseVerification(credential.user);
+      await client.signOut(client.auth);
+      return { verificationSent: true };
+    } catch (migrationError) {
+      throw new Error(firebaseAuthErrorMessage(migrationError));
+    }
+  }
+}
+
+async function sendAccountPasswordReset(email) {
+  const client = await firebaseAuthClient();
+  await client.sendPasswordResetEmail(client.auth, email, {
+    url: "https://eleven120.top/reader/",
+    handleCodeInApp: false,
+  });
+}
+
 function readStaticAccount() {
   try {
-    const record = JSON.parse(localStorage.getItem(STATIC_ACCOUNT_STORAGE_KEY) || "null");
+    const raw = JSON.parse(localStorage.getItem(STATIC_ACCOUNT_STORAGE_KEY) || "null");
+    let record = raw;
     if (!record || typeof record !== "object") return null;
     const email = normalizedEmailAddress(record.email);
     const correctedEmail = correctedEmailAddress(email);
-    if (correctedEmail !== email) {
-      const correctedRecord = { ...record, email: correctedEmail };
-      localStorage.setItem(STATIC_ACCOUNT_STORAGE_KEY, JSON.stringify(correctedRecord));
-      return correctedRecord;
+    if (
+      correctedEmail !== email ||
+      typeof record.emailVerified !== "boolean" ||
+      record.emailVerified !== true
+    ) {
+      record = {
+        ...record,
+        email: correctedEmail,
+        emailVerified:
+          record.emailVerified === true ||
+          typeof record.emailVerified !== "boolean" ||
+          correctedEmail !== email,
+      };
+      localStorage.setItem(STATIC_ACCOUNT_STORAGE_KEY, JSON.stringify(record));
     }
     return record;
   } catch {
@@ -1490,7 +1628,7 @@ async function staticRoleForEmail(email) {
   return STATIC_OWNER_EMAIL_HASHES.has(hash) ? "owner" : "member";
 }
 
-async function authenticateStaticAccount(email, password) {
+async function authenticateStaticAccount(email, password, options = {}) {
   const normalizedEmail = normalizedEmailAddress(email);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail)) {
     throw new Error("请输入有效邮箱。");
@@ -1499,8 +1637,12 @@ async function authenticateStaticAccount(email, password) {
   if (String(password || "").length < 8) {
     throw new Error("密码至少需要 8 位。");
   }
+  const verifiedByProvider = options.verifiedByProvider === true;
   let record = readStaticAccount();
   if (!record) {
+    if (!verifiedByProvider) {
+      throw new Error("这个邮箱尚未注册，请先切换到“注册”并完成邮箱验证。");
+    }
     const salt = staticRandomId();
     const role = await staticRoleForEmail(normalizedEmail);
     record = {
@@ -1511,6 +1653,7 @@ async function authenticateStaticAccount(email, password) {
       passwordHash: await staticPasswordHash(password, salt),
       profile: {},
       role,
+      emailVerified: true,
       createdAt: Date.now(),
     };
     writeStaticAccount(record);
@@ -1525,6 +1668,9 @@ async function authenticateStaticAccount(email, password) {
       if (!canSwitch) {
         throw new Error(`这台浏览器已绑定 ${record.email}，请使用该邮箱登录。`);
       }
+      if (!verifiedByProvider) {
+        throw new Error("切换站长账号前，请先完成邮箱验证。");
+      }
       const salt = staticRandomId();
       record = {
         id: `local-${staticRandomId()}`,
@@ -1534,12 +1680,28 @@ async function authenticateStaticAccount(email, password) {
         passwordHash: await staticPasswordHash(password, salt),
         profile: {},
         role: "owner",
+        emailVerified: true,
         createdAt: Date.now(),
       };
       writeStaticAccount(record);
     } else {
       const digest = await staticPasswordHash(password, record.salt);
-      if (digest !== record.passwordHash) throw new Error("密码不正确。");
+      if (digest !== record.passwordHash && !verifiedByProvider) {
+        throw new Error("密码不正确。");
+      }
+      if (digest !== record.passwordHash && verifiedByProvider) {
+        const salt = staticRandomId();
+        record = {
+          ...record,
+          salt,
+          passwordHash: await staticPasswordHash(password, salt),
+          emailVerified: true,
+        };
+        writeStaticAccount(record);
+      } else if (record.emailVerified !== true && verifiedByProvider) {
+        record = { ...record, emailVerified: true };
+        writeStaticAccount(record);
+      }
     }
   }
   const role = await staticRoleForEmail(record.email);
@@ -1555,6 +1717,7 @@ async function authenticateStaticAccount(email, password) {
     avatar: record.avatar || "",
     profile: record.profile || {},
     role,
+    emailVerified: true,
     localOnly: true,
   };
 }
@@ -1565,6 +1728,10 @@ async function initializeAccountSession() {
     const signedOut =
       localStorage.getItem(STATIC_ACCOUNT_SIGNED_OUT_KEY) === "true";
     if (record && !signedOut) {
+      if (record.emailVerified !== true) {
+        updateAuthUi();
+        return;
+      }
       const role = await staticRoleForEmail(record.email);
       storageScope = record.id;
       sessionStorage.setItem(STORAGE_SCOPE_SESSION_KEY, record.id);
@@ -1575,6 +1742,7 @@ async function initializeAccountSession() {
         avatar: record.avatar || "",
         profile: record.profile || {},
         role,
+        emailVerified: true,
         localOnly: true,
       };
       await activateAccountStorage(state.currentUser, null, { reload: false });
@@ -1618,12 +1786,25 @@ function setAuthMode(mode) {
   const passwordInput = document.querySelector("#auth-password");
   const submit = document.querySelector(".auth-submit");
   if (title) title.textContent = state.authMode === "register" ? "创建阅读账号" : "登录你的阅读账号";
+  const description = document.querySelector("#auth-description");
+  if (description) {
+    description.textContent =
+      state.authMode === "register"
+        ? "输入邮箱和密码后，系统会发送验证邮件；验证邮箱后才能登录。"
+        : "使用已验证的邮箱和密码登录。阅读数据仍保存在当前浏览器。";
+  }
   if (confirmField) confirmField.hidden = state.authMode !== "register";
   if (confirmInput) confirmInput.required = state.authMode === "register";
+  if (els.emailVerificationNote) {
+    els.emailVerificationNote.hidden = state.authMode !== "register";
+  }
+  if (els.forgotPassword) {
+    els.forgotPassword.hidden = state.authMode !== "login";
+  }
   if (passwordInput) {
     passwordInput.autocomplete = state.authMode === "register" ? "new-password" : "current-password";
   }
-  if (submit) submit.textContent = state.authMode === "register" ? "注册并登录" : "登录";
+  if (submit) submit.textContent = state.authMode === "register" ? "发送验证邮件" : "登录";
   if (els.authError) els.authError.hidden = true;
 }
 
@@ -2325,7 +2506,7 @@ async function openAdminDialog() {
 
 async function submitAuthForm() {
   if (!els.authForm || state.authBusy) return;
-  const email = document.querySelector("#auth-email")?.value.trim() || "";
+  const email = normalizedEmailAddress(document.querySelector("#auth-email")?.value);
   const password = document.querySelector("#auth-password")?.value || "";
   const confirmation = document.querySelector("#auth-password-confirm")?.value || "";
   if (state.authMode === "register" && password !== confirmation) {
@@ -2335,15 +2516,36 @@ async function submitAuthForm() {
   }
   state.authBusy = true;
   const submit = document.querySelector(".auth-submit");
-  const previous = submit?.textContent || "";
   if (submit) {
     submit.disabled = true;
-    submit.textContent = state.authMode === "register" ? "正在创建…" : "正在登录…";
+    submit.textContent = state.authMode === "register" ? "正在发送验证邮件…" : "正在登录…";
   }
   if (els.authError) els.authError.hidden = true;
   try {
     if (isStaticPublicHost()) {
-      const user = await authenticateStaticAccount(email, password);
+      rejectKnownEmailTypo(email);
+      if (state.authMode === "register") {
+        const registration = await registerFirebaseAccount(email, password);
+        if (registration.verificationSent) {
+          setAuthMode("login");
+          if (els.authError) {
+            els.authError.textContent = `验证邮件已发送到 ${email}。请打开邮件并点击验证链接，然后回来登录。`;
+            els.authError.hidden = false;
+          }
+          return;
+        }
+      }
+      const login = await loginFirebaseAccount(email, password);
+      if (login.verificationSent) {
+        if (els.authError) {
+          els.authError.textContent = `邮箱还没有验证。新的验证邮件已发送到 ${email}，请点击邮件里的链接。`;
+          els.authError.hidden = false;
+        }
+        return;
+      }
+      const user = await authenticateStaticAccount(email, password, {
+        verifiedByProvider: true,
+      });
       const reloading = await activateAccountStorage(user, null);
       if (!reloading) location.reload();
       return;
@@ -2366,13 +2568,37 @@ async function submitAuthForm() {
     state.authBusy = false;
     if (submit) {
       submit.disabled = false;
-      submit.textContent = previous;
+      submit.textContent = state.authMode === "register" ? "发送验证邮件" : "登录";
+    }
+  }
+}
+
+async function sendPasswordResetForEmail() {
+  const email = normalizedEmailAddress(document.querySelector("#auth-email")?.value);
+  try {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      throw new Error("请先输入注册邮箱。");
+    }
+    rejectKnownEmailTypo(email);
+    await sendAccountPasswordReset(email);
+    if (els.authError) {
+      els.authError.textContent = `密码重置邮件已发送到 ${email}。`;
+      els.authError.hidden = false;
+    }
+  } catch (error) {
+    if (els.authError) {
+      els.authError.textContent = firebaseAuthErrorMessage(error);
+      els.authError.hidden = false;
     }
   }
 }
 
 async function logoutAccount() {
   if (isStaticPublicHost()) {
+    try {
+      const client = await firebaseAuthClient();
+      if (client.auth.currentUser) await client.signOut(client.auth);
+    } catch {}
     localStorage.setItem(STATIC_ACCOUNT_SIGNED_OUT_KEY, "true");
     sessionStorage.removeItem(STORAGE_SCOPE_SESSION_KEY);
     storageScope = "guest";
@@ -17810,6 +18036,10 @@ function bindEvents() {
         const cursor = localPart.length;
         input.setSelectionRange?.(cursor, cursor);
       }
+      return;
+    }
+    if (event.target.closest("#forgot-password")) {
+      sendPasswordResetForEmail();
       return;
     }
     const authModeButton = event.target.closest("[data-auth-mode]");

@@ -429,6 +429,36 @@ body {
   background: #fffefa;
 }
 
+.email-verification-note {
+  margin: 0;
+  padding: 13px;
+  border: 1px solid #dfe5df;
+  border-radius: 12px;
+  color: #536159;
+  background: #f7faf6;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.email-verification-note[hidden] {
+  display: none;
+}
+
+.auth-forgot-password {
+  justify-self: center;
+  padding: 4px 8px;
+  border: 0;
+  color: #6c756f;
+  background: transparent;
+  font-size: 12px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.auth-forgot-password[hidden] {
+  display: none;
+}
+
 @media (max-width: 560px) {
   .brand-copy {
     display: block !important;

@@ -59,6 +59,10 @@ const STORAGE_SCOPE_SESSION_KEY = "margin_account_storage_scope";
 const ACCOUNT_MIGRATION_NOTICE_KEY = "margin_account_migration_notice_v1";
 const STATIC_ACCOUNT_STORAGE_KEY = "margin_static_account_v1";
 const STATIC_ACCOUNT_SIGNED_OUT_KEY = "margin_static_account_signed_out_v1";
+const STATIC_PUBLIC_HOSTS = new Set([
+  "eleven120.top",
+  "www.eleven120.top",
+]);
 const STATIC_EMAIL_DOMAIN_FIXES = new Map([
   ["gamil.com", "gmail.com"],
   ["gmial.com", "gmail.com"],
@@ -1395,7 +1399,10 @@ function updateAuthUi() {
 }
 
 function isStaticPublicHost() {
-  return /\.github\.io$/i.test(location.hostname);
+  return (
+    STATIC_PUBLIC_HOSTS.has(location.hostname.toLowerCase()) ||
+    /\.github\.io$/i.test(location.hostname)
+  );
 }
 
 function normalizedEmailAddress(email) {

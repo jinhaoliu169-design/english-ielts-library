@@ -1521,7 +1521,9 @@ async function loginFirebaseAccount(email, password) {
     const credential = await client.signInWithEmailAndPassword(client.auth, email, password);
     await client.reload(credential.user);
     if (!credential.user.emailVerified) {
-      await sendFirebaseVerification(credential.user);
+      try {
+        await sendFirebaseVerification(credential.user);
+      } catch {}
       await client.signOut(client.auth);
       return { verificationSent: true };
     }

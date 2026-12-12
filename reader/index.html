@@ -64,17 +64,77 @@
         { once: true },
       );
 
+      const legacyMigration = (() => {
+        const marker = "margin_domain_migration_v1";
+        const source =
+          "https://jinhaoliu169-design.github.io/eleven-data-bridge/";
+        const allowedHosts = new Set(["eleven120.top", "www.eleven120.top"]);
+
+        if (!allowedHosts.has(location.hostname) || localStorage.getItem(marker)) {
+          return Promise.resolve();
+        }
+
+        return new Promise((resolve) => {
+          const frame = document.createElement("iframe");
+          let settled = false;
+          const finish = () => {
+            if (settled) return;
+            settled = true;
+            window.clearTimeout(timer);
+            window.removeEventListener("message", receive);
+            frame.remove();
+            resolve();
+          };
+          const receive = (event) => {
+            if (
+              event.origin !== "https://jinhaoliu169-design.github.io" ||
+              event.data?.type !== "eleven:migrate-local-data:response" ||
+              !event.data.data ||
+              typeof event.data.data !== "object"
+            ) {
+              return;
+            }
+
+            Object.entries(event.data.data).forEach(([key, value]) => {
+              if (typeof value !== "string" || localStorage.getItem(key) !== null) return;
+              try {
+                localStorage.setItem(key, value);
+              } catch (error) {
+                console.warn("旧地址数据迁移失败", key, error);
+              }
+            });
+            localStorage.setItem(marker, new Date().toISOString());
+            finish();
+          };
+          const timer = window.setTimeout(finish, 4500);
+
+          frame.src = source;
+          frame.hidden = true;
+          frame.setAttribute("aria-hidden", "true");
+          frame.addEventListener("load", () => {
+            frame.contentWindow?.postMessage(
+              { type: "eleven:migrate-local-data:request" },
+              "https://jinhaoliu169-design.github.io",
+            );
+          });
+          window.addEventListener("message", receive);
+          document.body.append(frame);
+        });
+      })();
+
       const loadApp = () => {
         if (appLoaded) return;
         appLoaded = true;
-        import("./app.js?v=20261212-locallogin6").catch((error) => {
-          intro?.classList.remove("is-active", "is-animating", "is-leaving");
-          document.body.classList.remove("home-intro-lock");
-          if (bootScreen) {
-            bootScreen.classList.remove("is-done");
-            bootScreen.querySelector("p").textContent = "书库加载失败，请刷新重试";
-          }
-          console.error("应用加载失败", error);
+        legacyMigration.finally(() => {
+          import("./app.js?v=20261212-locallogin6").catch((error) => {
+            intro?.classList.remove("is-active", "is-animating", "is-leaving");
+            document.body.classList.remove("home-intro-lock");
+            if (bootScreen) {
+              bootScreen.classList.remove("is-done");
+              bootScreen.querySelector("p").textContent = "书库加载失败，请刷新重试";
+            }
+            console.error("应用加载失败", error);
+          });
         });
       };
 

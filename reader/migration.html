@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex,nofollow">
+    <title>Eleven data bridge</title>
+  </head>
+  <body>
+    <script>
+      (() => {
+        const allowedOrigins = new Set([
+          "https://eleven120.top",
+          "https://www.eleven120.top",
+        ]);
+        const requestType = "eleven:migrate-local-data:request";
+        const responseType = "eleven:migrate-local-data:response";
+
+        window.addEventListener("message", (event) => {
+          if (!allowedOrigins.has(event.origin)) return;
+          if (event.data?.type !== requestType || !event.source) return;
+
+          const data = {};
+          for (let index = 0; index < localStorage.length; index += 1) {
+            const key = localStorage.key(index);
+            if (key) data[key] = localStorage.getItem(key);
+          }
+
+          event.source.postMessage({ type: responseType, data }, event.origin);
+        });
+      })();
+    </script>
+  </body>
+</html>

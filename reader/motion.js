@@ -600,6 +600,10 @@ export function syncDockActive(options = {}) {
     dock.prepend(capsule);
   }
   const active = dock.querySelector(".app-dock-link.is-active");
+  dock.querySelectorAll(".app-dock-link").forEach((item) => {
+    if (item === active) item.setAttribute("aria-current", "page");
+    else item.removeAttribute("aria-current");
+  });
   if (!active) {
     dock.classList.remove("has-active");
     capsule.hidden = true;

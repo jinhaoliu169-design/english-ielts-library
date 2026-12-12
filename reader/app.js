@@ -59,8 +59,23 @@ const STORAGE_SCOPE_SESSION_KEY = "margin_account_storage_scope";
 const ACCOUNT_MIGRATION_NOTICE_KEY = "margin_account_migration_notice_v1";
 const STATIC_ACCOUNT_STORAGE_KEY = "margin_static_account_v1";
 const STATIC_ACCOUNT_SIGNED_OUT_KEY = "margin_static_account_signed_out_v1";
+const STATIC_EMAIL_DOMAIN_FIXES = new Map([
+  ["gamil.com", "gmail.com"],
+  ["gmial.com", "gmail.com"],
+  ["gmai.com", "gmail.com"],
+  ["gmail.co", "gmail.com"],
+  ["gmail.con", "gmail.com"],
+  ["gmail.cm", "gmail.com"],
+  ["gmail.comm", "gmail.com"],
+  ["hotmial.com", "hotmail.com"],
+  ["outlok.com", "outlook.com"],
+  ["yaho.com", "yahoo.com"],
+  ["qq.con", "qq.com"],
+  ["qq.co", "qq.com"],
+  ["163.con", "163.com"],
+]);
 const STATIC_OWNER_EMAIL_HASHES = new Set([
-  "eedbdf5712f2f51f3dbb0db6f4edc0a278ba60d76b21586d155f631a877b9bc7",
+  "094c4636d2b354f0194b9207dce3e33a07e6dcaee86735629bdb2677be6de2c5",
   "c7c3280636c5ac4bb74d5e76496ae4a5dfcbc0aa61c75a3092350cb04cc69df1",
 ]);
 let storageScope = readStorageScope();
@@ -1383,9 +1398,38 @@ function isStaticPublicHost() {
   return /\.github\.io$/i.test(location.hostname);
 }
 
+function normalizedEmailAddress(email) {
+  return String(email || "").trim().toLowerCase();
+}
+
+function correctedEmailAddress(email) {
+  const normalized = normalizedEmailAddress(email);
+  const separator = normalized.lastIndexOf("@");
+  if (separator < 1) return normalized;
+  const localPart = normalized.slice(0, separator);
+  const domain = normalized.slice(separator + 1);
+  return `${localPart}@${STATIC_EMAIL_DOMAIN_FIXES.get(domain) || domain}`;
+}
+
+function rejectKnownEmailTypo(email) {
+  const corrected = correctedEmailAddress(email);
+  if (corrected === normalizedEmailAddress(email)) return;
+  const correctedDomain = corrected.slice(corrected.lastIndexOf("@") + 1);
+  throw new Error(`邮箱域名可能写错了，应该是 @${correctedDomain}。`);
+}
+
 function readStaticAccount() {
   try {
-    return JSON.parse(localStorage.getItem(STATIC_ACCOUNT_STORAGE_KEY) || "null");
+    const record = JSON.parse(localStorage.getItem(STATIC_ACCOUNT_STORAGE_KEY) || "null");
+    if (!record || typeof record !== "object") return null;
+    const email = normalizedEmailAddress(record.email);
+    const correctedEmail = correctedEmailAddress(email);
+    if (correctedEmail !== email) {
+      const correctedRecord = { ...record, email: correctedEmail };
+      localStorage.setItem(STATIC_ACCOUNT_STORAGE_KEY, JSON.stringify(correctedRecord));
+      return correctedRecord;
+    }
+    return record;
   } catch {
     return null;
   }
@@ -1440,10 +1484,11 @@ async function staticRoleForEmail(email) {
 }
 
 async function authenticateStaticAccount(email, password) {
-  const normalizedEmail = String(email || "").trim().toLowerCase();
+  const normalizedEmail = normalizedEmailAddress(email);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail)) {
     throw new Error("请输入有效邮箱。");
   }
+  rejectKnownEmailTypo(normalizedEmail);
   if (String(password || "").length < 8) {
     throw new Error("密码至少需要 8 位。");
   }

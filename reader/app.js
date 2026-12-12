@@ -1463,10 +1463,31 @@ async function authenticateStaticAccount(email, password) {
     writeStaticAccount(record);
   } else {
     if (record.email !== normalizedEmail) {
-      throw new Error(`这台浏览器已绑定 ${record.email}，请使用该邮箱登录。`);
+      const incomingRole = await staticRoleForEmail(normalizedEmail);
+      const canSwitch =
+        incomingRole === "owner" &&
+        window.confirm(
+          `这台浏览器当前绑定 ${record.email}。要切换为站长账号吗？\n\n原账号的本机数据不会被删除，但会暂时隐藏。`,
+        );
+      if (!canSwitch) {
+        throw new Error(`这台浏览器已绑定 ${record.email}，请使用该邮箱登录。`);
+      }
+      const salt = staticRandomId();
+      record = {
+        id: `local-${staticRandomId()}`,
+        email: normalizedEmail,
+        displayName: normalizedEmail.split("@")[0],
+        salt,
+        passwordHash: await staticPasswordHash(password, salt),
+        profile: {},
+        role: "owner",
+        createdAt: Date.now(),
+      };
+      writeStaticAccount(record);
+    } else {
+      const digest = await staticPasswordHash(password, record.salt);
+      if (digest !== record.passwordHash) throw new Error("密码不正确。");
     }
-    const digest = await staticPasswordHash(password, record.salt);
-    if (digest !== record.passwordHash) throw new Error("密码不正确。");
   }
   const role = await staticRoleForEmail(record.email);
   if (record.role !== role) {
